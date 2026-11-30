@@ -88,7 +88,7 @@ const CanalHouse: React.FC<{ x: number; base: number; w: number; h: number; c: s
 };
 const ROW: [number, number, number, Gable][] = [[-60, 150, 520, 'step'], [90, 130, 600, 'bell'], [220, 140, 540, 'neck'], [360, 120, 620, 'step'], [480, 150, 560, 'bell'], [630, 130, 640, 'neck'], [760, 140, 580, 'step'], [900, 150, 620, 'bell'], [1050, 130, 560, 'neck']];
 /** A Dutch canal: sky, a church spire, the row of gabled houses, a quay with lanterns, the canal with reflections. */
-const Canal: React.FC<{ id: string; mood: Mood; t: number; sunY?: number; sunX?: number; moon?: boolean; boats?: boolean }> = ({ id, mood, t, sunY = 400, sunX = 780, moon, boats = true }) => {
+export const Canal: React.FC<{ id: string; mood: Mood; t: number; sunY?: number; sunX?: number; moon?: boolean; boats?: boolean }> = ({ id, mood, t, sunY = 400, sunX = 780, moon, boats = true }) => {
   const m = MOODS[mood], lit = mood === 'night' || mood === 'danger' ? 0.65 : mood === 'warm' ? 0.4 : 0.18, base = 1150;
   const houses = (c: string, l: number) => ROW.map(([x, w, h, g], i) => <CanalHouse key={i} x={x} base={base} w={w} h={Math.round(h * 0.6)} c={c} g={g} lit={l} seed={i} />);
   return (

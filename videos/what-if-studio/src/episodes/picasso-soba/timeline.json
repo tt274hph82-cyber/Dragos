@@ -1,0 +1,999 @@
+{
+ "slug": "picasso-soba",
+ "title": "PICASSO ÎN SOBĂ",
+ "fps": 30,
+ "total": 2992,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 30.0,
+   "t0": 0,
+   "t1": 30.0,
+   "line": "Știai că niște",
+   "cam": "push"
+  },
+  {
+   "shot": "S2",
+   "a": 30.0,
+   "b": 76.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "băieți din Tulcea au furat",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S3",
+   "a": 76.0,
+   "b": 155.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "Picasso, Monet și Matisse... și i- au",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S4",
+   "a": 155.0,
+   "b": 202.0,
+   "t0": 0,
+   "t1": 47.0,
+   "line": "terminat în sobă?",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S5",
+   "a": 202.0,
+   "b": 275.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "Nu glumesc, frate. Asta e pe bune.",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S6",
+   "a": 275.0,
+   "b": 324.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "Rotterdam, Olanda.",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S7",
+   "a": 324.0,
+   "b": 385.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "Octombrie 2012.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S8",
+   "a": 385.0,
+   "b": 423.0,
+   "t0": 0,
+   "t1": 38.0,
+   "line": "Trei dimineața.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "S9",
+   "a": 423.0,
+   "b": 486.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "Un muzeu fițos, Kunsthal,",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S10",
+   "a": 486.0,
+   "b": 579.0,
+   "t0": 0,
+   "t1": 93.0,
+   "line": "plin de tablouri de zeci de milioane de euro. Și",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S11",
+   "a": 579.0,
+   "b": 671.0,
+   "t0": 0,
+   "t1": 92.0,
+   "line": "pază? Zero. Niciun nene la ușă.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S12",
+   "a": 671.0,
+   "b": 708.0,
+   "t0": 0,
+   "t1": 37.0,
+   "line": "Vin băieții noștri,",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S13",
+   "a": 708.0,
+   "b": 751.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "găsesc ușa din spate și",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S14",
+   "a": 751.0,
+   "b": 774.0,
+   "t0": 0,
+   "t1": 23.0,
+   "line": "intră ca la ei",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S15",
+   "a": 774.0,
+   "b": 865.0,
+   "t0": 0,
+   "t1": 91.0,
+   "line": "în sufragerie. În vreo trei minute, gata.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S16",
+   "a": 865.0,
+   "b": 938.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "Șapte tablouri smulse de pe perete. Și",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S17",
+   "a": 938.0,
+   "b": 970.0,
+   "t0": 0,
+   "t1": 32.0,
+   "line": "știi cum au ales?",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S18",
+   "a": 970.0,
+   "b": 1035.0,
+   "t0": 0,
+   "t1": 65.0,
+   "line": "După artist? După valoare?",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "S19",
+   "a": 1035.0,
+   "b": 1069.0,
+   "t0": 0,
+   "t1": 34.0,
+   "line": "Nu, boule!",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S20",
+   "a": 1069.0,
+   "b": 1142.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "Zice- se că au luat ce era mai aproape de ușă.",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S21",
+   "a": 1142.0,
+   "b": 1228.0,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "Picasso, Monet, Matisse, Gauguin,",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S47",
+   "a": 1228.0,
+   "b": 1263.0,
+   "t0": 0,
+   "t1": 35.0,
+   "line": "toate în sacoșe,",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S22",
+   "a": 1263.0,
+   "b": 1294.0,
+   "t0": 0,
+   "t1": 31.0,
+   "line": "ca la piață. Și",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S23",
+   "a": 1294.0,
+   "b": 1350.0,
+   "t0": 0,
+   "t1": 56.0,
+   "line": "acum, marea problemă:",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S48",
+   "a": 1350.0,
+   "b": 1417.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "cui vinzi un Picasso furat, mă?",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S24",
+   "a": 1417.0,
+   "b": 1483.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "Toată poliția din Europa îl caută.",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S25",
+   "a": 1483.0,
+   "b": 1551.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "Niciun cumpărător nu se atinge de el.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S26",
+   "a": 1551.0,
+   "b": 1637.0,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "Așa că tablourile ajung... unde altundeva?",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S27",
+   "a": 1637.0,
+   "b": 1704.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "În Carcaliu, la mama unuia.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S28",
+   "a": 1704.0,
+   "b": 1775.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "Când poliția începe să- i strângă pe băieți,",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "S29",
+   "a": 1775.0,
+   "b": 1821.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "mama intră în panică. Și",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S30",
+   "a": 1821.0,
+   "b": 1883.0,
+   "t0": 0,
+   "t1": 62.0,
+   "line": "zice ea că le- a îndesat în sobă și a dat",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S31",
+   "a": 1883.0,
+   "b": 1897.0,
+   "t0": 0,
+   "t1": 14.0,
+   "line": "foc.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S32",
+   "a": 1897.0,
+   "b": 1945.0,
+   "t0": 0,
+   "t1": 48.0,
+   "line": "Picasso. Monet.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S46",
+   "a": 1945.0,
+   "b": 2040.0,
+   "t0": 0,
+   "t1": 95.0,
+   "line": "Pac, în sobă, lângă lemne și coji de cartofi.",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S33",
+   "a": 2040.0,
+   "b": 2131.0,
+   "t0": 0,
+   "t1": 91.0,
+   "line": "Pe urmă a zis că n- a ars nimic. Apoi iar că da.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S34",
+   "a": 2131.0,
+   "b": 2188.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "Dar experții de la muzeu au găsit în",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "S35",
+   "a": 2188.0,
+   "b": 2280.0,
+   "t0": 0,
+   "t1": 92.0,
+   "line": "cenușă urme de vopsea și cuie de la rame vechi.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S36",
+   "a": 2280.0,
+   "b": 2348.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "Băieții au luat ani grei de pușcărie,",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S37",
+   "a": 2348.0,
+   "b": 2434.0,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "iar tablourile nu le- a mai văzut nimeni. Deci",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S38",
+   "a": 2434.0,
+   "b": 2509.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "recapitulăm: muzeu fără pază,",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S43",
+   "a": 2509.0,
+   "b": 2568.0,
+   "t0": 0,
+   "t1": 59.0,
+   "line": "hoți care aleg după ușă și o",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S44",
+   "a": 2568.0,
+   "b": 2645.0,
+   "t0": 0,
+   "t1": 77.0,
+   "line": "sobă încălzită cu zeci de milioane.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S39",
+   "a": 2645.0,
+   "b": 2744.0,
+   "t0": 0,
+   "t1": 99.0,
+   "line": "Data viitoare când îți arde mâncarea, liniștește-",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S40",
+   "a": 2744.0,
+   "b": 2791.0,
+   "t0": 0,
+   "t1": 47.0,
+   "line": "te: tu n- ai ars un Monet.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S41",
+   "a": 2791.0,
+   "b": 2837.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "Asta e pe bune. Dă",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S45",
+   "a": 2837.0,
+   "b": 2925.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "follow pentru mai multe povești nebune din istorie.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S42",
+   "a": 2925.0,
+   "b": 2992,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "Hai, pa!",
+   "cam": "push",
+   "tr": "whip"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 30.0,
+   "first": 0,
+   "line": "Știai că niște",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 30.0,
+   "line": "băieți din Tulcea au furat",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 76.0,
+   "line": "Picasso, Monet și Matisse... și i- au",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 47.0,
+   "first": 155.0,
+   "line": "terminat în sobă?",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 202.0,
+   "line": "Nu glumesc, frate. Asta e pe bune.",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 275.0,
+   "line": "Rotterdam, Olanda.",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 324.0,
+   "line": "Octombrie 2012.",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 38.0,
+   "first": 385.0,
+   "line": "Trei dimineața.",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 423.0,
+   "line": "Un muzeu fițos, Kunsthal,",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 93.0,
+   "first": 486.0,
+   "line": "plin de tablouri de zeci de milioane de euro. Și",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 92.0,
+   "first": 579.0,
+   "line": "pază? Zero. Niciun nene la ușă.",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 37.0,
+   "first": 671.0,
+   "line": "Vin băieții noștri,",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 708.0,
+   "line": "găsesc ușa din spate și",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 23.0,
+   "first": 751.0,
+   "line": "intră ca la ei",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 91.0,
+   "first": 774.0,
+   "line": "în sufragerie. În vreo trei minute, gata.",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 865.0,
+   "line": "Șapte tablouri smulse de pe perete. Și",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 32.0,
+   "first": 938.0,
+   "line": "știi cum au ales?",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 65.0,
+   "first": 970.0,
+   "line": "După artist? După valoare?",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 34.0,
+   "first": 1035.0,
+   "line": "Nu, boule!",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 1069.0,
+   "line": "Zice- se că au luat ce era mai aproape de ușă.",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 1142.0,
+   "line": "Picasso, Monet, Matisse, Gauguin,",
+   "note": "S21"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "key": 30,
+   "len": 35.0,
+   "first": 1228.0,
+   "line": "toate în sacoșe,",
+   "note": "S47"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 31.0,
+   "first": 1263.0,
+   "line": "ca la piață. Și",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 56.0,
+   "first": 1294.0,
+   "line": "acum, marea problemă:",
+   "note": "S23"
+  },
+  {
+   "id": "S48",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 1350.0,
+   "line": "cui vinzi un Picasso furat, mă?",
+   "note": "S48"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 1417.0,
+   "line": "Toată poliția din Europa îl caută.",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 1483.0,
+   "line": "Niciun cumpărător nu se atinge de el.",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 1551.0,
+   "line": "Așa că tablourile ajung... unde altundeva?",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 1637.0,
+   "line": "În Carcaliu, la mama unuia.",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 1704.0,
+   "line": "Când poliția începe să- i strângă pe băieți,",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 1775.0,
+   "line": "mama intră în panică. Și",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 62.0,
+   "first": 1821.0,
+   "line": "zice ea că le- a îndesat în sobă și a dat",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 14.0,
+   "first": 1883.0,
+   "line": "foc.",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 48.0,
+   "first": 1897.0,
+   "line": "Picasso. Monet.",
+   "note": "S32"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "key": 30,
+   "len": 95.0,
+   "first": 1945.0,
+   "line": "Pac, în sobă, lângă lemne și coji de cartofi.",
+   "note": "S46"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 91.0,
+   "first": 2040.0,
+   "line": "Pe urmă a zis că n- a ars nimic. Apoi iar că da.",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 2131.0,
+   "line": "Dar experții de la muzeu au găsit în",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 92.0,
+   "first": 2188.0,
+   "line": "cenușă urme de vopsea și cuie de la rame vechi.",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 2280.0,
+   "line": "Băieții au luat ani grei de pușcărie,",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 2348.0,
+   "line": "iar tablourile nu le- a mai văzut nimeni. Deci",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 2434.0,
+   "line": "recapitulăm: muzeu fără pază,",
+   "note": "S38"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "key": 30,
+   "len": 59.0,
+   "first": 2509.0,
+   "line": "hoți care aleg după ușă și o",
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "key": 30,
+   "len": 77.0,
+   "first": 2568.0,
+   "line": "sobă încălzită cu zeci de milioane.",
+   "note": "S44"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 99.0,
+   "first": 2645.0,
+   "line": "Data viitoare când îți arde mâncarea, liniștește-",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 47.0,
+   "first": 2744.0,
+   "line": "te: tu n- ai ars un Monet.",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 2791.0,
+   "line": "Asta e pe bune. Dă",
+   "note": "S41"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 2837.0,
+   "line": "follow pentru mai multe povești nebune din istorie.",
+   "note": "S45"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 2925.0,
+   "line": "Hai, pa!",
+   "note": "S42"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#FFE0C0",
+   "o": 0.8,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 7,
+   "f": 1
+  },
+  {
+   "kind": "bloom",
+   "color": "#FF7A2A",
+   "o": 0.7,
+   "f": 159.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.1,
+   "f": 595.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.1,
+   "f": 869.0
+  },
+  {
+   "kind": "shake",
+   "len": 12,
+   "amp": 9,
+   "f": 1037.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.12,
+   "f": 1037.0
+  },
+  {
+   "kind": "flash",
+   "color": "#4A6AFF",
+   "o": 0.5,
+   "f": 1707.0
+  },
+  {
+   "kind": "bloom",
+   "color": "#FF7A2A",
+   "o": 0.8,
+   "f": 1886.0
+  },
+  {
+   "kind": "shake",
+   "len": 8,
+   "amp": 6,
+   "f": 1886.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.12,
+   "f": 1917.0
+  },
+  {
+   "kind": "bloom",
+   "color": "#FFD23F",
+   "o": 0.6,
+   "f": 2748.0
+  }
+ ],
+ "audio": {
+  "voice": "picasso-soba/voice.wav",
+  "sfx": "picasso-soba/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.201,
+  "music": "picasso-soba/music.wav",
+  "musicVol": 0.1374
+ }
+}

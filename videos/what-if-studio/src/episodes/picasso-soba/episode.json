@@ -1,0 +1,1939 @@
+{
+ "id": "PicassoSoba",
+ "slug": "picasso-soba",
+ "topic": "Furtul tablourilor de la Kunsthal Rotterdam (2012) și soba din Carcaliu: story reel în română, stilul jafului de la BNR (siluete pe mov, narator nervos, limbaj de cartier)",
+ "title": [
+  "PICASSO",
+  "ÎN SOBĂ"
+ ],
+ "accent": "SOBĂ",
+ "lead": 1.0,
+ "tail": 1.6,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "ro",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true,
+   "speed": 1.08
+  }
+ },
+ "script": [
+  {
+   "beat": "hook",
+   "text": "[angry] Știai că niște băieți din Tulcea au furat Picasso, Monet și Matisse... și i-au terminat în sobă?"
+  },
+  {
+   "beat": "hook",
+   "text": "[angry] Nu glumesc, frate. Asta e pe bune."
+  },
+  {
+   "beat": "setup",
+   "text": "[angry] Rotterdam, Olanda. Octombrie 2012. Trei dimineața."
+  },
+  {
+   "beat": "setup",
+   "text": "[angry] Un muzeu fițos, Kunsthal, plin de tablouri de zeci de milioane de euro."
+  },
+  {
+   "beat": "setup",
+   "text": "[angry] Și pază? Zero. Niciun nene la ușă."
+  },
+  {
+   "beat": "heist",
+   "text": "[angry] Vin băieții noștri, găsesc ușa din spate și intră ca la ei în sufragerie."
+  },
+  {
+   "beat": "heist",
+   "text": "[angry] În vreo trei minute, gata. Șapte tablouri smulse de pe perete."
+  },
+  {
+   "beat": "heist",
+   "text": "[angry] Și știi cum au ales? După artist? După valoare?"
+  },
+  {
+   "beat": "heist",
+   "text": "[angry] Nu, boule! Zice-se că au luat ce era mai aproape de ușă."
+  },
+  {
+   "beat": "heist",
+   "text": "[angry] Picasso, Monet, Matisse, Gauguin, toate în sacoșe, ca la piață."
+  },
+  {
+   "beat": "problem",
+   "text": "[angry] Și acum, marea problemă: cui vinzi un Picasso furat, mă?"
+  },
+  {
+   "beat": "problem",
+   "text": "[angry] Toată poliția din Europa îl caută. Niciun cumpărător nu se atinge de el."
+  },
+  {
+   "beat": "village",
+   "text": "[angry] Așa că tablourile ajung... unde altundeva? În Carcaliu, la mama unuia."
+  },
+  {
+   "beat": "village",
+   "text": "[angry] Când poliția începe să-i strângă pe băieți, mama intră în panică."
+  },
+  {
+   "beat": "stove",
+   "text": "[angry] Și zice ea că le-a îndesat în sobă și a dat foc."
+  },
+  {
+   "beat": "stove",
+   "text": "[angry] Picasso. Monet. Pac, în sobă, lângă lemne și coji de cartofi."
+  },
+  {
+   "beat": "stove",
+   "text": "[angry] Pe urmă a zis că n-a ars nimic. Apoi iar că da."
+  },
+  {
+   "beat": "lab",
+   "text": "[angry] Dar experții de la muzeu au găsit în cenușă urme de vopsea și cuie de la rame vechi."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] Băieții au luat ani grei de pușcărie, iar tablourile nu le-a mai văzut nimeni."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] Deci recapitulăm: muzeu fără pază, hoți care aleg după ușă și o sobă încălzită cu zeci de milioane."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] Data viitoare când îți arde mâncarea, liniștește-te: tu n-ai ars un Monet."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] Asta e pe bune. Dă follow pentru mai multe povești nebune din istorie. Hai, pa!"
+  }
+ ],
+ "science": [
+  {
+   "claim": "On 16 October 2012, around 3 a.m., seven paintings were stolen from the Kunsthal in Rotterdam (Picasso, Matisse, two Monets, Gauguin, Meyer de Haan, Lucian Freud), in about three minutes; the museum had no guards on site at night, alarms only.",
+   "hedge": "duration reported as under three minutes"
+  },
+  {
+   "claim": "Value estimates ranged from about 18 million to over 100 million euros.",
+   "hedge": "say 'zeci de milioane'"
+  },
+  {
+   "claim": "The thieves were from Carcaliu, Tulcea county; reports say they took paintings near the emergency exit.",
+   "hedge": "'zice-se'"
+  },
+  {
+   "claim": "In 2013 the mother of the leader told prosecutors she burned the paintings in her stove, then retracted; the National History Museum of Romania found paint pigments and old frame nails in the ash.",
+   "hedge": "she later retracted"
+  },
+  {
+   "claim": "The gang members received prison sentences of several years (2013-2014); the paintings were never recovered.",
+   "hedge": "no names of living people"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0",
+   "cam": "push"
+  },
+  {
+   "shot": "S2",
+   "at": "băieți",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S3",
+   "at": "Picasso",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S4",
+   "at": "terminat",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S5",
+   "at": "Nu",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S6",
+   "at": "Rotterdam",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S7",
+   "at": "Octombrie",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S8",
+   "at": "Trei",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "S9",
+   "at": "Un",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S10",
+   "at": "plin",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S11",
+   "at": "pază",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S12",
+   "at": "Vin",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S13",
+   "at": "găsesc",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S14",
+   "at": "intră",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S15",
+   "at": "În",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S16",
+   "at": "Șapte",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S17",
+   "at": "știi",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S18",
+   "at": "După",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "S19",
+   "at": "Nu",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S20",
+   "at": "Zice",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S21",
+   "at": "Picasso",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S47",
+   "at": "toate",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S22",
+   "at": "ca",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S23",
+   "at": "acum",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S48",
+   "at": "cui",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S24",
+   "at": "Toată",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S25",
+   "at": "Niciun",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S26",
+   "at": "Așa",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S27",
+   "at": "În",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S28",
+   "at": "Când",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "S29",
+   "at": "mama",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S30",
+   "at": "zice",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S31",
+   "at": "foc",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S32",
+   "at": "Picasso",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S46",
+   "at": "Pac",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S33",
+   "at": "Pe",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S34",
+   "at": "Dar",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "S35",
+   "at": "cenușă",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S36",
+   "at": "Băieții",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S37",
+   "at": "iar",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S38",
+   "at": "recapitulăm",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S43",
+   "at": "hoți",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S44",
+   "at": "sobă",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S39",
+   "at": "Data",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S40",
+   "at": "tu",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S41",
+   "at": "Asta",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S45",
+   "at": "follow",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S42",
+   "at": "Hai",
+   "cam": "push",
+   "tr": "whip"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S42"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S46"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S45"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S47"
+  },
+  {
+   "id": "S48",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "S48"
+  }
+ ],
+ "fx": [
+  {
+   "at": "S1+1",
+   "kind": "flash",
+   "color": "#FFE0C0",
+   "o": 0.8
+  },
+  {
+   "at": "S1+1",
+   "kind": "shake",
+   "len": 10,
+   "amp": 7
+  },
+  {
+   "at": "S4+4",
+   "kind": "bloom",
+   "color": "#FF7A2A",
+   "o": 0.7
+  },
+  {
+   "at": "S11+16",
+   "kind": "punch",
+   "amp": 0.1
+  },
+  {
+   "at": "S16+4",
+   "kind": "punch",
+   "amp": 0.1
+  },
+  {
+   "at": "S19+2",
+   "kind": "shake",
+   "len": 12,
+   "amp": 9
+  },
+  {
+   "at": "S19+2",
+   "kind": "punch",
+   "amp": 0.12
+  },
+  {
+   "at": "S28+3",
+   "kind": "flash",
+   "color": "#4A6AFF",
+   "o": 0.5
+  },
+  {
+   "at": "S31+3",
+   "kind": "bloom",
+   "color": "#FF7A2A",
+   "o": 0.8
+  },
+  {
+   "at": "S31+3",
+   "kind": "shake",
+   "len": 8,
+   "amp": 6
+  },
+  {
+   "at": "S32+20",
+   "kind": "punch",
+   "amp": 0.12
+  },
+  {
+   "at": "S40+4",
+   "kind": "bloom",
+   "color": "#FFD23F",
+   "o": 0.6
+  }
+ ],
+ "sound": {
+  "clips": {
+   "fire_roar": [
+    "a wood stove fire roaring up suddenly, big crackling flames whoosh",
+    2.0
+   ],
+   "fire_crackle": [
+    "a wood stove fire crackling and popping steadily, close",
+    3.0
+   ],
+   "stove_door": [
+    "a heavy cast iron stove door creaking open with a metal clank",
+    1.0
+   ],
+   "frame_slam": [
+    "a heavy wooden picture frame slammed down, punchy wooden thud",
+    0.6
+   ],
+   "paper_slap": [
+    "a newspaper slapped down hard on a wooden table",
+    0.6
+   ],
+   "stamp": [
+    "a rubber stamp slammed hard on paper, punchy thud",
+    0.5
+   ],
+   "canal": [
+    "night city canal ambience, gentle water lapping, distant traffic hum",
+    2.0
+   ],
+   "calendar": [
+    "a paper calendar page flipped over and torn off quickly",
+    0.8
+   ],
+   "clock3": [
+    "an old wall clock striking three times, deep bell chimes",
+    2.5
+   ],
+   "counter": [
+    "a fast slot machine counter ticking up with a cha-ching at the end",
+    1.5
+   ],
+   "monitor": [
+    "security monitors buzzing with electrical hum, empty quiet room",
+    1.5
+   ],
+   "car_arrive": [
+    "an old car pulling up slowly and stopping, tires on gravel, engine idling then off",
+    2.0
+   ],
+   "car_doors": [
+    "three car doors closing quickly one after another",
+    1.2
+   ],
+   "crowbar": [
+    "a crowbar prying open a metal door, metal creak and a loud pop",
+    1.2
+   ],
+   "sneak": [
+    "sneaky footsteps in slippers shuffling on a polished museum floor",
+    1.5
+   ],
+   "stopwatch": [
+    "a stopwatch ticking very fast",
+    2.0
+   ],
+   "rip": [
+    "picture frames ripped off a wall quickly, wood creaking and nails popping",
+    1.5
+   ],
+   "hmm": [
+    "a cartoon confused question sound, curious boing",
+    0.8
+   ],
+   "buzzer": [
+    "a loud cartoon wrong answer buzzer",
+    0.8
+   ],
+   "bag_drop": [
+    "a heavy picture frame dropped into a plastic raffia bag, rustle and thump",
+    0.7
+   ],
+   "market": [
+    "busy outdoor street market ambience, people chatting, vendors calling",
+    2.0
+   ],
+   "sad_trombone": [
+    "a comedic sad trombone wah wah wah",
+    1.5
+   ],
+   "siren": [
+    "European police siren two-tone wailing, close",
+    2.5
+   ],
+   "gasp_man": [
+    "a man gasping nervously and stepping back",
+    0.8
+   ],
+   "car_drive": [
+    "an old car driving on a country road at night, crickets chirping",
+    2.5
+   ],
+   "dog": [
+    "a village dog barking twice at night in the distance",
+    1.2
+   ],
+   "cuffs": [
+    "handcuffs clicking shut, metal",
+    0.6
+   ],
+   "gasp_woman": [
+    "an old woman's frightened gasp, Oh no",
+    0.8
+   ],
+   "logs": [
+    "firewood logs dropped on a wooden floor",
+    0.8
+   ],
+   "pac": [
+    "a cartoon punch pop hit, comic, snappy",
+    0.5
+   ],
+   "flip": [
+    "a cardboard sign flipping over quickly, flap whoosh",
+    0.6
+   ],
+   "lab": [
+    "a quiet laboratory hum with a microscope focus click",
+    1.5
+   ],
+   "glass": [
+    "a sci-fi magnifying zoom sound with a glassy shimmer",
+    1.0
+   ],
+   "cell": [
+    "a heavy prison cell door slamming shut, metal echo",
+    1.5
+   ],
+   "card_pop": [
+    "a bright cartoon pop",
+    0.5
+   ],
+   "sizzle": [
+    "food burning in a frying pan, loud sizzling",
+    2.0
+   ],
+   "angel": [
+    "a magical shimmering chime with a short holy choir sparkle",
+    1.5
+   ],
+   "click": [
+    "a button click with a sparkly notification ding",
+    0.8
+   ],
+   "whistle": [
+    "a cheeky short two note whistle",
+    0.8
+   ],
+   "score": [
+    "a sneaky comedic heist score for a funny true crime story told in Romanian slang: plucked pizzicato strings, upright bass, Balkan brass stabs, accordion, darbuka and finger snaps, tense and mischievous, a dark serious drop in the middle when the fire starts, building to a cheeky ending, no vocals",
+    100,
+    "music"
+   ],
+   "tr_whoosh": [
+    "a fast airy cinematic whoosh, a short swoosh transition",
+    0.8
+   ],
+   "tr_zoom": [
+    "a fast zoom-in whoosh rising in pitch, a cinematic swoosh transition, short",
+    1.0
+   ],
+   "tr_flash": [
+    "a bright camera flash pop with a shimmering reverse whoosh, a cinematic transition hit, short",
+    1.2
+   ],
+   "tr_whip": [
+    "a very quick whip pan swish, short",
+    0.5
+   ],
+   "tr_ghost": [
+    "a soft breathy reverse whoosh, gentle and airy, short",
+    1.0
+   ],
+   "tr_riser": [
+    "a short tense whoosh riser swelling up, cinematic, short",
+    1.4
+   ],
+   "tr_impact": [
+    "a deep punchy cinematic boom impact hit for a title, short",
+    1.2
+   ],
+   "tr_tick": [
+    "a fast mechanical counter ticking up, short",
+    1.2
+   ],
+   "tr_cut": [
+    "a very short punchy swish pop for a hard cut, cartoon, crisp",
+    0.6
+   ],
+   "tr_hit": [
+    "a short punchy cartoon impact thump with a tiny whoosh, crisp, for a key word",
+    0.6
+   ],
+   "tr_push": [
+    "a soft low cinematic air swell, a slow camera push-in whoosh, gentle, short",
+    1.2
+   ],
+   "tr_pan": [
+    "a soft quick sideways air swish, a camera pan, short",
+    0.7
+   ],
+   "tr_thunder": [
+    "a huge close thunder crack with a long rolling thunder rumble, cinematic storm",
+    6.0
+   ]
+  },
+  "music": [
+   {
+    "clip": "score",
+    "from": "f:0",
+    "fade_in": 0.5,
+    "fade_out": 2.0
+   }
+  ],
+  "levels": {
+   "sfx_lu": -13.0,
+   "music_lu": -15.0
+  },
+  "events": [
+   [
+    "S1",
+    "tr_thunder",
+    0.4
+   ],
+   [
+    "S1+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S2",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S2+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S3",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S3+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S4",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S4+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S5",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S5+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S6",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S6+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S7",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S7+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S8",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S8+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S9",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S9+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S10",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S10+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S11",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S11+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S12",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S12+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S13",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S13+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S14",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S14+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S15",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S15+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S16",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S16+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S17",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S17+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S18",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S18+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S19",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S19+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S20",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S20+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S21",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S21+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S47",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S47+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S22",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S22+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S23",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S23+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S48",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S48+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S24",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S24+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S25",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S25+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S26",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S26+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S27",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S27+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S28",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S28+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S29",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S29+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S30",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S30+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S31",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S31+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S32",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S32+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S46",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S46+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S33",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S33+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S34",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S34+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S35",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S35+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S36",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S36+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S37",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S37+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S38",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S38+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S43",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S43+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S44",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S44+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S39",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S39+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S40",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S40+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S41",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S41+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S45",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S45+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S42",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S42+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S4+4",
+    "tr_impact",
+    0.338,
+    "onset"
+   ],
+   [
+    "S11+16",
+    "tr_impact",
+    0.282,
+    "onset"
+   ],
+   [
+    "S16+4",
+    "tr_impact",
+    0.282,
+    "onset"
+   ],
+   [
+    "S19+2",
+    "tr_impact",
+    0.282,
+    "onset"
+   ],
+   [
+    "S31+3",
+    "tr_impact",
+    0.338,
+    "onset"
+   ],
+   [
+    "S32+20",
+    "tr_impact",
+    0.282,
+    "onset"
+   ],
+   [
+    "S40+4",
+    "tr_impact",
+    0.338,
+    "onset"
+   ],
+   [
+    "S1+2",
+    "fire_roar",
+    0.32
+   ],
+   [
+    "S1+6",
+    "fire_crackle",
+    0.3
+   ],
+   [
+    "Tulcea+3",
+    "dog",
+    0.25
+   ],
+   [
+    "Picasso+3",
+    "frame_slam",
+    0.35
+   ],
+   [
+    "Monet+3",
+    "frame_slam",
+    0.35
+   ],
+   [
+    "Matisse+3",
+    "frame_slam",
+    0.35
+   ],
+   [
+    "terminat+2",
+    "stove_door",
+    0.4
+   ],
+   [
+    "sobă+2",
+    "fire_roar",
+    0.32
+   ],
+   [
+    "S5+1",
+    "paper_slap",
+    0.32
+   ],
+   [
+    "bune+3",
+    "stamp",
+    0.3
+   ],
+   [
+    "Rotterdam+2",
+    "canal",
+    0.3
+   ],
+   [
+    "Octombrie+2",
+    "calendar",
+    0.4
+   ],
+   [
+    "Trei+4",
+    "clock3",
+    0.4
+   ],
+   [
+    "zeci+2",
+    "counter",
+    0.4
+   ],
+   [
+    "Și#2+2",
+    "monitor",
+    0.25
+   ],
+   [
+    "Zero+2",
+    "stamp",
+    0.3
+   ],
+   [
+    "Vin+1",
+    "car_arrive",
+    0.4
+   ],
+   [
+    "noștri+2",
+    "car_doors",
+    0.35
+   ],
+   [
+    "găsesc+4",
+    "crowbar",
+    0.32
+   ],
+   [
+    "intră+1",
+    "sneak",
+    0.4
+   ],
+   [
+    "vreo+1",
+    "stopwatch",
+    0.35
+   ],
+   [
+    "gata+2",
+    "stamp",
+    0.3
+   ],
+   [
+    "Șapte+2",
+    "rip",
+    0.32
+   ],
+   [
+    "ales+3",
+    "hmm",
+    0.4
+   ],
+   [
+    "artist+3",
+    "card_pop",
+    0.4
+   ],
+   [
+    "valoare+3",
+    "card_pop",
+    0.4
+   ],
+   [
+    "boule+3",
+    "buzzer",
+    0.28
+   ],
+   [
+    "aproape+3",
+    "glass",
+    0.3
+   ],
+   [
+    "Picasso#2+3",
+    "bag_drop",
+    0.4
+   ],
+   [
+    "Monet#2+3",
+    "bag_drop",
+    0.4
+   ],
+   [
+    "Matisse#2+3",
+    "bag_drop",
+    0.4
+   ],
+   [
+    "Gauguin+3",
+    "bag_drop",
+    0.4
+   ],
+   [
+    "piață+2",
+    "market",
+    0.3
+   ],
+   [
+    "problemă+3",
+    "sad_trombone",
+    0.35
+   ],
+   [
+    "poliția+2",
+    "siren",
+    0.18
+   ],
+   [
+    "Niciun#2+3",
+    "gasp_man",
+    0.4
+   ],
+   [
+    "ajung+1",
+    "car_drive",
+    0.3
+   ],
+   [
+    "Carcaliu+4",
+    "dog",
+    0.35
+   ],
+   [
+    "strângă+2",
+    "siren",
+    0.18
+   ],
+   [
+    "băieți#2+3",
+    "cuffs",
+    0.32
+   ],
+   [
+    "panică+2",
+    "gasp_woman",
+    0.3
+   ],
+   [
+    "îndesat+2",
+    "stove_door",
+    0.4
+   ],
+   [
+    "foc+2",
+    "fire_roar",
+    0.32
+   ],
+   [
+    "Picasso#4+2",
+    "fire_crackle",
+    0.35
+   ],
+   [
+    "Pac+2",
+    "pac",
+    0.38
+   ],
+   [
+    "lemne+3",
+    "logs",
+    0.4
+   ],
+   [
+    "nimic+2",
+    "flip",
+    0.4
+   ],
+   [
+    "da+2",
+    "flip",
+    0.4
+   ],
+   [
+    "experții+2",
+    "lab",
+    0.3
+   ],
+   [
+    "cenușă+2",
+    "glass",
+    0.35
+   ],
+   [
+    "vopsea+3",
+    "card_pop",
+    0.35
+   ],
+   [
+    "cuie+3",
+    "card_pop",
+    0.35
+   ],
+   [
+    "pușcărie+2",
+    "cell",
+    0.45
+   ],
+   [
+    "nimeni+3",
+    "sad_trombone",
+    0.3
+   ],
+   [
+    "pază#2+2",
+    "card_pop",
+    0.4
+   ],
+   [
+    "ușă#3+2",
+    "card_pop",
+    0.4
+   ],
+   [
+    "milioane#2+2",
+    "counter",
+    0.35
+   ],
+   [
+    "mâncarea+2",
+    "sizzle",
+    0.35
+   ],
+   [
+    "Monet#4+3",
+    "angel",
+    0.4
+   ],
+   [
+    "follow+2",
+    "click",
+    0.45
+   ],
+   [
+    "Hai+2",
+    "whistle",
+    0.4
+   ]
+  ]
+ }
+}

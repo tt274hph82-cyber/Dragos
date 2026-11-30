@@ -37,7 +37,13 @@ if force or meta.get('sig') != sig or not raw_mp3.exists() or not raw_words.exis
     raw_mp3.write_bytes(base64.b64decode(res['audio_base64']))
     al = res['alignment']
     words, cur = [], None
+    inb = False  # inside an eleven_v3/v4 audio tag such as [angry]: not spoken, so not a word
     for ch, s, e in zip(al['characters'], al['character_start_times_seconds'], al['character_end_times_seconds']):
+        if ch in '[]':
+            inb = ch == '['
+            continue
+        if inb:
+            continue
         if re.match(r"[\w'’]", ch):
             if cur is None:
                 cur = {'w': '', 's': s, 'e': e, 'p': ''}
