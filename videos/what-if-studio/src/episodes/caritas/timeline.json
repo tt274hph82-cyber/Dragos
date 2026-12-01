@@ -1,0 +1,1025 @@
+{
+ "slug": "caritas",
+ "title": "DAI 1, IEI 8",
+ "fps": 30,
+ "total": 3062,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 42.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "Știai că milioane de",
+   "cam": "push"
+  },
+  {
+   "shot": "S2",
+   "a": 42.0,
+   "b": 86.0,
+   "t0": 0,
+   "t1": 44.0,
+   "line": "români au stat la coadă la",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S3",
+   "a": 86.0,
+   "b": 113.0,
+   "t0": 0,
+   "t1": 27.0,
+   "line": "Cluj ca să- și",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "S4",
+   "a": 113.0,
+   "b": 175.0,
+   "t0": 0,
+   "t1": 62.0,
+   "line": "dea banii unui necunoscut? Și",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S5",
+   "a": 175.0,
+   "b": 238.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "nu, nu era o bancă. Era",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S6",
+   "a": 238.0,
+   "b": 270.0,
+   "t0": 0,
+   "t1": 32.0,
+   "line": "Caritas.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S7",
+   "a": 270.0,
+   "b": 309.0,
+   "t0": 0,
+   "t1": 39.0,
+   "line": "Asta e pe bune.",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S8",
+   "a": 309.0,
+   "b": 330.0,
+   "t0": 0,
+   "t1": 21.0,
+   "line": "România,",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S9",
+   "a": 330.0,
+   "b": 396.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "1992.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S10",
+   "a": 396.0,
+   "b": 451.0,
+   "t0": 0,
+   "t1": 55.0,
+   "line": "Comunismul abia picase, iar",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S11",
+   "a": 451.0,
+   "b": 545.0,
+   "t0": 0,
+   "t1": 94.0,
+   "line": "salariul abia ajungea până la jumătatea lunii. Și",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S12",
+   "a": 545.0,
+   "b": 633.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "apare un nene cu o ofertă de nerefuzat.",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S13",
+   "a": 633.0,
+   "b": 699.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "Dai o mie de lei, iar în trei luni",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S14",
+   "a": 699.0,
+   "b": 747.0,
+   "t0": 0,
+   "t1": 48.0,
+   "line": "iei înapoi opt",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S15",
+   "a": 747.0,
+   "b": 799.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "mii. De opt ori, frate!",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S16",
+   "a": 799.0,
+   "b": 860.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "Fără muncă, fără nimic. Și",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "S17",
+   "a": 860.0,
+   "b": 907.0,
+   "t0": 0,
+   "t1": 47.0,
+   "line": "știi ce- au făcut oamenii? Au",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S18",
+   "a": 907.0,
+   "b": 976.0,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "verificat? Au întrebat cum?",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "S19",
+   "a": 976.0,
+   "b": 1018.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "Nu, boule! Au",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S20",
+   "a": 1018.0,
+   "b": 1094.0,
+   "t0": 0,
+   "t1": 76.0,
+   "line": "fugit la Cluj cu toate economiile.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S21",
+   "a": 1094.0,
+   "b": 1170.0,
+   "t0": 0,
+   "t1": 76.0,
+   "line": "Cozi de la gară până în centru. Oamenii",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "S22",
+   "a": 1170.0,
+   "b": 1236.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "dormeau pe trotuar ca să prindă un loc.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S23",
+   "a": 1236.0,
+   "b": 1319.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "Trenuri pline de lume, din toată țara.",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S24",
+   "a": 1319.0,
+   "b": 1387.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "Unii și- au vândut casa, mașina,",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S25",
+   "a": 1387.0,
+   "b": 1418.0,
+   "t0": 0,
+   "t1": 31.0,
+   "line": "vaca. Și la",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S26",
+   "a": 1418.0,
+   "b": 1509.0,
+   "t0": 0,
+   "t1": 91.0,
+   "line": "început chiar mergea. Primii își primeau banii și le",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S27",
+   "a": 1509.0,
+   "b": 1566.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "spuneau tuturor vecinilor.",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "S28",
+   "a": 1566.0,
+   "b": 1637.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "Dar de unde veneau banii ăia, mă? Din",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S29",
+   "a": 1637.0,
+   "b": 1710.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "buzunarul celor care veneau după ei.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S30",
+   "a": 1710.0,
+   "b": 1822.0,
+   "t0": 0,
+   "t1": 112.0,
+   "line": "Banii noilor plăteau banii vechilor. Asta se cheamă",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "S31",
+   "a": 1822.0,
+   "b": 1854.0,
+   "t0": 0,
+   "t1": 32.0,
+   "line": "piramidă.",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S32",
+   "a": 1854.0,
+   "b": 1917.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "Merge perfect... până nu mai vine",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S33",
+   "a": 1917.0,
+   "b": 1949.0,
+   "t0": 0,
+   "t1": 32.0,
+   "line": "nimeni. Și în",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S34",
+   "a": 1949.0,
+   "b": 2010.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "1994,",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S35",
+   "a": 2010.0,
+   "b": 2074.0,
+   "t0": 0,
+   "t1": 64.0,
+   "line": "gata. Plățile se opresc.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S36",
+   "a": 2074.0,
+   "b": 2124.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "Ghișeele se închid.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S37",
+   "a": 2124.0,
+   "b": 2149.0,
+   "t0": 0,
+   "t1": 25.0,
+   "line": "Oamenii stau cu",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S38",
+   "a": 2149.0,
+   "b": 2234.0,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "chitanța în mână în fața unei uși încuiate.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S39",
+   "a": 2234.0,
+   "b": 2331.0,
+   "t0": 0,
+   "t1": 97.0,
+   "line": "Milioane de oameni au pierdut tot. Se zice că",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S40",
+   "a": 2331.0,
+   "b": 2413.0,
+   "t0": 0,
+   "t1": 82.0,
+   "line": "s- au evaporat sute de milioane de dolari. Iar",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S41",
+   "a": 2413.0,
+   "b": 2520.0,
+   "t0": 0,
+   "t1": 107.0,
+   "line": "șeful jocului a luat câțiva ani de pușcărie. Deci",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S42",
+   "a": 2520.0,
+   "b": 2613.0,
+   "t0": 0,
+   "t1": 93.0,
+   "line": "recapitulăm: o promisiune prea frumoasă,",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S43",
+   "a": 2613.0,
+   "b": 2661.0,
+   "t0": 0,
+   "t1": 48.0,
+   "line": "cozi de kilometri și o",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S44",
+   "a": 2661.0,
+   "b": 2710.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "piramidă de hârtie.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S45",
+   "a": 2710.0,
+   "b": 2781.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "Data viitoare când un cunoscut îți zice că- ți",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S50",
+   "a": 2781.0,
+   "b": 2835.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "dublezi banii în trei luni,",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S46",
+   "a": 2835.0,
+   "b": 2859.0,
+   "t0": 0,
+   "t1": 24.0,
+   "line": "fugi.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S47",
+   "a": 2859.0,
+   "b": 2904.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "Asta e pe bune. Dă",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S48",
+   "a": 2904.0,
+   "b": 2994.0,
+   "t0": 0,
+   "t1": 90.0,
+   "line": "follow pentru mai multe povești nebune din istorie.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S49",
+   "a": 2994.0,
+   "b": 3062,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "Hai, pa!",
+   "cam": "push",
+   "tr": "zoom"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 0,
+   "line": "Știai că milioane de",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 44.0,
+   "first": 42.0,
+   "line": "români au stat la coadă la",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 27.0,
+   "first": 86.0,
+   "line": "Cluj ca să- și",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 62.0,
+   "first": 113.0,
+   "line": "dea banii unui necunoscut? Și",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 175.0,
+   "line": "nu, nu era o bancă. Era",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 32.0,
+   "first": 238.0,
+   "line": "Caritas.",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 39.0,
+   "first": 270.0,
+   "line": "Asta e pe bune.",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 21.0,
+   "first": 309.0,
+   "line": "România,",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 330.0,
+   "line": "1992.",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 55.0,
+   "first": 396.0,
+   "line": "Comunismul abia picase, iar",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 94.0,
+   "first": 451.0,
+   "line": "salariul abia ajungea până la jumătatea lunii. Și",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 545.0,
+   "line": "apare un nene cu o ofertă de nerefuzat.",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 633.0,
+   "line": "Dai o mie de lei, iar în trei luni",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 48.0,
+   "first": 699.0,
+   "line": "iei înapoi opt",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 747.0,
+   "line": "mii. De opt ori, frate!",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 799.0,
+   "line": "Fără muncă, fără nimic. Și",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 47.0,
+   "first": 860.0,
+   "line": "știi ce- au făcut oamenii? Au",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 907.0,
+   "line": "verificat? Au întrebat cum?",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 976.0,
+   "line": "Nu, boule! Au",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 76.0,
+   "first": 1018.0,
+   "line": "fugit la Cluj cu toate economiile.",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 76.0,
+   "first": 1094.0,
+   "line": "Cozi de la gară până în centru. Oamenii",
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 1170.0,
+   "line": "dormeau pe trotuar ca să prindă un loc.",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 1236.0,
+   "line": "Trenuri pline de lume, din toată țara.",
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 1319.0,
+   "line": "Unii și- au vândut casa, mașina,",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 31.0,
+   "first": 1387.0,
+   "line": "vaca. Și la",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 91.0,
+   "first": 1418.0,
+   "line": "început chiar mergea. Primii își primeau banii și le",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 1509.0,
+   "line": "spuneau tuturor vecinilor.",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 1566.0,
+   "line": "Dar de unde veneau banii ăia, mă? Din",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 1637.0,
+   "line": "buzunarul celor care veneau după ei.",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 112.0,
+   "first": 1710.0,
+   "line": "Banii noilor plăteau banii vechilor. Asta se cheamă",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 32.0,
+   "first": 1822.0,
+   "line": "piramidă.",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 1854.0,
+   "line": "Merge perfect... până nu mai vine",
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 32.0,
+   "first": 1917.0,
+   "line": "nimeni. Și în",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 1949.0,
+   "line": "1994,",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 64.0,
+   "first": 2010.0,
+   "line": "gata. Plățile se opresc.",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 2074.0,
+   "line": "Ghișeele se închid.",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 25.0,
+   "first": 2124.0,
+   "line": "Oamenii stau cu",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 2149.0,
+   "line": "chitanța în mână în fața unei uși încuiate.",
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 97.0,
+   "first": 2234.0,
+   "line": "Milioane de oameni au pierdut tot. Se zice că",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 82.0,
+   "first": 2331.0,
+   "line": "s- au evaporat sute de milioane de dolari. Iar",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 107.0,
+   "first": 2413.0,
+   "line": "șeful jocului a luat câțiva ani de pușcărie. Deci",
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "key": 30,
+   "len": 93.0,
+   "first": 2520.0,
+   "line": "recapitulăm: o promisiune prea frumoasă,",
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "key": 30,
+   "len": 48.0,
+   "first": 2613.0,
+   "line": "cozi de kilometri și o",
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 2661.0,
+   "line": "piramidă de hârtie.",
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 2710.0,
+   "line": "Data viitoare când un cunoscut îți zice că- ți",
+   "note": "S45"
+  },
+  {
+   "id": "S50",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 2781.0,
+   "line": "dublezi banii în trei luni,",
+   "note": "S50"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "key": 30,
+   "len": 24.0,
+   "first": 2835.0,
+   "line": "fugi.",
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 2859.0,
+   "line": "Asta e pe bune. Dă",
+   "note": "S47"
+  },
+  {
+   "id": "S48",
+   "size": "story",
+   "key": 30,
+   "len": 90.0,
+   "first": 2904.0,
+   "line": "follow pentru mai multe povești nebune din istorie.",
+   "note": "S48"
+  },
+  {
+   "id": "S49",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 2994.0,
+   "line": "Hai, pa!",
+   "note": "S49"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#FFE0C0",
+   "o": 0.8,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 7,
+   "f": 1
+  },
+  {
+   "kind": "bloom",
+   "color": "#7AE07A",
+   "o": 0.6,
+   "f": 707.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.12,
+   "f": 749.0
+  },
+  {
+   "kind": "shake",
+   "len": 12,
+   "amp": 9,
+   "f": 978.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.12,
+   "f": 978.0
+  },
+  {
+   "kind": "shake",
+   "len": 14,
+   "amp": 10,
+   "f": 1923.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.12,
+   "f": 2012.0
+  },
+  {
+   "kind": "shake",
+   "len": 8,
+   "amp": 6,
+   "f": 2077.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.12,
+   "f": 2837.0
+  }
+ ],
+ "audio": {
+  "voice": "caritas/voice.wav",
+  "sfx": "caritas/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1833,
+  "music": "caritas/music.wav",
+  "musicVol": 0.1406
+ }
+}

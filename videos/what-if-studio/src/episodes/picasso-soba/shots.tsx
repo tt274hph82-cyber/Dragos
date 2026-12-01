@@ -88,7 +88,7 @@ const Painting: React.FC<{ k: Art; x: number; y: number; w?: number; h?: number;
 
 // ---------------------------------------------------------------- people
 /** A thief: the story silhouette with a cap and a red scarf over the mouth (like the reference's robbers). */
-const Thief: React.FC<{ x: number; feet: number; s: number; mood?: Mood; t: number; g?: 'stand' | 'run' | 'point' | 'shock' | 'vote' | 'dig'; flip?: boolean; ph?: number; e?: Ex; bag?: boolean }> = ({ x, feet, s, mood = NIGHT, t, g = 'stand', flip, ph = 0, e = 'smug', bag }) => {
+export const Thief: React.FC<{ x: number; feet: number; s: number; mood?: Mood; t: number; g?: 'stand' | 'run' | 'point' | 'shock' | 'vote' | 'dig'; flip?: boolean; ph?: number; e?: Ex; bag?: boolean }> = ({ x, feet, s, mood = NIGHT, t, g = 'stand', flip, ph = 0, e = 'smug', bag }) => {
   const hop = g === 'run' ? Math.abs(Math.sin(t * 0.5 + ph)) * 18 : 0;
   const hy = feet - hop - LEG_LEN * s + HEAD.y * s, r = HEAD.r * s;
   return (
@@ -100,7 +100,7 @@ const Thief: React.FC<{ x: number; feet: number; s: number; mood?: Mood; t: numb
   );
 };
 /** A village woman in a headscarf (basma) and a long skirt. */
-const Mama: React.FC<{ x: number; feet: number; s: number; mood?: Mood; t: number; g?: 'stand' | 'run' | 'point' | 'shock' | 'vote' | 'dig'; flip?: boolean; e?: Ex }> = ({ x, feet, s, mood = NIGHT, t, g = 'stand', flip, e = 'scared' }) => {
+export const Mama: React.FC<{ x: number; feet: number; s: number; mood?: Mood; t: number; g?: 'stand' | 'run' | 'point' | 'shock' | 'vote' | 'dig'; flip?: boolean; e?: Ex }> = ({ x, feet, s, mood = NIGHT, t, g = 'stand', flip, e = 'scared' }) => {
   const hy = feet - LEG_LEN * s + HEAD.y * s, r = HEAD.r * s, rim = MOODS[mood].rim;
   return (
     <g>
@@ -112,7 +112,7 @@ const Mama: React.FC<{ x: number; feet: number; s: number; mood?: Mood; t: numbe
     </g>
   );
 };
-const Cop: React.FC<{ x: number; feet: number; s: number; t: number; flip?: boolean; g?: 'stand' | 'point' | 'run'; e?: Ex }> = ({ x, feet, s, t, flip, g = 'stand', e = 'angry' }) => {
+export const Cop: React.FC<{ x: number; feet: number; s: number; t: number; flip?: boolean; g?: 'stand' | 'point' | 'run'; e?: Ex }> = ({ x, feet, s, t, flip, g = 'stand', e = 'angry' }) => {
   const hy = feet - LEG_LEN * s + HEAD.y * s, r = HEAD.r * s;
   return (
     <g>
@@ -126,7 +126,7 @@ const Cop: React.FC<{ x: number; feet: number; s: number; t: number; flip?: bool
 
 // ---------------------------------------------------------------- props
 /** A striped raffia market bag (sacoșă de rafie). */
-const Bag: React.FC<{ x: number; y: number; s?: number; rot?: number; full?: React.ReactNode }> = ({ x, y, s = 1, rot = 0, full }) => (
+export const Bag: React.FC<{ x: number; y: number; s?: number; rot?: number; full?: React.ReactNode }> = ({ x, y, s = 1, rot = 0, full }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     {full}
     <path d="M -160 -120 L 160 -120 L 140 160 L -140 160 Z" fill="#F2EEE4" stroke={INK} strokeWidth={8} />
@@ -151,7 +151,7 @@ const Soba: React.FC<{ x: number; base: number; s?: number; t: number; open?: nu
     </g>
   );
 };
-const Smoke: React.FC<{ x: number; y: number; t: number; s?: number; c?: string }> = ({ x, y, t, s = 1, c = '#8A7A9A' }) => (
+export const Smoke: React.FC<{ x: number; y: number; t: number; s?: number; c?: string }> = ({ x, y, t, s = 1, c = '#8A7A9A' }) => (
   <g>{Array.from({ length: 6 }, (_, i) => { const q = ((t * 0.012 + i / 6) % 1); return <circle key={i} cx={x + Math.sin(q * 6 + i) * 30 * s + q * 60 * s} cy={y - q * 420 * s} r={(18 + q * 60) * s} fill={c} opacity={0.5 * (1 - q)} />; })}</g>
 );
 const Stopwatch: React.FC<{ t: number; secs: number; x?: number; y?: number; s?: number }> = ({ t, secs, x = 540, y = 640, s = 1 }) => {
@@ -165,7 +165,7 @@ const Stopwatch: React.FC<{ t: number; secs: number; x?: number; y?: number; s?:
     </g>
   );
 };
-const Stamp: React.FC<{ t: number; x: number; y: number; text: string; rot?: number; size?: number; c?: string }> = ({ t, x, y, text, rot = -10, size = 96, c = '#E0283A' }) => {
+export const Stamp: React.FC<{ t: number; x: number; y: number; text: string; rot?: number; size?: number; c?: string }> = ({ t, x, y, text, rot = -10, size = 96, c = '#E0283A' }) => {
   if (t < 0) return null;
   const k = t < 4 ? 1.8 - 0.8 * (t / 4) : 1, w = text.length * size * 0.62 + 80;
   return (
@@ -175,7 +175,7 @@ const Stamp: React.FC<{ t: number; x: number; y: number; text: string; rot?: num
     </g>
   );
 };
-const Siren: React.FC<{ t: number; o?: number }> = ({ t, o = 0.5 }) => (
+export const Siren: React.FC<{ t: number; o?: number }> = ({ t, o = 0.5 }) => (
   <g style={scr}>
     <rect x={-300} y={-300} width={W + 600} height={2600} fill={Math.floor(t / 6) % 2 ? '#2A4AFF' : '#FF2A3A'} opacity={o * 0.35} />
     <circle cx={Math.floor(t / 6) % 2 ? 150 : 930} cy={400} r={500} fill={Math.floor(t / 6) % 2 ? '#2A4AFF' : '#FF2A3A'} opacity={o} filter="url(#gsB48)" />
@@ -184,7 +184,7 @@ const Siren: React.FC<{ t: number; o?: number }> = ({ t, o = 0.5 }) => (
 
 // ---------------------------------------------------------------- sets
 /** A night street in a small Romanian town: blocks, houses with lit windows, lamps, a sign. */
-const Town: React.FC<{ id: string; t: number; sign?: string }> = ({ id, t, sign }) => (
+export const Town: React.FC<{ id: string; t: number; sign?: string }> = ({ id, t, sign }) => (
   <g>
     <Sky id={id} mood={NIGHT} moon sunX={800} sunY={380} />
     <Clouds mood={NIGHT} t={t} y={420} o={0.6} />

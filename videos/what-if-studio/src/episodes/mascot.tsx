@@ -6,7 +6,8 @@ import { clamp, easeOut, FONT } from '../engine';
 // videos/prompts/nano-banana-mascota-nea-vasile.md). Each pose is a transparent PNG cut from public/mascot/sheet_a.jpg and sheet_b.jpg
 // (v2: grey shorts, small-pattern shirt; v1 is archived in public/mascot/v1/) by scripts/cut_mascot.py --grid,
 // plus 20 single high-res poses from public/mascot/src/ (cut with --single --noshadow; the stage adds its own light). He appears on his own dark plum stage (spotlight, bokeh, wooden floor), or inside a scene,
-// rises in over 7 frames, then breathes and sways a little, like the host in the reference Reels.
+// rises in over 7 frames, then breathes and sways a little, like the host in the reference Reels. A neon purple
+// outline (crisp rim + soft glow, `neon` px, #C77DFF) ties him to the plum stage and the night scenes.
 
 export type MascotPose = 'angry' | 'arms_crossed' | 'belly_sad' | 'coffee' | 'confused' | 'cry' | 'detective' | 'facepalm' | 'grumpy' | 'hips' | 'jump' | 'laugh' | 'laugh_belly' | 'mustache' | 'notes' | 'point' | 'sad' | 'salute' | 'scared' | 'scheming' | 'scratch' | 'sheepish' | 'shock' | 'shrug' | 'shrug2' | 'sleepy' | 'smug' | 'stretch' | 'think' | 'think_up' | 'thumbs' | 'thumbs2' | 'wave' | 'yawn';
 const PX: Record<MascotPose, [number, number]> = {
@@ -56,7 +57,7 @@ if (typeof window !== 'undefined' && !(window as any).__mascotLoaded) {
 }
 
 /** The mascot at (x, bottom), `height` px tall: rises in over 7 frames, then breathes and sways. */
-export const Mascot: React.FC<{ pose: MascotPose; x?: number; bottom?: number; height?: number; t: number; flip?: boolean; enter?: boolean; shake?: number }> = ({ pose, x = 540, bottom = 1240, height, t, flip, enter = true, shake = 0 }) => {
+export const Mascot: React.FC<{ pose: MascotPose; x?: number; bottom?: number; height?: number; t: number; flip?: boolean; enter?: boolean; shake?: number; neon?: number; neonColor?: string }> = ({ pose, x = 540, bottom = 1240, height, t, flip, enter = true, shake = 0, neon = 4, neonColor = '#C77DFF' }) => {
   const bust = BUSTS.includes(pose);
   const hh = height ?? (bust ? 640 : 860);
   const [pw, ph] = PX[pose];
@@ -66,9 +67,23 @@ export const Mascot: React.FC<{ pose: MascotPose; x?: number; bottom?: number; h
   const breathe = 1 + 0.012 * Math.sin(t * 0.12);
   const sway = Math.sin(t * 0.05) * 1.2;
   const jx = shake ? (random(`mx${Math.floor(t)}`) - 0.5) * shake : 0, jy = shake ? (random(`my${Math.floor(t)}`) - 0.5) * shake : 0;
-  return (
-    <g opacity={k} transform={`translate(${x + jx} ${bottom + rise + jy}) rotate(${sway}) scale(${flip ? -1 : 1} ${breathe})`} style={{ filter: 'drop-shadow(0 12px 22px rgba(0,0,0,0.5))' }}>
-      <image href={staticFile(`mascot/${pose}.png`)} x={-w / 2} y={-hh} width={w} height={hh} />
+    return (
+    <g opacity={k} transform={`translate(${x + jx} ${bottom + rise + jy}) rotate(${sway}) scale(${flip ? -1 : 1} ${breathe})`}>
+      <defs>
+        {/* neon purple outline matched to the plum stage: a crisp rim (dilated alpha) plus a soft wide glow */}
+        <filter id="mascotNeon" x="-20%" y="-10%" width="140%" height="120%">
+          <feMorphology in="SourceAlpha" operator="dilate" radius={neon} result="fat" />
+          <feFlood floodColor={neonColor} result="c" />
+          <feComposite in="c" in2="fat" operator="in" result="rim" />
+          <feGaussianBlur in="rim" stdDeviation={neon * 3.2} result="glow" />
+          <feMerge><feMergeNode in="glow" /><feMergeNode in="glow" /><feMergeNode in="rim" /><feMergeNode in="SourceGraphic" /></feMerge>
+        </filter>
+      </defs>
+      <g style={{ filter: 'drop-shadow(0 12px 22px rgba(0,0,0,0.5))' }} opacity={1}>
+        <g filter="url(#mascotNeon)">
+          <image href={staticFile(`mascot/${pose}.png`)} x={-w / 2} y={-hh} width={w} height={hh} />
+        </g>
+      </g>
     </g>
   );
 };
