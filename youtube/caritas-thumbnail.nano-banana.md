@@ -73,3 +73,14 @@ Same character and style. The frame is split diagonally. LEFT half, warm golden 
 - Contrast: fundal închis, iar fața, textul și banii în culori puternice.
 - Adâncime: obiecte neclare în prim-plan, fața aproape de cameră.
 - Testează A și C cu „Test & Compare” din YouTube Studio.
+
+## Text cu font mai spectaculos (înlocuiește blocul TEXT din V2-A)
+
+Opțiunea 1, 3D cartoon gold:
+TEXT (exactly this, Romanian, perfectly spelled): "DAI 1," on the first line and "IEI 8?!" on the second line, top right. Custom hand-lettered cartoon display type, extra-chunky and bouncy, letters of slightly different sizes and angles like a comic book sound effect. Each letter is a 3D extruded block: glossy gold-to-yellow gradient face (#FFE45C to #FFB800) with a white shine streak on top, a deep orange-brown 3D extrusion going down-right, a thick black outer stroke and a second outer stroke in neon purple (#C77DFF) glowing. The "8" is larger than the other letters, neon green (#7AC86A) with a bright glow, and has a small stack of banknotes leaning on it. "?!" is tilted and bounces upward. Only these words.
+
+Opțiunea 2, neon de bar anii '90:
+TEXT: "DAI 1, IEI 8?!" as a glowing neon tube sign mounted on the dark background, top right: hand-bent script neon tubes, "DAI 1," in warm yellow neon and "IEI 8?!" in hot pink neon (#FF3FA4), with the "8" in electric green, thick bright glow and light reflections, one letter flickering slightly dimmer, small metal brackets and wires holding the sign. Only these words.
+
+Opțiunea 3, bancnotă tăiată:
+TEXT: "DAI 1, IEI 8?!" in a heavy vintage engraved banknote serif style, like the lettering printed on old 1990s Romanian money: cream-white letters with fine engraved guilloche line patterns inside, a dark green shadow and a thick black outline, each word looking like it was cut out of a banknote with ragged paper edges, slightly torn and overlapping. The "8" is huge and stamped in red ink like an official seal. Only these words.
