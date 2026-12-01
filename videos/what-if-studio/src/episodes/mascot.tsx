@@ -3,19 +3,16 @@ import { delayRender, continueRender, staticFile, random } from 'remotion';
 import { clamp, easeOut, FONT } from '../engine';
 
 // "Nea Vasile", the story Reels' mascot (the user's own character, made with Nano Banana Pro from our prompt in
-// videos/prompts/nano-banana-mascota-nea-vasile.md). Each pose is a transparent PNG cut from public/mascot/sheet.jpg by
-// scripts/cut_mascot.py. He appears on his own dark plum stage (spotlight, bokeh, wooden floor), or inside a scene,
+// videos/prompts/nano-banana-mascota-nea-vasile.md). Each pose is a transparent PNG cut from public/mascot/sheet_a.jpg and sheet_b.jpg
+// (v2: grey shorts, small-pattern shirt; v1 is archived in public/mascot/v1/) by scripts/cut_mascot.py --grid. He appears on his own dark plum stage (spotlight, bokeh, wooden floor), or inside a scene,
 // rises in over 7 frames, then breathes and sways a little, like the host in the reference Reels.
 
-export type MascotPose = 'front' | 'three_q' | 'side' | 'back' | 'smug' | 'yell' | 'confused' | 'laugh' | 'shock' | 'facepalm'
-  | 'detective' | 'point' | 'arms_crossed' | 'sitting' | 'scold' | 'wave';
+export type MascotPose = 'shrug' | 'angry' | 'think' | 'laugh' | 'sleepy' | 'detective' | 'cry' | 'yawn' | 'confused' | 'arms_crossed' | 'shock' | 'think_up' | 'sad' | 'thumbs';
 const PX: Record<MascotPose, [number, number]> = {
-  front: [404, 758], three_q: [364, 768], side: [264, 758], back: [368, 754], smug: [252, 330], yell: [280, 328],
-  confused: [362, 342], laugh: [258, 334], shock: [250, 336], facepalm: [322, 324], detective: [414, 760], point: [382, 752],
-  arms_crossed: [324, 766], sitting: [426, 660], scold: [436, 752], wave: [424, 752],
+  shrug: [658, 825], angry: [568, 822], think: [458, 822], laugh: [538, 822], sleepy: [455, 822], detective: [548, 825], cry: [478, 828], yawn: [580, 880], confused: [542, 828], arms_crossed: [410, 825], shock: [658, 822], think_up: [458, 822], sad: [455, 822], thumbs: [562, 825],
 };
 /** the head-and-shoulders poses (cut as busts) */
-export const BUSTS: MascotPose[] = ['smug', 'yell', 'confused', 'laugh', 'shock', 'facepalm'];
+export const BUSTS: MascotPose[] = [];   // v2 sheets are all full body
 
 if (typeof window !== 'undefined' && !(window as any).__mascotLoaded) {
   (window as any).__mascotLoaded = true;
