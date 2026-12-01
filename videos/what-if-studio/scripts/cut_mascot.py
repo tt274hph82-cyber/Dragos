@@ -31,7 +31,7 @@ loose = (np.abs(a - paper).max(-1) < (30 if neutral else 48)) & ((a.mean(-1) > 1
 lab, nl = ndi.label(loose)
 border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
 bg = np.isin(lab, list(border))
-warm = ((np.abs(a - paper).max(-1) < 14) if neutral else ((a[..., 0] - a[..., 2] > 14) & (a[..., 2] < 236) & (np.abs(a - paper).max(-1) < 26)))
+warm = ((np.abs(a - paper).max(-1) < 7) if neutral else ((a[..., 0] - a[..., 2] > 14) & (a[..., 2] < 236) & (np.abs(a - paper).max(-1) < 26)))
 hl, nh = ndi.label(warm & ~bg)
 hs = ndi.sum(warm, hl, range(1, nh + 1))
 bg |= np.isin(hl, [i + 1 for i, v in enumerate(hs) if v >= 250])
@@ -69,6 +69,8 @@ cx = lambda o: (o[0][1].start + o[0][1].stop) / 2
 top = sorted([o for o in objs if cy(o) < a.shape[0] * 0.5], key=lambda o: (cx(o) > a.shape[1] * 0.62, cy(o) > a.shape[0] * 0.3 if cx(o) > a.shape[1] * 0.62 else 0, cx(o)))
 bot = sorted([o for o in objs if cy(o) >= a.shape[0] * 0.5], key=cx)
 order = top + bot
+if '--single' in sys.argv:   # one pose per image: the biggest figure
+    order = [max(objs, key=lambda o: o[1].sum())]
 if GRID:
     rows = sorted(objs, key=cy)
     order = sorted(objs, key=lambda o: (cy(o) > a.shape[0] * 0.5, cx(o)))
@@ -81,6 +83,12 @@ for name, (sl, m) in zip(NAMES, order):
     keep = np.zeros(fg.shape, bool); keep[sl] = m
     keep = ndi.binary_dilation(keep, iterations=1)[y0:y1, x0:x1]
     rgb = im.crop((x0, y0, x1, y1))
+    if '--noshadow' in sys.argv:
+        c = a[y0:y1, x0:x1]
+        lum = c.mean(-1); sat = c.max(-1) - c.min(-1)
+        low = np.zeros(lum.shape, bool); low[int(lum.shape[0] * 0.86):] = True
+        keep &= ~(low & (sat < 14) & (lum > 55) & (lum < 150))
+        keep = ndi.binary_opening(keep, iterations=1)
     al = np.asarray(alpha_soft.crop((x0, y0, x1, y1))) * keep
     out = Image.merge('RGBA', (*rgb.split(), Image.fromarray(al.astype(np.uint8))))
     if scale != 1:

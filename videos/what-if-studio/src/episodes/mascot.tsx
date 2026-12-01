@@ -4,12 +4,46 @@ import { clamp, easeOut, FONT } from '../engine';
 
 // "Nea Vasile", the story Reels' mascot (the user's own character, made with Nano Banana Pro from our prompt in
 // videos/prompts/nano-banana-mascota-nea-vasile.md). Each pose is a transparent PNG cut from public/mascot/sheet_a.jpg and sheet_b.jpg
-// (v2: grey shorts, small-pattern shirt; v1 is archived in public/mascot/v1/) by scripts/cut_mascot.py --grid. He appears on his own dark plum stage (spotlight, bokeh, wooden floor), or inside a scene,
+// (v2: grey shorts, small-pattern shirt; v1 is archived in public/mascot/v1/) by scripts/cut_mascot.py --grid,
+// plus 20 single high-res poses from public/mascot/src/ (cut with --single --noshadow; the stage adds its own light). He appears on his own dark plum stage (spotlight, bokeh, wooden floor), or inside a scene,
 // rises in over 7 frames, then breathes and sways a little, like the host in the reference Reels.
 
-export type MascotPose = 'shrug' | 'angry' | 'think' | 'laugh' | 'sleepy' | 'detective' | 'cry' | 'yawn' | 'confused' | 'arms_crossed' | 'shock' | 'think_up' | 'sad' | 'thumbs';
+export type MascotPose = 'angry' | 'arms_crossed' | 'belly_sad' | 'coffee' | 'confused' | 'cry' | 'detective' | 'facepalm' | 'grumpy' | 'hips' | 'jump' | 'laugh' | 'laugh_belly' | 'mustache' | 'notes' | 'point' | 'sad' | 'salute' | 'scared' | 'scheming' | 'scratch' | 'sheepish' | 'shock' | 'shrug' | 'shrug2' | 'sleepy' | 'smug' | 'stretch' | 'think' | 'think_up' | 'thumbs' | 'thumbs2' | 'wave' | 'yawn';
 const PX: Record<MascotPose, [number, number]> = {
-  shrug: [658, 825], angry: [568, 822], think: [458, 822], laugh: [538, 822], sleepy: [455, 822], detective: [548, 825], cry: [478, 828], yawn: [580, 880], confused: [542, 828], arms_crossed: [410, 825], shock: [658, 822], think_up: [458, 822], sad: [455, 822], thumbs: [562, 825],
+  angry: [568, 822],
+  arms_crossed: [410, 825],
+  belly_sad: [565, 989],
+  coffee: [580, 989],
+  confused: [542, 828],
+  cry: [478, 828],
+  detective: [548, 825],
+  facepalm: [590, 989],
+  grumpy: [509, 989],
+  hips: [648, 989],
+  jump: [891, 860],
+  laugh: [538, 822],
+  laugh_belly: [569, 991],
+  mustache: [578, 989],
+  notes: [561, 989],
+  point: [760, 989],
+  sad: [455, 822],
+  salute: [629, 989],
+  scared: [564, 989],
+  scheming: [524, 989],
+  scratch: [630, 989],
+  sheepish: [535, 989],
+  shock: [658, 822],
+  shrug: [658, 825],
+  shrug2: [910, 989],
+  sleepy: [455, 822],
+  smug: [671, 989],
+  stretch: [898, 989],
+  think: [458, 822],
+  think_up: [458, 822],
+  thumbs: [562, 825],
+  thumbs2: [669, 989],
+  wave: [702, 989],
+  yawn: [580, 880],
 };
 /** the head-and-shoulders poses (cut as busts) */
 export const BUSTS: MascotPose[] = [];   // v2 sheets are all full body
