@@ -1,0 +1,3439 @@
+{
+ "slug": "caritas-long",
+ "title": "CARITAS DAI 1, IEI 8",
+ "fps": 30,
+ "total": 16708,
+ "segments": [
+  {
+   "shot": "L1",
+   "a": 0,
+   "b": 102.0,
+   "t0": 0,
+   "t1": 102.0,
+   "line": "Știai că, în 1993,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L2",
+   "a": 102.0,
+   "b": 154.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "milioane de români au stat la",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L3",
+   "a": 154.0,
+   "b": 198.0,
+   "t0": 0,
+   "t1": 44.0,
+   "line": "coadă zile întregi la",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L4",
+   "a": 198.0,
+   "b": 247.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "Cluj ca să-și dea toate",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L5",
+   "a": 247.0,
+   "b": 276.0,
+   "t0": 0,
+   "t1": 29.0,
+   "line": "economiile unui",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L6",
+   "a": 276.0,
+   "b": 318.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "joc? Un joc care",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L7",
+   "a": 318.0,
+   "b": 426.0,
+   "t0": 0,
+   "t1": 108.0,
+   "line": "promitea un singur lucru: dai o mie, iei",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L8",
+   "a": 426.0,
+   "b": 491.0,
+   "t0": 0,
+   "t1": 65.0,
+   "line": "opt mii. Și mai știi ce?",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L9",
+   "a": 491.0,
+   "b": 573.0,
+   "t0": 0,
+   "t1": 82.0,
+   "line": "Aproape o țară întreagă a crezut. Eu",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L10",
+   "a": 573.0,
+   "b": 655.0,
+   "t0": 0,
+   "t1": 82.0,
+   "line": "sunt Nea Vasile, și azi îți spun",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L11",
+   "a": 655.0,
+   "b": 737.0,
+   "t0": 0,
+   "t1": 82.0,
+   "line": "povestea Caritas. Cea mai mare",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L12",
+   "a": 737.0,
+   "b": 805.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "țeapă din istoria României. Și",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L13",
+   "a": 805.0,
+   "b": 875.0,
+   "t0": 0,
+   "t1": 70.0,
+   "line": "asta e pe bune.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L14",
+   "a": 875.0,
+   "b": 1051.0,
+   "t0": 0,
+   "t1": 176.0,
+   "line": "Capitolul unu. România, 1992. Hai să ne",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "L15",
+   "a": 1051.0,
+   "b": 1202.0,
+   "t0": 0,
+   "t1": 151.0,
+   "line": "întoarcem puțin. România, 1992.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L16",
+   "a": 1202.0,
+   "b": 1278.0,
+   "t0": 0,
+   "t1": 76.0,
+   "line": "Comunismul căzuse de doar doi ani.",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L17",
+   "a": 1278.0,
+   "b": 1347.0,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "Oamenii erau liberi, dar erau și",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L18",
+   "a": 1347.0,
+   "b": 1395.0,
+   "t0": 0,
+   "t1": 48.0,
+   "line": "săraci lipiți.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L19",
+   "a": 1395.0,
+   "b": 1473.0,
+   "t0": 0,
+   "t1": 78.0,
+   "line": "Prețurile creșteau de la o lună la alta.",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L20",
+   "a": 1473.0,
+   "b": 1657.0,
+   "t0": 0,
+   "t1": 184.0,
+   "line": "Inflația a fost uriașă. În 1993, prețurile au crescut de peste",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L21",
+   "a": 1657.0,
+   "b": 1748.0,
+   "t0": 0,
+   "t1": 91.0,
+   "line": "trei ori într-un singur an. Ca să înțelegi: o",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L22",
+   "a": 1748.0,
+   "b": 1936.0,
+   "t0": 0,
+   "t1": 188.0,
+   "line": "sută de mii de lei valorau cam trei sute de dolari în primăvara lui '92. Un an și ceva mai",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L23",
+   "a": 1936.0,
+   "b": 2073.0,
+   "t0": 0,
+   "t1": 137.0,
+   "line": "târziu, aceiași bani mai valorau o sută de dolari. Banii din",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L24",
+   "a": 2073.0,
+   "b": 2155.0,
+   "t0": 0,
+   "t1": 82.0,
+   "line": "saltea se topeau ca înghețata la soare.",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L25",
+   "a": 2155.0,
+   "b": 2280.0,
+   "t0": 0,
+   "t1": 125.0,
+   "line": "Nimeni nu știa ce e o bursă, ce e o investiție, ce e o",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L177",
+   "a": 2280.0,
+   "b": 2353.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "dobândă. Toată viața,",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L26",
+   "a": 2353.0,
+   "b": 2450.0,
+   "t0": 0,
+   "t1": 97.0,
+   "line": "statul hotărâse totul pentru tine. Și când omul e",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L27",
+   "a": 2450.0,
+   "b": 2556.0,
+   "t0": 0,
+   "t1": 106.0,
+   "line": "disperat și nu știe nimic despre bani, apare mereu",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L28",
+   "a": 2556.0,
+   "b": 2679.0,
+   "t0": 0,
+   "t1": 123.0,
+   "line": "cineva care știe foarte multe despre banii lui.",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L29",
+   "a": 2679.0,
+   "b": 2778.0,
+   "t0": 0,
+   "t1": 99.0,
+   "line": "Capitolul doi. Cum a început. În",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "L30",
+   "a": 2778.0,
+   "b": 2901.0,
+   "t0": 0,
+   "t1": 123.0,
+   "line": "aprilie 1992, la Brașov, apare o",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L31",
+   "a": 2901.0,
+   "b": 3025.0,
+   "t0": 0,
+   "t1": 124.0,
+   "line": "firmă mică, cu un nume frumos: Caritas. În",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L32",
+   "a": 3025.0,
+   "b": 3150.0,
+   "t0": 0,
+   "t1": 125.0,
+   "line": "latină înseamnă iubire, milă, caritate.",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L33",
+   "a": 3150.0,
+   "b": 3261.0,
+   "t0": 0,
+   "t1": 111.0,
+   "line": "Regula era simplă. Îți depui banii, intri pe o",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L34",
+   "a": 3261.0,
+   "b": 3307.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "listă, și după vreo trei",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L35",
+   "a": 3307.0,
+   "b": 3388.0,
+   "t0": 0,
+   "t1": 81.0,
+   "line": "luni primești înapoi de opt ori suma.",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L36",
+   "a": 3388.0,
+   "b": 3486.0,
+   "t0": 0,
+   "t1": 98.0,
+   "line": "Dai o mie de lei, iei opt mii. Dai",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L37",
+   "a": 3486.0,
+   "b": 3562.0,
+   "t0": 0,
+   "t1": 76.0,
+   "line": "zece mii, iei optzeci de mii.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L38",
+   "a": 3562.0,
+   "b": 3720.0,
+   "t0": 0,
+   "t1": 158.0,
+   "line": "Nicio fabrică, niciun magazin, nicio afacere. Doar o listă și o",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L39",
+   "a": 3720.0,
+   "b": 3800.0,
+   "t0": 0,
+   "t1": 80.0,
+   "line": "promisiune. La început au intrat câțiva",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L40",
+   "a": 3800.0,
+   "b": 3846.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "curajoși. Și,",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L41",
+   "a": 3846.0,
+   "b": 3919.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "surpriză, au primit banii.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L176",
+   "a": 3919.0,
+   "b": 4065.0,
+   "t0": 0,
+   "t1": 146.0,
+   "line": "Fix cum li se promisese. Iar omul care primește de opt ori banii nu",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L42",
+   "a": 4065.0,
+   "b": 4106.0,
+   "t0": 0,
+   "t1": 41.0,
+   "line": "tace. Îi spune",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L43",
+   "a": 4106.0,
+   "b": 4282.0,
+   "t0": 0,
+   "t1": 176.0,
+   "line": "vecinului, cumnatului, colegului de la fabrică. În 1993, jocul se",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L44",
+   "a": 4282.0,
+   "b": 4342.0,
+   "t0": 0,
+   "t1": 60.0,
+   "line": "mută la Cluj, și de acolo",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L45",
+   "a": 4342.0,
+   "b": 4402.0,
+   "t0": 0,
+   "t1": 60.0,
+   "line": "explodează. Imaginează-ți o",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L46",
+   "a": 4402.0,
+   "b": 4491.0,
+   "t0": 0,
+   "t1": 89.0,
+   "line": "familie obișnuită dintr-un bloc din Cluj.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L47",
+   "a": 4491.0,
+   "b": 4528.0,
+   "t0": 0,
+   "t1": 37.0,
+   "line": "Tata strunjer,",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L48",
+   "a": 4528.0,
+   "b": 4578.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "mama la croitorie, doi",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L49",
+   "a": 4578.0,
+   "b": 4606.0,
+   "t0": 0,
+   "t1": 28.0,
+   "line": "copii, un",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L50",
+   "a": 4606.0,
+   "b": 4660.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "salariu care nu ajunge.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L51",
+   "a": 4660.0,
+   "b": 4783.0,
+   "t0": 0,
+   "t1": 123.0,
+   "line": "Vecinul de la etajul patru vine într-o seară cu un teanc de bani:",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L52",
+   "a": 4783.0,
+   "b": 4881.0,
+   "t0": 0,
+   "t1": 98.0,
+   "line": "a băgat la Caritas și a primit de opt ori. A doua zi",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L53",
+   "a": 4881.0,
+   "b": 5040.0,
+   "t0": 0,
+   "t1": 159.0,
+   "line": "dimineață, familia noastră scoate banii puși deoparte pentru frigider și se duce la",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L54",
+   "a": 5040.0,
+   "b": 5087.0,
+   "t0": 0,
+   "t1": 47.0,
+   "line": "coadă.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L55",
+   "a": 5087.0,
+   "b": 5173.0,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "Capitolul trei. Nebunia.",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "L56",
+   "a": 5173.0,
+   "b": 5325.0,
+   "t0": 0,
+   "t1": 152.0,
+   "line": "Primăria Clujului de atunci a privit jocul cu ochi buni și i-a dat spațiu chiar în",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L57",
+   "a": 5325.0,
+   "b": 5429.0,
+   "t0": 0,
+   "t1": 104.0,
+   "line": "clădiri ale orașului. Pentru oameni, asta era",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L58",
+   "a": 5429.0,
+   "b": 5490.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "ștampila de încredere. Din",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L59",
+   "a": 5490.0,
+   "b": 5629.0,
+   "t0": 0,
+   "t1": 139.0,
+   "line": "vara lui '93, oricine din țară putea să intre. Și a",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L60",
+   "a": 5629.0,
+   "b": 5677.0,
+   "t0": 0,
+   "t1": 48.0,
+   "line": "intrat oricine.",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L61",
+   "a": 5677.0,
+   "b": 5709.0,
+   "t0": 0,
+   "t1": 32.0,
+   "line": "Cozi de la Sala",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L62",
+   "a": 5709.0,
+   "b": 5808.0,
+   "t0": 0,
+   "t1": 99.0,
+   "line": "Sporturilor până în centrul orașului. Oameni care",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L63",
+   "a": 5808.0,
+   "b": 5948.0,
+   "t0": 0,
+   "t1": 140.0,
+   "line": "dormeau pe trotuar, pe cartoane, ca să nu-și piardă locul. Se zice că veneau",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L64",
+   "a": 5948.0,
+   "b": 5985.0,
+   "t0": 0,
+   "t1": 37.0,
+   "line": "trenuri întregi din",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L65",
+   "a": 5985.0,
+   "b": 6112.0,
+   "t0": 0,
+   "t1": 127.0,
+   "line": "Moldova, din Oltenia, din Banat, pline de oameni cu banii",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L66",
+   "a": 6112.0,
+   "b": 6193.0,
+   "t0": 0,
+   "t1": 81.0,
+   "line": "cusuți în căptușeala hainei. Unii și-au vândut",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L67",
+   "a": 6193.0,
+   "b": 6245.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "apartamentul. Alții",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L68",
+   "a": 6245.0,
+   "b": 6268.0,
+   "t0": 0,
+   "t1": 23.0,
+   "line": "mașina,",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L69",
+   "a": 6268.0,
+   "b": 6304.0,
+   "t0": 0,
+   "t1": 36.0,
+   "line": "pământul, chiar",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L70",
+   "a": 6304.0,
+   "b": 6357.0,
+   "t0": 0,
+   "t1": 53.0,
+   "line": "vaca. Totul ca să",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L71",
+   "a": 6357.0,
+   "b": 6403.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "bage mai mult în joc. O",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L72",
+   "a": 6403.0,
+   "b": 6585.0,
+   "t0": 0,
+   "t1": 182.0,
+   "line": "estimare din acea vreme spunea că o treime din toți banii României trecea prin Caritas.",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L73",
+   "a": 6585.0,
+   "b": 6678.0,
+   "t0": 0,
+   "t1": 93.0,
+   "line": "Ziarele scriau despre Caritas mai mult decât despre",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L74",
+   "a": 6678.0,
+   "b": 6745.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "guvern. Oamenii făceau calcule pe",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L75",
+   "a": 6745.0,
+   "b": 6818.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "șervețele: dacă bag acum, la",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L76",
+   "a": 6818.0,
+   "b": 6914.0,
+   "t0": 0,
+   "t1": 96.0,
+   "line": "Crăciun sunt milionar. Se spune că apăruseră și",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L77",
+   "a": 6914.0,
+   "b": 7071.0,
+   "t0": 0,
+   "t1": 157.0,
+   "line": "meserii noi: oameni care stăteau la coadă pentru alții, contra cost, sau care",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L78",
+   "a": 7071.0,
+   "b": 7140.0,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "vindeau locuri pe listă. Se zice că",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L79",
+   "a": 7140.0,
+   "b": 7293.0,
+   "t0": 0,
+   "t1": 153.0,
+   "line": "taximetriștii din Cluj făceau curse non-stop de la gară până la Caritas.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L80",
+   "a": 7293.0,
+   "b": 7368.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "Hotelurile erau pline. Orașul",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L81",
+   "a": 7368.0,
+   "b": 7412.0,
+   "t0": 0,
+   "t1": 44.0,
+   "line": "trăia din joc. Și",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L82",
+   "a": 7412.0,
+   "b": 7458.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "știi ce făcea lumea?",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L83",
+   "a": 7458.0,
+   "b": 7576.0,
+   "t0": 0,
+   "t1": 118.0,
+   "line": "Verifica ceva? Întreba cineva de unde vin banii?",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L84",
+   "a": 7576.0,
+   "b": 7691.0,
+   "t0": 0,
+   "t1": 115.0,
+   "line": "Nu, boule! Toată lumea întreba doar un lucru:",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L85",
+   "a": 7691.0,
+   "b": 7768.0,
+   "t0": 0,
+   "t1": 77.0,
+   "line": "cât mai pot să bag?",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L86",
+   "a": 7768.0,
+   "b": 7923.0,
+   "t0": 0,
+   "t1": 155.0,
+   "line": "Capitolul patru. Avertismentele. Au existat și oameni care au tras",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "L87",
+   "a": 7923.0,
+   "b": 7968.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "semnalul de alarmă.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L88",
+   "a": 7968.0,
+   "b": 8071.0,
+   "t0": 0,
+   "t1": 103.0,
+   "line": "Economiști, jurnaliști, bancheri. Chiar și",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L89",
+   "a": 8071.0,
+   "b": 8254.0,
+   "t0": 0,
+   "t1": 183.0,
+   "line": "președintele de atunci a spus, în toamna lui 1993, că oricine știe",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L90",
+   "a": 8254.0,
+   "b": 8397.0,
+   "t0": 0,
+   "t1": 143.0,
+   "line": "matematică de clasa a patra vede că așa ceva nu poate ține. Dar cine",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L91",
+   "a": 8397.0,
+   "b": 8431.0,
+   "t0": 0,
+   "t1": 34.0,
+   "line": "îi asculta?",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L92",
+   "a": 8431.0,
+   "b": 8509.0,
+   "t0": 0,
+   "t1": 78.0,
+   "line": "Vecinul de la etajul trei tocmai își cumpărase",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L178",
+   "a": 8509.0,
+   "b": 8631.0,
+   "t0": 0,
+   "t1": 122.0,
+   "line": "mașină nouă din banii de la Caritas. Iar dacă cineva spunea că e",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L93",
+   "a": 8631.0,
+   "b": 8748.0,
+   "t0": 0,
+   "t1": 117.0,
+   "line": "țeapă, lumea răspundea: ăștia nu vor să se îmbogățească",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L94",
+   "a": 8748.0,
+   "b": 8803.0,
+   "t0": 0,
+   "t1": 55.0,
+   "line": "poporul. Asta e cea mai",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L95",
+   "a": 8803.0,
+   "b": 8884.0,
+   "t0": 0,
+   "t1": 81.0,
+   "line": "periculoasă propoziție din lume, frate:",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L96",
+   "a": 8884.0,
+   "b": 8976.0,
+   "t0": 0,
+   "t1": 92.0,
+   "line": "„Lasă, că la vecinu' a mers.”",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L97",
+   "a": 8976.0,
+   "b": 9098.0,
+   "t0": 0,
+   "t1": 122.0,
+   "line": "Capitolul cinci. Piramida. Hai să-ți explic pe",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "L98",
+   "a": 9098.0,
+   "b": 9201.0,
+   "t0": 0,
+   "t1": 103.0,
+   "line": "tablă cum mergea treaba, că e mai simplu decât crezi.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L99",
+   "a": 9201.0,
+   "b": 9282.0,
+   "t0": 0,
+   "t1": 81.0,
+   "line": "Primul om dă o mie. Ca să primească",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L100",
+   "a": 9282.0,
+   "b": 9387.0,
+   "t0": 0,
+   "t1": 105.0,
+   "line": "opt mii, trebuie să vină după el opt oameni care dau",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L101",
+   "a": 9387.0,
+   "b": 9568.0,
+   "t0": 0,
+   "t1": 181.0,
+   "line": "câte o mie. Dar și cei opt vor câte opt mii. Deci după ei trebuie să vină",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L102",
+   "a": 9568.0,
+   "b": 9749.0,
+   "t0": 0,
+   "t1": 181.0,
+   "line": "șaizeci și patru de oameni. Iar ca să-i plătească pe cei șaizeci și patru, trebuie",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L103",
+   "a": 9749.0,
+   "b": 9798.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "cinci sute doisprezece. Apoi",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L104",
+   "a": 9798.0,
+   "b": 9844.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "patru mii. Apoi",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L105",
+   "a": 9844.0,
+   "b": 9931.0,
+   "t0": 0,
+   "t1": 87.0,
+   "line": "treizeci și două de mii. După doar câteva",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L106",
+   "a": 9931.0,
+   "b": 10098.0,
+   "t0": 0,
+   "t1": 167.0,
+   "line": "runde, ai nevoie de mai mulți oameni decât are toată România. Banii nu erau făcuți din",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L107",
+   "a": 10098.0,
+   "b": 10162.0,
+   "t0": 0,
+   "t1": 64.0,
+   "line": "nimic. Erau banii celor",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L108",
+   "a": 10162.0,
+   "b": 10311.0,
+   "t0": 0,
+   "t1": 149.0,
+   "line": "noi, care plăteau promisiunile făcute celor vechi. Asta se cheamă schemă",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L109",
+   "a": 10311.0,
+   "b": 10369.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "piramidală. Sau schemă",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L110",
+   "a": 10369.0,
+   "b": 10507.0,
+   "t0": 0,
+   "t1": 138.0,
+   "line": "Ponzi, după un escroc italian din America, de acum o sută de ani.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L111",
+   "a": 10507.0,
+   "b": 10612.0,
+   "t0": 0,
+   "t1": 105.0,
+   "line": "Merge perfect cât timp vin oameni noi. Și se",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L112",
+   "a": 10612.0,
+   "b": 10641.0,
+   "t0": 0,
+   "t1": 29.0,
+   "line": "prăbușește în",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L113",
+   "a": 10641.0,
+   "b": 10744.0,
+   "t0": 0,
+   "t1": 103.0,
+   "line": "ziua în care nu mai vine nimeni. Iar ziua aia vine",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L179",
+   "a": 10744.0,
+   "b": 10861.0,
+   "t0": 0,
+   "t1": 117.0,
+   "line": "mereu. Nu „dacă”. „Când”.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L114",
+   "a": 10861.0,
+   "b": 10959.0,
+   "t0": 0,
+   "t1": 98.0,
+   "line": "Capitolul șase. Prăbușirea. Din",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "L115",
+   "a": 10959.0,
+   "b": 11074.0,
+   "t0": 0,
+   "t1": 115.0,
+   "line": "toamna lui 1993, plățile încep să se",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L116",
+   "a": 11074.0,
+   "b": 11116.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "împotmolească.",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L117",
+   "a": 11116.0,
+   "b": 11196.0,
+   "t0": 0,
+   "t1": 80.0,
+   "line": "Listele se mișcă tot mai greu. Oamenii",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L118",
+   "a": 11196.0,
+   "b": 11314.0,
+   "t0": 0,
+   "t1": 118.0,
+   "line": "așteaptă o săptămână, două, o lună. Și tot",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L119",
+   "a": 11314.0,
+   "b": 11404.0,
+   "t0": 0,
+   "t1": 90.0,
+   "line": "speră. Poate e doar o întârziere. Pe",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L120",
+   "a": 11404.0,
+   "b": 11511.0,
+   "t0": 0,
+   "t1": 107.0,
+   "line": "19 mai 1994, vine",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L121",
+   "a": 11511.0,
+   "b": 11586.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "anunțul: jocul se oprește.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L122",
+   "a": 11586.0,
+   "b": 11674.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "Ghișeele se închid. Pe uși apar",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L123",
+   "a": 11674.0,
+   "b": 11742.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "lacăte. Iar în fața lor",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L124",
+   "a": 11742.0,
+   "b": 11810.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "rămân oameni cu chitanța în mână.",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L125",
+   "a": 11810.0,
+   "b": 11990.0,
+   "t0": 0,
+   "t1": 180.0,
+   "line": "Patronul jocului a spus atunci că oamenii lui încearcă să dea înapoi bani măcar unora dintre",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L126",
+   "a": 11990.0,
+   "b": 12087.0,
+   "t0": 0,
+   "t1": 97.0,
+   "line": "depunători. Și mulți chiar au crezut că jocul o să",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L127",
+   "a": 12087.0,
+   "b": 12141.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "repornească. Au mai stat",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L128",
+   "a": 12141.0,
+   "b": 12266.0,
+   "t0": 0,
+   "t1": 125.0,
+   "line": "săptămâni întregi în fața ușilor încuiate. Așteptând.",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L129",
+   "a": 12266.0,
+   "b": 12403.0,
+   "t0": 0,
+   "t1": 137.0,
+   "line": "Chitanțe pe care scria opt mii, zece mii, un milion.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L130",
+   "a": 12403.0,
+   "b": 12478.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "Hârtii care nu mai valorau nimic. În",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L131",
+   "a": 12478.0,
+   "b": 12639.0,
+   "t0": 0,
+   "t1": 161.0,
+   "line": "august 1994, falimentul e oficial. Se vorbea de",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L132",
+   "a": 12639.0,
+   "b": 12799.0,
+   "t0": 0,
+   "t1": 160.0,
+   "line": "datorii de sute de milioane de dolari, cam patru sute cincizeci de milioane, către peste",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L133",
+   "a": 12799.0,
+   "b": 12913.0,
+   "t0": 0,
+   "t1": 114.0,
+   "line": "trei sute de mii de oameni rămași pe liste. Unii pierduseră",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L134",
+   "a": 12913.0,
+   "b": 13014.0,
+   "t0": 0,
+   "t1": 101.0,
+   "line": "economiile de o viață. Alții rămăseseră fără",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L135",
+   "a": 13014.0,
+   "b": 13080.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "casă. Și n-aveai la cine să te",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L136",
+   "a": 13080.0,
+   "b": 13147.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "plângi. Asta e partea care nu e",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L137",
+   "a": 13147.0,
+   "b": 13294.0,
+   "t0": 0,
+   "t1": 147.0,
+   "line": "amuzantă deloc. Oameni cinstiți, care au muncit o viață, au rămas cu o",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L138",
+   "a": 13294.0,
+   "b": 13348.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "hârtie.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L139",
+   "a": 13348.0,
+   "b": 13492.0,
+   "t0": 0,
+   "t1": 144.0,
+   "line": "Capitolul șapte. Ce a urmat. Fondatorul jocului a fost",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "L140",
+   "a": 13492.0,
+   "b": 13545.0,
+   "t0": 0,
+   "t1": 53.0,
+   "line": "arestat și condamnat pentru",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L141",
+   "a": 13545.0,
+   "b": 13626.0,
+   "t0": 0,
+   "t1": 81.0,
+   "line": "înșelăciune. Pedeapsa a fost redusă în",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L142",
+   "a": 13626.0,
+   "b": 13740.0,
+   "t0": 0,
+   "t1": 114.0,
+   "line": "apel, iar în 1996 era deja",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L143",
+   "a": 13740.0,
+   "b": 13839.0,
+   "t0": 0,
+   "t1": 99.0,
+   "line": "liber. Banii celor mai mulți nu s-au mai întors",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L144",
+   "a": 13839.0,
+   "b": 13936.0,
+   "t0": 0,
+   "t1": 97.0,
+   "line": "niciodată. Abia după Caritas, statul a",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L145",
+   "a": 13936.0,
+   "b": 14017.0,
+   "t0": 0,
+   "t1": 81.0,
+   "line": "interzis jocurile de tip piramidă. Dar",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L146",
+   "a": 14017.0,
+   "b": 14055.0,
+   "t0": 0,
+   "t1": 38.0,
+   "line": "ghici ce?",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L147",
+   "a": 14055.0,
+   "b": 14180.0,
+   "t0": 0,
+   "t1": 125.0,
+   "line": "Lecția n-a ținut mult. Au apărut alte jocuri, cu alte",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L148",
+   "a": 14180.0,
+   "b": 14263.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "nume, cu aceleași promisiuni. Iar în",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L149",
+   "a": 14263.0,
+   "b": 14326.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "2000, s-a prăbușit și",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L150",
+   "a": 14326.0,
+   "b": 14430.0,
+   "t0": 0,
+   "t1": 104.0,
+   "line": "FNI, un fond de investiții în care intraseră",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L151",
+   "a": 14430.0,
+   "b": 14572.0,
+   "t0": 0,
+   "t1": 142.0,
+   "line": "peste o sută de mii de oameni. Alt nume, aceeași poveste:",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L152",
+   "a": 14572.0,
+   "b": 14690.0,
+   "t0": 0,
+   "t1": 118.0,
+   "line": "randamente prea frumoase ca să fie adevărate. Și nu doar la",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L180",
+   "a": 14690.0,
+   "b": 14768.0,
+   "t0": 0,
+   "t1": 78.0,
+   "line": "noi. Câțiva ani mai târziu, în",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L153",
+   "a": 14768.0,
+   "b": 14917.0,
+   "t0": 0,
+   "t1": 149.0,
+   "line": "Albania, schemele piramidale au prăbușit o țară întreagă și au dus la",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L154",
+   "a": 14917.0,
+   "b": 15026.0,
+   "t0": 0,
+   "t1": 109.0,
+   "line": "revolte de stradă. Peste tot în lume, aceeași",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L155",
+   "a": 15026.0,
+   "b": 15159.0,
+   "t0": 0,
+   "t1": 133.0,
+   "line": "rețetă: oameni speriați de sărăcie și cineva care le vinde o",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L156",
+   "a": 15159.0,
+   "b": 15210.0,
+   "t0": 0,
+   "t1": 51.0,
+   "line": "minune.",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L157",
+   "a": 15210.0,
+   "b": 15323.0,
+   "t0": 0,
+   "t1": 113.0,
+   "line": "Capitolul opt. Azi. Și dacă crezi că asta e doar",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "L158",
+   "a": 15323.0,
+   "b": 15370.0,
+   "t0": 0,
+   "t1": 47.0,
+   "line": "istorie, uită-te pe",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L159",
+   "a": 15370.0,
+   "b": 15433.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "telefon. Azi nu mai stai la",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L160",
+   "a": 15433.0,
+   "b": 15484.0,
+   "t0": 0,
+   "t1": 51.0,
+   "line": "coadă la Cluj.",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L161",
+   "a": 15484.0,
+   "b": 15569.0,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "Primești un mesaj: „Frate, am o investiție.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L162",
+   "a": 15569.0,
+   "b": 15624.0,
+   "t0": 0,
+   "t1": 55.0,
+   "line": "Crypto, garantat. Îți",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L163",
+   "a": 15624.0,
+   "b": 15675.0,
+   "t0": 0,
+   "t1": 51.0,
+   "line": "dublezi banii într-o lună.”",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L164",
+   "a": 15675.0,
+   "b": 15795.0,
+   "t0": 0,
+   "t1": 120.0,
+   "line": "Recapitulăm: o promisiune prea frumoasă, oameni care",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L165",
+   "a": 15795.0,
+   "b": 15912.0,
+   "t0": 0,
+   "t1": 117.0,
+   "line": "intră pentru că a mers la vecinu', și bani noi care plătesc bani",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L166",
+   "a": 15912.0,
+   "b": 15961.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "vechi. Dacă cineva îți",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L167",
+   "a": 15961.0,
+   "b": 16083.0,
+   "t0": 0,
+   "t1": 122.0,
+   "line": "garantează că îți înmulțești banii repede, fără muncă și fără",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L168",
+   "a": 16083.0,
+   "b": 16179.0,
+   "t0": 0,
+   "t1": 96.0,
+   "line": "risc, nu e investiție. E Caritas cu",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L169",
+   "a": 16179.0,
+   "b": 16246.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "internet. Data viitoare când primești un",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L170",
+   "a": 16246.0,
+   "b": 16394.0,
+   "t0": 0,
+   "t1": 148.0,
+   "line": "mesaj din ăsta, fă ce n-au făcut milioane de oameni în '93: pune o",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L171",
+   "a": 16394.0,
+   "b": 16442.0,
+   "t0": 0,
+   "t1": 48.0,
+   "line": "întrebare. De unde",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L172",
+   "a": 16442.0,
+   "b": 16468.0,
+   "t0": 0,
+   "t1": 26.0,
+   "line": "vin banii?",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L173",
+   "a": 16468.0,
+   "b": 16525.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "Asta e pe bune. Dă",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L174",
+   "a": 16525.0,
+   "b": 16629.0,
+   "t0": 0,
+   "t1": 104.0,
+   "line": "follow pentru mai multe povești nebune din istoria României.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L175",
+   "a": 16629.0,
+   "b": 16708,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "Hai, pa!",
+   "cam": "push",
+   "tr": "whip"
+  }
+ ],
+ "shots": [
+  {
+   "id": "L1",
+   "size": "story",
+   "key": 30,
+   "len": 102.0,
+   "first": 0,
+   "line": "Știai că, în 1993,",
+   "note": "L1"
+  },
+  {
+   "id": "L2",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 102.0,
+   "line": "milioane de români au stat la",
+   "note": "L2"
+  },
+  {
+   "id": "L3",
+   "size": "story",
+   "key": 30,
+   "len": 44.0,
+   "first": 154.0,
+   "line": "coadă zile întregi la",
+   "note": "L3"
+  },
+  {
+   "id": "L4",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 198.0,
+   "line": "Cluj ca să-și dea toate",
+   "note": "L4"
+  },
+  {
+   "id": "L5",
+   "size": "story",
+   "key": 30,
+   "len": 29.0,
+   "first": 247.0,
+   "line": "economiile unui",
+   "note": "L5"
+  },
+  {
+   "id": "L6",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 276.0,
+   "line": "joc? Un joc care",
+   "note": "L6"
+  },
+  {
+   "id": "L7",
+   "size": "story",
+   "key": 30,
+   "len": 108.0,
+   "first": 318.0,
+   "line": "promitea un singur lucru: dai o mie, iei",
+   "note": "L7"
+  },
+  {
+   "id": "L8",
+   "size": "story",
+   "key": 30,
+   "len": 65.0,
+   "first": 426.0,
+   "line": "opt mii. Și mai știi ce?",
+   "note": "L8"
+  },
+  {
+   "id": "L9",
+   "size": "story",
+   "key": 30,
+   "len": 82.0,
+   "first": 491.0,
+   "line": "Aproape o țară întreagă a crezut. Eu",
+   "note": "L9"
+  },
+  {
+   "id": "L10",
+   "size": "story",
+   "key": 30,
+   "len": 82.0,
+   "first": 573.0,
+   "line": "sunt Nea Vasile, și azi îți spun",
+   "note": "L10"
+  },
+  {
+   "id": "L11",
+   "size": "story",
+   "key": 30,
+   "len": 82.0,
+   "first": 655.0,
+   "line": "povestea Caritas. Cea mai mare",
+   "note": "L11"
+  },
+  {
+   "id": "L12",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 737.0,
+   "line": "țeapă din istoria României. Și",
+   "note": "L12"
+  },
+  {
+   "id": "L13",
+   "size": "story",
+   "key": 30,
+   "len": 70.0,
+   "first": 805.0,
+   "line": "asta e pe bune.",
+   "note": "L13"
+  },
+  {
+   "id": "L14",
+   "size": "story",
+   "key": 30,
+   "len": 176.0,
+   "first": 875.0,
+   "line": "Capitolul unu. România, 1992. Hai să ne",
+   "note": "L14"
+  },
+  {
+   "id": "L15",
+   "size": "story",
+   "key": 30,
+   "len": 151.0,
+   "first": 1051.0,
+   "line": "întoarcem puțin. România, 1992.",
+   "note": "L15"
+  },
+  {
+   "id": "L16",
+   "size": "story",
+   "key": 30,
+   "len": 76.0,
+   "first": 1202.0,
+   "line": "Comunismul căzuse de doar doi ani.",
+   "note": "L16"
+  },
+  {
+   "id": "L17",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 1278.0,
+   "line": "Oamenii erau liberi, dar erau și",
+   "note": "L17"
+  },
+  {
+   "id": "L18",
+   "size": "story",
+   "key": 30,
+   "len": 48.0,
+   "first": 1347.0,
+   "line": "săraci lipiți.",
+   "note": "L18"
+  },
+  {
+   "id": "L19",
+   "size": "story",
+   "key": 30,
+   "len": 78.0,
+   "first": 1395.0,
+   "line": "Prețurile creșteau de la o lună la alta.",
+   "note": "L19"
+  },
+  {
+   "id": "L20",
+   "size": "story",
+   "key": 30,
+   "len": 184.0,
+   "first": 1473.0,
+   "line": "Inflația a fost uriașă. În 1993, prețurile au crescut de peste",
+   "note": "L20"
+  },
+  {
+   "id": "L21",
+   "size": "story",
+   "key": 30,
+   "len": 91.0,
+   "first": 1657.0,
+   "line": "trei ori într-un singur an. Ca să înțelegi: o",
+   "note": "L21"
+  },
+  {
+   "id": "L22",
+   "size": "story",
+   "key": 30,
+   "len": 188.0,
+   "first": 1748.0,
+   "line": "sută de mii de lei valorau cam trei sute de dolari în primăvara lui '92. Un an și ceva mai",
+   "note": "L22"
+  },
+  {
+   "id": "L23",
+   "size": "story",
+   "key": 30,
+   "len": 137.0,
+   "first": 1936.0,
+   "line": "târziu, aceiași bani mai valorau o sută de dolari. Banii din",
+   "note": "L23"
+  },
+  {
+   "id": "L24",
+   "size": "story",
+   "key": 30,
+   "len": 82.0,
+   "first": 2073.0,
+   "line": "saltea se topeau ca înghețata la soare.",
+   "note": "L24"
+  },
+  {
+   "id": "L25",
+   "size": "story",
+   "key": 30,
+   "len": 125.0,
+   "first": 2155.0,
+   "line": "Nimeni nu știa ce e o bursă, ce e o investiție, ce e o",
+   "note": "L25"
+  },
+  {
+   "id": "L177",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 2280.0,
+   "line": "dobândă. Toată viața,",
+   "note": "L177"
+  },
+  {
+   "id": "L26",
+   "size": "story",
+   "key": 30,
+   "len": 97.0,
+   "first": 2353.0,
+   "line": "statul hotărâse totul pentru tine. Și când omul e",
+   "note": "L26"
+  },
+  {
+   "id": "L27",
+   "size": "story",
+   "key": 30,
+   "len": 106.0,
+   "first": 2450.0,
+   "line": "disperat și nu știe nimic despre bani, apare mereu",
+   "note": "L27"
+  },
+  {
+   "id": "L28",
+   "size": "story",
+   "key": 30,
+   "len": 123.0,
+   "first": 2556.0,
+   "line": "cineva care știe foarte multe despre banii lui.",
+   "note": "L28"
+  },
+  {
+   "id": "L29",
+   "size": "story",
+   "key": 30,
+   "len": 99.0,
+   "first": 2679.0,
+   "line": "Capitolul doi. Cum a început. În",
+   "note": "L29"
+  },
+  {
+   "id": "L30",
+   "size": "story",
+   "key": 30,
+   "len": 123.0,
+   "first": 2778.0,
+   "line": "aprilie 1992, la Brașov, apare o",
+   "note": "L30"
+  },
+  {
+   "id": "L31",
+   "size": "story",
+   "key": 30,
+   "len": 124.0,
+   "first": 2901.0,
+   "line": "firmă mică, cu un nume frumos: Caritas. În",
+   "note": "L31"
+  },
+  {
+   "id": "L32",
+   "size": "story",
+   "key": 30,
+   "len": 125.0,
+   "first": 3025.0,
+   "line": "latină înseamnă iubire, milă, caritate.",
+   "note": "L32"
+  },
+  {
+   "id": "L33",
+   "size": "story",
+   "key": 30,
+   "len": 111.0,
+   "first": 3150.0,
+   "line": "Regula era simplă. Îți depui banii, intri pe o",
+   "note": "L33"
+  },
+  {
+   "id": "L34",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 3261.0,
+   "line": "listă, și după vreo trei",
+   "note": "L34"
+  },
+  {
+   "id": "L35",
+   "size": "story",
+   "key": 30,
+   "len": 81.0,
+   "first": 3307.0,
+   "line": "luni primești înapoi de opt ori suma.",
+   "note": "L35"
+  },
+  {
+   "id": "L36",
+   "size": "story",
+   "key": 30,
+   "len": 98.0,
+   "first": 3388.0,
+   "line": "Dai o mie de lei, iei opt mii. Dai",
+   "note": "L36"
+  },
+  {
+   "id": "L37",
+   "size": "story",
+   "key": 30,
+   "len": 76.0,
+   "first": 3486.0,
+   "line": "zece mii, iei optzeci de mii.",
+   "note": "L37"
+  },
+  {
+   "id": "L38",
+   "size": "story",
+   "key": 30,
+   "len": 158.0,
+   "first": 3562.0,
+   "line": "Nicio fabrică, niciun magazin, nicio afacere. Doar o listă și o",
+   "note": "L38"
+  },
+  {
+   "id": "L39",
+   "size": "story",
+   "key": 30,
+   "len": 80.0,
+   "first": 3720.0,
+   "line": "promisiune. La început au intrat câțiva",
+   "note": "L39"
+  },
+  {
+   "id": "L40",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 3800.0,
+   "line": "curajoși. Și,",
+   "note": "L40"
+  },
+  {
+   "id": "L41",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 3846.0,
+   "line": "surpriză, au primit banii.",
+   "note": "L41"
+  },
+  {
+   "id": "L176",
+   "size": "story",
+   "key": 30,
+   "len": 146.0,
+   "first": 3919.0,
+   "line": "Fix cum li se promisese. Iar omul care primește de opt ori banii nu",
+   "note": "L176"
+  },
+  {
+   "id": "L42",
+   "size": "story",
+   "key": 30,
+   "len": 41.0,
+   "first": 4065.0,
+   "line": "tace. Îi spune",
+   "note": "L42"
+  },
+  {
+   "id": "L43",
+   "size": "story",
+   "key": 30,
+   "len": 176.0,
+   "first": 4106.0,
+   "line": "vecinului, cumnatului, colegului de la fabrică. În 1993, jocul se",
+   "note": "L43"
+  },
+  {
+   "id": "L44",
+   "size": "story",
+   "key": 30,
+   "len": 60.0,
+   "first": 4282.0,
+   "line": "mută la Cluj, și de acolo",
+   "note": "L44"
+  },
+  {
+   "id": "L45",
+   "size": "story",
+   "key": 30,
+   "len": 60.0,
+   "first": 4342.0,
+   "line": "explodează. Imaginează-ți o",
+   "note": "L45"
+  },
+  {
+   "id": "L46",
+   "size": "story",
+   "key": 30,
+   "len": 89.0,
+   "first": 4402.0,
+   "line": "familie obișnuită dintr-un bloc din Cluj.",
+   "note": "L46"
+  },
+  {
+   "id": "L47",
+   "size": "story",
+   "key": 30,
+   "len": 37.0,
+   "first": 4491.0,
+   "line": "Tata strunjer,",
+   "note": "L47"
+  },
+  {
+   "id": "L48",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 4528.0,
+   "line": "mama la croitorie, doi",
+   "note": "L48"
+  },
+  {
+   "id": "L49",
+   "size": "story",
+   "key": 30,
+   "len": 28.0,
+   "first": 4578.0,
+   "line": "copii, un",
+   "note": "L49"
+  },
+  {
+   "id": "L50",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 4606.0,
+   "line": "salariu care nu ajunge.",
+   "note": "L50"
+  },
+  {
+   "id": "L51",
+   "size": "story",
+   "key": 30,
+   "len": 123.0,
+   "first": 4660.0,
+   "line": "Vecinul de la etajul patru vine într-o seară cu un teanc de bani:",
+   "note": "L51"
+  },
+  {
+   "id": "L52",
+   "size": "story",
+   "key": 30,
+   "len": 98.0,
+   "first": 4783.0,
+   "line": "a băgat la Caritas și a primit de opt ori. A doua zi",
+   "note": "L52"
+  },
+  {
+   "id": "L53",
+   "size": "story",
+   "key": 30,
+   "len": 159.0,
+   "first": 4881.0,
+   "line": "dimineață, familia noastră scoate banii puși deoparte pentru frigider și se duce la",
+   "note": "L53"
+  },
+  {
+   "id": "L54",
+   "size": "story",
+   "key": 30,
+   "len": 47.0,
+   "first": 5040.0,
+   "line": "coadă.",
+   "note": "L54"
+  },
+  {
+   "id": "L55",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 5087.0,
+   "line": "Capitolul trei. Nebunia.",
+   "note": "L55"
+  },
+  {
+   "id": "L56",
+   "size": "story",
+   "key": 30,
+   "len": 152.0,
+   "first": 5173.0,
+   "line": "Primăria Clujului de atunci a privit jocul cu ochi buni și i-a dat spațiu chiar în",
+   "note": "L56"
+  },
+  {
+   "id": "L57",
+   "size": "story",
+   "key": 30,
+   "len": 104.0,
+   "first": 5325.0,
+   "line": "clădiri ale orașului. Pentru oameni, asta era",
+   "note": "L57"
+  },
+  {
+   "id": "L58",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 5429.0,
+   "line": "ștampila de încredere. Din",
+   "note": "L58"
+  },
+  {
+   "id": "L59",
+   "size": "story",
+   "key": 30,
+   "len": 139.0,
+   "first": 5490.0,
+   "line": "vara lui '93, oricine din țară putea să intre. Și a",
+   "note": "L59"
+  },
+  {
+   "id": "L60",
+   "size": "story",
+   "key": 30,
+   "len": 48.0,
+   "first": 5629.0,
+   "line": "intrat oricine.",
+   "note": "L60"
+  },
+  {
+   "id": "L61",
+   "size": "story",
+   "key": 30,
+   "len": 32.0,
+   "first": 5677.0,
+   "line": "Cozi de la Sala",
+   "note": "L61"
+  },
+  {
+   "id": "L62",
+   "size": "story",
+   "key": 30,
+   "len": 99.0,
+   "first": 5709.0,
+   "line": "Sporturilor până în centrul orașului. Oameni care",
+   "note": "L62"
+  },
+  {
+   "id": "L63",
+   "size": "story",
+   "key": 30,
+   "len": 140.0,
+   "first": 5808.0,
+   "line": "dormeau pe trotuar, pe cartoane, ca să nu-și piardă locul. Se zice că veneau",
+   "note": "L63"
+  },
+  {
+   "id": "L64",
+   "size": "story",
+   "key": 30,
+   "len": 37.0,
+   "first": 5948.0,
+   "line": "trenuri întregi din",
+   "note": "L64"
+  },
+  {
+   "id": "L65",
+   "size": "story",
+   "key": 30,
+   "len": 127.0,
+   "first": 5985.0,
+   "line": "Moldova, din Oltenia, din Banat, pline de oameni cu banii",
+   "note": "L65"
+  },
+  {
+   "id": "L66",
+   "size": "story",
+   "key": 30,
+   "len": 81.0,
+   "first": 6112.0,
+   "line": "cusuți în căptușeala hainei. Unii și-au vândut",
+   "note": "L66"
+  },
+  {
+   "id": "L67",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 6193.0,
+   "line": "apartamentul. Alții",
+   "note": "L67"
+  },
+  {
+   "id": "L68",
+   "size": "story",
+   "key": 30,
+   "len": 23.0,
+   "first": 6245.0,
+   "line": "mașina,",
+   "note": "L68"
+  },
+  {
+   "id": "L69",
+   "size": "story",
+   "key": 30,
+   "len": 36.0,
+   "first": 6268.0,
+   "line": "pământul, chiar",
+   "note": "L69"
+  },
+  {
+   "id": "L70",
+   "size": "story",
+   "key": 30,
+   "len": 53.0,
+   "first": 6304.0,
+   "line": "vaca. Totul ca să",
+   "note": "L70"
+  },
+  {
+   "id": "L71",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 6357.0,
+   "line": "bage mai mult în joc. O",
+   "note": "L71"
+  },
+  {
+   "id": "L72",
+   "size": "story",
+   "key": 30,
+   "len": 182.0,
+   "first": 6403.0,
+   "line": "estimare din acea vreme spunea că o treime din toți banii României trecea prin Caritas.",
+   "note": "L72"
+  },
+  {
+   "id": "L73",
+   "size": "story",
+   "key": 30,
+   "len": 93.0,
+   "first": 6585.0,
+   "line": "Ziarele scriau despre Caritas mai mult decât despre",
+   "note": "L73"
+  },
+  {
+   "id": "L74",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 6678.0,
+   "line": "guvern. Oamenii făceau calcule pe",
+   "note": "L74"
+  },
+  {
+   "id": "L75",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 6745.0,
+   "line": "șervețele: dacă bag acum, la",
+   "note": "L75"
+  },
+  {
+   "id": "L76",
+   "size": "story",
+   "key": 30,
+   "len": 96.0,
+   "first": 6818.0,
+   "line": "Crăciun sunt milionar. Se spune că apăruseră și",
+   "note": "L76"
+  },
+  {
+   "id": "L77",
+   "size": "story",
+   "key": 30,
+   "len": 157.0,
+   "first": 6914.0,
+   "line": "meserii noi: oameni care stăteau la coadă pentru alții, contra cost, sau care",
+   "note": "L77"
+  },
+  {
+   "id": "L78",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 7071.0,
+   "line": "vindeau locuri pe listă. Se zice că",
+   "note": "L78"
+  },
+  {
+   "id": "L79",
+   "size": "story",
+   "key": 30,
+   "len": 153.0,
+   "first": 7140.0,
+   "line": "taximetriștii din Cluj făceau curse non-stop de la gară până la Caritas.",
+   "note": "L79"
+  },
+  {
+   "id": "L80",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 7293.0,
+   "line": "Hotelurile erau pline. Orașul",
+   "note": "L80"
+  },
+  {
+   "id": "L81",
+   "size": "story",
+   "key": 30,
+   "len": 44.0,
+   "first": 7368.0,
+   "line": "trăia din joc. Și",
+   "note": "L81"
+  },
+  {
+   "id": "L82",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 7412.0,
+   "line": "știi ce făcea lumea?",
+   "note": "L82"
+  },
+  {
+   "id": "L83",
+   "size": "story",
+   "key": 30,
+   "len": 118.0,
+   "first": 7458.0,
+   "line": "Verifica ceva? Întreba cineva de unde vin banii?",
+   "note": "L83"
+  },
+  {
+   "id": "L84",
+   "size": "story",
+   "key": 30,
+   "len": 115.0,
+   "first": 7576.0,
+   "line": "Nu, boule! Toată lumea întreba doar un lucru:",
+   "note": "L84"
+  },
+  {
+   "id": "L85",
+   "size": "story",
+   "key": 30,
+   "len": 77.0,
+   "first": 7691.0,
+   "line": "cât mai pot să bag?",
+   "note": "L85"
+  },
+  {
+   "id": "L86",
+   "size": "story",
+   "key": 30,
+   "len": 155.0,
+   "first": 7768.0,
+   "line": "Capitolul patru. Avertismentele. Au existat și oameni care au tras",
+   "note": "L86"
+  },
+  {
+   "id": "L87",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 7923.0,
+   "line": "semnalul de alarmă.",
+   "note": "L87"
+  },
+  {
+   "id": "L88",
+   "size": "story",
+   "key": 30,
+   "len": 103.0,
+   "first": 7968.0,
+   "line": "Economiști, jurnaliști, bancheri. Chiar și",
+   "note": "L88"
+  },
+  {
+   "id": "L89",
+   "size": "story",
+   "key": 30,
+   "len": 183.0,
+   "first": 8071.0,
+   "line": "președintele de atunci a spus, în toamna lui 1993, că oricine știe",
+   "note": "L89"
+  },
+  {
+   "id": "L90",
+   "size": "story",
+   "key": 30,
+   "len": 143.0,
+   "first": 8254.0,
+   "line": "matematică de clasa a patra vede că așa ceva nu poate ține. Dar cine",
+   "note": "L90"
+  },
+  {
+   "id": "L91",
+   "size": "story",
+   "key": 30,
+   "len": 34.0,
+   "first": 8397.0,
+   "line": "îi asculta?",
+   "note": "L91"
+  },
+  {
+   "id": "L92",
+   "size": "story",
+   "key": 30,
+   "len": 78.0,
+   "first": 8431.0,
+   "line": "Vecinul de la etajul trei tocmai își cumpărase",
+   "note": "L92"
+  },
+  {
+   "id": "L178",
+   "size": "story",
+   "key": 30,
+   "len": 122.0,
+   "first": 8509.0,
+   "line": "mașină nouă din banii de la Caritas. Iar dacă cineva spunea că e",
+   "note": "L178"
+  },
+  {
+   "id": "L93",
+   "size": "story",
+   "key": 30,
+   "len": 117.0,
+   "first": 8631.0,
+   "line": "țeapă, lumea răspundea: ăștia nu vor să se îmbogățească",
+   "note": "L93"
+  },
+  {
+   "id": "L94",
+   "size": "story",
+   "key": 30,
+   "len": 55.0,
+   "first": 8748.0,
+   "line": "poporul. Asta e cea mai",
+   "note": "L94"
+  },
+  {
+   "id": "L95",
+   "size": "story",
+   "key": 30,
+   "len": 81.0,
+   "first": 8803.0,
+   "line": "periculoasă propoziție din lume, frate:",
+   "note": "L95"
+  },
+  {
+   "id": "L96",
+   "size": "story",
+   "key": 30,
+   "len": 92.0,
+   "first": 8884.0,
+   "line": "„Lasă, că la vecinu' a mers.”",
+   "note": "L96"
+  },
+  {
+   "id": "L97",
+   "size": "story",
+   "key": 30,
+   "len": 122.0,
+   "first": 8976.0,
+   "line": "Capitolul cinci. Piramida. Hai să-ți explic pe",
+   "note": "L97"
+  },
+  {
+   "id": "L98",
+   "size": "story",
+   "key": 30,
+   "len": 103.0,
+   "first": 9098.0,
+   "line": "tablă cum mergea treaba, că e mai simplu decât crezi.",
+   "note": "L98"
+  },
+  {
+   "id": "L99",
+   "size": "story",
+   "key": 30,
+   "len": 81.0,
+   "first": 9201.0,
+   "line": "Primul om dă o mie. Ca să primească",
+   "note": "L99"
+  },
+  {
+   "id": "L100",
+   "size": "story",
+   "key": 30,
+   "len": 105.0,
+   "first": 9282.0,
+   "line": "opt mii, trebuie să vină după el opt oameni care dau",
+   "note": "L100"
+  },
+  {
+   "id": "L101",
+   "size": "story",
+   "key": 30,
+   "len": 181.0,
+   "first": 9387.0,
+   "line": "câte o mie. Dar și cei opt vor câte opt mii. Deci după ei trebuie să vină",
+   "note": "L101"
+  },
+  {
+   "id": "L102",
+   "size": "story",
+   "key": 30,
+   "len": 181.0,
+   "first": 9568.0,
+   "line": "șaizeci și patru de oameni. Iar ca să-i plătească pe cei șaizeci și patru, trebuie",
+   "note": "L102"
+  },
+  {
+   "id": "L103",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 9749.0,
+   "line": "cinci sute doisprezece. Apoi",
+   "note": "L103"
+  },
+  {
+   "id": "L104",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 9798.0,
+   "line": "patru mii. Apoi",
+   "note": "L104"
+  },
+  {
+   "id": "L105",
+   "size": "story",
+   "key": 30,
+   "len": 87.0,
+   "first": 9844.0,
+   "line": "treizeci și două de mii. După doar câteva",
+   "note": "L105"
+  },
+  {
+   "id": "L106",
+   "size": "story",
+   "key": 30,
+   "len": 167.0,
+   "first": 9931.0,
+   "line": "runde, ai nevoie de mai mulți oameni decât are toată România. Banii nu erau făcuți din",
+   "note": "L106"
+  },
+  {
+   "id": "L107",
+   "size": "story",
+   "key": 30,
+   "len": 64.0,
+   "first": 10098.0,
+   "line": "nimic. Erau banii celor",
+   "note": "L107"
+  },
+  {
+   "id": "L108",
+   "size": "story",
+   "key": 30,
+   "len": 149.0,
+   "first": 10162.0,
+   "line": "noi, care plăteau promisiunile făcute celor vechi. Asta se cheamă schemă",
+   "note": "L108"
+  },
+  {
+   "id": "L109",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 10311.0,
+   "line": "piramidală. Sau schemă",
+   "note": "L109"
+  },
+  {
+   "id": "L110",
+   "size": "story",
+   "key": 30,
+   "len": 138.0,
+   "first": 10369.0,
+   "line": "Ponzi, după un escroc italian din America, de acum o sută de ani.",
+   "note": "L110"
+  },
+  {
+   "id": "L111",
+   "size": "story",
+   "key": 30,
+   "len": 105.0,
+   "first": 10507.0,
+   "line": "Merge perfect cât timp vin oameni noi. Și se",
+   "note": "L111"
+  },
+  {
+   "id": "L112",
+   "size": "story",
+   "key": 30,
+   "len": 29.0,
+   "first": 10612.0,
+   "line": "prăbușește în",
+   "note": "L112"
+  },
+  {
+   "id": "L113",
+   "size": "story",
+   "key": 30,
+   "len": 103.0,
+   "first": 10641.0,
+   "line": "ziua în care nu mai vine nimeni. Iar ziua aia vine",
+   "note": "L113"
+  },
+  {
+   "id": "L179",
+   "size": "story",
+   "key": 30,
+   "len": 117.0,
+   "first": 10744.0,
+   "line": "mereu. Nu „dacă”. „Când”.",
+   "note": "L179"
+  },
+  {
+   "id": "L114",
+   "size": "story",
+   "key": 30,
+   "len": 98.0,
+   "first": 10861.0,
+   "line": "Capitolul șase. Prăbușirea. Din",
+   "note": "L114"
+  },
+  {
+   "id": "L115",
+   "size": "story",
+   "key": 30,
+   "len": 115.0,
+   "first": 10959.0,
+   "line": "toamna lui 1993, plățile încep să se",
+   "note": "L115"
+  },
+  {
+   "id": "L116",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 11074.0,
+   "line": "împotmolească.",
+   "note": "L116"
+  },
+  {
+   "id": "L117",
+   "size": "story",
+   "key": 30,
+   "len": 80.0,
+   "first": 11116.0,
+   "line": "Listele se mișcă tot mai greu. Oamenii",
+   "note": "L117"
+  },
+  {
+   "id": "L118",
+   "size": "story",
+   "key": 30,
+   "len": 118.0,
+   "first": 11196.0,
+   "line": "așteaptă o săptămână, două, o lună. Și tot",
+   "note": "L118"
+  },
+  {
+   "id": "L119",
+   "size": "story",
+   "key": 30,
+   "len": 90.0,
+   "first": 11314.0,
+   "line": "speră. Poate e doar o întârziere. Pe",
+   "note": "L119"
+  },
+  {
+   "id": "L120",
+   "size": "story",
+   "key": 30,
+   "len": 107.0,
+   "first": 11404.0,
+   "line": "19 mai 1994, vine",
+   "note": "L120"
+  },
+  {
+   "id": "L121",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 11511.0,
+   "line": "anunțul: jocul se oprește.",
+   "note": "L121"
+  },
+  {
+   "id": "L122",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 11586.0,
+   "line": "Ghișeele se închid. Pe uși apar",
+   "note": "L122"
+  },
+  {
+   "id": "L123",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 11674.0,
+   "line": "lacăte. Iar în fața lor",
+   "note": "L123"
+  },
+  {
+   "id": "L124",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 11742.0,
+   "line": "rămân oameni cu chitanța în mână.",
+   "note": "L124"
+  },
+  {
+   "id": "L125",
+   "size": "story",
+   "key": 30,
+   "len": 180.0,
+   "first": 11810.0,
+   "line": "Patronul jocului a spus atunci că oamenii lui încearcă să dea înapoi bani măcar unora dintre",
+   "note": "L125"
+  },
+  {
+   "id": "L126",
+   "size": "story",
+   "key": 30,
+   "len": 97.0,
+   "first": 11990.0,
+   "line": "depunători. Și mulți chiar au crezut că jocul o să",
+   "note": "L126"
+  },
+  {
+   "id": "L127",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 12087.0,
+   "line": "repornească. Au mai stat",
+   "note": "L127"
+  },
+  {
+   "id": "L128",
+   "size": "story",
+   "key": 30,
+   "len": 125.0,
+   "first": 12141.0,
+   "line": "săptămâni întregi în fața ușilor încuiate. Așteptând.",
+   "note": "L128"
+  },
+  {
+   "id": "L129",
+   "size": "story",
+   "key": 30,
+   "len": 137.0,
+   "first": 12266.0,
+   "line": "Chitanțe pe care scria opt mii, zece mii, un milion.",
+   "note": "L129"
+  },
+  {
+   "id": "L130",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 12403.0,
+   "line": "Hârtii care nu mai valorau nimic. În",
+   "note": "L130"
+  },
+  {
+   "id": "L131",
+   "size": "story",
+   "key": 30,
+   "len": 161.0,
+   "first": 12478.0,
+   "line": "august 1994, falimentul e oficial. Se vorbea de",
+   "note": "L131"
+  },
+  {
+   "id": "L132",
+   "size": "story",
+   "key": 30,
+   "len": 160.0,
+   "first": 12639.0,
+   "line": "datorii de sute de milioane de dolari, cam patru sute cincizeci de milioane, către peste",
+   "note": "L132"
+  },
+  {
+   "id": "L133",
+   "size": "story",
+   "key": 30,
+   "len": 114.0,
+   "first": 12799.0,
+   "line": "trei sute de mii de oameni rămași pe liste. Unii pierduseră",
+   "note": "L133"
+  },
+  {
+   "id": "L134",
+   "size": "story",
+   "key": 30,
+   "len": 101.0,
+   "first": 12913.0,
+   "line": "economiile de o viață. Alții rămăseseră fără",
+   "note": "L134"
+  },
+  {
+   "id": "L135",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 13014.0,
+   "line": "casă. Și n-aveai la cine să te",
+   "note": "L135"
+  },
+  {
+   "id": "L136",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 13080.0,
+   "line": "plângi. Asta e partea care nu e",
+   "note": "L136"
+  },
+  {
+   "id": "L137",
+   "size": "story",
+   "key": 30,
+   "len": 147.0,
+   "first": 13147.0,
+   "line": "amuzantă deloc. Oameni cinstiți, care au muncit o viață, au rămas cu o",
+   "note": "L137"
+  },
+  {
+   "id": "L138",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 13294.0,
+   "line": "hârtie.",
+   "note": "L138"
+  },
+  {
+   "id": "L139",
+   "size": "story",
+   "key": 30,
+   "len": 144.0,
+   "first": 13348.0,
+   "line": "Capitolul șapte. Ce a urmat. Fondatorul jocului a fost",
+   "note": "L139"
+  },
+  {
+   "id": "L140",
+   "size": "story",
+   "key": 30,
+   "len": 53.0,
+   "first": 13492.0,
+   "line": "arestat și condamnat pentru",
+   "note": "L140"
+  },
+  {
+   "id": "L141",
+   "size": "story",
+   "key": 30,
+   "len": 81.0,
+   "first": 13545.0,
+   "line": "înșelăciune. Pedeapsa a fost redusă în",
+   "note": "L141"
+  },
+  {
+   "id": "L142",
+   "size": "story",
+   "key": 30,
+   "len": 114.0,
+   "first": 13626.0,
+   "line": "apel, iar în 1996 era deja",
+   "note": "L142"
+  },
+  {
+   "id": "L143",
+   "size": "story",
+   "key": 30,
+   "len": 99.0,
+   "first": 13740.0,
+   "line": "liber. Banii celor mai mulți nu s-au mai întors",
+   "note": "L143"
+  },
+  {
+   "id": "L144",
+   "size": "story",
+   "key": 30,
+   "len": 97.0,
+   "first": 13839.0,
+   "line": "niciodată. Abia după Caritas, statul a",
+   "note": "L144"
+  },
+  {
+   "id": "L145",
+   "size": "story",
+   "key": 30,
+   "len": 81.0,
+   "first": 13936.0,
+   "line": "interzis jocurile de tip piramidă. Dar",
+   "note": "L145"
+  },
+  {
+   "id": "L146",
+   "size": "story",
+   "key": 30,
+   "len": 38.0,
+   "first": 14017.0,
+   "line": "ghici ce?",
+   "note": "L146"
+  },
+  {
+   "id": "L147",
+   "size": "story",
+   "key": 30,
+   "len": 125.0,
+   "first": 14055.0,
+   "line": "Lecția n-a ținut mult. Au apărut alte jocuri, cu alte",
+   "note": "L147"
+  },
+  {
+   "id": "L148",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 14180.0,
+   "line": "nume, cu aceleași promisiuni. Iar în",
+   "note": "L148"
+  },
+  {
+   "id": "L149",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 14263.0,
+   "line": "2000, s-a prăbușit și",
+   "note": "L149"
+  },
+  {
+   "id": "L150",
+   "size": "story",
+   "key": 30,
+   "len": 104.0,
+   "first": 14326.0,
+   "line": "FNI, un fond de investiții în care intraseră",
+   "note": "L150"
+  },
+  {
+   "id": "L151",
+   "size": "story",
+   "key": 30,
+   "len": 142.0,
+   "first": 14430.0,
+   "line": "peste o sută de mii de oameni. Alt nume, aceeași poveste:",
+   "note": "L151"
+  },
+  {
+   "id": "L152",
+   "size": "story",
+   "key": 30,
+   "len": 118.0,
+   "first": 14572.0,
+   "line": "randamente prea frumoase ca să fie adevărate. Și nu doar la",
+   "note": "L152"
+  },
+  {
+   "id": "L180",
+   "size": "story",
+   "key": 30,
+   "len": 78.0,
+   "first": 14690.0,
+   "line": "noi. Câțiva ani mai târziu, în",
+   "note": "L180"
+  },
+  {
+   "id": "L153",
+   "size": "story",
+   "key": 30,
+   "len": 149.0,
+   "first": 14768.0,
+   "line": "Albania, schemele piramidale au prăbușit o țară întreagă și au dus la",
+   "note": "L153"
+  },
+  {
+   "id": "L154",
+   "size": "story",
+   "key": 30,
+   "len": 109.0,
+   "first": 14917.0,
+   "line": "revolte de stradă. Peste tot în lume, aceeași",
+   "note": "L154"
+  },
+  {
+   "id": "L155",
+   "size": "story",
+   "key": 30,
+   "len": 133.0,
+   "first": 15026.0,
+   "line": "rețetă: oameni speriați de sărăcie și cineva care le vinde o",
+   "note": "L155"
+  },
+  {
+   "id": "L156",
+   "size": "story",
+   "key": 30,
+   "len": 51.0,
+   "first": 15159.0,
+   "line": "minune.",
+   "note": "L156"
+  },
+  {
+   "id": "L157",
+   "size": "story",
+   "key": 30,
+   "len": 113.0,
+   "first": 15210.0,
+   "line": "Capitolul opt. Azi. Și dacă crezi că asta e doar",
+   "note": "L157"
+  },
+  {
+   "id": "L158",
+   "size": "story",
+   "key": 30,
+   "len": 47.0,
+   "first": 15323.0,
+   "line": "istorie, uită-te pe",
+   "note": "L158"
+  },
+  {
+   "id": "L159",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 15370.0,
+   "line": "telefon. Azi nu mai stai la",
+   "note": "L159"
+  },
+  {
+   "id": "L160",
+   "size": "story",
+   "key": 30,
+   "len": 51.0,
+   "first": 15433.0,
+   "line": "coadă la Cluj.",
+   "note": "L160"
+  },
+  {
+   "id": "L161",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 15484.0,
+   "line": "Primești un mesaj: „Frate, am o investiție.",
+   "note": "L161"
+  },
+  {
+   "id": "L162",
+   "size": "story",
+   "key": 30,
+   "len": 55.0,
+   "first": 15569.0,
+   "line": "Crypto, garantat. Îți",
+   "note": "L162"
+  },
+  {
+   "id": "L163",
+   "size": "story",
+   "key": 30,
+   "len": 51.0,
+   "first": 15624.0,
+   "line": "dublezi banii într-o lună.”",
+   "note": "L163"
+  },
+  {
+   "id": "L164",
+   "size": "story",
+   "key": 30,
+   "len": 120.0,
+   "first": 15675.0,
+   "line": "Recapitulăm: o promisiune prea frumoasă, oameni care",
+   "note": "L164"
+  },
+  {
+   "id": "L165",
+   "size": "story",
+   "key": 30,
+   "len": 117.0,
+   "first": 15795.0,
+   "line": "intră pentru că a mers la vecinu', și bani noi care plătesc bani",
+   "note": "L165"
+  },
+  {
+   "id": "L166",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 15912.0,
+   "line": "vechi. Dacă cineva îți",
+   "note": "L166"
+  },
+  {
+   "id": "L167",
+   "size": "story",
+   "key": 30,
+   "len": 122.0,
+   "first": 15961.0,
+   "line": "garantează că îți înmulțești banii repede, fără muncă și fără",
+   "note": "L167"
+  },
+  {
+   "id": "L168",
+   "size": "story",
+   "key": 30,
+   "len": 96.0,
+   "first": 16083.0,
+   "line": "risc, nu e investiție. E Caritas cu",
+   "note": "L168"
+  },
+  {
+   "id": "L169",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 16179.0,
+   "line": "internet. Data viitoare când primești un",
+   "note": "L169"
+  },
+  {
+   "id": "L170",
+   "size": "story",
+   "key": 30,
+   "len": 148.0,
+   "first": 16246.0,
+   "line": "mesaj din ăsta, fă ce n-au făcut milioane de oameni în '93: pune o",
+   "note": "L170"
+  },
+  {
+   "id": "L171",
+   "size": "story",
+   "key": 30,
+   "len": 48.0,
+   "first": 16394.0,
+   "line": "întrebare. De unde",
+   "note": "L171"
+  },
+  {
+   "id": "L172",
+   "size": "story",
+   "key": 30,
+   "len": 26.0,
+   "first": 16442.0,
+   "line": "vin banii?",
+   "note": "L172"
+  },
+  {
+   "id": "L173",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 16468.0,
+   "line": "Asta e pe bune. Dă",
+   "note": "L173"
+  },
+  {
+   "id": "L174",
+   "size": "story",
+   "key": 30,
+   "len": 104.0,
+   "first": 16525.0,
+   "line": "follow pentru mai multe povești nebune din istoria României.",
+   "note": "L174"
+  },
+  {
+   "id": "L175",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 16629.0,
+   "line": "Hai, pa!",
+   "note": "L175"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "caritas-long/voice.wav",
+  "sfx": "caritas-long/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.2104,
+  "music": "caritas-long/music.wav",
+  "musicVol": 0.1439
+ }
+}

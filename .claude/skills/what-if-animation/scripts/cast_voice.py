@@ -65,7 +65,7 @@ with wave.open(str(wav), 'wb') as w:
 # rough word times (spread through each line), then the real ones from speech-to-text
 words = []
 for a, b, who, text in spans:
-    toks = text.split()
+    toks = [t for t in text.split() if not (t.startswith('[') and t.endswith(']'))]   # audio tags like [angry] are not spoken
     for k, tok in enumerate(toks):
         core = tok.strip('.,!?;:"“”…')
         p = tok[len(tok.rstrip('.,!?;:"“”…')):]

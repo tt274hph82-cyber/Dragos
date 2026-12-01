@@ -27,7 +27,7 @@ const BG: React.FC<{ c: string }> = ({ c }) => <rect x={-300} y={-300} width={W 
 
 // ---------------------------------------------------------------- props
 /** A 1990s Romanian lei banknote (generic, no real design): green paper, a big number, a portrait oval. */
-const Bill: React.FC<{ x: number; y: number; s?: number; rot?: number; v?: string }> = ({ x, y, s = 1, rot = 0, v = '1000' }) => (
+export const Bill: React.FC<{ x: number; y: number; s?: number; rot?: number; v?: string }> = ({ x, y, s = 1, rot = 0, v = '1000' }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     <rect x={-120} y={-60} width={240} height={120} rx={8} fill={LEU} stroke={INK} strokeWidth={5} />
     <rect x={-108} y={-48} width={216} height={96} rx={4} fill="none" stroke={LEU_D} strokeWidth={4} />
@@ -35,14 +35,14 @@ const Bill: React.FC<{ x: number; y: number; s?: number; rot?: number; v?: strin
     <text x={50} y={14} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={40} fill={LEU_D}>{v}</text>
   </g>
 );
-const Stack: React.FC<{ x: number; y: number; n: number; s?: number }> = ({ x, y, n, s = 1 }) => (
+export const Stack: React.FC<{ x: number; y: number; n: number; s?: number }> = ({ x, y, n, s = 1 }) => (
   <g>{Array.from({ length: n }, (_, i) => <Bill key={i} x={x + (random(`sk${i}`) - 0.5) * 16} y={y - i * 14 * s} s={s} rot={(random(`sr${i}`) - 0.5) * 8} />)}</g>
 );
-const MoneyRain: React.FC<{ t: number; n?: number; seed?: string; ground?: number }> = ({ t, n = 16, seed = 'm', ground = 1500 }) => (
+export const MoneyRain: React.FC<{ t: number; n?: number; seed?: string; ground?: number }> = ({ t, n = 16, seed = 'm', ground = 1500 }) => (
   <g>{Array.from({ length: n }, (_, i) => { const x = random(`${seed}x${i}`) * 1080, y0 = -200 - random(`${seed}y${i}`) * 1200, y = Math.min(ground, y0 + t * (8 + random(`${seed}v${i}`) * 6)); return <Bill key={i} x={x + Math.sin(t * 0.1 + i) * 30} y={y} s={0.45} rot={t * 4 + i * 47} />; })}</g>
 );
 /** A Caritas counter window: a wall, a small window with a ledge, the sign above, optional shutter. */
-const Ghiseu: React.FC<{ x?: number; y?: number; s?: number; shut?: number; t: number; glow?: boolean }> = ({ x = 540, y = 760, s = 1, shut = 0, t, glow = true }) => (
+export const Ghiseu: React.FC<{ x?: number; y?: number; s?: number; shut?: number; t: number; glow?: boolean }> = ({ x = 540, y = 760, s = 1, shut = 0, t, glow = true }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-420} y={-420} width={840} height={760} fill="#4A3A5A" stroke={INK} strokeWidth={8} />
     {Array.from({ length: 9 }, (_, i) => <rect key={i} x={-420} y={-400 + i * 80} width={840} height={4} fill="#000" opacity={0.18} />)}
@@ -72,7 +72,7 @@ const Queue: React.FC<{ t: number; n?: number; feet?: number; s?: number; x0?: n
   <Crowd mood={N} t={t} n={n} x0={x0} x1={x1} feet={feet} s={s} seed={seed} e={e} />
 );
 /** A packed 1990s train carriage, people hanging out of the doors and windows. */
-const Train: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => (
+export const Train: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => (
   <g transform={`translate(${x} ${y})`}>
     {[0, 1].map((c) => (
       <g key={c} transform={`translate(${c * 760} 0)`}>
@@ -86,7 +86,7 @@ const Train: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => (
     {Array.from({ length: 6 }, (_, i) => <circle key={i} cx={100 + i * 240} cy={-330} r={22} fill="#140E20" />)}
   </g>
 );
-const Cow: React.FC<{ x: number; y: number; s?: number; tag?: boolean }> = ({ x, y, s = 1, tag }) => (
+export const Cow: React.FC<{ x: number; y: number; s?: number; tag?: boolean }> = ({ x, y, s = 1, tag }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <ellipse cx={0} cy={-200} rx={230} ry={130} fill="#F4EEE2" stroke={INK} strokeWidth={8} />
     {[[-90, -230, 60], [60, -170, 50], [140, -250, 40]].map(([cx, cy, r], i) => <ellipse key={i} cx={cx} cy={cy} rx={r} ry={r * 0.7} fill="#2A2228" />)}
@@ -97,7 +97,7 @@ const Cow: React.FC<{ x: number; y: number; s?: number; tag?: boolean }> = ({ x,
   </g>
 );
 /** The pyramid: rows of tiny figures, each row twice the last; money (green dots) climbing to the top. */
-const Pyramid: React.FC<{ t: number; rows?: number; y?: number; flow?: number; crumble?: number; empty?: number }> = ({ t, rows = 6, y = 1100, flow = 1, crumble = 0, empty = 0 }) => (
+export const Pyramid: React.FC<{ t: number; rows?: number; y?: number; flow?: number; crumble?: number; empty?: number }> = ({ t, rows = 6, y = 1100, flow = 1, crumble = 0, empty = 0 }) => (
   <g>
     {Array.from({ length: rows }, (_, r) => { const n = 2 * r + 1, ry = y - (rows - 1 - r) * 120, w = 82;
       return Array.from({ length: n }, (_, i) => { const x = 540 + (i - (n - 1) / 2) * w; const gone = r >= rows - empty; const fall = crumble * (random(`pf${r}${i}`) * 400 + r * 60);
@@ -107,7 +107,7 @@ const Pyramid: React.FC<{ t: number; rows?: number; y?: number; flow?: number; c
     {flow > 0 ? Array.from({ length: 14 }, (_, i) => { const q = ((t * 0.02 + i / 14) % 1); const r = (1 - q) * (rows - 1); return <circle key={i} cx={540 + Math.sin(i * 2.3) * (r * 60)} cy={y - (rows - 1) * 120 * q - 30} r={11} fill={LEU} stroke={INK} strokeWidth={3} opacity={flow * (1 - crumble)} />; }) : null}
   </g>
 );
-const Phone: React.FC<{ t: number; x?: number; y?: number; s?: number; lines?: string[] }> = ({ t, x = 540, y = 740, s = 1, lines = [] }) => (
+export const Phone: React.FC<{ t: number; x?: number; y?: number; s?: number; lines?: string[] }> = ({ t, x = 540, y = 740, s = 1, lines = [] }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-230} y={-420} width={460} height={840} rx={56} fill="#14141A" stroke="#5A5A6A" strokeWidth={10} />
     <rect x={-200} y={-370} width={400} height={740} rx={20} fill="#E8EEF2" />
@@ -115,7 +115,7 @@ const Phone: React.FC<{ t: number; x?: number; y?: number; s?: number; lines?: s
     {lines.map((l, i) => { const k = popIn(t - 6 - i * 10, 6); return k > 0 ? <g key={i} transform={`translate(-170 ${-230 + i * 120}) scale(${k})`}><rect x={0} y={-50} width={340} height={96} rx={20} fill="#FFFFFF" stroke="#C8D0D8" strokeWidth={3} /><text x={20} y={10} fontFamily={FONT.title} fontWeight={700} fontSize={34} fill={INK}>{l}</text></g> : null; })}
   </g>
 );
-const Receipt: React.FC<{ x: number; y: number; s?: number; rot?: number; shake?: number; t?: number }> = ({ x, y, s = 1, rot = 0, shake = 0, t = 0 }) => (
+export const Receipt: React.FC<{ x: number; y: number; s?: number; rot?: number; shake?: number; t?: number }> = ({ x, y, s = 1, rot = 0, shake = 0, t = 0 }) => (
   <g transform={`translate(${x + Math.sin(t * 2.3) * shake} ${y}) rotate(${rot}) scale(${s})`}>
     <path d="M -170 -260 L 170 -260 L 170 250 L 140 270 L 110 250 L 80 270 L 50 250 L 20 270 L -10 250 L -40 270 L -70 250 L -100 270 L -130 250 L -170 270 Z" fill="#F2EEE4" stroke={INK} strokeWidth={6} />
     <text y={-190} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={52} fill={INK}>CARITAS</text>

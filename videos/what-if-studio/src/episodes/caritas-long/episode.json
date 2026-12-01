@@ -1,0 +1,6036 @@
+{
+ "id": "CaritasLong",
+ "slug": "caritas-long",
+ "topic": "Caritas (1992-1994), the 9-minute 16:9 documentary version, chapters, mascot Nea Vasile, every scene unique",
+ "title": [
+  "CARITAS",
+  "DAI 1, IEI 8"
+ ],
+ "accent": "8",
+ "lead": 1.0,
+ "tail": 2.0,
+ "gap": 0.14,
+ "tempo": 1.0,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "ro",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true,
+   "speed": 1.08
+  }
+ },
+ "script": [
+  {
+   "beat": "C0",
+   "text": "[angry] Știai că, în 1993, milioane de români au stat la coadă zile întregi la Cluj ca să-și dea toate economiile unui joc?"
+  },
+  {
+   "beat": "C0",
+   "text": "[angry] Un joc care promitea un singur lucru: dai o mie, iei opt mii."
+  },
+  {
+   "beat": "C0",
+   "text": "[angry] Și mai știi ce? Aproape o țară întreagă a crezut."
+  },
+  {
+   "beat": "C0",
+   "text": "[angry] Eu sunt Nea Vasile, și azi îți spun povestea Caritas. Cea mai mare țeapă din istoria României. Și asta e pe bune.",
+   "nv": true
+  },
+  {
+   "beat": "C1",
+   "text": "Capitolul unu. România, 1992.",
+   "pause": 1.0,
+   "chapter": true
+  },
+  {
+   "beat": "C1",
+   "text": "[angry] Hai să ne întoarcem puțin. România, 1992. Comunismul căzuse de doar doi ani."
+  },
+  {
+   "beat": "C1",
+   "text": "[angry] Oamenii erau liberi, dar erau și săraci lipiți. Prețurile creșteau de la o lună la alta."
+  },
+  {
+   "beat": "C1",
+   "text": "[angry] Inflația a fost uriașă. În 1993, prețurile au crescut de peste trei ori într-un singur an."
+  },
+  {
+   "beat": "C1",
+   "text": "[angry] Ca să înțelegi: o sută de mii de lei valorau cam trei sute de dolari în primăvara lui '92."
+  },
+  {
+   "beat": "C1",
+   "text": "[angry] Un an și ceva mai târziu, aceiași bani mai valorau o sută de dolari. Banii din saltea se topeau ca înghețata la soare."
+  },
+  {
+   "beat": "C1",
+   "text": "[angry] Nimeni nu știa ce e o bursă, ce e o investiție, ce e o dobândă. Toată viața, statul hotărâse totul pentru tine."
+  },
+  {
+   "beat": "C1",
+   "text": "[angry] Și când omul e disperat și nu știe nimic despre bani, apare mereu cineva care știe foarte multe despre banii lui.",
+   "nv": true
+  },
+  {
+   "beat": "C2",
+   "text": "Capitolul doi. Cum a început.",
+   "pause": 1.0,
+   "chapter": true
+  },
+  {
+   "beat": "C2",
+   "text": "[angry] În aprilie 1992, la Brașov, apare o firmă mică, cu un nume frumos: Caritas. În latină înseamnă iubire, milă, caritate."
+  },
+  {
+   "beat": "C2",
+   "text": "[angry] Regula era simplă. Îți depui banii, intri pe o listă, și după vreo trei luni primești înapoi de opt ori suma."
+  },
+  {
+   "beat": "C2",
+   "text": "[angry] Dai o mie de lei, iei opt mii. Dai zece mii, iei optzeci de mii."
+  },
+  {
+   "beat": "C2",
+   "text": "[angry] Nicio fabrică, niciun magazin, nicio afacere. Doar o listă și o promisiune."
+  },
+  {
+   "beat": "C2",
+   "text": "[angry] La început au intrat câțiva curajoși. Și, surpriză, au primit banii. Fix cum li se promisese."
+  },
+  {
+   "beat": "C2",
+   "text": "[angry] Iar omul care primește de opt ori banii nu tace. Îi spune vecinului, cumnatului, colegului de la fabrică."
+  },
+  {
+   "beat": "C2",
+   "text": "[angry] În 1993, jocul se mută la Cluj, și de acolo explodează."
+  },
+  {
+   "beat": "C2",
+   "text": "[angry] Imaginează-ți o familie obișnuită dintr-un bloc din Cluj. Tata strunjer, mama la croitorie, doi copii, un salariu care nu ajunge."
+  },
+  {
+   "beat": "C2",
+   "text": "[angry] Vecinul de la etajul patru vine într-o seară cu un teanc de bani: a băgat la Caritas și a primit de opt ori."
+  },
+  {
+   "beat": "C2",
+   "text": "[angry] A doua zi dimineață, familia noastră scoate banii puși deoparte pentru frigider și se duce la coadă."
+  },
+  {
+   "beat": "C3",
+   "text": "Capitolul trei. Nebunia.",
+   "pause": 1.0,
+   "chapter": true
+  },
+  {
+   "beat": "C3",
+   "text": "[angry] Primăria Clujului de atunci a privit jocul cu ochi buni și i-a dat spațiu chiar în clădiri ale orașului. Pentru oameni, asta era ștampila de încredere."
+  },
+  {
+   "beat": "C3",
+   "text": "[angry] Din vara lui '93, oricine din țară putea să intre. Și a intrat oricine."
+  },
+  {
+   "beat": "C3",
+   "text": "[angry] Cozi de la Sala Sporturilor până în centrul orașului. Oameni care dormeau pe trotuar, pe cartoane, ca să nu-și piardă locul."
+  },
+  {
+   "beat": "C3",
+   "text": "[angry] Se zice că veneau trenuri întregi din Moldova, din Oltenia, din Banat, pline de oameni cu banii cusuți în căptușeala hainei."
+  },
+  {
+   "beat": "C3",
+   "text": "[angry] Unii și-au vândut apartamentul. Alții mașina, pământul, chiar vaca. Totul ca să bage mai mult în joc."
+  },
+  {
+   "beat": "C3",
+   "text": "[angry] O estimare din acea vreme spunea că o treime din toți banii României trecea prin Caritas."
+  },
+  {
+   "beat": "C3",
+   "text": "[angry] Ziarele scriau despre Caritas mai mult decât despre guvern. Oamenii făceau calcule pe șervețele: dacă bag acum, la Crăciun sunt milionar."
+  },
+  {
+   "beat": "C3",
+   "text": "[angry] Se spune că apăruseră și meserii noi: oameni care stăteau la coadă pentru alții, contra cost, sau care vindeau locuri pe listă."
+  },
+  {
+   "beat": "C3",
+   "text": "[angry] Se zice că taximetriștii din Cluj făceau curse non-stop de la gară până la Caritas. Hotelurile erau pline. Orașul trăia din joc."
+  },
+  {
+   "beat": "C3",
+   "text": "[angry] Și știi ce făcea lumea? Verifica ceva? Întreba cineva de unde vin banii? Nu, boule! Toată lumea întreba doar un lucru: cât mai pot să bag?",
+   "nv": true
+  },
+  {
+   "beat": "C4",
+   "text": "Capitolul patru. Avertismentele.",
+   "pause": 1.0,
+   "chapter": true
+  },
+  {
+   "beat": "C4",
+   "text": "[angry] Au existat și oameni care au tras semnalul de alarmă. Economiști, jurnaliști, bancheri."
+  },
+  {
+   "beat": "C4",
+   "text": "[angry] Chiar și președintele de atunci a spus, în toamna lui 1993, că oricine știe matematică de clasa a patra vede că așa ceva nu poate ține."
+  },
+  {
+   "beat": "C4",
+   "text": "[angry] Dar cine îi asculta? Vecinul de la etajul trei tocmai își cumpărase mașină nouă din banii de la Caritas."
+  },
+  {
+   "beat": "C4",
+   "text": "[angry] Iar dacă cineva spunea că e țeapă, lumea răspundea: ăștia nu vor să se îmbogățească poporul."
+  },
+  {
+   "beat": "C4",
+   "text": "[angry] Asta e cea mai periculoasă propoziție din lume, frate: „Lasă, că la vecinu' a mers.”",
+   "nv": true
+  },
+  {
+   "beat": "C5",
+   "text": "Capitolul cinci. Piramida.",
+   "pause": 1.0,
+   "chapter": true
+  },
+  {
+   "beat": "C5",
+   "text": "[angry] Hai să-ți explic pe tablă cum mergea treaba, că e mai simplu decât crezi.",
+   "nv": true
+  },
+  {
+   "beat": "C5",
+   "text": "[angry] Primul om dă o mie. Ca să primească opt mii, trebuie să vină după el opt oameni care dau câte o mie."
+  },
+  {
+   "beat": "C5",
+   "text": "[angry] Dar și cei opt vor câte opt mii. Deci după ei trebuie să vină șaizeci și patru de oameni."
+  },
+  {
+   "beat": "C5",
+   "text": "[angry] Iar ca să-i plătească pe cei șaizeci și patru, trebuie cinci sute doisprezece. Apoi patru mii. Apoi treizeci și două de mii."
+  },
+  {
+   "beat": "C5",
+   "text": "[angry] După doar câteva runde, ai nevoie de mai mulți oameni decât are toată România."
+  },
+  {
+   "beat": "C5",
+   "text": "[angry] Banii nu erau făcuți din nimic. Erau banii celor noi, care plăteau promisiunile făcute celor vechi."
+  },
+  {
+   "beat": "C5",
+   "text": "[angry] Asta se cheamă schemă piramidală. Sau schemă Ponzi, după un escroc italian din America, de acum o sută de ani."
+  },
+  {
+   "beat": "C5",
+   "text": "[angry] Merge perfect cât timp vin oameni noi. Și se prăbușește în ziua în care nu mai vine nimeni."
+  },
+  {
+   "beat": "C5",
+   "text": "[angry] Iar ziua aia vine mereu. Nu „dacă”. „Când”.",
+   "nv": true
+  },
+  {
+   "beat": "C6",
+   "text": "Capitolul șase. Prăbușirea.",
+   "pause": 1.0,
+   "chapter": true
+  },
+  {
+   "beat": "C6",
+   "text": "[angry] Din toamna lui 1993, plățile încep să se împotmolească. Listele se mișcă tot mai greu."
+  },
+  {
+   "beat": "C6",
+   "text": "[angry] Oamenii așteaptă o săptămână, două, o lună. Și tot speră. Poate e doar o întârziere."
+  },
+  {
+   "beat": "C6",
+   "text": "[angry] Pe 19 mai 1994, vine anunțul: jocul se oprește."
+  },
+  {
+   "beat": "C6",
+   "text": "[angry] Ghișeele se închid. Pe uși apar lacăte. Iar în fața lor rămân oameni cu chitanța în mână."
+  },
+  {
+   "beat": "C6",
+   "text": "[angry] Patronul jocului a spus atunci că oamenii lui încearcă să dea înapoi bani măcar unora dintre depunători."
+  },
+  {
+   "beat": "C6",
+   "text": "[angry] Și mulți chiar au crezut că jocul o să repornească. Au mai stat săptămâni întregi în fața ușilor încuiate. Așteptând."
+  },
+  {
+   "beat": "C6",
+   "text": "[angry] Chitanțe pe care scria opt mii, zece mii, un milion. Hârtii care nu mai valorau nimic."
+  },
+  {
+   "beat": "C6",
+   "text": "[angry] În august 1994, falimentul e oficial. Se vorbea de datorii de sute de milioane de dolari, cam patru sute cincizeci de milioane, către peste trei sute de mii de oameni rămași pe liste."
+  },
+  {
+   "beat": "C6",
+   "text": "[angry] Unii pierduseră economiile de o viață. Alții rămăseseră fără casă. Și n-aveai la cine să te plângi."
+  },
+  {
+   "beat": "C6",
+   "text": "[angry] Asta e partea care nu e amuzantă deloc. Oameni cinstiți, care au muncit o viață, au rămas cu o hârtie.",
+   "nv": true
+  },
+  {
+   "beat": "C7",
+   "text": "Capitolul șapte. Ce a urmat.",
+   "pause": 1.0,
+   "chapter": true
+  },
+  {
+   "beat": "C7",
+   "text": "[angry] Fondatorul jocului a fost arestat și condamnat pentru înșelăciune. Pedeapsa a fost redusă în apel, iar în 1996 era deja liber."
+  },
+  {
+   "beat": "C7",
+   "text": "[angry] Banii celor mai mulți nu s-au mai întors niciodată."
+  },
+  {
+   "beat": "C7",
+   "text": "[angry] Abia după Caritas, statul a interzis jocurile de tip piramidă."
+  },
+  {
+   "beat": "C7",
+   "text": "[angry] Dar ghici ce? Lecția n-a ținut mult. Au apărut alte jocuri, cu alte nume, cu aceleași promisiuni."
+  },
+  {
+   "beat": "C7",
+   "text": "[angry] Iar în 2000, s-a prăbușit și FNI, un fond de investiții în care intraseră peste o sută de mii de oameni."
+  },
+  {
+   "beat": "C7",
+   "text": "[angry] Alt nume, aceeași poveste: randamente prea frumoase ca să fie adevărate."
+  },
+  {
+   "beat": "C7",
+   "text": "[angry] Și nu doar la noi. Câțiva ani mai târziu, în Albania, schemele piramidale au prăbușit o țară întreagă și au dus la revolte de stradă."
+  },
+  {
+   "beat": "C7",
+   "text": "[angry] Peste tot în lume, aceeași rețetă: oameni speriați de sărăcie și cineva care le vinde o minune."
+  },
+  {
+   "beat": "C8",
+   "text": "Capitolul opt. Azi.",
+   "pause": 1.0,
+   "chapter": true
+  },
+  {
+   "beat": "C8",
+   "text": "[angry] Și dacă crezi că asta e doar istorie, uită-te pe telefon."
+  },
+  {
+   "beat": "C8",
+   "text": "[angry] Azi nu mai stai la coadă la Cluj. Primești un mesaj: „Frate, am o investiție. Crypto, garantat. Îți dublezi banii într-o lună.”"
+  },
+  {
+   "beat": "C8",
+   "text": "[angry] Recapitulăm: o promisiune prea frumoasă, oameni care intră pentru că a mers la vecinu', și bani noi care plătesc bani vechi.",
+   "nv": true
+  },
+  {
+   "beat": "C8",
+   "text": "[angry] Dacă cineva îți garantează că îți înmulțești banii repede, fără muncă și fără risc, nu e investiție. E Caritas cu internet.",
+   "nv": true
+  },
+  {
+   "beat": "C8",
+   "text": "[angry] Data viitoare când primești un mesaj din ăsta, fă ce n-au făcut milioane de oameni în '93: pune o întrebare. De unde vin banii?"
+  },
+  {
+   "beat": "C8",
+   "text": "[angry] Asta e pe bune. Dă follow pentru mai multe povești nebune din istoria României. Hai, pa!"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "L1",
+   "at": "f:0",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L2",
+   "at": "milioane",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L3",
+   "at": "coadă",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L4",
+   "at": "Cluj",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L5",
+   "at": "economiile",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L6",
+   "at": "joc",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L7",
+   "at": "promitea",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L8",
+   "at": "opt",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L9",
+   "at": "Aproape",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L10",
+   "at": "sunt",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L11",
+   "at": "povestea",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L12",
+   "at": "țeapă",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L13",
+   "at": "asta",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L14",
+   "at": "Capitolul",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "L15",
+   "at": "întoarcem",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L16",
+   "at": "Comunismul",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L17",
+   "at": "Oamenii",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L18",
+   "at": "săraci",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L19",
+   "at": "Prețurile",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L20",
+   "at": "Inflația",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L21",
+   "at": "trei",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L22",
+   "at": "sută",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L23",
+   "at": "târziu",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L24",
+   "at": "saltea",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L25",
+   "at": "Nimeni",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L177",
+   "at": "dobândă",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L26",
+   "at": "statul",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L27",
+   "at": "disperat",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L28",
+   "at": "cineva",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L29",
+   "at": "Capitolul",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "L30",
+   "at": "aprilie",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L31",
+   "at": "firmă",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L32",
+   "at": "latină",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L33",
+   "at": "Regula",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L34",
+   "at": "listă",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L35",
+   "at": "luni",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L36",
+   "at": "Dai",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L37",
+   "at": "zece",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L38",
+   "at": "Nicio",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L39",
+   "at": "promisiune",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L40",
+   "at": "curajoși",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L41",
+   "at": "surpriză",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L176",
+   "at": "Fix",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L42",
+   "at": "tace",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L43",
+   "at": "vecinului",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L44",
+   "at": "mută",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L45",
+   "at": "explodează",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L46",
+   "at": "familie",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L47",
+   "at": "Tata",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L48",
+   "at": "mama",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L49",
+   "at": "copii",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L50",
+   "at": "salariu",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L51",
+   "at": "Vecinul",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L52",
+   "at": "băgat",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L53",
+   "at": "dimineață",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L54",
+   "at": "coadă",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L55",
+   "at": "Capitolul",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "L56",
+   "at": "Primăria",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L57",
+   "at": "clădiri",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L58",
+   "at": "ștampila",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L59",
+   "at": "vara",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L60",
+   "at": "intrat",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L61",
+   "at": "Cozi",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L62",
+   "at": "Sporturilor",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L63",
+   "at": "dormeau",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L64",
+   "at": "trenuri",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L65",
+   "at": "Moldova",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L66",
+   "at": "cusuți",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L67",
+   "at": "apartamentul",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L68",
+   "at": "mașina",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L69",
+   "at": "pământul",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L70",
+   "at": "vaca",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L71",
+   "at": "bage",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L72",
+   "at": "estimare",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L73",
+   "at": "Ziarele",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L74",
+   "at": "guvern",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L75",
+   "at": "șervețele",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L76",
+   "at": "Crăciun",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L77",
+   "at": "meserii",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L78",
+   "at": "vindeau",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L79",
+   "at": "taximetriștii",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L80",
+   "at": "Hotelurile",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L81",
+   "at": "trăia",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L82",
+   "at": "știi",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L83",
+   "at": "Verifica",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L84",
+   "at": "Nu",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L85",
+   "at": "cât",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L86",
+   "at": "Capitolul",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "L87",
+   "at": "semnalul",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L88",
+   "at": "Economiști",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L89",
+   "at": "președintele",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L90",
+   "at": "matematică",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L91",
+   "at": "asculta",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L92",
+   "at": "Vecinul",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L178",
+   "at": "mașină",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L93",
+   "at": "țeapă",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L94",
+   "at": "poporul",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L95",
+   "at": "periculoasă",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L96",
+   "at": "Lasă",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L97",
+   "at": "Capitolul",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "L98",
+   "at": "tablă",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L99",
+   "at": "Primul",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L100",
+   "at": "opt",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L101",
+   "at": "câte",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L102",
+   "at": "șaizeci",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L103",
+   "at": "cinci",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L104",
+   "at": "patru",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L105",
+   "at": "treizeci",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L106",
+   "at": "runde",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L107",
+   "at": "nimic",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L108",
+   "at": "noi",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L109",
+   "at": "piramidală",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L110",
+   "at": "Ponzi",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L111",
+   "at": "Merge",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L112",
+   "at": "prăbușește",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L113",
+   "at": "ziua",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L179",
+   "at": "mereu",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L114",
+   "at": "Capitolul",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "L115",
+   "at": "toamna",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L116",
+   "at": "împotmolească",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L117",
+   "at": "Listele",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L118",
+   "at": "așteaptă",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L119",
+   "at": "speră",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L120",
+   "at": "19",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L121",
+   "at": "anunțul",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L122",
+   "at": "Ghișeele",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L123",
+   "at": "lacăte",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L124",
+   "at": "rămân",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L125",
+   "at": "Patronul",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L126",
+   "at": "depunători",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L127",
+   "at": "repornească",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L128",
+   "at": "săptămâni",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L129",
+   "at": "Chitanțe",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L130",
+   "at": "Hârtii",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L131",
+   "at": "august",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L132",
+   "at": "datorii",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L133",
+   "at": "trei",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L134",
+   "at": "economiile",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L135",
+   "at": "casă",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L136",
+   "at": "plângi",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L137",
+   "at": "amuzantă",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L138",
+   "at": "hârtie",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L139",
+   "at": "Capitolul",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "L140",
+   "at": "arestat",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L141",
+   "at": "înșelăciune",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L142",
+   "at": "apel",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L143",
+   "at": "liber",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L144",
+   "at": "niciodată",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L145",
+   "at": "interzis",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L146",
+   "at": "ghici",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L147",
+   "at": "Lecția",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L148",
+   "at": "nume",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L149",
+   "at": "2000",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L150",
+   "at": "FNI",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L151",
+   "at": "peste",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L152",
+   "at": "randamente",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L180",
+   "at": "noi",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L153",
+   "at": "Albania",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L154",
+   "at": "revolte",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L155",
+   "at": "rețetă",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L156",
+   "at": "minune",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L157",
+   "at": "Capitolul",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "L158",
+   "at": "istorie",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L159",
+   "at": "telefon",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L160",
+   "at": "coadă",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L161",
+   "at": "mesaj",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L162",
+   "at": "Crypto",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L163",
+   "at": "dublezi",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L164",
+   "at": "Recapitulăm",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L165",
+   "at": "intră",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L166",
+   "at": "vechi",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L167",
+   "at": "garantează",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "L168",
+   "at": "risc",
+   "cam": "drift",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L169",
+   "at": "internet",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "L170",
+   "at": "mesaj",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L171",
+   "at": "întrebare",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "L172",
+   "at": "vin",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "L173",
+   "at": "Asta",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "L174",
+   "at": "follow",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "L175",
+   "at": "Hai",
+   "cam": "push",
+   "tr": "whip"
+  }
+ ],
+ "shots": [
+  {
+   "id": "L1",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L1"
+  },
+  {
+   "id": "L2",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L2"
+  },
+  {
+   "id": "L3",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L3"
+  },
+  {
+   "id": "L4",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L4"
+  },
+  {
+   "id": "L5",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L5"
+  },
+  {
+   "id": "L6",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L6"
+  },
+  {
+   "id": "L7",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L7"
+  },
+  {
+   "id": "L8",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L8"
+  },
+  {
+   "id": "L9",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L9"
+  },
+  {
+   "id": "L10",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L10"
+  },
+  {
+   "id": "L11",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L11"
+  },
+  {
+   "id": "L12",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L12"
+  },
+  {
+   "id": "L13",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L13"
+  },
+  {
+   "id": "L14",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L14"
+  },
+  {
+   "id": "L15",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L15"
+  },
+  {
+   "id": "L16",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L16"
+  },
+  {
+   "id": "L17",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L17"
+  },
+  {
+   "id": "L18",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L18"
+  },
+  {
+   "id": "L19",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L19"
+  },
+  {
+   "id": "L20",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L20"
+  },
+  {
+   "id": "L21",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L21"
+  },
+  {
+   "id": "L22",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L22"
+  },
+  {
+   "id": "L23",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L23"
+  },
+  {
+   "id": "L24",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L24"
+  },
+  {
+   "id": "L25",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L25"
+  },
+  {
+   "id": "L26",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L26"
+  },
+  {
+   "id": "L27",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L27"
+  },
+  {
+   "id": "L28",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L28"
+  },
+  {
+   "id": "L29",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L29"
+  },
+  {
+   "id": "L30",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L30"
+  },
+  {
+   "id": "L31",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L31"
+  },
+  {
+   "id": "L32",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L32"
+  },
+  {
+   "id": "L33",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L33"
+  },
+  {
+   "id": "L34",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L34"
+  },
+  {
+   "id": "L35",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L35"
+  },
+  {
+   "id": "L36",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L36"
+  },
+  {
+   "id": "L37",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L37"
+  },
+  {
+   "id": "L38",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L38"
+  },
+  {
+   "id": "L39",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L39"
+  },
+  {
+   "id": "L40",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L40"
+  },
+  {
+   "id": "L41",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L41"
+  },
+  {
+   "id": "L42",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L42"
+  },
+  {
+   "id": "L43",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L43"
+  },
+  {
+   "id": "L44",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L44"
+  },
+  {
+   "id": "L45",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L45"
+  },
+  {
+   "id": "L46",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L46"
+  },
+  {
+   "id": "L47",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L47"
+  },
+  {
+   "id": "L48",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L48"
+  },
+  {
+   "id": "L49",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L49"
+  },
+  {
+   "id": "L50",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L50"
+  },
+  {
+   "id": "L51",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L51"
+  },
+  {
+   "id": "L52",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L52"
+  },
+  {
+   "id": "L53",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L53"
+  },
+  {
+   "id": "L54",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L54"
+  },
+  {
+   "id": "L55",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L55"
+  },
+  {
+   "id": "L56",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L56"
+  },
+  {
+   "id": "L57",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L57"
+  },
+  {
+   "id": "L58",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L58"
+  },
+  {
+   "id": "L59",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L59"
+  },
+  {
+   "id": "L60",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L60"
+  },
+  {
+   "id": "L61",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L61"
+  },
+  {
+   "id": "L62",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L62"
+  },
+  {
+   "id": "L63",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L63"
+  },
+  {
+   "id": "L64",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L64"
+  },
+  {
+   "id": "L65",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L65"
+  },
+  {
+   "id": "L66",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L66"
+  },
+  {
+   "id": "L67",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L67"
+  },
+  {
+   "id": "L68",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L68"
+  },
+  {
+   "id": "L69",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L69"
+  },
+  {
+   "id": "L70",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L70"
+  },
+  {
+   "id": "L71",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L71"
+  },
+  {
+   "id": "L72",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L72"
+  },
+  {
+   "id": "L73",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L73"
+  },
+  {
+   "id": "L74",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L74"
+  },
+  {
+   "id": "L75",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L75"
+  },
+  {
+   "id": "L76",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L76"
+  },
+  {
+   "id": "L77",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L77"
+  },
+  {
+   "id": "L78",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L78"
+  },
+  {
+   "id": "L79",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L79"
+  },
+  {
+   "id": "L80",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L80"
+  },
+  {
+   "id": "L81",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L81"
+  },
+  {
+   "id": "L82",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L82"
+  },
+  {
+   "id": "L83",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L83"
+  },
+  {
+   "id": "L84",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L84"
+  },
+  {
+   "id": "L85",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L85"
+  },
+  {
+   "id": "L86",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L86"
+  },
+  {
+   "id": "L87",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L87"
+  },
+  {
+   "id": "L88",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L88"
+  },
+  {
+   "id": "L89",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L89"
+  },
+  {
+   "id": "L90",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L90"
+  },
+  {
+   "id": "L91",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L91"
+  },
+  {
+   "id": "L92",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L92"
+  },
+  {
+   "id": "L93",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L93"
+  },
+  {
+   "id": "L94",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L94"
+  },
+  {
+   "id": "L95",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L95"
+  },
+  {
+   "id": "L96",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L96"
+  },
+  {
+   "id": "L97",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L97"
+  },
+  {
+   "id": "L98",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L98"
+  },
+  {
+   "id": "L99",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L99"
+  },
+  {
+   "id": "L100",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L100"
+  },
+  {
+   "id": "L101",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L101"
+  },
+  {
+   "id": "L102",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L102"
+  },
+  {
+   "id": "L103",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L103"
+  },
+  {
+   "id": "L104",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L104"
+  },
+  {
+   "id": "L105",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L105"
+  },
+  {
+   "id": "L106",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L106"
+  },
+  {
+   "id": "L107",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L107"
+  },
+  {
+   "id": "L108",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L108"
+  },
+  {
+   "id": "L109",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L109"
+  },
+  {
+   "id": "L110",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L110"
+  },
+  {
+   "id": "L111",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L111"
+  },
+  {
+   "id": "L112",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L112"
+  },
+  {
+   "id": "L113",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L113"
+  },
+  {
+   "id": "L114",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L114"
+  },
+  {
+   "id": "L115",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L115"
+  },
+  {
+   "id": "L116",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L116"
+  },
+  {
+   "id": "L117",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L117"
+  },
+  {
+   "id": "L118",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L118"
+  },
+  {
+   "id": "L119",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L119"
+  },
+  {
+   "id": "L120",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L120"
+  },
+  {
+   "id": "L121",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L121"
+  },
+  {
+   "id": "L122",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L122"
+  },
+  {
+   "id": "L123",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L123"
+  },
+  {
+   "id": "L124",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L124"
+  },
+  {
+   "id": "L125",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L125"
+  },
+  {
+   "id": "L126",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L126"
+  },
+  {
+   "id": "L127",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L127"
+  },
+  {
+   "id": "L128",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L128"
+  },
+  {
+   "id": "L129",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L129"
+  },
+  {
+   "id": "L130",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L130"
+  },
+  {
+   "id": "L131",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L131"
+  },
+  {
+   "id": "L132",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L132"
+  },
+  {
+   "id": "L133",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L133"
+  },
+  {
+   "id": "L134",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L134"
+  },
+  {
+   "id": "L135",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L135"
+  },
+  {
+   "id": "L136",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L136"
+  },
+  {
+   "id": "L137",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L137"
+  },
+  {
+   "id": "L138",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L138"
+  },
+  {
+   "id": "L139",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L139"
+  },
+  {
+   "id": "L140",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L140"
+  },
+  {
+   "id": "L141",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L141"
+  },
+  {
+   "id": "L142",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L142"
+  },
+  {
+   "id": "L143",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L143"
+  },
+  {
+   "id": "L144",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L144"
+  },
+  {
+   "id": "L145",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L145"
+  },
+  {
+   "id": "L146",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L146"
+  },
+  {
+   "id": "L147",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L147"
+  },
+  {
+   "id": "L148",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L148"
+  },
+  {
+   "id": "L149",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L149"
+  },
+  {
+   "id": "L150",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L150"
+  },
+  {
+   "id": "L151",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L151"
+  },
+  {
+   "id": "L152",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L152"
+  },
+  {
+   "id": "L153",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L153"
+  },
+  {
+   "id": "L154",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L154"
+  },
+  {
+   "id": "L155",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L155"
+  },
+  {
+   "id": "L156",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L156"
+  },
+  {
+   "id": "L157",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L157"
+  },
+  {
+   "id": "L158",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L158"
+  },
+  {
+   "id": "L159",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L159"
+  },
+  {
+   "id": "L160",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L160"
+  },
+  {
+   "id": "L161",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L161"
+  },
+  {
+   "id": "L162",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L162"
+  },
+  {
+   "id": "L163",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L163"
+  },
+  {
+   "id": "L164",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L164"
+  },
+  {
+   "id": "L165",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L165"
+  },
+  {
+   "id": "L166",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L166"
+  },
+  {
+   "id": "L167",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L167"
+  },
+  {
+   "id": "L168",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L168"
+  },
+  {
+   "id": "L169",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L169"
+  },
+  {
+   "id": "L170",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L170"
+  },
+  {
+   "id": "L171",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L171"
+  },
+  {
+   "id": "L172",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L172"
+  },
+  {
+   "id": "L173",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L173"
+  },
+  {
+   "id": "L174",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L174"
+  },
+  {
+   "id": "L175",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L175"
+  },
+  {
+   "id": "L177",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L177"
+  },
+  {
+   "id": "L176",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L176"
+  },
+  {
+   "id": "L178",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L178"
+  },
+  {
+   "id": "L179",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L179"
+  },
+  {
+   "id": "L180",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "L180"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "stamp": [
+    "a rubber stamp slammed hard on paper, punchy thud",
+    0.5
+   ],
+   "card_pop": [
+    "a bright cartoon pop",
+    0.5
+   ],
+   "counter": [
+    "a fast slot machine counter ticking up with a cha-ching at the end",
+    1.5
+   ],
+   "sad_trombone": [
+    "a comedic sad trombone wah wah wah",
+    1.5
+   ],
+   "click": [
+    "a button click with a sparkly notification ding",
+    0.8
+   ],
+   "whistle": [
+    "a cheeky short two note whistle",
+    0.8
+   ],
+   "hmm": [
+    "a cartoon confused question sound, curious boing",
+    0.8
+   ],
+   "buzzer": [
+    "a loud cartoon wrong answer buzzer",
+    0.8
+   ],
+   "dog": [
+    "a village dog barking twice at night in the distance",
+    1.2
+   ],
+   "gasp_man": [
+    "a man gasping nervously and stepping back",
+    0.8
+   ],
+   "gasp_woman": [
+    "an old woman's frightened gasp, Oh no",
+    0.8
+   ],
+   "car_drive": [
+    "an old car driving on a country road at night, crickets chirping",
+    2.5
+   ],
+   "flip": [
+    "a cardboard sign flipping over quickly, flap whoosh",
+    0.6
+   ],
+   "cell": [
+    "a heavy prison cell door slamming shut, metal echo",
+    1.5
+   ],
+   "glass": [
+    "a sci-fi magnifying zoom sound with a glassy shimmer",
+    1.0
+   ],
+   "crowd": [
+    "a big crowd murmuring and shuffling in a long queue on a city street at night",
+    2.5
+   ],
+   "cash": [
+    "a thick stack of banknotes riffled and slapped down on a counter",
+    0.8
+   ],
+   "envelope": [
+    "a paper envelope rustling open",
+    0.6
+   ],
+   "neon": [
+    "a neon sign buzzing on",
+    1.0
+   ],
+   "ding": [
+    "a bright cartoon ding for a character appearing, magical shimmer, short",
+    0.8
+   ],
+   "statue": [
+    "a heavy stone statue falling and crashing on the ground",
+    1.5
+   ],
+   "whoosh_down": [
+    "a descending cartoon whistle, something shrinking",
+    1.0
+   ],
+   "cash_register": [
+    "an old cash register cha-ching with coins",
+    1.2
+   ],
+   "money_rain": [
+    "paper money fluttering down like rain, rustling",
+    2.0
+   ],
+   "hammock": [
+    "a relaxed happy sigh with birds chirping, summer afternoon",
+    1.5
+   ],
+   "run": [
+    "a crowd of people running with suitcases rolling on pavement",
+    2.0
+   ],
+   "snore": [
+    "a man snoring loudly, cartoon",
+    1.5
+   ],
+   "train": [
+    "an old train rushing past with a horn blast and clattering wheels",
+    2.5
+   ],
+   "cow": [
+    "a cow mooing loudly",
+    1.2
+   ],
+   "cheer": [
+    "a man cheering happily, woo-hoo, with excited laugh",
+    1.2
+   ],
+   "gossip": [
+    "neighbours chattering excitedly from balconies, women gossiping",
+    2.0
+   ],
+   "pickpocket": [
+    "a sneaky cartoon pickpocket swipe, quick zip sound",
+    0.6
+   ],
+   "coins_up": [
+    "coins clinking and rising in pitch, magical",
+    1.5
+   ],
+   "crumble": [
+    "a tower of wooden blocks collapsing and clattering down",
+    1.5
+   ],
+   "shutter": [
+    "a metal roller shutter slamming down hard",
+    1.2
+   ],
+   "rain": [
+    "heavy rain on a city street at night",
+    2.5
+   ],
+   "paper_tremble": [
+    "a paper receipt trembling and rustling in a shaking hand",
+    1.0
+   ],
+   "evaporate": [
+    "a magical poof that dissolves into a fading whoosh",
+    1.2
+   ],
+   "phone_ping": [
+    "a smartphone message notification ping",
+    0.5
+   ],
+   "alarm": [
+    "a cartoon alarm siren, short and urgent",
+    1.0
+   ],
+   "vhs": [
+    "a VHS tape rewinding fast with mechanical whirr",
+    1.5
+   ],
+   "statue_crack": [
+    "stone cracking and a big statue toppling with a deep crash",
+    1.5
+   ],
+   "balloon": [
+    "a balloon inflating with air, squeaky, then stretching",
+    1.5
+   ],
+   "chart_up": [
+    "a rising synth tone sweeping up, tension",
+    1.2
+   ],
+   "melt": [
+    "a sticky melting dripping sound, cartoon",
+    1.0
+   ],
+   "book": [
+    "an old book opening, pages rustling",
+    1.0
+   ],
+   "stake": [
+    "a big wooden stake slammed into the ground, heavy thud",
+    0.8
+   ],
+   "doorknock": [
+    "two knocks on a wooden apartment door",
+    0.8
+   ],
+   "lathe": [
+    "a metal lathe machine whirring in a factory",
+    1.5
+   ],
+   "sewing": [
+    "an old sewing machine running fast",
+    1.5
+   ],
+   "fridge": [
+    "a fridge door opening with a hum and an empty rattle",
+    1.0
+   ],
+   "fireworks": [
+    "fireworks bursting and crackling in the night sky",
+    2.0
+   ],
+   "truck": [
+    "a truck driving by on a road, engine rumble",
+    2.0
+   ],
+   "megaphone": [
+    "a man shouting excitedly through a megaphone, crowd cheering faintly",
+    1.5
+   ],
+   "whisper": [
+    "people whispering excitedly, passing a secret along",
+    1.5
+   ],
+   "banner": [
+    "a large fabric banner unrolling and flapping",
+    1.0
+   ],
+   "seal": [
+    "a heavy official seal stamped onto paper",
+    0.6
+   ],
+   "doors_burst": [
+    "double doors bursting open and a crowd rushing in",
+    1.5
+   ],
+   "needle": [
+    "a needle and thread sewing through thick fabric",
+    1.0
+   ],
+   "pie": [
+    "a quick chart pop with a soft whoosh",
+    0.6
+   ],
+   "newspaper": [
+    "newspapers flipping and a paper boy shouting extra extra, distant",
+    1.5
+   ],
+   "pen": [
+    "a pen scribbling numbers on a paper napkin",
+    1.0
+   ],
+   "jingle": [
+    "jingle bells and a cash register cha-ching together, festive",
+    1.5
+   ],
+   "taxi": [
+    "car horns and taxis driving in a busy city at night",
+    2.0
+   ],
+   "piggy": [
+    "a ceramic piggy bank smashing and coins scattering",
+    1.2
+   ],
+   "bell_alarm": [
+    "an old school alarm bell ringing loudly",
+    1.5
+   ],
+   "tv": [
+    "an old television switching on with static then a crowd murmur",
+    1.5
+   ],
+   "chalk": [
+    "chalk writing on a blackboard, quick strokes",
+    1.0
+   ],
+   "boo": [
+    "a crowd booing and jeering",
+    1.5
+   ],
+   "carwash": [
+    "a car being washed, water splashing and sponge squeaks",
+    1.5
+   ],
+   "keys": [
+    "car keys jingling",
+    0.6
+   ],
+   "gears": [
+    "big metal gears grinding to a halt with a screech",
+    1.5
+   ],
+   "board_flap": [
+    "a split-flap departures board clattering",
+    1.2
+   ],
+   "clock_fast": [
+    "a clock ticking very fast, time-lapse",
+    1.5
+   ],
+   "candle": [
+    "a soft candle flame flicker and a sad sigh",
+    1.2
+   ],
+   "speaker": [
+    "a loudspeaker announcement crackle and feedback",
+    1.2
+   ],
+   "padlock": [
+    "a heavy padlock and chain snapping shut",
+    0.8
+   ],
+   "camera_flash": [
+    "press camera flashes clicking",
+    1.0
+   ],
+   "wind": [
+    "cold wind blowing through an empty street",
+    2.0
+   ],
+   "gavel": [
+    "a judge's gavel striking three times",
+    1.2
+   ],
+   "gate": [
+    "a heavy metal prison gate creaking open",
+    1.5
+   ],
+   "moth": [
+    "a tiny moth fluttering out, comic",
+    0.8
+   ],
+   "eraser": [
+    "a sponge wiping a blackboard",
+    1.0
+   ],
+   "protest": [
+    "a crowd chanting at a protest, distant",
+    2.0
+   ],
+   "globe": [
+    "a soft whoosh of a spinning globe",
+    1.0
+   ],
+   "ping": [
+    "a smartphone notification ping",
+    0.5
+   ],
+   "coin_spin": [
+    "a coin spinning on a table, ringing",
+    1.2
+   ],
+   "magic": [
+    "a magical shimmer, too good to be true",
+    1.2
+   ],
+   "score": [
+    "a documentary score in Romanian Balkan style for a funny true story about a 1990s money game: sneaky pizzicato strings, accordion, cimbalom, soft darbuka and finger snaps, curious and mischievous, building to a frantic busy section, no vocals",
+    263,
+    "music"
+   ],
+   "score_b": [
+    "a tense, dark documentary score for a financial collapse: low strings, a slow cimbalom, ticking percussion, sad and heavy, with a small hopeful pause, no vocals",
+    190,
+    "music"
+   ],
+   "score_c": [
+    "a reflective modern documentary score: soft synth pads, gentle pulsing bass, a light accordion motif returning, thoughtful and slightly hopeful ending, no vocals",
+    115,
+    "music"
+   ],
+   "tr_whoosh": [
+    "a fast airy cinematic whoosh, a short swoosh transition",
+    0.8
+   ],
+   "tr_zoom": [
+    "a fast zoom-in whoosh rising in pitch, a cinematic swoosh transition, short",
+    1.0
+   ],
+   "tr_flash": [
+    "a bright camera flash pop with a shimmering reverse whoosh, a cinematic transition hit, short",
+    1.2
+   ],
+   "tr_whip": [
+    "a very quick whip pan swish, short",
+    0.5
+   ],
+   "tr_ghost": [
+    "a soft breathy reverse whoosh, gentle and airy, short",
+    1.0
+   ],
+   "tr_riser": [
+    "a short tense whoosh riser swelling up, cinematic, short",
+    1.4
+   ],
+   "tr_impact": [
+    "a deep punchy cinematic boom impact hit for a title, short",
+    1.2
+   ],
+   "tr_tick": [
+    "a fast mechanical counter ticking up, short",
+    1.2
+   ],
+   "tr_cut": [
+    "a very short punchy swish pop for a hard cut, cartoon, crisp",
+    0.6
+   ],
+   "tr_hit": [
+    "a short punchy cartoon impact thump with a tiny whoosh, crisp, for a key word",
+    0.6
+   ],
+   "tr_push": [
+    "a soft low cinematic air swell, a slow camera push-in whoosh, gentle, short",
+    1.2
+   ],
+   "tr_pan": [
+    "a soft quick sideways air swish, a camera pan, short",
+    0.7
+   ],
+   "tr_thunder": [
+    "a huge close thunder crack with a long rolling thunder rumble, cinematic storm",
+    6.0
+   ],
+   "siren": [
+    "European police siren two-tone wailing, close",
+    2.5
+   ],
+   "cuffs": [
+    "handcuffs clicking shut, metal",
+    0.6
+   ]
+  },
+  "music": [
+   {
+    "clip": "score",
+    "from": "f:0",
+    "until": "L86",
+    "fade_in": 0.5,
+    "fade_out": 2.0
+   },
+   {
+    "clip": "score_b",
+    "from": "L86",
+    "until": "L139",
+    "fade_in": 1.5,
+    "fade_out": 2.0
+   },
+   {
+    "clip": "score_c",
+    "from": "L139",
+    "fade_in": 1.5,
+    "fade_out": 3.0
+   }
+  ],
+  "levels": {
+   "sfx_lu": -13.0,
+   "music_lu": -15.0
+  },
+  "events": [
+   [
+    "L1",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L1+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L2",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L2+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L3",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L3+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L4",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L4+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L5",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L5+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L6",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L6+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L7",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L7+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L8",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L8+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L9",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L9+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L10",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L10+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L11",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L11+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L12",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L12+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L13",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L13+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L14",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L14+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L15",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L15+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L16",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L16+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L17",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L17+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L18",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L18+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L19",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L19+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L20",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L20+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L21",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L21+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L22",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L22+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L23",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L23+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L24",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L24+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L25",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L25+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L177",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L177+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L26",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L26+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L27",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L27+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L28",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L28+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L29",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L29+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L30",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L30+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L31",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L31+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L32",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L32+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L33",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L33+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L34",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L34+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L35",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L35+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L36",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L36+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L37",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L37+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L38",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L38+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L39",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L39+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L40",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L40+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L41",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L41+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L176",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L176+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L42",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L42+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L43",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L43+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L44",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L44+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L45",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L45+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L46",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L46+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L47",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L47+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L48",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L48+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L49",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L49+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L50",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L50+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L51",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L51+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L52",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L52+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L53",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L53+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L54",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L54+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L55",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L55+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L56",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L56+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L57",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L57+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L58",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L58+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L59",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L59+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L60",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L60+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L61",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L61+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L62",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L62+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L63",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L63+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L64",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L64+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L65",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L65+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L66",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L66+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L67",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L67+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L68",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L68+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L69",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L69+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L70",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L70+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L71",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L71+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L72",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L72+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L73",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L73+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L74",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L74+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L75",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L75+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L76",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L76+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L77",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L77+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L78",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L78+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L79",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L79+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L80",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L80+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L81",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L81+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L82",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L82+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L83",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L83+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L84",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L84+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L85",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L85+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L86",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L86+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L87",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L87+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L88",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L88+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L89",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L89+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L90",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L90+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L91",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L91+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L92",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L92+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L178",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L178+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L93",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L93+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L94",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L94+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L95",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L95+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L96",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L96+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L97",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L97+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L98",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L98+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L99",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L99+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L100",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L100+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L101",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L101+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L102",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L102+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L103",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L103+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L104",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L104+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L105",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L105+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L106",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L106+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L107",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L107+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L108",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L108+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L109",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L109+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L110",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L110+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L111",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L111+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L112",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L112+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L113",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L113+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L179",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L179+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L114",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L114+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L115",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L115+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L116",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L116+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L117",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L117+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L118",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L118+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L119",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L119+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L120",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L120+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L121",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L121+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L122",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L122+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L123",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L123+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L124",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L124+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L125",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L125+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L126",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L126+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L127",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L127+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L128",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L128+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L129",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L129+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L130",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L130+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L131",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L131+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L132",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L132+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L133",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L133+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L134",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L134+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L135",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L135+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L136",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L136+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L137",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L137+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L138",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L138+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L139",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L139+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L140",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L140+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L141",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L141+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L142",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L142+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L143",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L143+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L144",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L144+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L145",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L145+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L146",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L146+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L147",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L147+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L148",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L148+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L149",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L149+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L150",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L150+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L151",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L151+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L152",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L152+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L180",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L180+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L153",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L153+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L154",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L154+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L155",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L155+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L156",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L156+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L157",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L157+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L158",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L158+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L159",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L159+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L160",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L160+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L161",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L161+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L162",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L162+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L163",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L163+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L164",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L164+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L165",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L165+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L166",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L166+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L167",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L167+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L168",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L168+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L169",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "L169+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L170",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L170+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L171",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L171+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L172",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "L172+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "L173",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "L173+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L174",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "L174+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "L175",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "L175+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "L1+2",
+    "crowd",
+    0.3
+   ],
+   [
+    "L1+10",
+    "money_rain",
+    0.2
+   ],
+   [
+    "L2+4",
+    "coins_up",
+    0.3
+   ],
+   [
+    "L3+2",
+    "crowd",
+    0.25
+   ],
+   [
+    "L4+2",
+    "flip",
+    0.35
+   ],
+   [
+    "L5+10",
+    "cash",
+    0.35
+   ],
+   [
+    "L6+3",
+    "ding",
+    0.3
+   ],
+   [
+    "L7+2",
+    "neon",
+    0.3
+   ],
+   [
+    "L8+2",
+    "cash_register",
+    0.4
+   ],
+   [
+    "L9+4",
+    "cheer",
+    0.3
+   ],
+   [
+    "L10+1",
+    "ding",
+    0.4
+   ],
+   [
+    "L11+2",
+    "book",
+    0.35
+   ],
+   [
+    "L12+10",
+    "stake",
+    0.4
+   ],
+   [
+    "L13+8",
+    "stamp",
+    0.3
+   ],
+   [
+    "L15+1",
+    "vhs",
+    0.35
+   ],
+   [
+    "L16+2",
+    "statue_crack",
+    0.35
+   ],
+   [
+    "L17+2",
+    "crowd",
+    0.2
+   ],
+   [
+    "L18+2",
+    "wind",
+    0.2
+   ],
+   [
+    "L19+14",
+    "card_pop",
+    0.3
+   ],
+   [
+    "L19+28",
+    "card_pop",
+    0.3
+   ],
+   [
+    "L20+2",
+    "balloon",
+    0.35
+   ],
+   [
+    "L21+2",
+    "chart_up",
+    0.3
+   ],
+   [
+    "L22+4",
+    "cash",
+    0.3
+   ],
+   [
+    "L23+4",
+    "whoosh_down",
+    0.35
+   ],
+   [
+    "L24+6",
+    "melt",
+    0.35
+   ],
+   [
+    "L25+4",
+    "hmm",
+    0.3
+   ],
+   [
+    "L177+6",
+    "hmm",
+    0.25
+   ],
+   [
+    "L26+20",
+    "stamp",
+    0.25
+   ],
+   [
+    "L27+1",
+    "ding",
+    0.3
+   ],
+   [
+    "L28+2",
+    "neon",
+    0.25
+   ],
+   [
+    "L30+2",
+    "ding",
+    0.25
+   ],
+   [
+    "L31+3",
+    "doorknock",
+    0.35
+   ],
+   [
+    "L32+2",
+    "book",
+    0.3
+   ],
+   [
+    "L33+2",
+    "card_pop",
+    0.35
+   ],
+   [
+    "L33+10",
+    "card_pop",
+    0.35
+   ],
+   [
+    "L33+18",
+    "card_pop",
+    0.35
+   ],
+   [
+    "L34+2",
+    "banner",
+    0.3
+   ],
+   [
+    "L35+2",
+    "flip",
+    0.3
+   ],
+   [
+    "L36+4",
+    "cash",
+    0.35
+   ],
+   [
+    "L37+34",
+    "cash_register",
+    0.35
+   ],
+   [
+    "L38+8",
+    "buzzer",
+    0.25
+   ],
+   [
+    "L39+2",
+    "magic",
+    0.3
+   ],
+   [
+    "L40+4",
+    "hmm",
+    0.25
+   ],
+   [
+    "L41+6",
+    "cheer",
+    0.35
+   ],
+   [
+    "L176+10",
+    "stamp",
+    0.3
+   ],
+   [
+    "L42+2",
+    "megaphone",
+    0.3
+   ],
+   [
+    "L43+2",
+    "whisper",
+    0.3
+   ],
+   [
+    "L44+2",
+    "truck",
+    0.3
+   ],
+   [
+    "L45+2",
+    "fireworks",
+    0.35
+   ],
+   [
+    "L46+4",
+    "doorknock",
+    0.25
+   ],
+   [
+    "L47+2",
+    "lathe",
+    0.3
+   ],
+   [
+    "L48+2",
+    "sewing",
+    0.3
+   ],
+   [
+    "L49+3",
+    "pen",
+    0.25
+   ],
+   [
+    "L50+2",
+    "fridge",
+    0.35
+   ],
+   [
+    "L51+2",
+    "doorknock",
+    0.35
+   ],
+   [
+    "L52+4",
+    "cash",
+    0.35
+   ],
+   [
+    "L53+8",
+    "cash",
+    0.3
+   ],
+   [
+    "L54+2",
+    "crowd",
+    0.25
+   ],
+   [
+    "L56+2",
+    "wind",
+    0.15
+   ],
+   [
+    "L57+2",
+    "banner",
+    0.35
+   ],
+   [
+    "L58+8",
+    "seal",
+    0.4
+   ],
+   [
+    "L59+2",
+    "whoosh_down",
+    0.25
+   ],
+   [
+    "L60+2",
+    "doors_burst",
+    0.35
+   ],
+   [
+    "L61+2",
+    "crowd",
+    0.3
+   ],
+   [
+    "L62+4",
+    "neon",
+    0.3
+   ],
+   [
+    "L63+4",
+    "snore",
+    0.3
+   ],
+   [
+    "L64+2",
+    "train",
+    0.35
+   ],
+   [
+    "L65+2",
+    "card_pop",
+    0.3
+   ],
+   [
+    "L66+4",
+    "needle",
+    0.35
+   ],
+   [
+    "L67+8",
+    "card_pop",
+    0.3
+   ],
+   [
+    "L68+4",
+    "card_pop",
+    0.3
+   ],
+   [
+    "L69+2",
+    "stake",
+    0.3
+   ],
+   [
+    "L70+2",
+    "cow",
+    0.4
+   ],
+   [
+    "L71+4",
+    "cash",
+    0.3
+   ],
+   [
+    "L72+4",
+    "pie",
+    0.35
+   ],
+   [
+    "L73+2",
+    "newspaper",
+    0.3
+   ],
+   [
+    "L74+2",
+    "paper_tremble",
+    0.25
+   ],
+   [
+    "L75+2",
+    "pen",
+    0.35
+   ],
+   [
+    "L76+2",
+    "jingle",
+    0.35
+   ],
+   [
+    "L77+2",
+    "crowd",
+    0.2
+   ],
+   [
+    "L78+4",
+    "pickpocket",
+    0.35
+   ],
+   [
+    "L79+2",
+    "taxi",
+    0.3
+   ],
+   [
+    "L80+6",
+    "stamp",
+    0.3
+   ],
+   [
+    "L81+2",
+    "money_rain",
+    0.25
+   ],
+   [
+    "L82+2",
+    "hmm",
+    0.3
+   ],
+   [
+    "L83+2",
+    "wind",
+    0.15
+   ],
+   [
+    "L84+3",
+    "buzzer",
+    0.28
+   ],
+   [
+    "L85+10",
+    "piggy",
+    0.4
+   ],
+   [
+    "L87+2",
+    "bell_alarm",
+    0.3
+   ],
+   [
+    "L88+2",
+    "tv",
+    0.25
+   ],
+   [
+    "L89+2",
+    "tv",
+    0.3
+   ],
+   [
+    "L90+2",
+    "chalk",
+    0.35
+   ],
+   [
+    "L91+2",
+    "crowd",
+    0.2
+   ],
+   [
+    "L92+2",
+    "carwash",
+    0.3
+   ],
+   [
+    "L178+2",
+    "keys",
+    0.4
+   ],
+   [
+    "L93+4",
+    "boo",
+    0.3
+   ],
+   [
+    "L94+2",
+    "boo",
+    0.3
+   ],
+   [
+    "L95+1",
+    "ding",
+    0.25
+   ],
+   [
+    "L96+2",
+    "pen",
+    0.3
+   ],
+   [
+    "L98+2",
+    "chalk",
+    0.3
+   ],
+   [
+    "L99+2",
+    "chalk",
+    0.35
+   ],
+   [
+    "L100+2",
+    "chalk",
+    0.3
+   ],
+   [
+    "L101+2",
+    "card_pop",
+    0.3
+   ],
+   [
+    "L102+2",
+    "chalk",
+    0.3
+   ],
+   [
+    "L103+2",
+    "chalk",
+    0.3
+   ],
+   [
+    "L104+2",
+    "counter",
+    0.3
+   ],
+   [
+    "L105+2",
+    "counter",
+    0.3
+   ],
+   [
+    "L106+2",
+    "coins_up",
+    0.3
+   ],
+   [
+    "L107+6",
+    "buzzer",
+    0.25
+   ],
+   [
+    "L108+2",
+    "coins_up",
+    0.3
+   ],
+   [
+    "L109+2",
+    "wind",
+    0.15
+   ],
+   [
+    "L110+2",
+    "camera_flash",
+    0.3
+   ],
+   [
+    "L111+2",
+    "coins_up",
+    0.25
+   ],
+   [
+    "L112+2",
+    "crumble",
+    0.45
+   ],
+   [
+    "L113+2",
+    "wind",
+    0.25
+   ],
+   [
+    "L179+1",
+    "ding",
+    0.25
+   ],
+   [
+    "L115+2",
+    "wind",
+    0.25
+   ],
+   [
+    "L116+4",
+    "gears",
+    0.35
+   ],
+   [
+    "L117+2",
+    "board_flap",
+    0.35
+   ],
+   [
+    "L118+2",
+    "clock_fast",
+    0.3
+   ],
+   [
+    "L119+2",
+    "candle",
+    0.3
+   ],
+   [
+    "L120+2",
+    "flip",
+    0.35
+   ],
+   [
+    "L121+2",
+    "speaker",
+    0.35
+   ],
+   [
+    "L122+2",
+    "shutter",
+    0.35
+   ],
+   [
+    "L122+10",
+    "shutter",
+    0.3
+   ],
+   [
+    "L123+6",
+    "padlock",
+    0.4
+   ],
+   [
+    "L124+2",
+    "rain",
+    0.25
+   ],
+   [
+    "L125+2",
+    "camera_flash",
+    0.3
+   ],
+   [
+    "L126+4",
+    "envelope",
+    0.3
+   ],
+   [
+    "L127+2",
+    "wind",
+    0.2
+   ],
+   [
+    "L128+2",
+    "clock_fast",
+    0.3
+   ],
+   [
+    "L129+2",
+    "paper_tremble",
+    0.3
+   ],
+   [
+    "L130+2",
+    "wind",
+    0.3
+   ],
+   [
+    "L131+10",
+    "stamp",
+    0.3
+   ],
+   [
+    "L132+2",
+    "counter",
+    0.3
+   ],
+   [
+    "L133+2",
+    "counter",
+    0.25
+   ],
+   [
+    "L134+8",
+    "sad_trombone",
+    0.25
+   ],
+   [
+    "L135+2",
+    "wind",
+    0.2
+   ],
+   [
+    "L136+8",
+    "stamp",
+    0.25
+   ],
+   [
+    "L137+1",
+    "candle",
+    0.2
+   ],
+   [
+    "L138+2",
+    "rain",
+    0.35
+   ],
+   [
+    "L140+2",
+    "siren",
+    0.2
+   ],
+   [
+    "L140+10",
+    "cuffs",
+    0.35
+   ],
+   [
+    "L141+2",
+    "gavel",
+    0.4
+   ],
+   [
+    "L142+12",
+    "pen",
+    0.35
+   ],
+   [
+    "L143+2",
+    "gate",
+    0.35
+   ],
+   [
+    "L144+4",
+    "moth",
+    0.35
+   ],
+   [
+    "L145+8",
+    "stamp",
+    0.3
+   ],
+   [
+    "L146+1",
+    "hmm",
+    0.3
+   ],
+   [
+    "L147+2",
+    "eraser",
+    0.35
+   ],
+   [
+    "L148+2",
+    "neon",
+    0.3
+   ],
+   [
+    "L149+2",
+    "flip",
+    0.35
+   ],
+   [
+    "L150+6",
+    "crumble",
+    0.3
+   ],
+   [
+    "L151+2",
+    "protest",
+    0.3
+   ],
+   [
+    "L152+2",
+    "magic",
+    0.3
+   ],
+   [
+    "L180+2",
+    "globe",
+    0.35
+   ],
+   [
+    "L153+2",
+    "card_pop",
+    0.3
+   ],
+   [
+    "L154+2",
+    "protest",
+    0.3
+   ],
+   [
+    "L155+2",
+    "pen",
+    0.3
+   ],
+   [
+    "L156+4",
+    "magic",
+    0.3
+   ],
+   [
+    "L158+2",
+    "ding",
+    0.2
+   ],
+   [
+    "L159+4",
+    "ping",
+    0.4
+   ],
+   [
+    "L160+2",
+    "wind",
+    0.15
+   ],
+   [
+    "L161+2",
+    "ping",
+    0.45
+   ],
+   [
+    "L162+2",
+    "coin_spin",
+    0.35
+   ],
+   [
+    "L163+2",
+    "chart_up",
+    0.3
+   ],
+   [
+    "L164+2",
+    "card_pop",
+    0.35
+   ],
+   [
+    "L165+2",
+    "card_pop",
+    0.35
+   ],
+   [
+    "L166+2",
+    "coins_up",
+    0.3
+   ],
+   [
+    "L167+1",
+    "hmm",
+    0.3
+   ],
+   [
+    "L168+10",
+    "buzzer",
+    0.2
+   ],
+   [
+    "L169+2",
+    "neon",
+    0.35
+   ],
+   [
+    "L170+4",
+    "ping",
+    0.35
+   ],
+   [
+    "L171+2",
+    "magic",
+    0.3
+   ],
+   [
+    "L172+1",
+    "hmm",
+    0.3
+   ],
+   [
+    "L173+1",
+    "ding",
+    0.3
+   ],
+   [
+    "L174+4",
+    "click",
+    0.45
+   ],
+   [
+    "L175+2",
+    "whistle",
+    0.4
+   ]
+  ]
+ }
+}
