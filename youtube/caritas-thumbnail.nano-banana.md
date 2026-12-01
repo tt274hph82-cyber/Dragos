@@ -32,3 +32,44 @@ The same design as a vertical 9:16 cover (1080x1920): Nea Vasile from the refere
 - Dacă textul iese greșit (diacritice), cere: „keep the image identical, only fix the text to exactly: DAI 1, IEI 8?!”.
 - Verifică miniatura micșorată (cât un deget pe telefon): fața și textul trebuie să se citească instant.
 - Pune versiunea finală în `youtube/caritas-thumbnail.jpg`; o pot adapta eu la 1280x720 exact și sub 2 MB (limita YouTube).
+
+---
+
+# V2: miniatură mai atractivă (un singur subiect, emoție mare, 3 cuvinte)
+
+Referință: `videos/what-if-studio/public/mascot/src/scared.jpg` (sau `shock.jpg`). Încarc-o și scrie „Use the attached character exactly”.
+
+## Prompt V2-A (recomandat): piramida de bani care se prăbușește (1280x720)
+
+A scroll-stopping YouTube thumbnail, 16:9, 1280x720, bold 2D cartoon style, use the attached character exactly.
+
+FOREGROUND, LEFT 40%: "Nea Vasile" from the reference (bald, black horseshoe moustache, red nose, stubble, mustard small-pattern shirt), HUGE, cropped at the chest, his head filling about 60% of the frame height, very close to the camera with slight wide-angle distortion. Extreme shocked expression: eyes popping wide with tiny pupils, eyebrows shot up, mouth wide open in a scream, both hands grabbing his bald head, a drop of sweat flying off. Glowing neon purple outline (#C77DFF), 10 px, with a soft purple glow. Strong warm yellow rim light on his face from the right.
+
+BACKGROUND, RIGHT 60%: a giant glowing pyramid made of stacked green 1990s banknotes, golden light bursting from its top, the bottom layers cracking and collapsing, banknotes exploding outward toward the camera with motion blur, tiny dark silhouettes of people tumbling off the lower levels. Dark plum-purple night sky (#1E0F24), a few lens flares. Strong depth: blurry banknotes in the very front corners.
+
+TEXT (exactly this, Romanian, perfectly spelled):
+- "DAI 1" in huge heavy rounded bold sans-serif, bright yellow (#FFD23F), thick black outline and a hard drop shadow, top right, tilted slightly.
+- Under it "IEI 8?!" even bigger, with the "8" in neon green (#7AC86A) glowing.
+Only these words, nothing else.
+
+COMPOSITION: one clear focal point (his face) and one clear story (the money pyramid falling). Text and face never overlap. Leave the bottom-right corner empty (YouTube's timestamp). Saturated focal colours (yellow, green, purple) against a dark background, very high contrast, reads instantly at the size of a thumb on a phone.
+
+STYLE: thick clean outlines, flat colours with soft cel shading, cinematic lighting, subtle vignette, crisp and sharp.
+
+NEGATIVE: no extra text, no misspelled words, no logos, no watermark, no YouTube UI, no real people, no photorealism, no 3D render, no clutter, no blurry face.
+
+## Prompt V2-B: chitanța care arde
+
+Same character and style as above. Left: Nea Vasile huge, devastated, tears streaming, holding up in front of the camera a crumpled old 1993 paper receipt stamped in red "CARITAS", its corner catching fire with bright orange flames and glowing embers. Right: dark plum background with blurred green banknotes turning to ash and floating away. Text top right: "AM PIERDUT TOT!" (yellow #FFD23F, thick black outline, "TOT" in red #E63946). Only that text plus the stamp on the receipt. Same composition rules and negatives.
+
+## Prompt V2-C: înainte / după (split)
+
+Same character and style. The frame is split diagonally. LEFT half, warm golden light: Nea Vasile grinning greedily, holding fans of green banknotes, dollar-sign sparkles in his eyes, label "1993" in a small yellow box. RIGHT half, cold blue-grey light with rain: the same Nea Vasile in an empty pocket pose, pockets turned out, a single moth flying out, label "1994" in a small red box. A glowing white crack along the diagonal. Big text across the top centre: "DAI 1, IEI 8?!" (yellow, black outline, "8" in green). Same rules and negatives.
+
+## De ce e mai atractivă
+- O singură față mare, cu emoție extremă (fețele mari și șocate cresc rata de clic).
+- O singură poveste ușor de înțeles: piramida se prăbușește.
+- Maximum 3–4 cuvinte, care nu repetă titlul, ci adaugă o întrebare.
+- Contrast: fundal închis, iar fața, textul și banii în culori puternice.
+- Adâncime: obiecte neclare în prim-plan, fața aproape de cameră.
+- Testează A și C cu „Test & Compare” din YouTube Studio.
