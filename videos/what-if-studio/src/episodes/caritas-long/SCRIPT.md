@@ -25,6 +25,9 @@ Ton: povestitor de cartier, nervos dar amuzant; faptele spuse cu rezervă unde s
 16. La început au intrat câțiva curajoși. Și, surpriză, au primit banii. Fix cum li se promisese.
 17. Iar omul care primește de opt ori banii nu tace. Îi spune vecinului, cumnatului, colegului de la fabrică.
 18. În 1993, jocul se mută la Cluj, și de acolo explodează.
+18a. Imaginează-ți o familie obișnuită dintr-un bloc din Cluj. Tata strunjer, mama la croitorie, doi copii, un salariu care nu ajunge.
+18b. Vecinul de la etajul patru vine într-o seară cu un teanc de bani: a băgat la Caritas și a primit de opt ori.
+18c. A doua zi dimineață, familia noastră scoate banii puși deoparte pentru frigider și se duce la coadă.
 
 ## Capitolul 3 — Nebunia
 19. Primăria Clujului de atunci a privit jocul cu ochi buni și i-a dat spațiu chiar în clădiri ale orașului. Pentru oameni, asta era ștampila de încredere.
@@ -34,6 +37,8 @@ Ton: povestitor de cartier, nervos dar amuzant; faptele spuse cu rezervă unde s
 23. Unii și-au vândut apartamentul. Alții mașina, pământul, chiar vaca. Totul ca să bage mai mult în joc.
 24. O estimare din acea vreme spunea că o treime din toți banii României trecea prin Caritas.
 25. Ziarele scriau despre Caritas mai mult decât despre guvern. Oamenii făceau calcule pe șervețele: dacă bag acum, la Crăciun sunt milionar.
+25a. Se spune că apăruseră și meserii noi: oameni care stăteau la coadă pentru alții, contra cost, sau care vindeau locuri pe listă.
+25b. Se zice că taximetriștii din Cluj făceau curse non-stop de la gară până la Caritas. Hotelurile erau pline. Orașul trăia din joc.
 26. (NV) Și știi ce făcea lumea? Verifica ceva? Întreba cineva de unde vin banii? Nu, boule! Toată lumea întreba doar un lucru: cât mai pot să bag?
 
 ## Capitolul 4 — Avertismentele
@@ -59,6 +64,8 @@ Ton: povestitor de cartier, nervos dar amuzant; faptele spuse cu rezervă unde s
 42. Oamenii așteaptă o săptămână, două, o lună. Și tot speră. Poate e doar o întârziere.
 43. Pe 19 mai 1994, vine anunțul: jocul se oprește.
 44. Ghișeele se închid. Pe uși apar lacăte. Iar în fața lor rămân oameni cu chitanța în mână.
+44a. Patronul jocului a spus atunci că oamenii lui încearcă să dea înapoi bani măcar unora dintre depunători.
+44b. Și mulți chiar au crezut că jocul o să repornească. Au mai stat săptămâni întregi în fața ușilor încuiate. Așteptând.
 45. Chitanțe pe care scria opt mii, zece mii, un milion. Hârtii care nu mai valorau nimic.
 46. În august 1994, falimentul e oficial. Se vorbea de datorii de sute de milioane de dolari, cam patru sute cincizeci de milioane, către peste trei sute de mii de oameni rămași pe liste.
 47. Unii pierduseră economiile de o viață. Alții rămăseseră fără casă. Și n-aveai la cine să te plângi.
@@ -71,6 +78,8 @@ Ton: povestitor de cartier, nervos dar amuzant; faptele spuse cu rezervă unde s
 52. Dar ghici ce? Lecția n-a ținut mult. Au apărut alte jocuri, cu alte nume, cu aceleași promisiuni.
 53. Iar în 2000, s-a prăbușit și FNI, un fond de investiții în care intraseră peste o sută de mii de oameni.
 54. Alt nume, aceeași poveste: randamente prea frumoase ca să fie adevărate.
+54a. Și nu doar la noi. Câțiva ani mai târziu, în Albania, schemele piramidale au prăbușit o țară întreagă și au dus la revolte de stradă.
+54b. Peste tot în lume, aceeași rețetă: oameni speriați de sărăcie și cineva care le vinde o minune.
 
 ## Capitolul 8 — Azi
 55. Și dacă crezi că asta e doar istorie, uită-te pe telefon.
