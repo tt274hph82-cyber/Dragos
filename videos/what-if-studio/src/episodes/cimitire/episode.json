@@ -19,21 +19,21 @@
    "similarity_boost": 0.8,
    "style": 0.6,
    "use_speaker_boost": true,
-   "speed": 1.08
+   "speed": 1.18
   }
  },
  "script": [
   {
    "beat": "hook",
-   "text": "[angry] Acum nouă mii de ani, oamenii își îngropau morții sub podeaua casei. Fix sub patul pe care dormeau."
+   "text": "[angry] Acum nouă mii de ani, oamenii își îngropau morții sub podeaua casei. Fix sub patul pe care dormeau!"
   },
   {
    "beat": "hook",
-   "text": "[angry] Da, frate, dormeai la propriu cu bunicu'. Asta e pe bune."
+   "text": "[angry] Da, frate. Dormeai, la propriu, cu bunicul. Asta e pe bune!"
   },
   {
    "beat": "q",
-   "text": "[angry] Deci cine a inventat cimitirul? Răspunsul scurt: nimeni anume."
+   "text": "[angry] Deci, cine a inventat cimitirul? Răspunsul scurt: nimeni anume."
   },
   {
    "beat": "old",
@@ -45,11 +45,11 @@
   },
   {
    "beat": "old",
-   "text": "[angry] De ce atunci? Pentru că oamenii s-au așezat. Au făcut sate și au zis: ăștia sunt ai noștri, aici rămân."
+   "text": "[angry] De ce atunci? Pentru că oamenii s-au așezat. Au făcut sate și au zis: ăștia sunt ai noștri, aici rămân!"
   },
   {
    "beat": "word",
-   "text": "[angry] Și cuvântul? Cimitir vine din greacă și înseamnă... dormitor."
+   "text": "[angry] Și cuvântul? Cimitir vine din greacă și înseamnă: dormitor!"
   },
   {
    "beat": "word",
@@ -57,7 +57,7 @@
   },
   {
    "beat": "rome",
-   "text": "[angry] Romanii, mai practici. Lege: niciun mort în oraș! Toți afară, pe marginea drumului."
+   "text": "[angry] Romanii erau mai practici. Lege: niciun mort în oraș! Toți afară, pe marginea drumului."
   },
   {
    "beat": "rome",
@@ -69,7 +69,7 @@
   },
   {
    "beat": "church",
-   "text": "[angry] Și aici e problema, boule: locul se termină."
+   "text": "[angry] Și aici e problema: locul se termină!"
   },
   {
    "beat": "paris",
@@ -77,7 +77,7 @@
   },
   {
    "beat": "paris",
-   "text": "[angry] Așa că francezii au mutat oasele noaptea, cu căruțele, sub oraș. Catacombele. Milioane de schelete."
+   "text": "[angry] Așa că francezii au mutat oasele noaptea, cu căruțele, sub oraș. Catacombele! Milioane de schelete."
   },
   {
    "beat": "modern",
@@ -85,19 +85,19 @@
   },
   {
    "beat": "modern",
-   "text": "[angry] Și știi ce? Nimeni nu voia să fie îngropat acolo. Era prea departe."
+   "text": "[angry] Și știi ce? Nimeni nu voia să fie îngropat acolo. Era prea departe!"
   },
   {
    "beat": "modern",
-   "text": "[angry] Și ce-au făcut? Au mutat acolo doi scriitori celebri, ca reclamă. Și dintr-odată, toată lumea voia un loc lângă vedete."
+   "text": "[angry] Și ce-au făcut? Au mutat acolo doi scriitori celebri, ca reclamă. Și dintr-odată, toată lumea voia un loc lângă vedete!"
   },
   {
    "beat": "ro",
-   "text": "[angry] Iar la noi, la Săpânța, în Maramureș, crucile chiar fac mișto de morți. Cimitirul Vesel."
+   "text": "[angry] Iar la noi, la Săpânța, în Maramureș, crucile chiar fac mișto de morți. Cimitirul Vesel!"
   },
   {
    "beat": "end",
-   "text": "[angry] Deci recapitulăm: întâi sub pat, apoi pe marginea drumului, apoi lângă biserică, și abia la final în parc."
+   "text": "[angry] Deci, recapitulăm: întâi sub pat, apoi pe marginea drumului, apoi lângă biserică și abia la final în parc."
   },
   {
    "beat": "end",
@@ -105,7 +105,7 @@
   },
   {
    "beat": "end",
-   "text": "[angry] Asta e pe bune. Dă follow pentru mai multe povești nebune din istorie. Hai, pa!"
+   "text": "[angry] Asta e pe bune! Dă follow pentru mai multe povești nebune din istorie. Hai, pa!"
   }
  ],
  "science": [
@@ -141,5 +141,6 @@
    "claim": "Săpânța Merry Cemetery, Maramureș: painted crosses with humorous epitaphs (Stan Ioan Pătraș, from 1935).",
    "hedge": ""
   }
- ]
+ ],
+ "voice_tempo": 1.12
 }
