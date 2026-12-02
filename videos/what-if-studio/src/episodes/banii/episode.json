@@ -1,0 +1,142 @@
+{
+ "id": "Banii",
+ "slug": "banii",
+ "topic": "Who invented money? Romanian story Short, v2 sober style (black silhouettes with eyes and mouth, muted palette), narrator George yt [angry], mascot Nea Vasile",
+ "title": [
+  "CINE A INVENTAT",
+  "BANII?"
+ ],
+ "accent": "BANII?",
+ "lead": 1.0,
+ "tail": 1.6,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "ro",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true,
+   "speed": 1.18
+  }
+ },
+ "script": [
+  {
+   "beat": "hook",
+   "text": "[angry] Acum aproape patru sute de ani, în Suedia, o singură monedă cântărea cam douăzeci de kilograme. Și oamenii chiar mergeau cu ea la cumpărături!"
+  },
+  {
+   "beat": "hook",
+   "text": "[angry] Da, frate. Portofelul era o roabă. Asta e pe bune!"
+  },
+  {
+   "beat": "q",
+   "text": "[angry] Deci, cine a inventat banii? Hai să vedem."
+  },
+  {
+   "beat": "barter",
+   "text": "[angry] La început n-aveai bani deloc. Dădeai o capră pe un sac de grâu. Troc."
+  },
+  {
+   "beat": "barter",
+   "text": "[angry] Doar că, dacă tu voiai grâu și ăla nu voia capra ta, rămâneai cu capra."
+  },
+  {
+   "beat": "debt",
+   "text": "[angry] Așa că, în Mesopotamia, acum vreo cinci mii de ani, oamenii scriau datoriile pe tăblițe de lut. Îmi datorezi trei saci de orz. Semnat."
+  },
+  {
+   "beat": "shells",
+   "text": "[angry] Iar prin Africa și China se plătea cu scoici. Da, cu scoici de mare, mici și lucioase."
+  },
+  {
+   "beat": "coins",
+   "text": "[angry] Pe la 600 înainte de Hristos, în Lidia, în Turcia de azi, apar primele monede. Bucăți de metal cu un cap de leu ștampilat pe ele."
+  },
+  {
+   "beat": "coins",
+   "text": "[angry] Gata, nu mai cântăreai nimic. Vedeai leul și știai cât valorează."
+  },
+  {
+   "beat": "coins",
+   "text": "[angry] Problema? Metalul e greu. În China, oamenii cărau mii de monede de fier înșirate pe sfoară."
+  },
+  {
+   "beat": "paper",
+   "text": "[angry] Așa că, acum o mie de ani, chinezii fac ceva genial: bani de hârtie."
+  },
+  {
+   "beat": "paper",
+   "text": "[angry] Când a ajuns Marco Polo acolo, nu-i venea să creadă: negustorii dădeau aur pe hârtii ștampilate de împărat."
+  },
+  {
+   "beat": "paper",
+   "text": "[angry] Și împăratul a descoperit un truc: dacă vrei bani, tipărești. Până când hârtia nu mai valorează nimic. Asta e inflația."
+  },
+  {
+   "beat": "sweden",
+   "text": "[angry] Europa? Mult mai târziu. Suedia scoate primele bancnote abia în 1661. Și știi de ce?"
+  },
+  {
+   "beat": "sweden",
+   "text": "[angry] Pentru că banii lor erau plăci de cupru de douăzeci de kilograme. Nimeni nu mai voia să care roaba după el!"
+  },
+  {
+   "beat": "ro",
+   "text": "[angry] Iar la noi, leul apare în 1867. Și se cheamă așa după o monedă olandeză cu un leu pe ea."
+  },
+  {
+   "beat": "today",
+   "text": "[angry] Azi, cea mai mare parte din bani nici nu există pe hârtie. Sunt doar cifre pe un ecran."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] Deci, recapitulăm: capra, tăblița, scoica, moneda, hârtia și, la final, cifra din telefon."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] Data viitoare când plătești cu cardul, gândește-te: e tot o scoică. Doar că digitală."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] Asta e pe bune! Dă follow pentru mai multe povești nebune din istorie. Hai, pa!"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Swedish copper plate money (from 1644): the 10-daler plate weighed about 19.7 kg; Stockholms Banco issued Europe's first banknotes in 1661.",
+   "hedge": "'cam douăzeci'"
+  },
+  {
+   "claim": "Mesopotamia: debts and payments in barley and silver recorded on clay tablets, c. 3000 BC.",
+   "hedge": "'vreo cinci mii'"
+  },
+  {
+   "claim": "Cowrie shells used as money in Africa, India and China.",
+   "hedge": ""
+  },
+  {
+   "claim": "Lydia (western Anatolia), late 7th-6th century BC: first coins, electrum, stamped with a lion's head.",
+   "hedge": "'pe la 600'"
+  },
+  {
+   "claim": "Strings of cash coins in China; iron coins in Sichuan led to jiaozi paper money (11th century, Song).",
+   "hedge": "'acum o mie de ani'"
+  },
+  {
+   "claim": "Marco Polo described Kublai Khan's paper money accepted by merchants for gold and goods; Yuan overissue caused inflation.",
+   "hedge": ""
+  },
+  {
+   "claim": "The Romanian leu (1867) is named after the Dutch lion thaler (leeuwendaalder).",
+   "hedge": ""
+  },
+  {
+   "claim": "Most money today exists as bank deposits, not cash.",
+   "hedge": "'cea mai mare parte'"
+  }
+ ],
+ "voice_tempo": 1.12
+}
