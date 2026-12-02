@@ -62,7 +62,7 @@ export const Sil: React.FC<{ x: number; feet: number; s?: number; kind?: Kind; p
   return (
     <g transform={`translate(${x} ${feet}) scale(${flip ? -s : s} ${s})`}>
       {shadow ? <g><ellipse cx={0} cy={0} rx={90} ry={16} fill="#000" opacity={0.55} filter="url(#gsB6)" /><path d="M -40 0 L 40 0 L 300 70 L 200 80 Z" fill="#000" opacity={0.25} filter="url(#gsB6)" /></g> : null}
-      <g transform="translate(5 -4)" opacity={0.95}>{body(rim)}</g>
+      <g transform="translate(7 -6)" opacity={0.95}>{body(rim)}</g>
       <g filter="url(#gsB6)" opacity={0.35} style={scr}>{body(rim)}</g>
       {body(SIL)}
       {face === 'angry' || face === 'sad' ? <path d={face === 'angry' ? `M -34 ${ey - 22} L -8 ${ey - 12} M 34 ${ey - 22} L 8 ${ey - 12}` : `M -34 ${ey - 12} L -8 ${ey - 22} M 34 ${ey - 12} L 8 ${ey - 22}`} stroke="#FFF" strokeWidth={6} strokeLinecap="round" /> : null}

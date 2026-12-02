@@ -1,0 +1,1311 @@
+{
+ "slug": "banii",
+ "title": "CINE A INVENTAT BANII?",
+ "fps": 30,
+ "total": 3689,
+ "segments": [
+  {
+   "shot": "B1",
+   "a": 0,
+   "b": 71.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "Acum aproape patru sute de ani, în",
+   "cam": "push"
+  },
+  {
+   "shot": "B60",
+   "a": 71.0,
+   "b": 114.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "Suedia, o singură",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "B2",
+   "a": 114.0,
+   "b": 214.0,
+   "t0": 0,
+   "t1": 100.0,
+   "line": "monedă cântărea cam douăzeci de kilograme. Și oamenii chiar",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B61",
+   "a": 214.0,
+   "b": 238.0,
+   "t0": 0,
+   "t1": 24.0,
+   "line": "mergeau cu ea la",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "B3",
+   "a": 238.0,
+   "b": 268.0,
+   "t0": 0,
+   "t1": 30.0,
+   "line": "cumpărături!",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "B4",
+   "a": 268.0,
+   "b": 295.0,
+   "t0": 0,
+   "t1": 27.0,
+   "line": "Da, frate.",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "B5",
+   "a": 295.0,
+   "b": 345.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "Portofelul era o roabă.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B6",
+   "a": 345.0,
+   "b": 378.0,
+   "t0": 0,
+   "t1": 33.0,
+   "line": "Asta e pe bune!",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "B7",
+   "a": 378.0,
+   "b": 436.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "Deci, cine a inventat banii?",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "B8",
+   "a": 436.0,
+   "b": 463.0,
+   "t0": 0,
+   "t1": 27.0,
+   "line": "Hai să vedem. La",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "B9",
+   "a": 463.0,
+   "b": 531.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "început n- aveai bani deloc. Dădeai o",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "B10",
+   "a": 531.0,
+   "b": 579.0,
+   "t0": 0,
+   "t1": 48.0,
+   "line": "capră pe un sac de grâu.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B11",
+   "a": 579.0,
+   "b": 631.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "Troc. Doar că, dacă tu",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B12",
+   "a": 631.0,
+   "b": 700.0,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "voiai grâu și ăla nu voia capra ta,",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "B13",
+   "a": 700.0,
+   "b": 759.0,
+   "t0": 0,
+   "t1": 59.0,
+   "line": "rămâneai cu capra. Așa că, în",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "B14",
+   "a": 759.0,
+   "b": 845.0,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "Mesopotamia, acum vreo cinci mii de ani, oamenii",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "B15",
+   "a": 845.0,
+   "b": 912.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "scriau datoriile pe tăblițe de lut. Îmi",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "B16",
+   "a": 912.0,
+   "b": 971.0,
+   "t0": 0,
+   "t1": 59.0,
+   "line": "datorezi trei saci de orz.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B17",
+   "a": 971.0,
+   "b": 1010.0,
+   "t0": 0,
+   "t1": 39.0,
+   "line": "Semnat. Iar prin",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "B18",
+   "a": 1010.0,
+   "b": 1083.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "Africa și China se plătea cu scoici.",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "B19",
+   "a": 1083.0,
+   "b": 1188.0,
+   "t0": 0,
+   "t1": 105.0,
+   "line": "Da, cu scoici de mare, mici și lucioase. Pe la",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B20",
+   "a": 1188.0,
+   "b": 1248.0,
+   "t0": 0,
+   "t1": 60.0,
+   "line": "600 înainte de Hristos, în",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "B21",
+   "a": 1248.0,
+   "b": 1323.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "Lidia, în Turcia de azi, apar primele",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "B22",
+   "a": 1323.0,
+   "b": 1390.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "monede. Bucăți de metal cu un cap de",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B23",
+   "a": 1390.0,
+   "b": 1432.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "leu ștampilat pe ele.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B24",
+   "a": 1432.0,
+   "b": 1491.0,
+   "t0": 0,
+   "t1": 59.0,
+   "line": "Gata, nu mai cântăreai nimic.",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "B25",
+   "a": 1491.0,
+   "b": 1567.0,
+   "t0": 0,
+   "t1": 76.0,
+   "line": "Vedeai leul și știai cât valorează.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "B26",
+   "a": 1567.0,
+   "b": 1610.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "Problema? Metalul e",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "B27",
+   "a": 1610.0,
+   "b": 1632.0,
+   "t0": 0,
+   "t1": 22.0,
+   "line": "greu. În",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B28",
+   "a": 1632.0,
+   "b": 1662.0,
+   "t0": 0,
+   "t1": 30.0,
+   "line": "China, oamenii",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "B29",
+   "a": 1662.0,
+   "b": 1705.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "cărau mii de monede de fier",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "B62",
+   "a": 1705.0,
+   "b": 1805.0,
+   "t0": 0,
+   "t1": 100.0,
+   "line": "înșirate pe sfoară. Așa că, acum o mie de ani,",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B30",
+   "a": 1805.0,
+   "b": 1880.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "chinezii fac ceva genial: bani de",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "B31",
+   "a": 1880.0,
+   "b": 1926.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "hârtie. Când a ajuns",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B32",
+   "a": 1926.0,
+   "b": 1979.0,
+   "t0": 0,
+   "t1": 53.0,
+   "line": "Marco Polo acolo, venea",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "B33",
+   "a": 1979.0,
+   "b": 2001.0,
+   "t0": 0,
+   "t1": 22.0,
+   "line": "nu- i să creadă:",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B34",
+   "a": 2001.0,
+   "b": 2103.0,
+   "t0": 0,
+   "t1": 102.0,
+   "line": "negustorii dădeau aur pe hârtii ștampilate de împărat. Și",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "B35",
+   "a": 2103.0,
+   "b": 2198.0,
+   "t0": 0,
+   "t1": 95.0,
+   "line": "împăratul a descoperit un truc: dacă vrei bani,",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "B36",
+   "a": 2198.0,
+   "b": 2224.0,
+   "t0": 0,
+   "t1": 26.0,
+   "line": "tipărești.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B37",
+   "a": 2224.0,
+   "b": 2306.0,
+   "t0": 0,
+   "t1": 82.0,
+   "line": "Până când hârtia nu mai valorează nimic. Asta e",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "B38",
+   "a": 2306.0,
+   "b": 2334.0,
+   "t0": 0,
+   "t1": 28.0,
+   "line": "inflația.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B39",
+   "a": 2334.0,
+   "b": 2431.0,
+   "t0": 0,
+   "t1": 97.0,
+   "line": "Europa? Mult mai târziu. Suedia scoate primele",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "B40",
+   "a": 2431.0,
+   "b": 2461.0,
+   "t0": 0,
+   "t1": 30.0,
+   "line": "bancnote abia în",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B41",
+   "a": 2461.0,
+   "b": 2525.0,
+   "t0": 0,
+   "t1": 64.0,
+   "line": "1661. Și",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "B42",
+   "a": 2525.0,
+   "b": 2587.0,
+   "t0": 0,
+   "t1": 62.0,
+   "line": "știi de ce? Pentru că banii lor erau",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "B43",
+   "a": 2587.0,
+   "b": 2665.0,
+   "t0": 0,
+   "t1": 78.0,
+   "line": "plăci de cupru de douăzeci de kilograme.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B44",
+   "a": 2665.0,
+   "b": 2731.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "Nimeni nu mai voia să care roaba după el!",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "B45",
+   "a": 2731.0,
+   "b": 2760.0,
+   "t0": 0,
+   "t1": 29.0,
+   "line": "Iar la noi,",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "B46",
+   "a": 2760.0,
+   "b": 2860.0,
+   "t0": 0,
+   "t1": 100.0,
+   "line": "leul apare în 1867. Și se",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B63",
+   "a": 2860.0,
+   "b": 2896.0,
+   "t0": 0,
+   "t1": 36.0,
+   "line": "cheamă așa după o monedă",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "B47",
+   "a": 2896.0,
+   "b": 2946.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "olandeză cu un leu pe ea.",
+   "cam": "panR",
+   "tr": "ghost"
+  },
+  {
+   "shot": "B48",
+   "a": 2946.0,
+   "b": 3016.0,
+   "t0": 0,
+   "t1": 70.0,
+   "line": "Azi, cea mai mare parte din bani nici nu",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "B49",
+   "a": 3016.0,
+   "b": 3070.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "există pe hârtie. Sunt doar",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "B50",
+   "a": 3070.0,
+   "b": 3122.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "cifre pe un ecran. Deci,",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B51",
+   "a": 3122.0,
+   "b": 3151.0,
+   "t0": 0,
+   "t1": 29.0,
+   "line": "recapitulăm:",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "B52",
+   "a": 3151.0,
+   "b": 3219.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "capra, tăblița, scoica,",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "B53",
+   "a": 3219.0,
+   "b": 3291.0,
+   "t0": 0,
+   "t1": 72.0,
+   "line": "moneda, hârtia și, la final,",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "B64",
+   "a": 3291.0,
+   "b": 3331.0,
+   "t0": 0,
+   "t1": 40.0,
+   "line": "cifra din telefon.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B54",
+   "a": 3331.0,
+   "b": 3401.0,
+   "t0": 0,
+   "t1": 70.0,
+   "line": "Data viitoare când plătești cu cardul,",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "B55",
+   "a": 3401.0,
+   "b": 3467.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "gândește- te: e tot o scoică. Doar că",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B56",
+   "a": 3467.0,
+   "b": 3493.0,
+   "t0": 0,
+   "t1": 26.0,
+   "line": "digitală.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "B57",
+   "a": 3493.0,
+   "b": 3536.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "Asta e pe bune! Dă",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "B58",
+   "a": 3536.0,
+   "b": 3620.0,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "follow pentru mai multe povești nebune din istorie.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "B59",
+   "a": 3620.0,
+   "b": 3689,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "Hai, pa!",
+   "cam": "pull",
+   "tr": "zoom"
+  }
+ ],
+ "shots": [
+  {
+   "id": "B1",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 0,
+   "line": "Acum aproape patru sute de ani, în",
+   "note": "B1"
+  },
+  {
+   "id": "B60",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 71.0,
+   "line": "Suedia, o singură",
+   "note": "B60"
+  },
+  {
+   "id": "B2",
+   "size": "story",
+   "key": 30,
+   "len": 100.0,
+   "first": 114.0,
+   "line": "monedă cântărea cam douăzeci de kilograme. Și oamenii chiar",
+   "note": "B2"
+  },
+  {
+   "id": "B61",
+   "size": "story",
+   "key": 30,
+   "len": 24.0,
+   "first": 214.0,
+   "line": "mergeau cu ea la",
+   "note": "B61"
+  },
+  {
+   "id": "B3",
+   "size": "story",
+   "key": 30,
+   "len": 30.0,
+   "first": 238.0,
+   "line": "cumpărături!",
+   "note": "B3"
+  },
+  {
+   "id": "B4",
+   "size": "story",
+   "key": 30,
+   "len": 27.0,
+   "first": 268.0,
+   "line": "Da, frate.",
+   "note": "B4"
+  },
+  {
+   "id": "B5",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 295.0,
+   "line": "Portofelul era o roabă.",
+   "note": "B5"
+  },
+  {
+   "id": "B6",
+   "size": "story",
+   "key": 30,
+   "len": 33.0,
+   "first": 345.0,
+   "line": "Asta e pe bune!",
+   "note": "B6"
+  },
+  {
+   "id": "B7",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 378.0,
+   "line": "Deci, cine a inventat banii?",
+   "note": "B7"
+  },
+  {
+   "id": "B8",
+   "size": "story",
+   "key": 30,
+   "len": 27.0,
+   "first": 436.0,
+   "line": "Hai să vedem. La",
+   "note": "B8"
+  },
+  {
+   "id": "B9",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 463.0,
+   "line": "început n- aveai bani deloc. Dădeai o",
+   "note": "B9"
+  },
+  {
+   "id": "B10",
+   "size": "story",
+   "key": 30,
+   "len": 48.0,
+   "first": 531.0,
+   "line": "capră pe un sac de grâu.",
+   "note": "B10"
+  },
+  {
+   "id": "B11",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 579.0,
+   "line": "Troc. Doar că, dacă tu",
+   "note": "B11"
+  },
+  {
+   "id": "B12",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 631.0,
+   "line": "voiai grâu și ăla nu voia capra ta,",
+   "note": "B12"
+  },
+  {
+   "id": "B13",
+   "size": "story",
+   "key": 30,
+   "len": 59.0,
+   "first": 700.0,
+   "line": "rămâneai cu capra. Așa că, în",
+   "note": "B13"
+  },
+  {
+   "id": "B14",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 759.0,
+   "line": "Mesopotamia, acum vreo cinci mii de ani, oamenii",
+   "note": "B14"
+  },
+  {
+   "id": "B15",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 845.0,
+   "line": "scriau datoriile pe tăblițe de lut. Îmi",
+   "note": "B15"
+  },
+  {
+   "id": "B16",
+   "size": "story",
+   "key": 30,
+   "len": 59.0,
+   "first": 912.0,
+   "line": "datorezi trei saci de orz.",
+   "note": "B16"
+  },
+  {
+   "id": "B17",
+   "size": "story",
+   "key": 30,
+   "len": 39.0,
+   "first": 971.0,
+   "line": "Semnat. Iar prin",
+   "note": "B17"
+  },
+  {
+   "id": "B18",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 1010.0,
+   "line": "Africa și China se plătea cu scoici.",
+   "note": "B18"
+  },
+  {
+   "id": "B19",
+   "size": "story",
+   "key": 30,
+   "len": 105.0,
+   "first": 1083.0,
+   "line": "Da, cu scoici de mare, mici și lucioase. Pe la",
+   "note": "B19"
+  },
+  {
+   "id": "B20",
+   "size": "story",
+   "key": 30,
+   "len": 60.0,
+   "first": 1188.0,
+   "line": "600 înainte de Hristos, în",
+   "note": "B20"
+  },
+  {
+   "id": "B21",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 1248.0,
+   "line": "Lidia, în Turcia de azi, apar primele",
+   "note": "B21"
+  },
+  {
+   "id": "B22",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 1323.0,
+   "line": "monede. Bucăți de metal cu un cap de",
+   "note": "B22"
+  },
+  {
+   "id": "B23",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 1390.0,
+   "line": "leu ștampilat pe ele.",
+   "note": "B23"
+  },
+  {
+   "id": "B24",
+   "size": "story",
+   "key": 30,
+   "len": 59.0,
+   "first": 1432.0,
+   "line": "Gata, nu mai cântăreai nimic.",
+   "note": "B24"
+  },
+  {
+   "id": "B25",
+   "size": "story",
+   "key": 30,
+   "len": 76.0,
+   "first": 1491.0,
+   "line": "Vedeai leul și știai cât valorează.",
+   "note": "B25"
+  },
+  {
+   "id": "B26",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 1567.0,
+   "line": "Problema? Metalul e",
+   "note": "B26"
+  },
+  {
+   "id": "B27",
+   "size": "story",
+   "key": 30,
+   "len": 22.0,
+   "first": 1610.0,
+   "line": "greu. În",
+   "note": "B27"
+  },
+  {
+   "id": "B28",
+   "size": "story",
+   "key": 30,
+   "len": 30.0,
+   "first": 1632.0,
+   "line": "China, oamenii",
+   "note": "B28"
+  },
+  {
+   "id": "B29",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 1662.0,
+   "line": "cărau mii de monede de fier",
+   "note": "B29"
+  },
+  {
+   "id": "B62",
+   "size": "story",
+   "key": 30,
+   "len": 100.0,
+   "first": 1705.0,
+   "line": "înșirate pe sfoară. Așa că, acum o mie de ani,",
+   "note": "B62"
+  },
+  {
+   "id": "B30",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 1805.0,
+   "line": "chinezii fac ceva genial: bani de",
+   "note": "B30"
+  },
+  {
+   "id": "B31",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 1880.0,
+   "line": "hârtie. Când a ajuns",
+   "note": "B31"
+  },
+  {
+   "id": "B32",
+   "size": "story",
+   "key": 30,
+   "len": 53.0,
+   "first": 1926.0,
+   "line": "Marco Polo acolo, venea",
+   "note": "B32"
+  },
+  {
+   "id": "B33",
+   "size": "story",
+   "key": 30,
+   "len": 22.0,
+   "first": 1979.0,
+   "line": "nu- i să creadă:",
+   "note": "B33"
+  },
+  {
+   "id": "B34",
+   "size": "story",
+   "key": 30,
+   "len": 102.0,
+   "first": 2001.0,
+   "line": "negustorii dădeau aur pe hârtii ștampilate de împărat. Și",
+   "note": "B34"
+  },
+  {
+   "id": "B35",
+   "size": "story",
+   "key": 30,
+   "len": 95.0,
+   "first": 2103.0,
+   "line": "împăratul a descoperit un truc: dacă vrei bani,",
+   "note": "B35"
+  },
+  {
+   "id": "B36",
+   "size": "story",
+   "key": 30,
+   "len": 26.0,
+   "first": 2198.0,
+   "line": "tipărești.",
+   "note": "B36"
+  },
+  {
+   "id": "B37",
+   "size": "story",
+   "key": 30,
+   "len": 82.0,
+   "first": 2224.0,
+   "line": "Până când hârtia nu mai valorează nimic. Asta e",
+   "note": "B37"
+  },
+  {
+   "id": "B38",
+   "size": "story",
+   "key": 30,
+   "len": 28.0,
+   "first": 2306.0,
+   "line": "inflația.",
+   "note": "B38"
+  },
+  {
+   "id": "B39",
+   "size": "story",
+   "key": 30,
+   "len": 97.0,
+   "first": 2334.0,
+   "line": "Europa? Mult mai târziu. Suedia scoate primele",
+   "note": "B39"
+  },
+  {
+   "id": "B40",
+   "size": "story",
+   "key": 30,
+   "len": 30.0,
+   "first": 2431.0,
+   "line": "bancnote abia în",
+   "note": "B40"
+  },
+  {
+   "id": "B41",
+   "size": "story",
+   "key": 30,
+   "len": 64.0,
+   "first": 2461.0,
+   "line": "1661. Și",
+   "note": "B41"
+  },
+  {
+   "id": "B42",
+   "size": "story",
+   "key": 30,
+   "len": 62.0,
+   "first": 2525.0,
+   "line": "știi de ce? Pentru că banii lor erau",
+   "note": "B42"
+  },
+  {
+   "id": "B43",
+   "size": "story",
+   "key": 30,
+   "len": 78.0,
+   "first": 2587.0,
+   "line": "plăci de cupru de douăzeci de kilograme.",
+   "note": "B43"
+  },
+  {
+   "id": "B44",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 2665.0,
+   "line": "Nimeni nu mai voia să care roaba după el!",
+   "note": "B44"
+  },
+  {
+   "id": "B45",
+   "size": "story",
+   "key": 30,
+   "len": 29.0,
+   "first": 2731.0,
+   "line": "Iar la noi,",
+   "note": "B45"
+  },
+  {
+   "id": "B46",
+   "size": "story",
+   "key": 30,
+   "len": 100.0,
+   "first": 2760.0,
+   "line": "leul apare în 1867. Și se",
+   "note": "B46"
+  },
+  {
+   "id": "B63",
+   "size": "story",
+   "key": 30,
+   "len": 36.0,
+   "first": 2860.0,
+   "line": "cheamă așa după o monedă",
+   "note": "B63"
+  },
+  {
+   "id": "B47",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 2896.0,
+   "line": "olandeză cu un leu pe ea.",
+   "note": "B47"
+  },
+  {
+   "id": "B48",
+   "size": "story",
+   "key": 30,
+   "len": 70.0,
+   "first": 2946.0,
+   "line": "Azi, cea mai mare parte din bani nici nu",
+   "note": "B48"
+  },
+  {
+   "id": "B49",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 3016.0,
+   "line": "există pe hârtie. Sunt doar",
+   "note": "B49"
+  },
+  {
+   "id": "B50",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 3070.0,
+   "line": "cifre pe un ecran. Deci,",
+   "note": "B50"
+  },
+  {
+   "id": "B51",
+   "size": "story",
+   "key": 30,
+   "len": 29.0,
+   "first": 3122.0,
+   "line": "recapitulăm:",
+   "note": "B51"
+  },
+  {
+   "id": "B52",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 3151.0,
+   "line": "capra, tăblița, scoica,",
+   "note": "B52"
+  },
+  {
+   "id": "B53",
+   "size": "story",
+   "key": 30,
+   "len": 72.0,
+   "first": 3219.0,
+   "line": "moneda, hârtia și, la final,",
+   "note": "B53"
+  },
+  {
+   "id": "B64",
+   "size": "story",
+   "key": 30,
+   "len": 40.0,
+   "first": 3291.0,
+   "line": "cifra din telefon.",
+   "note": "B64"
+  },
+  {
+   "id": "B54",
+   "size": "story",
+   "key": 30,
+   "len": 70.0,
+   "first": 3331.0,
+   "line": "Data viitoare când plătești cu cardul,",
+   "note": "B54"
+  },
+  {
+   "id": "B55",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 3401.0,
+   "line": "gândește- te: e tot o scoică. Doar că",
+   "note": "B55"
+  },
+  {
+   "id": "B56",
+   "size": "story",
+   "key": 30,
+   "len": 26.0,
+   "first": 3467.0,
+   "line": "digitală.",
+   "note": "B56"
+  },
+  {
+   "id": "B57",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 3493.0,
+   "line": "Asta e pe bune! Dă",
+   "note": "B57"
+  },
+  {
+   "id": "B58",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 3536.0,
+   "line": "follow pentru mai multe povești nebune din istorie.",
+   "note": "B58"
+  },
+  {
+   "id": "B59",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 3620.0,
+   "line": "Hai, pa!",
+   "note": "B59"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#FFE0C0",
+   "o": 0.7,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 7,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 8,
+   "f": 244.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.12,
+   "f": 582.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.1,
+   "f": 975.0
+  },
+  {
+   "kind": "bloom",
+   "color": "#FFD27A",
+   "o": 0.6,
+   "f": 1329.0
+  },
+  {
+   "kind": "iris",
+   "x": 540,
+   "y": 700,
+   "r": 360,
+   "f": 1393.0
+  },
+  {
+   "kind": "bloom",
+   "color": "#FFE2B0",
+   "o": 0.5,
+   "f": 1883.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 6,
+   "f": 2202.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.12,
+   "f": 2309.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 8,
+   "f": 2592.0
+  },
+  {
+   "kind": "bloom",
+   "color": "#FFD27A",
+   "o": 0.5,
+   "f": 2763.0
+  },
+  {
+   "kind": "bloom",
+   "color": "#9FE3FF",
+   "o": 0.6,
+   "f": 3469.0
+  }
+ ],
+ "audio": {
+  "voice": "banii/voice.wav",
+  "sfx": "banii/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.253,
+  "music": "banii/music.wav",
+  "musicVol": 0.1328
+ }
+}
