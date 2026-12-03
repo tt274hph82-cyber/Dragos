@@ -25,311 +25,311 @@
  "script": [
   {
    "beat": "story",
-   "text": "[angry] Paris, 1780. \u00centr-o noapte, peretele unei pivni\u021be se surp\u0103. \u0218i prin gaura din zid intr\u0103 \u00een cas\u0103\u2026 mor\u021bii."
+   "text": "[angry] Paris, 1780. Într-o noapte, peretele unei pivnițe se surpă. Și prin gaura din zid intră în casă… morții."
   },
   {
    "beat": "story",
-   "text": "[angry] Sute de cadavre, din cimitirul de al\u0103turi, care se umpluse p\u00e2n\u0103 la refuz."
+   "text": "[angry] Sute de cadavre, din cimitirul de alături, care se umpluse până la refuz."
   },
   {
    "beat": "story",
-   "text": "[angry] Iar cu nou\u0103 mii de ani \u00eenainte, al\u021bi oameni \u00ee\u0219i \u00eengropau mor\u021bii chiar sub patul \u00een care dormeau."
-  },
-  {
-   "beat": "NV",
-   "text": "[angry] Eu sunt Nea Vasile, \u0219i azi \u00ee\u021bi spun cine a inventat cimitirele. \u0218i de ce, la propriu, cimitirul e un dormitor. Asta e pe bune."
-  },
-  {
-   "beat": "story",
-   "text": "[angry] Hai s\u0103 \u00eencepem cu \u00eenceputul. Foarte de la \u00eenceput."
-  },
-  {
-   "beat": "story",
-   "text": "[angry] Acum mai bine de o sut\u0103 de mii de ani, \u00een pe\u0219terile din Israelul de azi, oamenii nu-\u0219i mai l\u0103sau mor\u021bii pur \u0219i simplu \u00een urm\u0103."
-  },
-  {
-   "beat": "story",
-   "text": "[angry] \u00cei puneau \u00eentr-o groap\u0103, ghemui\u021bi, ca pe cineva care doarme. Unii erau pres\u0103ra\u021bi cu praf ro\u0219u de ocru, al\u021bii aveau l\u00e2ng\u0103 ei coarne de cerb."
-  },
-  {
-   "beat": "story",
-   "text": "[angry] Ce \u00eenseamn\u0103 asta? C\u0103 cineva i-a iubit. \u0218i c\u0103 cineva a crezut c\u0103 drumul nu se termin\u0103 aici."
-  },
-  {
-   "beat": "story",
-   "text": "[angry] Iar \u00eentr-o pe\u0219ter\u0103 din Irak, un om de Neanderthal pare s\u0103 fi fost \u00eengropat pe un pat de flori. Savan\u021bii \u00eenc\u0103 se ceart\u0103 dac\u0103 florile au fost puse de oameni sau aduse de roz\u0103toare."
+   "text": "[angry] Iar cu nouă mii de ani înainte, alți oameni își îngropau morții chiar sub patul în care dormeau."
   },
   {
    "beat": "NV",
-   "text": "[angry] Deci ori era primul buchet de \u00eenmorm\u00e2ntare din istorie, ori un \u0219oarece cu sim\u021b artistic. Alege tu."
+   "text": "[angry] Eu sunt Nea Vasile, și azi îți spun cine a inventat cimitirele. Și de ce, la propriu, cimitirul e un dormitor. Asta e pe bune."
   },
   {
    "beat": "story",
-   "text": "[angry] Un morm\u00e2nt nu e \u00eenc\u0103 un cimitir. Cimitirul \u00eenseamn\u0103 mul\u021bi mor\u021bi la un loc, ani la r\u00e2nd, \u00een acela\u0219i loc."
+   "text": "[angry] Hai să începem cu începutul. Foarte de la început."
   },
   {
    "beat": "story",
-   "text": "[angry] \u0218i unul dintre cele mai vechi e \u00een Maroc, \u00eentr-o pe\u0219ter\u0103 numit\u0103 Pe\u0219tera Porumbeilor. Acum vreo cincisprezece mii de ani, acolo au fost \u00eengropa\u021bi zeci de oameni."
+   "text": "[angry] Acum mai bine de o sută de mii de ani, în peșterile din Israelul de azi, oamenii nu-și mai lăsau morții pur și simplu în urmă."
   },
   {
    "beat": "story",
-   "text": "[angry] De ce atunci? Pentru c\u0103 oamenii \u00eencepeau s\u0103 stea mai mult \u00eentr-un loc. \u0218i c\u00e2nd stai \u00eentr-un loc, \u00ee\u021bi \u00eengropi mor\u021bii l\u00e2ng\u0103 tine."
+   "text": "[angry] Îi puneau într-o groapă, ghemuiți, ca pe cineva care doarme. Unii erau presărați cu praf roșu de ocru, alții aveau lângă ei coarne de cerb."
   },
   {
    "beat": "story",
-   "text": "[angry] Acum vreo nou\u0103 mii de ani, \u00een Turcia de azi, exista un ora\u0219 f\u0103r\u0103 str\u0103zi. Casele erau lipite una de alta \u0219i intrai pe acoperi\u0219, cu scara."
+   "text": "[angry] Ce înseamnă asta? Că cineva i-a iubit. Și că cineva a crezut că drumul nu se termină aici."
   },
   {
    "beat": "story",
-   "text": "[angry] Iar mor\u021bii? Sub podea. Fix sub platforma pe care dormea familia."
-  },
-  {
-   "beat": "story",
-   "text": "[angry] Bunicul, p\u0103rin\u021bii, uneori \u0219i copiii, to\u021bi sub pat. Iar unii mai scoteau din c\u00e2nd \u00een c\u00e2nd craniul, \u00eel tencuiau \u0219i \u00eel puneau la loc de cinste."
+   "text": "[angry] Iar într-o peșteră din Irak, un om de Neanderthal pare să fi fost îngropat pe un pat de flori. Savanții încă se ceartă dacă florile au fost puse de oameni sau aduse de rozătoare."
   },
   {
    "beat": "NV",
-   "text": "[angry] Imagineaz\u0103-\u021bi: vine soacra \u00een vizit\u0103, \u0219i tu \u00eei zici \u201estai lini\u0219tit\u0103, bunicul e sub pat, n-are cum s\u0103 deranjeze\u201d."
+   "text": "[angry] Deci ori era primul buchet de înmormântare din istorie, ori un șoarece cu simț artistic. Alege tu."
   },
   {
    "beat": "story",
-   "text": "[angry] Apoi vin egiptenii, care iau moartea foarte \u00een serios. Mai \u00een serios dec\u00e2t via\u021ba, uneori."
+   "text": "[angry] Un mormânt nu e încă un cimitir. Cimitirul înseamnă mulți morți la un loc, ani la rând, în același loc."
   },
   {
    "beat": "story",
-   "text": "[angry] Faraonii \u00ee\u0219i construiau morminte c\u00e2t un munte: piramidele. Iar al\u0103turi, str\u0103zi \u00eentregi de morminte pentru nobili \u0219i slujitori."
+   "text": "[angry] Și unul dintre cele mai vechi e în Maroc, într-o peșteră numită Peștera Porumbeilor. Acum vreo cincisprezece mii de ani, acolo au fost îngropați zeci de oameni."
   },
   {
    "beat": "story",
-   "text": "[angry] Grecii au \u0219i un cuv\u00e2nt pentru asta: necropol\u0103. Adic\u0103, pe rom\u00e2ne\u0219te, ora\u0219ul mor\u021bilor."
+   "text": "[angry] De ce atunci? Pentru că oamenii începeau să stea mai mult într-un loc. Și când stai într-un loc, îți îngropi morții lângă tine."
   },
   {
    "beat": "story",
-   "text": "[angry] Cu str\u0103zi, cu case, cu provizii. M\u00e2ncare, mobil\u0103, bijuterii, totul pentru via\u021ba de dup\u0103."
+   "text": "[angry] Acum vreo nouă mii de ani, în Turcia de azi, exista un oraș fără străzi. Casele erau lipite una de alta și intrai pe acoperiș, cu scara."
   },
   {
    "beat": "story",
-   "text": "[angry] \u0218i, normal, unde e comoar\u0103, apar \u0219i ho\u021bii. Aproape toate mormintele faraonilor au fost jefuite \u00eenc\u0103 din vremea lor."
+   "text": "[angry] Iar morții? Sub podea. Fix sub platforma pe care dormea familia."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Bunicul, părinții, uneori și copiii, toți sub pat. Iar unii mai scoteau din când în când craniul, îl tencuiau și îl puneau la loc de cinste."
   },
   {
    "beat": "NV",
-   "text": "[angry] \u021ai-ai f\u0103cut piramid\u0103 de dou\u0103zeci de ani \u0219i vine unul cu o lopat\u0103 \u00eentr-o noapte. Asta da investi\u021bie."
+   "text": "[angry] Imaginează-ți: vine soacra în vizită, și tu îi zici „stai liniștită, bunicul e sub pat, n-are cum să deranjeze”."
   },
   {
    "beat": "story",
-   "text": "[angry] \u0218i acum vine partea mea preferat\u0103: cuv\u00e2ntul."
+   "text": "[angry] Apoi vin egiptenii, care iau moartea foarte în serios. Mai în serios decât viața, uneori."
   },
   {
    "beat": "story",
-   "text": "[angry] Cimitir vine din grecescul koimeterion. \u0218i \u0219tii ce \u00eenseamn\u0103? Dormitor. Locul unde dormi."
+   "text": "[angry] Faraonii își construiau morminte cât un munte: piramidele. Iar alături, străzi întregi de morminte pentru nobili și slujitori."
   },
   {
    "beat": "story",
-   "text": "[angry] Primii cre\u0219tini au luat cuv\u00e2ntul pentru c\u0103 ei credeau c\u0103 mor\u021bii doar dorm, p\u00e2n\u0103 la \u00eenvierea de la sf\u00e2r\u0219itul lumii."
+   "text": "[angry] Grecii au și un cuvânt pentru asta: necropolă. Adică, pe românește, orașul morților."
   },
   {
    "beat": "story",
-   "text": "[angry] De-asta se zice \u0219i azi \u201eodihneasc\u0103-se \u00een pace\u201d. Nu \u201es-a terminat\u201d, ci \u201edoarme\u201d."
+   "text": "[angry] Cu străzi, cu case, cu provizii. Mâncare, mobilă, bijuterii, totul pentru viața de după."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și, normal, unde e comoară, apar și hoții. Aproape toate mormintele faraonilor au fost jefuite încă din vremea lor."
   },
   {
    "beat": "NV",
-   "text": "[angry] Deci data viitoare c\u00e2nd cineva \u00ee\u021bi zice c\u0103 dormi ca un mort, s\u0103 \u0219tii c\u0103, tehnic, e un compliment."
+   "text": "[angry] Ți-ai făcut piramidă de douăzeci de ani și vine unul cu o lopată într-o noapte. Asta da investiție."
   },
   {
    "beat": "story",
-   "text": "[angry] Romanii erau mai practici. Pe la 450 \u00eenainte de Hristos, au scris o lege clar\u0103: niciun mort nu se \u00eengroap\u0103 \u0219i nu se arde \u00een ora\u0219."
+   "text": "[angry] Și acum vine partea mea preferată: cuvântul."
   },
   {
    "beat": "story",
-   "text": "[angry] De ce? Pentru igien\u0103, pentru foc, \u0219i pentru c\u0103 lumea se temea de mor\u021bi."
+   "text": "[angry] Cimitir vine din grecescul koimeterion. Și știi ce înseamnă? Dormitor. Locul unde dormi."
   },
   {
    "beat": "story",
-   "text": "[angry] A\u0219a c\u0103 toate mormintele s-au mutat afar\u0103, pe marginea drumurilor. Cea mai celebr\u0103, Via Appia, era plin\u0103 de morminte, kilometri \u00eentregi."
+   "text": "[angry] Primii creștini au luat cuvântul pentru că ei credeau că morții doar dorm, până la învierea de la sfârșitul lumii."
   },
   {
    "beat": "story",
-   "text": "[angry] \u0218i pe pietre scria ceva de genul: \u201eOpre\u0219te-te, c\u0103l\u0103torule, \u0219i cite\u0219te cine am fost.\u201d"
+   "text": "[angry] De-asta se zice și azi „odihnească-se în pace”. Nu „s-a terminat”, ci „doarme”."
   },
   {
    "beat": "NV",
-   "text": "[angry] Ca panourile publicitare de pe autostrad\u0103, doar c\u0103 \u00een loc de \u201ecredit rapid\u201d scria \u201eaici zace Marcus, un om bun\u201d."
+   "text": "[angry] Deci data viitoare când cineva îți zice că dormi ca un mort, să știi că, tehnic, e un compliment."
   },
   {
    "beat": "story",
-   "text": "[angry] Primii cre\u0219tini din Roma au s\u0103pat, \u00een afara ora\u0219ului, catacombe: galerii sub p\u0103m\u00e2nt, pe mai multe etaje, sute de kilometri \u00een total, dup\u0103 unele estim\u0103ri."
+   "text": "[angry] Romanii erau mai practici. Pe la 450 înainte de Hristos, au scris o lege clară: niciun mort nu se îngroapă și nu se arde în oraș."
   },
   {
    "beat": "story",
-   "text": "[angry] Se zice c\u0103 se ascundeau acolo de persecu\u021bii. De fapt, acolo \u00ee\u0219i \u00eengropau mor\u021bii \u0219i \u021bineau slujbe de pomenire. S\u0103 locuiasc\u0103 acolo? Nu prea."
+   "text": "[angry] De ce? Pentru igienă, pentru foc, și pentru că lumea se temea de morți."
   },
   {
    "beat": "story",
-   "text": "[angry] Apoi cre\u0219tinismul c\u00e2\u0219tig\u0103, \u0219i totul se \u00eentoarce pe dos. Mor\u021bii se mut\u0103 \u00eenapoi \u00een ora\u0219. L\u00e2ng\u0103 biseric\u0103."
+   "text": "[angry] Așa că toate mormintele s-au mutat afară, pe marginea drumurilor. Cea mai celebră, Via Appia, era plină de morminte, kilometri întregi."
   },
   {
    "beat": "story",
-   "text": "[angry] Pentru c\u0103 toat\u0103 lumea voia s\u0103 fie \u00eengropat\u0103 c\u00e2t mai aproape de sfin\u021bi \u0219i de altar. Cu c\u00e2t mai aproape, cu at\u00e2t mai bine."
-  },
-  {
-   "beat": "story",
-   "text": "[angry] Cei boga\u021bi \u00ee\u0219i cump\u0103rau loc chiar \u00een biseric\u0103, sub podea. Cei s\u0103raci, \u00een curte."
-  },
-  {
-   "beat": "story",
-   "text": "[angry] \u0218i curtea se umplea. A\u0219a c\u0103 groparii scoteau oasele vechi \u0219i le puneau \u00een case speciale: osuare."
-  },
-  {
-   "beat": "story",
-   "text": "[angry] \u00cen Cehia exist\u0103 \u0219i azi o capel\u0103 decorat\u0103 cu oasele a zeci de mii de oameni. Cu un candelabru f\u0103cut din oase. Pe bune."
-  },
-  {
-   "beat": "story",
-   "text": "[angry] Iar \u00een 1347 vine ciuma neagr\u0103. \u00cen c\u00e2\u021biva ani moare cam o treime din Europa, poate chiar mai mult."
-  },
-  {
-   "beat": "story",
-   "text": "[angry] Cimitirele nu mai fac fa\u021b\u0103. Se sap\u0103 gropi comune, uria\u0219e, la marginea ora\u0219elor."
+   "text": "[angry] Și pe pietre scria ceva de genul: „Oprește-te, călătorule, și citește cine am fost.”"
   },
   {
    "beat": "NV",
-   "text": "[angry] \u0218i aici apare marea problem\u0103 a cimitirelor, frate: oamenii mor \u00een fiecare zi, dar p\u0103m\u00e2ntul nu cre\u0219te."
+   "text": "[angry] Ca panourile publicitare de pe autostradă, doar că în loc de „credit rapid” scria „aici zace Marcus, un om bun”."
   },
   {
    "beat": "story",
-   "text": "[angry] S\u0103 ne \u00eentoarcem la Paris. \u00cen mijlocul ora\u0219ului era Cimitirul Inocen\u021bilor, unde se \u00eengropa de vreo opt sute de ani."
+   "text": "[angry] Primii creștini din Roma au săpat, în afara orașului, catacombe: galerii sub pământ, pe mai multe etaje, sute de kilometri în total, după unele estimări."
   },
   {
    "beat": "story",
-   "text": "[angry] P\u0103m\u00e2ntul se ridicase cu c\u00e2\u021biva metri peste strad\u0103, numai din mor\u021bi. Iar vecinii se pl\u00e2ngeau c\u0103 mirosul strica vinul \u0219i laptele."
+   "text": "[angry] Se zice că se ascundeau acolo de persecuții. De fapt, acolo își îngropau morții și țineau slujbe de pomenire. Să locuiască acolo? Nu prea."
   },
   {
    "beat": "story",
-   "text": "[angry] \u0218i \u00een 1780 vine noaptea cu pivni\u021ba: zidul cedeaz\u0103 sub greutatea mor\u021bilor."
+   "text": "[angry] Apoi creștinismul câștigă, și totul se întoarce pe dos. Morții se mută înapoi în oraș. Lângă biserică."
   },
   {
    "beat": "story",
-   "text": "[angry] Gata, cimitirul se \u00eenchide. Dar ce faci cu milioane de oase?"
+   "text": "[angry] Pentru că toată lumea voia să fie îngropată cât mai aproape de sfinți și de altar. Cu cât mai aproape, cu atât mai bine."
   },
   {
    "beat": "story",
-   "text": "[angry] Sub Paris erau vechile cariere de piatr\u0103, din care se construise ora\u0219ul. Kilometri de tuneluri goale."
+   "text": "[angry] Cei bogați își cumpărau loc chiar în biserică, sub podea. Cei săraci, în curte."
   },
   {
    "beat": "story",
-   "text": "[angry] A\u0219a c\u0103, timp de mai mul\u021bi ani, noapte de noapte, c\u0103ru\u021be acoperite cu p\u00e2nz\u0103 neagr\u0103 au c\u0103rat oasele \u00een subteran. \u00cen spatele lor, preo\u021bi care c\u00e2ntau."
+   "text": "[angry] Și curtea se umplea. Așa că groparii scoteau oasele vechi și le puneau în case speciale: osuare."
   },
   {
    "beat": "story",
-   "text": "[angry] A\u0219a s-au n\u0103scut Catacombele Parisului. Acolo se odihnesc azi oasele a vreo \u0219ase milioane de oameni, aranjate \u00een ziduri de cranii \u0219i tibii."
+   "text": "[angry] În Cehia există și azi o capelă decorată cu oasele a zeci de mii de oameni. Cu un candelabru făcut din oase. Pe bune."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Iar în 1347 vine ciuma neagră. În câțiva ani moare cam o treime din Europa, poate chiar mai mult."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Cimitirele nu mai fac față. Se sapă gropi comune, uriașe, la marginea orașelor."
   },
   {
    "beat": "NV",
-   "text": "[angry] \u0218i azi pl\u0103te\u0219ti bilet ca s\u0103 le vizitezi. Mor\u021bii din Paris au ajuns atrac\u021bie turistic\u0103. \u0102sta da marketing."
+   "text": "[angry] Și aici apare marea problemă a cimitirelor, frate: oamenii mor în fiecare zi, dar pământul nu crește."
   },
   {
    "beat": "story",
-   "text": "[angry] \u0218i atunci francezii inventeaz\u0103 ceva nou. \u00cen 1804, deschid un cimitir mare, afar\u0103 din ora\u0219, pe un deal: P\u00e8re Lachaise."
+   "text": "[angry] Să ne întoarcem la Paris. În mijlocul orașului era Cimitirul Inocenților, unde se îngropa de vreo opt sute de ani."
   },
   {
    "beat": "story",
-   "text": "[angry] Cu alei, copaci, statui \u0219i morminte ca ni\u0219te c\u0103su\u021be. Practic, un parc cu mor\u021bi."
+   "text": "[angry] Pământul se ridicase cu câțiva metri peste stradă, numai din morți. Iar vecinii se plângeau că mirosul strica vinul și laptele."
   },
   {
    "beat": "story",
-   "text": "[angry] Doar c\u0103 nimeni nu voia s\u0103 fie \u00eengropat acolo. Era prea departe, \u0219i lumea zicea c\u0103 e cimitir pentru s\u0103raci."
+   "text": "[angry] Și în 1780 vine noaptea cu pivnița: zidul cedează sub greutatea morților."
   },
   {
    "beat": "story",
-   "text": "[angry] A\u0219a c\u0103 administra\u021bia face o mi\u0219care genial\u0103: \u00een 1817 aduce acolo r\u0103m\u0103\u0219i\u021bele a doi scriitori celebri, Moli\u00e8re \u0219i La Fontaine."
+   "text": "[angry] Gata, cimitirul se închide. Dar ce faci cu milioane de oase?"
   },
   {
    "beat": "story",
-   "text": "[angry] \u0218i dintr-odat\u0103, toat\u0103 lumea voia un loc l\u00e2ng\u0103 vedete. Azi acolo sunt \u00eengropa\u021bi peste un milion de oameni."
+   "text": "[angry] Sub Paris erau vechile cariere de piatră, din care se construise orașul. Kilometri de tuneluri goale."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Așa că, timp de mai mulți ani, noapte de noapte, căruțe acoperite cu pânză neagră au cărat oasele în subteran. În spatele lor, preoți care cântau."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Așa s-au născut Catacombele Parisului. Acolo se odihnesc azi oasele a vreo șase milioane de oameni, aranjate în ziduri de cranii și tibii."
   },
   {
    "beat": "NV",
-   "text": "[angry] Prima campanie cu influenceri din istorie, frate. \u0218i influencerii erau mor\u021bi de o sut\u0103 de ani."
+   "text": "[angry] Și azi plătești bilet ca să le vizitezi. Morții din Paris au ajuns atracție turistică. Ăsta da marketing."
   },
   {
    "beat": "story",
-   "text": "[angry] Ideea se r\u0103sp\u00e2nde\u0219te peste tot: \u00een Anglia, \u00een America, cimitirele devin gr\u0103dini. Lumea mergea duminica acolo la plimbare, la picnic, pentru c\u0103 parcuri publice \u00eenc\u0103 nu prea existau."
+   "text": "[angry] Și atunci francezii inventează ceva nou. În 1804, deschid un cimitir mare, afară din oraș, pe un deal: Père Lachaise."
   },
   {
    "beat": "story",
-   "text": "[angry] Dar secolul \u0103sta mai are o fric\u0103: ho\u021bii de cadavre. \u0218colile de medicin\u0103 aveau nevoie de corpuri, \u0219i unii furau mor\u021bii proasp\u0103t \u00eengropa\u021bi, noaptea."
+   "text": "[angry] Cu alei, copaci, statui și morminte ca niște căsuțe. Practic, un parc cu morți."
   },
   {
    "beat": "story",
-   "text": "[angry] \u00cen Sco\u021bia, familiile puneau peste morminte cu\u0219ti de fier, ca s\u0103 nu fie fura\u021bi mor\u021bii."
+   "text": "[angry] Doar că nimeni nu voia să fie îngropat acolo. Era prea departe, și lumea zicea că e cimitir pentru săraci."
   },
   {
    "beat": "story",
-   "text": "[angry] \u0218i mai era o fric\u0103: s\u0103 fii \u00eengropat de viu. A\u0219a c\u0103 s-au inventat sicrie cu clopo\u021bel. Dac\u0103 te trezeai, tr\u0103geai de sfoar\u0103 \u0219i sunai."
+   "text": "[angry] Așa că administrația face o mișcare genială: în 1817 aduce acolo rămășițele a doi scriitori celebri, Molière și La Fontaine."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și dintr-odată, toată lumea voia un loc lângă vedete. Azi acolo sunt îngropați peste un milion de oameni."
   },
   {
    "beat": "NV",
-   "text": "[angry] Se zice c\u0103 de-aici vine expresia \u201esalvat de clopo\u021bel\u201d. Nu e chiar a\u0219a, vine de la box. Dar recunoa\u0219te c\u0103 sun\u0103 bine."
+   "text": "[angry] Prima campanie cu influenceri din istorie, frate. Și influencerii erau morți de o sută de ani."
   },
   {
    "beat": "story",
-   "text": "[angry] \u0218i la noi? Satele rom\u00e2ne\u0219ti \u0219i-au \u00eengropat mor\u021bii mereu l\u00e2ng\u0103 biseric\u0103, cu cruce de lemn \u0219i cu poman\u0103."
+   "text": "[angry] Ideea se răspândește peste tot: în Anglia, în America, cimitirele devin grădini. Lumea mergea duminica acolo la plimbare, la picnic, pentru că parcuri publice încă nu prea existau."
   },
   {
    "beat": "story",
-   "text": "[angry] \u00cen Bucure\u0219ti, \u00een 1858, apare cimitirul Bellu, pe un teren donat de un boier. Acolo e \u00eengropat \u0219i Eminescu."
+   "text": "[angry] Dar secolul ăsta mai are o frică: hoții de cadavre. Școlile de medicină aveau nevoie de corpuri, și unii furau morții proaspăt îngropați, noaptea."
   },
   {
    "beat": "story",
-   "text": "[angry] Iar \u00een Maramure\u0219, la S\u0103p\u00e2n\u021ba, e un cimitir unic \u00een lume: Cimitirul Vesel."
+   "text": "[angry] În Scoția, familiile puneau peste morminte cuști de fier, ca să nu fie furați morții."
   },
   {
    "beat": "story",
-   "text": "[angry] Prin 1935, un me\u0219ter din sat, Stan Ioan P\u0103tra\u0219, \u00eencepe s\u0103 sculpteze cruci de lemn vopsite \u00eentr-un albastru aprins, cu poze pictate \u0219i versuri despre cel mort."
-  },
-  {
-   "beat": "story",
-   "text": "[angry] \u0218i versurile nu sunt triste. Sunt amuzante. Despre cine bea prea mult, despre soacra rea, despre cum a murit fiecare."
+   "text": "[angry] Și mai era o frică: să fii îngropat de viu. Așa că s-au inventat sicrie cu clopoțel. Dacă te trezeai, trăgeai de sfoară și sunai."
   },
   {
    "beat": "NV",
-   "text": "[angry] Singurul cimitir din lume unde mergi la morm\u00e2nt \u0219i ie\u0219i r\u00e2z\u00e2nd. Asta-i Rom\u00e2nia, frate."
+   "text": "[angry] Se zice că de-aici vine expresia „salvat de clopoțel”. Nu e chiar așa, vine de la box. Dar recunoaște că sună bine."
   },
   {
    "beat": "story",
-   "text": "[angry] Azi, problema de la Paris e \u00eenapoi. \u00cen marile ora\u0219e, locurile de veci sunt scumpe ca un apartament."
+   "text": "[angry] Și la noi? Satele românești și-au îngropat morții mereu lângă biserică, cu cruce de lemn și cu pomană."
   },
   {
    "beat": "story",
-   "text": "[angry] \u00cen Grecia, de exemplu, din lips\u0103 de loc, mul\u021bi sunt dezgropa\u021bi dup\u0103 c\u00e2\u021biva ani, iar oasele sunt mutate \u00eentr-un osuar."
+   "text": "[angry] În București, în 1858, apare cimitirul Bellu, pe un teren donat de un boier. Acolo e îngropat și Eminescu."
   },
   {
    "beat": "story",
-   "text": "[angry] \u00cen Germania, morm\u00e2ntul e doar \u00eenchiriat, de obicei pe vreo dou\u0103zeci de ani. Nu pl\u0103te\u0219ti? Locul trece la altul."
+   "text": "[angry] Iar în Maramureș, la Săpânța, e un cimitir unic în lume: Cimitirul Vesel."
   },
   {
    "beat": "story",
-   "text": "[angry] \u00cen Brazilia s-a construit un cimitir-bloc, cu peste zece etaje. Iar \u00een Japonia sunt cl\u0103diri cu mii de urne care se lumineaz\u0103 c\u00e2nd vii \u00een vizit\u0103."
+   "text": "[angry] Prin 1935, un meșter din sat, Stan Ioan Pătraș, începe să sculpteze cruci de lemn vopsite într-un albastru aprins, cu poze pictate și versuri despre cel mort."
   },
   {
    "beat": "story",
-   "text": "[angry] Iar al\u021bii vor s\u0103 se \u00eentoarc\u0103 la natur\u0103: urna pus\u0103 la r\u0103d\u0103cina unui copac. Te faci p\u0103dure."
+   "text": "[angry] Și versurile nu sunt triste. Sunt amuzante. Despre cine bea prea mult, despre soacra rea, despre cum a murit fiecare."
   },
   {
    "beat": "NV",
-   "text": "[angry] Recapitul\u0103m: \u00eent\u00e2i sub pat, apoi \u00een ora\u0219ul mor\u021bilor, apoi pe marginea drumului, apoi l\u00e2ng\u0103 biseric\u0103, apoi \u00een catacombe, apoi \u00een parc \u0219i, la final, la etajul zece."
+   "text": "[angry] Singurul cimitir din lume unde mergi la mormânt și ieși râzând. Asta-i România, frate."
   },
   {
    "beat": "story",
-   "text": "[angry] Deci, cine a inventat cimitirul? Nimeni anume. L-am inventat to\u021bi, pas cu pas, ca s\u0103 nu uit\u0103m pe cine am iubit."
+   "text": "[angry] Azi, problema de la Paris e înapoi. În marile orașe, locurile de veci sunt scumpe ca un apartament."
   },
   {
    "beat": "story",
-   "text": "[angry] Data viitoare c\u00e2nd treci pe l\u00e2ng\u0103 un cimitir, g\u00e2nde\u0219te-te: \u0103la e, la propriu, un dormitor uria\u0219. \u0218i s\u0103 nu-i treze\u0219ti."
+   "text": "[angry] În Grecia, de exemplu, din lipsă de loc, mulți sunt dezgropați după câțiva ani, iar oasele sunt mutate într-un osuar."
   },
   {
    "beat": "story",
-   "text": "[angry] Asta e pe bune. D\u0103 follow pentru mai multe pove\u0219ti nebune din istorie. Hai, pa!"
+   "text": "[angry] În Germania, mormântul e doar închiriat, de obicei pe vreo douăzeci de ani. Nu plătești? Locul trece la altul."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] În Brazilia s-a construit un cimitir-bloc, cu peste zece etaje. Iar în Japonia sunt clădiri cu mii de urne care se luminează când vii în vizită."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Iar alții vor să se întoarcă la natură: urna pusă la rădăcina unui copac. Te faci pădure."
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Recapitulăm: întâi sub pat, apoi în orașul morților, apoi pe marginea drumului, apoi lângă biserică, apoi în catacombe, apoi în parc și, la final, la etajul zece."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Deci, cine a inventat cimitirul? Nimeni anume. L-am inventat toți, pas cu pas, ca să nu uităm pe cine am iubit."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Data viitoare când treci pe lângă un cimitir, gândește-te: ăla e, la propriu, un dormitor uriaș. Și să nu-i trezești."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Asta e pe bune. Dă follow pentru mai multe povești nebune din istorie. Hai, pa!"
   }
  ],
  "voice_tempo": 1.12,
@@ -342,7 +342,7 @@
   },
   {
    "shot": "C2",
-   "at": "\u00centr",
+   "at": "Într",
    "cam": "panR",
    "tr": "cut"
   },
@@ -354,13 +354,13 @@
   },
   {
    "shot": "C4",
-   "at": "\u0218i",
+   "at": "Și",
    "cam": "dive",
    "tr": "whip"
   },
   {
    "shot": "C5",
-   "at": "intr\u0103",
+   "at": "intră",
    "cam": "panL",
    "tr": "cut"
   },
@@ -390,13 +390,13 @@
   },
   {
    "shot": "C10",
-   "at": "al\u021bi",
+   "at": "alți",
    "cam": "panR",
    "tr": "whip"
   },
   {
    "shot": "C11",
-   "at": "\u00ee\u0219i",
+   "at": "își",
    "cam": "pull",
    "tr": "cut"
   },
@@ -450,7 +450,7 @@
   },
   {
    "shot": "C20",
-   "at": "\u00een",
+   "at": "în",
    "cam": "dive",
    "tr": "cut"
   },
@@ -462,13 +462,13 @@
   },
   {
    "shot": "C22",
-   "at": "\u00een",
+   "at": "în",
    "cam": "rise",
    "tr": "whip"
   },
   {
    "shot": "C23",
-   "at": "\u00cei",
+   "at": "Îi",
    "cam": "push",
    "tr": "cut"
   },
@@ -480,13 +480,13 @@
   },
   {
    "shot": "C25",
-   "at": "pres\u0103ra\u021bi",
+   "at": "presărați",
    "cam": "push",
    "tr": "ghost"
   },
   {
    "shot": "C26",
-   "at": "al\u021bii",
+   "at": "alții",
    "cam": "panR",
    "tr": "cut"
   },
@@ -498,7 +498,7 @@
   },
   {
    "shot": "C28",
-   "at": "C\u0103",
+   "at": "Că",
    "cam": "dive",
    "tr": "whip"
   },
@@ -510,7 +510,7 @@
   },
   {
    "shot": "C30",
-   "at": "\u00eentr",
+   "at": "într",
    "cam": "rise",
    "tr": "dissolve"
   },
@@ -528,7 +528,7 @@
   },
   {
    "shot": "C33",
-   "at": "Savan\u021bii",
+   "at": "Savanții",
    "cam": "push",
    "tr": "zoom"
   },
@@ -576,13 +576,13 @@
   },
   {
    "shot": "C41",
-   "at": "\u00een#2",
+   "at": "în#2",
    "cam": "push",
    "tr": "cut"
   },
   {
    "shot": "C42",
-   "at": "Pe\u0219tera",
+   "at": "Peștera",
    "cam": "panR",
    "tr": "dissolve"
   },
@@ -612,7 +612,7 @@
   },
   {
    "shot": "C47",
-   "at": "\u00ee\u021bi",
+   "at": "îți",
    "cam": "push",
    "tr": "cut"
   },
@@ -666,19 +666,19 @@
   },
   {
    "shot": "C56",
-   "at": "\u00eel",
+   "at": "îl",
    "cam": "static",
    "tr": "cut"
   },
   {
    "shot": "C57",
-   "at": "\u0219i",
+   "at": "și",
    "cam": "push",
    "tr": "zoom"
   },
   {
    "shot": "C58",
-   "at": "Imagineaz\u0103",
+   "at": "Imaginează",
    "cam": "push",
    "tr": "ghost"
   },
@@ -720,7 +720,7 @@
   },
   {
    "shot": "C65",
-   "at": "str\u0103zi",
+   "at": "străzi",
    "cam": "push",
    "tr": "cut"
   },
@@ -738,13 +738,13 @@
   },
   {
    "shot": "C68",
-   "at": "necropol\u0103",
+   "at": "necropolă",
    "cam": "dive",
    "tr": "cut"
   },
   {
    "shot": "C69",
-   "at": "ora\u0219ul",
+   "at": "orașul",
    "cam": "panL",
    "tr": "zoom"
   },
@@ -756,7 +756,7 @@
   },
   {
    "shot": "C71",
-   "at": "M\u00e2ncare",
+   "at": "Mâncare",
    "cam": "push",
    "tr": "cut"
   },
@@ -786,7 +786,7 @@
   },
   {
    "shot": "C76",
-   "at": "\u021ai",
+   "at": "Ți",
    "cam": "push",
    "tr": "ghost"
   },
@@ -804,13 +804,13 @@
   },
   {
    "shot": "C79",
-   "at": "\u0218i",
+   "at": "Și",
    "cam": "push",
    "tr": "flash"
   },
   {
    "shot": "C80",
-   "at": "cuv\u00e2ntul",
+   "at": "cuvântul",
    "cam": "static",
    "tr": "cut"
   },
@@ -822,7 +822,7 @@
   },
   {
    "shot": "C82",
-   "at": "\u0218i",
+   "at": "Și",
    "cam": "panR",
    "tr": "whip"
   },
@@ -846,19 +846,19 @@
   },
   {
    "shot": "C86",
-   "at": "mor\u021bii",
+   "at": "morții",
    "cam": "rise",
    "tr": "cut"
   },
   {
    "shot": "C87",
-   "at": "p\u00e2n\u0103",
+   "at": "până",
    "cam": "push",
    "tr": "zoom"
   },
   {
    "shot": "C88",
-   "at": "odihneasc\u0103",
+   "at": "odihnească",
    "cam": "static",
    "tr": "whip"
   },
@@ -876,7 +876,7 @@
   },
   {
    "shot": "C91",
-   "at": "s\u0103",
+   "at": "să",
    "cam": "push",
    "tr": "ghost"
   },
@@ -948,13 +948,13 @@
   },
   {
    "shot": "C103",
-   "at": "\u0218i",
+   "at": "Și",
    "cam": "push",
    "tr": "ghost"
   },
   {
    "shot": "C104",
-   "at": "Opre\u0219te",
+   "at": "Oprește",
    "cam": "static",
    "tr": "cut"
   },
@@ -1008,7 +1008,7 @@
   },
   {
    "shot": "C113",
-   "at": "S\u0103",
+   "at": "Să",
    "cam": "push",
    "tr": "cut"
   },
@@ -1020,19 +1020,19 @@
   },
   {
    "shot": "C115",
-   "at": "Mor\u021bii",
+   "at": "Morții",
    "cam": "pull",
    "tr": "ghost"
   },
   {
    "shot": "C116",
-   "at": "L\u00e2ng\u0103",
+   "at": "Lângă",
    "cam": "dive",
    "tr": "cut"
   },
   {
    "shot": "C117",
-   "at": "c\u00e2t",
+   "at": "cât",
    "cam": "panL",
    "tr": "zoom"
   },
@@ -1056,7 +1056,7 @@
   },
   {
    "shot": "C121",
-   "at": "\u0218i",
+   "at": "Și",
    "cam": "push",
    "tr": "ghost"
   },
@@ -1074,7 +1074,7 @@
   },
   {
    "shot": "C124",
-   "at": "\u00cen#2",
+   "at": "În#2",
    "cam": "dive",
    "tr": "whip"
   },
@@ -1122,7 +1122,7 @@
   },
   {
    "shot": "C132",
-   "at": "\u0218i",
+   "at": "Și",
    "cam": "push",
    "tr": "ghost"
   },
@@ -1134,7 +1134,7 @@
   },
   {
    "shot": "C134",
-   "at": "S\u0103",
+   "at": "Să",
    "cam": "rise",
    "tr": "flash"
   },
@@ -1152,7 +1152,7 @@
   },
   {
    "shot": "C137",
-   "at": "P\u0103m\u00e2ntul",
+   "at": "Pământul",
    "cam": "push",
    "tr": "cut"
   },
@@ -1170,7 +1170,7 @@
   },
   {
    "shot": "C140",
-   "at": "\u0218i#2",
+   "at": "Și#2",
    "cam": "dive",
    "tr": "cut"
   },
@@ -1212,25 +1212,25 @@
   },
   {
    "shot": "C147",
-   "at": "c\u0103ru\u021be",
+   "at": "căruțe",
    "cam": "pull",
    "tr": "zoom"
   },
   {
    "shot": "C148",
-   "at": "\u00cen#2",
+   "at": "În#2",
    "cam": "dive",
    "tr": "whip"
   },
   {
    "shot": "C149",
-   "at": "A\u0219a",
+   "at": "Așa",
    "cam": "panL",
    "tr": "cut"
   },
   {
    "shot": "C150",
-   "at": "\u0219ase",
+   "at": "șase",
    "cam": "rise",
    "tr": "dissolve"
   },
@@ -1242,31 +1242,31 @@
   },
   {
    "shot": "C152",
-   "at": "\u0218i#2",
+   "at": "Și#2",
    "cam": "static",
    "tr": "cut"
   },
   {
    "shot": "C153",
-   "at": "atrac\u021bie",
+   "at": "atracție",
    "cam": "push",
    "tr": "zoom"
   },
   {
    "shot": "C154",
-   "at": "\u0102sta",
+   "at": "Ăsta",
    "cam": "push",
    "tr": "ghost"
   },
   {
    "shot": "C155",
-   "at": "\u0218i",
+   "at": "Și",
    "cam": "pull",
    "tr": "flash"
   },
   {
    "shot": "C156",
-   "at": "\u00cen",
+   "at": "În",
    "cam": "dive",
    "tr": "dissolve"
   },
@@ -1278,7 +1278,7 @@
   },
   {
    "shot": "C158",
-   "at": "P\u00e8re",
+   "at": "Père",
    "cam": "rise",
    "tr": "cut"
   },
@@ -1326,31 +1326,31 @@
   },
   {
    "shot": "C166",
-   "at": "A\u0219a",
+   "at": "Așa",
    "cam": "rise",
    "tr": "whip"
   },
   {
    "shot": "C167",
-   "at": "\u00een",
+   "at": "în",
    "cam": "push",
    "tr": "cut"
   },
   {
    "shot": "C168",
-   "at": "r\u0103m\u0103\u0219i\u021bele",
+   "at": "rămășițele",
    "cam": "static",
    "tr": "dissolve"
   },
   {
    "shot": "C169",
-   "at": "Moli\u00e8re",
+   "at": "Molière",
    "cam": "push",
    "tr": "ghost"
   },
   {
    "shot": "C170",
-   "at": "toat\u0103",
+   "at": "toată",
    "cam": "panR",
    "tr": "cut"
   },
@@ -1368,19 +1368,19 @@
   },
   {
    "shot": "C173",
-   "at": "\u0218i",
+   "at": "Și",
    "cam": "push",
    "tr": "ghost"
   },
   {
    "shot": "C174",
-   "at": "\u00een",
+   "at": "în",
    "cam": "rise",
    "tr": "dissolve"
   },
   {
    "shot": "C175",
-   "at": "\u00een",
+   "at": "în",
    "cam": "push",
    "tr": "ghost"
   },
@@ -1398,13 +1398,13 @@
   },
   {
    "shot": "C178",
-   "at": "ho\u021bii",
+   "at": "hoții",
    "cam": "panR",
    "tr": "flash"
   },
   {
    "shot": "C179",
-   "at": "\u0218colile",
+   "at": "Școlile",
    "cam": "pull",
    "tr": "cut"
   },
@@ -1416,19 +1416,19 @@
   },
   {
    "shot": "C181",
-   "at": "\u00cen",
+   "at": "În",
    "cam": "panL",
    "tr": "ghost"
   },
   {
    "shot": "C182",
-   "at": "cu\u0219ti",
+   "at": "cuști",
    "cam": "rise",
    "tr": "cut"
   },
   {
    "shot": "C183",
-   "at": "s\u0103#2",
+   "at": "să#2",
    "cam": "push",
    "tr": "zoom"
   },
@@ -1440,7 +1440,7 @@
   },
   {
    "shot": "C185",
-   "at": "tr\u0103geai",
+   "at": "trăgeai",
    "cam": "push",
    "tr": "cut"
   },
@@ -1458,7 +1458,7 @@
   },
   {
    "shot": "C188",
-   "at": "\u0218i",
+   "at": "Și",
    "cam": "dive",
    "tr": "flash"
   },
@@ -1470,13 +1470,13 @@
   },
   {
    "shot": "C190",
-   "at": "\u0219i",
+   "at": "și",
    "cam": "rise",
    "tr": "whip"
   },
   {
    "shot": "C191",
-   "at": "\u00cen",
+   "at": "În",
    "cam": "push",
    "tr": "cut"
   },
@@ -1584,13 +1584,13 @@
   },
   {
    "shot": "C209",
-   "at": "\u00cen",
+   "at": "În",
    "cam": "push",
    "tr": "cut"
   },
   {
    "shot": "C210",
-   "at": "mul\u021bi",
+   "at": "mulți",
    "cam": "panR",
    "tr": "dissolve"
   },
@@ -1602,7 +1602,7 @@
   },
   {
    "shot": "C212",
-   "at": "\u00cen",
+   "at": "În",
    "cam": "dive",
    "tr": "cut"
   },
@@ -1620,7 +1620,7 @@
   },
   {
    "shot": "C215",
-   "at": "\u00cen",
+   "at": "În",
    "cam": "push",
    "tr": "cut"
   },
@@ -1656,13 +1656,13 @@
   },
   {
    "shot": "C221",
-   "at": "Recapitul\u0103m",
+   "at": "Recapitulăm",
    "cam": "push",
    "tr": "flash"
   },
   {
    "shot": "C222",
-   "at": "\u00eent\u00e2i",
+   "at": "întâi",
    "cam": "rise",
    "tr": "dissolve"
   },
@@ -1680,7 +1680,7 @@
   },
   {
    "shot": "C225",
-   "at": "\u0219i",
+   "at": "și",
    "cam": "push",
    "tr": "zoom"
   },
@@ -1716,7 +1716,7 @@
   },
   {
    "shot": "C231",
-   "at": "\u0218i",
+   "at": "Și",
    "cam": "push",
    "tr": "zoom"
   },
@@ -1728,7 +1728,7 @@
   },
   {
    "shot": "C233",
-   "at": "D\u0103",
+   "at": "Dă",
    "cam": "push",
    "tr": "ghost"
   },
@@ -4087,13 +4087,13 @@
    [
     "C37",
     "tr_ghost",
-    0.256,
+    0.154,
     "peak"
    ],
    [
     "C37+5",
     "tr_pan",
-    0.224
+    0.134
    ],
    [
     "C38",
@@ -4325,13 +4325,13 @@
    [
     "C60",
     "tr_whoosh",
-    0.352,
+    0.211,
     "peak"
    ],
    [
     "C60+4",
     "tr_riser",
-    0.208
+    0.125
    ],
    [
     "C61",
@@ -4646,13 +4646,13 @@
    [
     "C91",
     "tr_ghost",
-    0.256,
+    0.154,
     "peak"
    ],
    [
     "C91+5",
     "tr_push",
-    0.192
+    0.115
    ],
    [
     "C92",
@@ -5177,13 +5177,13 @@
    [
     "C142",
     "tr_whip",
-    0.352,
+    0.211,
     "peak"
    ],
    [
     "C142+5",
     "tr_push",
-    0.192
+    0.115
    ],
    [
     "C143",
@@ -5343,13 +5343,13 @@
    [
     "C158",
     "tr_cut",
-    0.256,
+    0.154,
     "peak"
    ],
    [
     "C158+5",
     "tr_push",
-    0.192
+    0.115
    ],
    [
     "C159",
@@ -5454,13 +5454,13 @@
    [
     "C169",
     "tr_ghost",
-    0.256,
+    0.154,
     "peak"
    ],
    [
     "C169+5",
     "tr_push",
-    0.192
+    0.115
    ],
    [
     "C170",
@@ -5780,7 +5780,7 @@
    [
     "C200",
     "tr_cut",
-    0.256,
+    0.154,
     "peak"
    ],
    [
@@ -5952,24 +5952,24 @@
    [
     "C217",
     "tr_ghost",
-    0.256,
+    0.154,
     "peak"
    ],
    [
     "C217+5",
     "tr_push",
-    0.192
+    0.115
    ],
    [
     "C218",
     "tr_cut",
-    0.256,
+    0.154,
     "peak"
    ],
    [
     "C218+5",
     "tr_pan",
-    0.224
+    0.134
    ],
    [
     "C219",
@@ -6029,7 +6029,7 @@
    [
     "C224",
     "tr_cut",
-    0.256,
+    0.154,
     "peak"
    ],
    [
@@ -6350,7 +6350,7 @@
    [
     "C142+4",
     "gate",
-    0.3
+    0.18
    ],
    [
     "C145+2",
@@ -6385,7 +6385,7 @@
    [
     "C158+3",
     "gate",
-    0.3
+    0.18
    ],
    [
     "C159+2",
@@ -6415,7 +6415,7 @@
    [
     "C169+4",
     "choir",
-    0.25
+    0.15
    ],
    [
     "C170+3",
@@ -6520,7 +6520,7 @@
    [
     "C200+2",
     "brush",
-    0.35
+    0.21
    ],
    [
     "C202+6",
@@ -6570,12 +6570,12 @@
    [
     "C217+3",
     "hum",
-    0.3
+    0.18
    ],
    [
     "C218+14",
     "hum",
-    0.35
+    0.21
    ],
    [
     "C220+4",

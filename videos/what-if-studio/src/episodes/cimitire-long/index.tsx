@@ -13,7 +13,7 @@ import { LGrade } from './kit';
 // "Cine a inventat cimitirele?" (long, 16:9, ~9:20): one continuous story, no chapters. 234 unique shots in the sober
 // style; Nea Vasile's stage shots stay ungraded, every story shot gets the sober filter and the landscape grade.
 const all = { ...A, ...B, ...C } as Record<string, unknown>;
-const MASCOT = ['C16', 'C27', 'C35', 'C45', 'C58', 'C76', 'C79', 'C91', 'C132', 'C154', 'C173', 'C187', 'C206', 'C221', 'C232', 'C233', 'C234'];
+const MASCOT = ['C13', 'C16', 'C27', 'C35', 'C45', 'C58', 'C76', 'C79', 'C91', 'C132', 'C154', 'C173', 'C187', 'C206', 'C221', 'C232', 'C233', 'C234'];
 const shots = Object.fromEntries(Object.entries(all).filter(([k]) => /^C\d+$/.test(k)).map(([k, Shot]) => {
   const Sh = Shot as React.FC<ShotProps>;
   const W: React.FC<ShotProps> = (p) => MASCOT.includes(k) ? <g><FxDefs /><Sh {...p} /></g>

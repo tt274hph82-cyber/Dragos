@@ -14,8 +14,9 @@ type S = React.FC<ShotProps>;
 const SAP = '#2F6FD8';   // Săpânța blue
 
 /** A garden cemetery on a hill: winding paths, trees, chapel tombs, an angel (Père Lachaise and its heirs). */
-const Garden: React.FC<{ t: number; id: string; day?: boolean; people?: number; full?: number }> = ({ t, id, day = true, people = 0, full = 1 }) => (
-  <g>
+const GV = ['', 'translate(1920 0) scale(-1 1)', 'translate(-520 -430) scale(1.55)', 'translate(1920 0) scale(-1.35 1.35) translate(-180 -300)', 'translate(-900 -330) scale(1.45)'];
+const Garden: React.FC<{ t: number; id: string; day?: boolean; people?: number; full?: number; v?: number }> = ({ t, id, day = true, people = 0, full = 1, v = 0 }) => (
+  <g transform={GV[v]}>
     <Back id={id} t={t} top={day ? '#3A4A6A' : P.navy} mid={day ? '#E0B080' : P.plum} hz={560} lx={1500} ly={300} sun={day} moon={!day} rays={day}
       far={<Skyline base={560} c="#5A5064" kind="paris" seed={`${id}s`} s={0.5} />} ground="#3A4A34" />
     <Hills base={620} c="#3E5038" seed={`${id}h`} amp={60} />
@@ -111,7 +112,7 @@ export const C161: S = ({ t }) => (   // "morminte ca niște căsuțe": a lane o
 );
 export const C162: S = ({ t }) => (   // "Practic, un parc cu morți": a park bench among the graves, a reader, a dog, pigeons
   <g>
-    <Garden t={t} id="c162" full={0.6} />
+    <Garden t={t} id="c162" full={0.6} v={2} />
     <g transform="translate(960 900)"><rect x={-220} y={-80} width={440} height={20} fill="#6A4A2A" stroke={INK} strokeWidth={4} /><rect x={-220} y={-140} width={440} height={16} fill="#6A4A2A" stroke={INK} strokeWidth={4} />{[-200, 200].map((k) => <rect key={k} x={k - 8} y={-140} width={16} height={140} fill="#2A2632" />)}</g>
     <Sil x={900} feet={900} s={0.7} kind="victorian" pose="carry" face="happy" t={t} rim="#FFE2B0" />
     <Head t={t - 4} text="PARC CU MORȚI" c={GOLD} y={200} s={110} />
@@ -158,7 +159,7 @@ export const C166: S = ({ t }) => (   // "Așa că administrația face o mișcar
 export const C167: S = ({ t }) => <g><Fill c="#201A24" /><CalPage t={t} year="1817" sub="PARIS" /></g>;   // "în 1817"
 export const C168: S = ({ t }) => (   // "rămășițele a doi scriitori celebri": two coffins with quills on the lids carried in under a spotlight
   <g>
-    <Garden t={t} id="c168" day={false} full={0.5} />
+    <Garden t={t} id="c168" day={false} full={0.5} v={1} />
     <path d="M 760 -100 L 400 1000 L 1520 1000 L 1160 -100 Z" fill="#FFF2D0" opacity={0.12} style={scr} />
     {[0, 1].map((i) => <g key={i} transform={`translate(${lerp(1700, 700 + i * 520, clamp(t / 60))} 0)`}><Coffin x={0} y={600} s={0.8} quill /><Sil x={-90} feet={900} s={0.6} kind="paris" pose="carry" t={t} ph={i} rim="#FFF2D0" /><Sil x={90} feet={900} s={0.6} kind="paris" pose="carry" t={t + 6} ph={i} rim="#FFF2D0" /></g>)}
   </g>
@@ -171,7 +172,7 @@ export const C169: S = ({ f, t }) => (   // "Molière și La Fontaine": two gilt
 );
 export const C170: S = ({ t }) => (   // "toată lumea voia un loc lângă vedete": a crowd floods through the gate
   <g>
-    <Garden t={t} id="c170" full={0.4} />
+    <Garden t={t} id="c170" full={0.4} v={4} />
     {Array.from({ length: 16 }, (_, i) => <Sil key={i} x={lerp(-200, 1700, clamp((t - i * 2) / 70)) - (i % 4) * 90} feet={880 + (i % 3) * 50} s={0.55 + (i % 3) * 0.08} kind={(['paris', 'mourner', 'victorian'] as const)[i % 3]} pose="walk" face="happy" t={t + i * 5} ph={i} rim="#FFE2B0" />)}
     <Head t={t - 6} text="LÂNGĂ VEDETE!" c={GOLD} y={200} s={100} />
   </g>
@@ -208,7 +209,7 @@ export const C175: S = ({ t }) => (   // "în America": a green hilly cemetery b
 );
 export const C176: S = ({ t }) => (   // "Lumea mergea duminica acolo la plimbare, la picnic": a family picnic on a blanket among the tombs
   <g>
-    <Garden t={t} id="c176" full={0.5} />
+    <Garden t={t} id="c176" full={0.5} v={3} />
     <path d="M 640 920 L 1280 920 L 1360 1020 L 560 1020 Z" fill="#C8402E" stroke={INK} strokeWidth={6} />{Array.from({ length: 6 }, (_, i) => <path key={i} d={`M ${660 + i * 110} 920 L ${600 + i * 130} 1020`} stroke="#E8DDC4" strokeWidth={8} />)}
     <g transform="translate(960 930)"><path d="M -60 -10 L 60 -10 L 50 30 L -50 30 Z" fill="#8A5A2A" stroke={INK} strokeWidth={4} /><circle cx={-20} cy={-20} r={16} fill="#C8402E" /><circle cx={16} cy={-20} r={16} fill="#E8C84A" /></g>
     <Sil x={700} feet={980} s={0.7} kind="victorian" pose="arms" face="happy" t={t} rim="#FFE2B0" /><Sil x={1220} feet={980} s={0.7} kind="mourner" pose="wave" face="happy" t={t + 9} rim="#FFE2B0" flip />
@@ -235,8 +236,8 @@ export const C178: S = ({ t }) => (   // "hoții de cadavre": two body snatchers
 export const C179: S = ({ t }) => (   // "Școlile de medicină aveau nevoie de corpuri": an anatomy theatre, tiers of students around a covered table
   <g>
     <Fill c="#16141C" />
-    {[0, 1, 2].map((r) => <path key={r} d={`M ${200 - r * 100} ${600 - r * 150} Q 960 ${400 - r * 170} ${1720 + r * 100} ${600 - r * 150}`} stroke="#4A3A2E" strokeWidth={50} fill="none" />)}
-    {Array.from({ length: 18 }, (_, i) => { const r = Math.floor(i / 6), c = i % 6, x = 300 + c * 264, y = 560 - r * 150 - Math.sin((c / 5) * Math.PI) * (110 + r * 20); return <Sil key={i} x={x} feet={y} s={0.35} kind="victorian" pose={i % 4 === 0 ? 'point' : 'stand'} face="shock" t={t + i * 3} ph={i} rim={P.lamp} shadow={false} />; })}
+    {[0, 1, 2].map((r) => <g key={r}><rect x={120 + r * 60} y={560 - r * 160} width={1680 - r * 120} height={34} fill="#5A4030" stroke={INK} strokeWidth={5} /><rect x={120 + r * 60} y={594 - r * 160} width={1680 - r * 120} height={126} fill="#2A2028" /></g>)}
+    {Array.from({ length: 21 }, (_, i) => { const r = Math.floor(i / 7), c = i % 7, x = 260 + r * 50 + c * (1400 - r * 100) / 6; return Math.abs(x - 960) < 120 && r === 0 ? null : <Sil key={i} x={x} feet={560 - r * 160} s={0.42} kind="victorian" pose={i % 4 === 0 ? 'point' : 'stand'} face="shock" t={t + i * 3} ph={i} rim={P.lamp} shadow={false} />; })}
     <circle cx={960} cy={760} r={360} fill={P.lamp} opacity={0.3} filter="url(#gsB48)" style={scr} />
     <rect x={720} y={760} width={480} height={40} fill="#5A3A26" stroke={INK} strokeWidth={6} /><path d="M 740 760 Q 960 690 1180 760 Z" fill="#E8DDC4" stroke={INK} strokeWidth={5} />
     <Sil x={1300} feet={960} s={0.8} kind="victorian" pose="point" face="neutral" t={t} rim={P.lamp} flip />
@@ -427,20 +428,23 @@ export const C201: S = ({ t }) => (   // "cu poze pictate și versuri despre cel
 );
 export const C202: S = ({ t }) => (   // "Sunt amuzante. Despre cine bea prea mult": a panel: a man hugging a jug, his rhyme
   <g>
-    <Fill c="#2A4A6A" />
-    <SapCross x={960} base={1220} s={1.45} scene={<g><rect x={-150} y={-80} width={300} height={160} fill="#E8D8B0" /><rect x={-60} y={-10} width={140} height={60} fill="#8A5A2A" /><Folk x={-60} y={0} c="#C8402E" jug /></g>} lines={['AICI ZACE VASILE,', 'IUBEA ȚUICA,', 'NU PE SOACRA.', 'ACUM BEA APĂ.']} />
+    <Back id="c202" t={t} top="#2A4A78" mid="#D8C8A0" hz={900} lx={1600} ly={200} sun ground="#3E5A34" />
+    <Sil x={1480} feet={960} s={0.9} kind="peasant" pose="point" face="happy" t={t} rim="#FFE2B0" flip />
+    <SapCross x={760} base={1200} s={1.3} scene={<g><rect x={-150} y={-80} width={300} height={160} fill="#E8D8B0" /><rect x={-60} y={-10} width={140} height={60} fill="#8A5A2A" /><Folk x={-60} y={0} c="#C8402E" jug /></g>} lines={['AICI ZACE VASILE,', 'IUBEA ȚUICA,', 'NU PE SOACRA.', 'ACUM BEA APĂ.']} />
   </g>
 );
 export const C203: S = ({ t }) => (   // "despre soacra rea": a panel: the mother-in-law with a rolling pin chasing someone
   <g>
     <Fill c="#2A3A5A" />
-    <SapCross x={960} base={1220} s={1.45} scene={<g><rect x={-150} y={-80} width={300} height={160} fill="#E8D8B0" /><Folk x={-70 + Math.sin(t * 0.3) * 10} y={0} c="#6A3A8A" pin /><Folk x={70 + Math.sin(t * 0.3) * 14} y={0} c="#2A6A3A" s={0.9} /></g>} lines={['SOACRA MEA', 'CU FĂCĂLEȚUL…', '', '']} />
+    <SapCross x={960} base={2064} s={3.2} scene={<g><rect x={-150} y={-80} width={300} height={160} fill="#E8D8B0" /><Folk x={-70 + Math.sin(t * 0.3) * 10} y={0} c="#6A3A8A" pin /><Folk x={70 + Math.sin(t * 0.3) * 14} y={0} c="#2A6A3A" s={0.9} /></g>} lines={['SOACRA MEA', 'CU FĂCĂLEȚUL…', '', '']} />
   </g>
 );
 export const C204: S = ({ t }) => (   // "despre cum a murit fiecare": a panel: a man tumbling off a haystack
   <g>
-    <Fill c="#203454" />
-    <SapCross x={960} base={1220} s={1.45} scene={<g><rect x={-150} y={-80} width={300} height={160} fill="#9AC0E0" /><path d="M -110 80 Q -100 -40 -50 -60 Q 0 -40 10 80 Z" fill="#C8A050" /><g transform={`translate(${30 + (t % 30) * 2} ${-40 + (t % 30) * 3}) rotate(${(t % 30) * 8})`}><Folk x={0} y={0} c="#C8402E" s={0.8} /></g></g>} lines={['CĂZU DIN CĂPIȚĂ', '', '', '']} />
+    <Back id="c204" t={t} top="#3A5478" mid="#E8D0A0" hz={820} lx={300} ly={240} sun ground="#4A6A3A" />
+    <g transform="translate(520 900)"><path d="M -200 0 Q -170 -380 0 -440 Q 170 -380 200 0 Z" fill="#B8A050" stroke={INK} strokeWidth={6} /><line x1={0} y1={-470} x2={0} y2={-420} stroke="#5A3A26" strokeWidth={8} /></g>
+    <g transform={`translate(${620 + clamp(t / 30) * 160} ${lerp(460, 860, clamp(t / 30) ** 2)}) rotate(${clamp(t / 30) * 120})`}><Sil x={0} feet={0} s={0.7} kind="peasant" pose="shock" face="scared" t={t} rim="#FFE2B0" shadow={false} /></g>
+    <SapCross x={1380} base={1180} s={1.2} scene={<g><rect x={-150} y={-80} width={300} height={160} fill="#9AC0E0" /><path d="M -110 80 Q -100 -40 -50 -60 Q 0 -40 10 80 Z" fill="#C8A050" /><g transform={`translate(${30 + (t % 30) * 2} ${-40 + (t % 30) * 3}) rotate(${(t % 30) * 8})`}><Folk x={0} y={0} c="#C8402E" s={0.8} /></g></g>} lines={['CĂZU DIN CĂPIȚĂ', '', '', '']} />
   </g>
 );
 export const C205: S = ({ t }) => (   // "Singurul cimitir din lume unde mergi la mormânt și ieși râzând": visitors laughing between the blue crosses
@@ -578,16 +582,17 @@ export const C220: S = ({ t }) => (   // "Te faci pădure.": time-lapse, a fores
 // ---------------------------------------------------------------- recap and sign-off
 export const C221: S = ({ t }) => <NV t={t} pose="notes" id="nv221" line="RECAPITULĂM" c={GOLD} tint="#4A3A6A" x={760} />;
 /** A recap strip: cards drop in on their spoken words. */
-const Recap: React.FC<{ f: number; items: [string, string, number, React.ReactNode][] }> = ({ f, items }) => (
+const Recap: React.FC<{ f: number; items: [string, string, number, React.ReactNode][]; bg: string; tilt?: number; sc?: number; deco?: React.ReactNode }> = ({ f, items, bg, tilt = 0, sc = 1.15, deco }) => (
   <g>
-    <Fill c="#1A1822" />
-    {items.map(([title, w, n, g], i) => <g key={i} transform={`translate(${960 + (i - (items.length - 1) / 2) * 520} 470)`}>{since(f, w, n) >= 0 ? <g transform={`scale(${popIn(since(f, w, n), 6)})`}><rect x={-230} y={-260} width={460} height={520} rx={16} fill="#24202E" stroke={P.ochre} strokeWidth={5} /><g transform="translate(0 -40)">{g}</g><text y={200} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={44} fill={BONE}>{title}</text></g> : null}</g>)}
+    <Fill c={bg} />
+    <g opacity={0.35}>{deco}</g>
+    {items.map(([title, w, n, g], i) => <g key={i} transform={`translate(${960 + (i - (items.length - 1) / 2) * 600} ${470 + (i % 2 ? 40 : -20) * Math.sign(tilt)}) rotate(${tilt * (i % 2 ? -1 : 1)}) scale(${sc})`}>{since(f, w, n) >= 0 ? <g transform={`scale(${popIn(since(f, w, n), 6)})`}><rect x={-230} y={-260} width={460} height={520} rx={16} fill="#24202E" stroke={P.ochre} strokeWidth={5} /><g transform="translate(0 -40)">{g}</g><text y={200} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={44} fill={BONE}>{title}</text></g> : null}</g>)}
   </g>
 );
-export const C222: S = ({ f }) => <Recap f={f} items={[['SUB PAT', 'pat', 3, <g><rect x={-150} y={-40} width={300} height={40} fill="#DDB482" /><Skel x={0} y={60} s={0.6} curl /></g>], ['ORAȘUL MORȚILOR', 'orașul', 2, <path d="M -160 100 L 0 -120 L 160 100 Z" fill="#D8B878" stroke={INK} strokeWidth={6} />]]} />;
-export const C223: S = ({ f }) => <Recap f={f} items={[['LÂNGĂ DRUM', 'drumului', 0, <g><path d="M -40 120 L -10 -120 L 10 -120 L 40 120 Z" fill="#8A8078" /><Cypress x={-100} base={100} h={200} /><Cypress x={100} base={100} h={200} /></g>], ['LÂNGĂ BISERICĂ', 'biserică', 3, <g transform="translate(0 110)"><Church x={0} base={0} s={0.2} t={0} /></g>]]} />;
-export const C224: S = ({ f }) => <Recap f={f} items={[['CATACOMBE', 'catacombe', 1, <g>{Array.from({ length: 6 }, (_, i) => <Skull key={i} x={-80 + (i % 3) * 80} y={-40 + Math.floor(i / 3) * 90} s={0.8} />)}</g>], ['ÎN PARC', 'parc', 1, <g><Tree x={-60} base={110} s={0.6} /><Tomb x={80} base={110} w={70} h={100} /></g>]]} />;
-export const C225: S = ({ f, t }) => <Recap f={f} items={[['ETAJUL 10', 'etajul', 0, <g><rect x={-90} y={-140} width={180} height={260} fill="#F2EEE8" stroke={INK} strokeWidth={5} />{Array.from({ length: 6 }, (_, i) => <rect key={i} x={-80} y={-130 + i * 42} width={160} height={4} fill="#A8A4B0" />)}<text y={-160} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={50} fill={GOLD}>10</text></g>]]} />;
+export const C222: S = ({ f }) => <Recap f={f} bg="#2A1E18" tilt={-3} deco={<circle cx={960} cy={500} r={520} fill={P.lamp} filter="url(#gsB48)" style={scr} />} items={[['SUB PAT', 'pat', 3, <g><rect x={-150} y={-40} width={300} height={40} fill="#DDB482" /><Skel x={0} y={60} s={0.6} curl /></g>], ['ORAȘUL MORȚILOR', 'orașul', 2, <path d="M -160 100 L 0 -120 L 160 100 Z" fill="#D8B878" stroke={INK} strokeWidth={6} />]]} />;
+export const C223: S = ({ f }) => <Recap f={f} bg="#1E2230" tilt={4} deco={<path d="M 860 1100 L 950 0 L 970 0 L 1060 1100 Z" fill="#8A8078" />} items={[['LÂNGĂ DRUM', 'drumului', 0, <g><path d="M -40 120 L -10 -120 L 10 -120 L 40 120 Z" fill="#8A8078" /><Cypress x={-100} base={100} h={200} /><Cypress x={100} base={100} h={200} /></g>], ['LÂNGĂ BISERICĂ', 'biserică', 3, <g transform="translate(0 110)"><Church x={0} base={0} s={0.2} t={0} /></g>]]} />;
+export const C224: S = ({ f }) => <Recap f={f} bg="#14141C" tilt={-5} deco={<g>{Array.from({ length: 40 }, (_, i) => <Skull key={i} x={60 + (i % 10) * 200} y={120 + Math.floor(i / 10) * 260} s={1.4} />)}</g>} items={[['CATACOMBE', 'catacombe', 1, <g>{Array.from({ length: 6 }, (_, i) => <Skull key={i} x={-80 + (i % 3) * 80} y={-40 + Math.floor(i / 3) * 90} s={0.8} />)}</g>], ['ÎN PARC', 'parc', 1, <g><Tree x={-60} base={110} s={0.6} /><Tomb x={80} base={110} w={70} h={100} /></g>]]} />;
+export const C225: S = ({ f, t }) => <Recap f={f} bg="#1A2232" sc={1.5} deco={<g>{Array.from({ length: 12 }, (_, i) => <rect key={i} x={i * 170} y={300 - (i % 3) * 120} width={140} height={900} fill="#2E3A50" />)}</g>} items={[['ETAJUL 10', 'etajul', 0, <g><rect x={-90} y={-140} width={180} height={260} fill="#F2EEE8" stroke={INK} strokeWidth={5} />{Array.from({ length: 6 }, (_, i) => <rect key={i} x={-80} y={-130 + i * 42} width={160} height={4} fill="#A8A4B0" />)}<text y={-160} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={50} fill={GOLD}>10</text></g>]]} />;
 export const C226: S = ({ t }) => (   // "Nimeni anume.": an inventor's card with a blank silhouette, crossed out
   <g>
     <Fill c="#1A1822" />
@@ -642,6 +647,6 @@ export const C231: S = ({ t }) => (   // "Și să nu-i trezești.": a skeleton u
 );
 export const C232: S = ({ t }) => <NV t={t} pose="thumbs2" id="nv232" line="E PE BUNE!" c={GOLD} tint="#5A3A2A" x={820} />;
 export const C233: S = ({ t }) => (   // "Dă follow": Nea Vasile points at a big FOLLOW button that gets pressed
-  <NV t={t} pose="point" id="nv233" x={700} tint="#2A4A6A" extra={<g transform={`translate(1400 460) scale(${t > 20 ? 0.92 : popIn(t, 7)})`}><rect x={-260} y={-90} width={520} height={180} rx={90} fill={t > 20 ? '#8A2A2A' : RED} stroke={INK} strokeWidth={8} /><text y={26} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={80} fill="#FFF">{t > 20 ? '✓ URMĂREȘTI' : 'FOLLOW'}</text></g>} />
+  <NV t={t} pose="point" id="nv233" x={700} tint="#2A4A6A" extra={<g transform={`translate(1400 460) scale(${t > 20 ? 0.92 : popIn(t, 7)})`}><rect x={-260} y={-90} width={520} height={180} rx={90} fill={t > 20 ? '#8A2A2A' : RED} stroke={INK} strokeWidth={8} /><text y={26} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={t > 20 ? 56 : 80} fill="#FFF">{t > 20 ? '✓ URMĂREȘTI' : 'FOLLOW'}</text></g>} />
 );
 export const C234: S = ({ t }) => <NV t={t} pose="wave" id="nv234" line="HAI, PA!" c={GOLD} tint="#6A4A2A" x={1180} />;

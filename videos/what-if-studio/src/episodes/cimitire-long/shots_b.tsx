@@ -173,7 +173,7 @@ export const C92: S = ({ t }) => (   // "Romanii erau mai practici": Rome at gol
     <g transform="translate(960 300)"><rect x={-6} y={-200} width={12} height={320} fill="#5A3A26" /><rect x={-150} y={-200} width={300} height={190} fill={RED} stroke={INK} strokeWidth={6} /><text y={-80} textAnchor="middle" fontFamily="serif" fontWeight={700} fontSize={70} fill={GOLD}>SPQR</text></g>
   </g>
 );
-export const C93: S = ({ t }) => <g><Fill c="#1E1A24" /><Slab t={t} lines={['~450', 'ÎNAINTE DE HRISTOS']} /></g>;   // "Pe la 450 înainte de Hristos"
+export const C93: S = ({ t }) => <g><Fill c="#1E1A24" /><Slab t={t} lines={['~450', 'Î.HR.']} /></g>;   // "Pe la 450 înainte de Hristos"
 export const C94: S = ({ t }) => (   // "au scris o lege clară": twelve bronze tablets hung in the Forum, one glowing
   <g>
     <Back id="c94" t={t} top="#2A2E48" mid="#B88A5A" hz={820} lx={300} ly={300} sun far={<Skyline base={800} c="#5A4440" kind="rome" seed="c94" />} />
