@@ -10,7 +10,7 @@ const RED = '#E0283A';
 export const PALETTE = { navy: '#14182B', slate: '#2A3045', plum: '#3E2F48', ochre: '#B8894E', bone: '#E8DDC4', lamp: '#FFC870', neon: '#C77DFF' };
 // ---------------------------------------------------------------- v2 look: sober grade, black silhouettes with eyes and mouth
 export const SIL = '#0B0B12';
-type Kind = 'neo' | 'greek' | 'roman' | 'paris' | 'digger' | 'modern' | 'mourner';
+type Kind = 'neo' | 'greek' | 'roman' | 'paris' | 'digger' | 'modern' | 'mourner' | 'egypt' | 'monk' | 'plague' | 'victorian' | 'peasant' | 'boyar';
 type Pose = 'stand' | 'point' | 'carry' | 'dig' | 'nose' | 'walk' | 'shock' | 'arms' | 'wave';
 type Face = 'neutral' | 'happy' | 'shock' | 'sad' | 'disgust' | 'scared' | 'angry';
 /** A black silhouette with white eyes and mouth, dressed for its era, rim-lit in the scene's light, with a contact and a long cast shadow. */
@@ -31,13 +31,16 @@ export const Sil: React.FC<{ x: number; feet: number; s?: number; kind?: Kind; p
       default: return [[-40, -300, -58, -170], [40, -300, 58, -170]];
     }
   })();
-  const long = kind === 'greek' || kind === 'mourner', coat = kind === 'paris';
+  const long = kind === 'greek' || kind === 'mourner' || kind === 'monk' || kind === 'plague' || kind === 'boyar', coat = kind === 'paris' || kind === 'victorian';
   const body = (fill: string) => (
     <g fill={fill} stroke={fill} strokeLinecap="round" strokeLinejoin="round">
       {!long ? <g fill="none"><path d={`M -14 -150 L ${-20 - sw * 34} 0`} strokeWidth={L} /><path d={`M 14 -150 L ${20 + sw * 34} 0`} strokeWidth={L} /></g> : null}
       <ellipse cx={-22 - sw * 34} cy={-4} rx={26} ry={12} stroke="none" /><ellipse cx={24 + sw * 34} cy={-4} rx={26} ry={12} stroke="none" />
       {kind === 'neo' ? <path d={`M -52 ${-150 + br} L -40 -320 L 40 -320 L 52 ${-150 + br} L 34 -130 L 18 -150 L 0 -126 L -18 -150 L -34 -130 Z`} strokeWidth={4} /> : null}
       {kind === 'greek' ? <path d="M -46 -20 L -38 -322 L 38 -322 L 46 -20 Q 0 -6 -46 -20 Z" strokeWidth={4} /> : null}
+      {kind === 'monk' || kind === 'plague' || kind === 'boyar' ? <path d="M -62 -10 L -40 -322 L 40 -322 L 62 -10 Q 0 4 -62 -10 Z" strokeWidth={4} /> : null}
+      {kind === 'egypt' ? <g strokeWidth={4}><path d="M -40 -320 L 40 -320 L 44 -170 L -44 -170 Z" /><path d="M -50 -175 L 50 -175 L 60 -96 L -60 -96 Z" /></g> : null}
+      {kind === 'peasant' ? <path d="M -46 -322 L 46 -322 L 58 -110 L -58 -110 Z" strokeWidth={4} /> : null}
       {kind === 'mourner' ? <path d="M -70 -10 L -34 -320 L 34 -320 L 70 -10 Q 0 6 -70 -10 Z" strokeWidth={4} /> : null}
       {kind === 'roman' ? <g strokeWidth={4}><path d="M -44 -320 L 44 -320 L 48 -170 L -48 -170 Z" />{[-40, -20, 0, 20, 40].map((k) => <rect key={k} x={k - 8} y={-175} width={16} height={46} rx={4} />)}</g> : null}
       {coat ? <path d={`M -42 -320 L 42 -320 L 54 -80 L 30 ${-60 + sw * 6} L 10 -150 L -10 -150 L -30 ${-60 - sw * 6} L -54 -80 Z`} strokeWidth={4} /> : null}
@@ -52,6 +55,12 @@ export const Sil: React.FC<{ x: number; feet: number; s?: number; kind?: Kind; p
       {kind === 'paris' ? <path d={`M -80 ${-412 + br} Q 0 ${-380 + br} 80 ${-412 + br} L 46 ${-470 + br} Q 0 ${-500 + br} -46 ${-470 + br} Z`} strokeWidth={6} /> : null}
       {kind === 'digger' ? <path d={`M -54 ${-410 + br} Q 0 ${-470 + br} 54 ${-410 + br} L 84 ${-404 + br} L 54 ${-398 + br} Z`} strokeWidth={6} /> : null}
       {kind === 'modern' ? <g><path d={`M -54 ${-408 + br} Q 0 ${-470 + br} 54 ${-408 + br} Z`} strokeWidth={6} /><path d={`M -56 ${-370 + br} Q -60 ${-450 + br} 0 ${-452 + br} Q 60 ${-450 + br} 56 ${-370 + br}`} fill="none" strokeWidth={10} /><rect x={-66} y={-392 + br} width={20} height={40} rx={8} stroke="none" /><rect x={46} y={-392 + br} width={20} height={40} rx={8} stroke="none" /></g> : null}
+      {kind === 'egypt' ? <path d={`M -54 ${-400 + br} Q 0 ${-470 + br} 54 ${-400 + br} L 70 ${-300 + br} L 40 ${-300 + br} L 40 ${-360 + br} L -40 ${-360 + br} L -40 ${-300 + br} L -70 ${-300 + br} Z`} strokeWidth={6} /> : null}
+      {kind === 'monk' ? <path d={`M -58 ${-360 + br} Q -62 ${-452 + br} 0 ${-454 + br} Q 62 ${-452 + br} 58 ${-360 + br} L 66 ${-310 + br} L -66 ${-310 + br} Z`} strokeWidth={4} /> : null}
+      {kind === 'plague' ? <g><path d={`M -96 ${-420 + br} Q 0 ${-400 + br} 96 ${-420 + br} L 50 ${-436 + br} L 40 ${-500 + br} L -40 ${-500 + br} L -50 ${-436 + br} Z`} strokeWidth={6} /><path d={`M 30 ${-388 + br} Q 110 ${-360 + br} 120 ${-320 + br} Q 70 ${-340 + br} 20 ${-350 + br} Z`} strokeWidth={4} /></g> : null}
+      {kind === 'victorian' ? <g><path d={`M -70 ${-418 + br} L 70 ${-418 + br}`} strokeWidth={12} /><rect x={-40} y={-530 + br} width={80} height={116} rx={4} strokeWidth={4} /></g> : null}
+      {kind === 'peasant' ? <g><path d={`M -76 ${-414 + br} Q 0 ${-398 + br} 76 ${-414 + br}`} strokeWidth={12} fill="none" /><path d={`M -42 ${-414 + br} Q -44 ${-470 + br} 0 ${-472 + br} Q 44 ${-470 + br} 42 ${-414 + br} Z`} strokeWidth={4} /></g> : null}
+      {kind === 'boyar' ? <g><path d={`M -50 ${-410 + br} Q -56 ${-560 + br} 0 ${-570 + br} Q 56 ${-560 + br} 50 ${-410 + br} Z`} strokeWidth={4} /><path d={`M -36 ${-310 + br} Q 0 ${-250 + br} 36 ${-310 + br}`} strokeWidth={16} fill="none" /></g> : null}
       {kind === 'mourner' ? <path d={`M -60 ${-360 + br} Q -64 ${-450 + br} 0 ${-450 + br} Q 64 ${-450 + br} 60 ${-360 + br} L 74 ${-300 + br} L -74 ${-300 + br} Z`} strokeWidth={4} /> : null}
       {pose === 'dig' || tool ? <g transform={`translate(${110 + dig * 20} ${-210 + dig * 30}) rotate(${30 + dig * 10})`}><rect x={-6} y={-140} width={12} height={240} rx={4} stroke="none" /><path d="M -30 100 L 30 100 L 24 170 L -24 170 Z" stroke="none" /></g> : null}
       {kind === 'roman' && pose !== 'carry' ? <g><line x1={-70} y1={20} x2={-90} y2={-560} strokeWidth={10} /><path d="M -90 -560 L -104 -520 L -76 -520 Z" stroke="none" /></g> : null}

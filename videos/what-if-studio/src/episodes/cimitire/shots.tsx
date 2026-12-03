@@ -26,7 +26,7 @@ const Ground: React.FC<{ y: number; c: string }> = ({ y, c }) => <rect x={-300} 
 const Stars: React.FC<{ t: number; n?: number; seed?: string; y1?: number }> = ({ t, n = 40, seed = 'st', y1 = 900 }) => (
   <g>{Array.from({ length: n }, (_, i) => <circle key={i} cx={random(`${seed}x${i}`) * W} cy={random(`${seed}y${i}`) * y1} r={1.5 + random(`${seed}r${i}`) * 2.5} fill="#FFF" opacity={0.4 + 0.5 * Math.abs(Math.sin(t * 0.08 + i))} />)}</g>
 );
-const Zzz: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y, t, s = 1 }) => (
+export const Zzz: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y, t, s = 1 }) => (
   <g>{[0, 1, 2].map((i) => { const k = ((t + i * 14) % 42) / 42; return <text key={i} x={x + k * 60 * s + i * 10} y={y - k * 140 * s} fontFamily={FONT.title} fontWeight={800} fontSize={(40 + i * 14) * s} fill="#FFF8EA" stroke={INK} strokeWidth={6} paintOrder="stroke" opacity={1 - k}>Z</text>; })}</g>
 );
 
@@ -42,7 +42,7 @@ export const Skull: React.FC<{ x: number; y: number; s?: number; rot?: number; g
   </g>
 );
 /** One long bone. */
-const Bone: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, y, s = 1, rot = 0 }) => (
+export const Bone: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, y, s = 1, rot = 0 }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     <rect x={-50} y={-8} width={100} height={16} fill={BONE} stroke={INK} strokeWidth={4} />
     {[-1, 1].map((d) => <g key={d}><circle cx={d * 52} cy={-9} r={11} fill={BONE} stroke={INK} strokeWidth={4} /><circle cx={d * 52} cy={9} r={11} fill={BONE} stroke={INK} strokeWidth={4} /></g>)}
@@ -50,14 +50,14 @@ const Bone: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x,
   </g>
 );
 /** A heap of bones and skulls. */
-const Bones: React.FC<{ x: number; y: number; w: number; n: number; seed: string; s?: number }> = ({ x, y, w, n, seed, s = 1 }) => (
+export const Bones: React.FC<{ x: number; y: number; w: number; n: number; seed: string; s?: number }> = ({ x, y, w, n, seed, s = 1 }) => (
   <g>{Array.from({ length: n }, (_, i) => {
     const px = x + (random(`${seed}x${i}`) - 0.5) * w, h = (1 - Math.abs(px - x) / (w / 2)) * w * 0.35, py = y - random(`${seed}y${i}`) * h;
     return random(`${seed}k${i}`) < 0.35 ? <Skull key={i} x={px} y={py} s={0.7 * s} rot={(random(`${seed}r${i}`) - 0.5) * 60} /> : <Bone key={i} x={px} y={py} s={0.8 * s} rot={random(`${seed}r${i}`) * 180} />;
   })}</g>
 );
 /** A lying skeleton (curled like the oldest burials when curl). */
-const Skel: React.FC<{ x: number; y: number; s?: number; rot?: number; curl?: boolean; glow?: string; o?: number }> = ({ x, y, s = 1, rot = 0, curl, glow, o = 1 }) => (
+export const Skel: React.FC<{ x: number; y: number; s?: number; rot?: number; curl?: boolean; glow?: string; o?: number }> = ({ x, y, s = 1, rot = 0, curl, glow, o = 1 }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`} opacity={o}>
     {glow ? <ellipse rx={230} ry={90} fill={glow} opacity={0.35} filter="url(#gsB24)" style={scr} /> : null}
     <g stroke={BONE} strokeLinecap="round" fill="none">
@@ -72,7 +72,7 @@ const Skel: React.FC<{ x: number; y: number; s?: number; rot?: number; curl?: bo
   </g>
 );
 /** A sleeping person under a blanket. */
-const Sleeper: React.FC<{ x: number; y: number; s?: number; t: number; c?: string; skin?: string; flip?: boolean; cap?: boolean }> = ({ x, y, s = 1, t, c = '#8A4A3A', skin = '#E8B898', flip, cap }) => {
+export const Sleeper: React.FC<{ x: number; y: number; s?: number; t: number; c?: string; skin?: string; flip?: boolean; cap?: boolean }> = ({ x, y, s = 1, t, c = '#8A4A3A', skin = '#E8B898', flip, cap }) => {
   const b = Math.sin(t * 0.12) * 4;
   return (
     <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
@@ -85,7 +85,7 @@ const Sleeper: React.FC<{ x: number; y: number; s?: number; t: number; c?: strin
   );
 };
 /** A wooden cross, or Săpânța's painted blue one. */
-const Cross: React.FC<{ x: number; base: number; h?: number; c?: string; tilt?: number; panel?: boolean }> = ({ x, base, h = 220, c = '#5A3A2A', tilt = 0, panel }) => (
+export const Cross: React.FC<{ x: number; base: number; h?: number; c?: string; tilt?: number; panel?: boolean }> = ({ x, base, h = 220, c = '#5A3A2A', tilt = 0, panel }) => (
   <g transform={`translate(${x} ${base}) rotate(${tilt})`}>
     <rect x={-14} y={-h} width={28} height={h} fill={c} stroke={INK} strokeWidth={5} />
     <rect x={-h * 0.32} y={-h * 0.78} width={h * 0.64} height={26} fill={c} stroke={INK} strokeWidth={5} />
@@ -97,14 +97,14 @@ const Cross: React.FC<{ x: number; base: number; h?: number; c?: string; tilt?: 
   </g>
 );
 /** A rounded headstone. */
-const Tomb: React.FC<{ x: number; base: number; w?: number; h?: number; c?: string; text?: string; tilt?: number }> = ({ x, base, w = 160, h = 220, c = '#8A8698', text, tilt = 0 }) => (
+export const Tomb: React.FC<{ x: number; base: number; w?: number; h?: number; c?: string; text?: string; tilt?: number }> = ({ x, base, w = 160, h = 220, c = '#8A8698', text, tilt = 0 }) => (
   <g transform={`translate(${x} ${base}) rotate(${tilt})`}>
     <path d={`M ${-w / 2} 0 L ${-w / 2} ${-h + w / 2} A ${w / 2} ${w / 2} 0 0 1 ${w / 2} ${-h + w / 2} L ${w / 2} 0 Z`} fill={c} stroke={INK} strokeWidth={6} />
     <path d={`M ${w / 2 - 14} -4 L ${w / 2 - 14} ${-h + w / 2}`} stroke="#000" strokeOpacity={0.2} strokeWidth={12} />
     {text ? <text y={-h * 0.45} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={w * 0.22} fill={INK} opacity={0.75}>{text}</text> : <g>{[0, 1].map((i) => <rect key={i} x={-w * 0.3} y={-h * 0.55 + i * 26} width={w * 0.6} height={8} fill={INK} opacity={0.35} />)}</g>}
   </g>
 );
-const Torch: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y, t, s = 1 }) => {
+export const Torch: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y, t, s = 1 }) => {
   const fl = 0.85 + 0.15 * Math.sin(t * 0.9) * Math.sin(t * 0.37);
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -114,16 +114,16 @@ const Torch: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y
     </g>
   );
 };
-const Cypress: React.FC<{ x: number; base: number; h?: number; c?: string }> = ({ x, base, h = 380, c = '#1E3A2A' }) => (
+export const Cypress: React.FC<{ x: number; base: number; h?: number; c?: string }> = ({ x, base, h = 380, c = '#1E3A2A' }) => (
   <g><path d={`M ${x} ${base - h} Q ${x + h * 0.16} ${base - h * 0.5} ${x + h * 0.1} ${base} L ${x - h * 0.1} ${base} Q ${x - h * 0.16} ${base - h * 0.5} ${x} ${base - h} Z`} fill={c} stroke={INK} strokeWidth={5} /><rect x={x - 8} y={base - 10} width={16} height={20} fill="#3A2A1A" /></g>
 );
-const Tree: React.FC<{ x: number; base: number; s?: number; c?: string }> = ({ x, base, s = 1, c = '#2E5A3A' }) => (
+export const Tree: React.FC<{ x: number; base: number; s?: number; c?: string }> = ({ x, base, s = 1, c = '#2E5A3A' }) => (
   <g transform={`translate(${x} ${base}) scale(${s})`}><rect x={-14} y={-160} width={28} height={160} fill="#4A3020" stroke={INK} strokeWidth={5} />
     {[[-60, -200, 80], [50, -210, 85], [0, -270, 95], [-20, -170, 70], [40, -160, 60]].map(([dx, dy, r], i) => <circle key={i} cx={dx} cy={dy} r={r} fill={c} stroke={INK} strokeWidth={5} />)}
     {[[-60, -200, 80], [50, -210, 85], [0, -270, 95]].map(([dx, dy, r], i) => <circle key={i} cx={dx} cy={dy} r={r - 8} fill={c} />)}</g>
 );
 /** A church with a spire and lit windows. */
-const Church: React.FC<{ x: number; base: number; s?: number; c?: string; t: number; wood?: boolean }> = ({ x, base, s = 1, c = '#5A5268', t, wood }) => (
+export const Church: React.FC<{ x: number; base: number; s?: number; c?: string; t: number; wood?: boolean }> = ({ x, base, s = 1, c = '#5A5268', t, wood }) => (
   <g transform={`translate(${x} ${base}) scale(${s})`}>
     <rect x={-200} y={-300} width={400} height={300} fill={c} stroke={INK} strokeWidth={7} />
     <path d="M -230 -300 L 0 -460 L 230 -300 Z" fill={wood ? '#4A2E1E' : '#3E3850'} stroke={INK} strokeWidth={7} />
@@ -136,7 +136,7 @@ const Church: React.FC<{ x: number; base: number; s?: number; c?: string; t: num
     <circle cy={-560} r={34} fill="#FFD27A" opacity={0.8} stroke={INK} strokeWidth={5} />
   </g>
 );
-const Coffin: React.FC<{ x: number; y: number; s?: number; rot?: number; c?: string; quill?: boolean }> = ({ x, y, s = 1, rot = 0, c = '#6A3E26', quill }) => (
+export const Coffin: React.FC<{ x: number; y: number; s?: number; rot?: number; c?: string; quill?: boolean }> = ({ x, y, s = 1, rot = 0, c = '#6A3E26', quill }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     <path d="M -180 -40 L -120 -70 L 180 -60 L 180 60 L -120 70 L -180 40 Z" fill={c} stroke={INK} strokeWidth={7} strokeLinejoin="round" />
     <path d="M -60 -10 L 60 -10 M 0 -40 L 0 30" stroke={GOLD} strokeWidth={10} strokeLinecap="round" />
@@ -172,7 +172,7 @@ const Ancient: React.FC<{ x: number; feet: number; s?: number; c?: string; helm?
   </g>
 );
 /** A Greek or Roman temple front. */
-const Temple: React.FC<{ x: number; base: number; s?: number; c?: string; n?: number; label?: string }> = ({ x, base, s = 1, c = '#E8E0D0', n = 6, label }) => (
+export const Temple: React.FC<{ x: number; base: number; s?: number; c?: string; n?: number; label?: string }> = ({ x, base, s = 1, c = '#E8E0D0', n = 6, label }) => (
   <g transform={`translate(${x} ${base}) scale(${s})`}>
     <path d="M -380 -520 L 0 -690 L 380 -520 Z" fill={c} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
     <rect x={-380} y={-520} width={760} height={46} fill={c} stroke={INK} strokeWidth={6} />
@@ -182,7 +182,7 @@ const Temple: React.FC<{ x: number; base: number; s?: number; c?: string; n?: nu
   </g>
 );
 /** A cart with a horse, piled with bones, lit by a lantern. */
-const Cart: React.FC<{ x: number; y: number; s?: number; t: number; seed: string }> = ({ x, y, s = 1, t, seed }) => (
+export const Cart: React.FC<{ x: number; y: number; s?: number; t: number; seed: string }> = ({ x, y, s = 1, t, seed }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <Bones x={0} y={-90} w={300} n={14} seed={seed} s={0.8} />
     <path d="M -170 -90 L 170 -90 L 150 -10 L -150 -10 Z" fill="#5A3A22" stroke={INK} strokeWidth={7} />
@@ -193,7 +193,7 @@ const Cart: React.FC<{ x: number; y: number; s?: number; t: number; seed: string
   </g>
 );
 /** A round Neolithic hut with smoke. */
-const Hut: React.FC<{ x: number; base: number; s?: number; t: number; lit?: boolean }> = ({ x, base, s = 1, t, lit = true }) => (
+export const Hut: React.FC<{ x: number; base: number; s?: number; t: number; lit?: boolean }> = ({ x, base, s = 1, t, lit = true }) => (
   <g transform={`translate(${x} ${base}) scale(${s})`}>
     <Smoke x={0} y={-260} t={t} s={0.7} c="#9A8AA0" />
     <path d="M -150 0 L -150 -110 L 150 -110 L 150 0 Z" fill="#9A6A42" stroke={INK} strokeWidth={6} />

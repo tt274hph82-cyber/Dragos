@@ -332,5 +332,3051 @@
    "text": "[angry] Asta e pe bune. Dă follow pentru mai multe povești nebune din istorie. Hai, pa!"
   }
  ],
- "voice_tempo": 1.12
+ "voice_tempo": 1.12,
+ "edit": [
+  {
+   "shot": "C1",
+   "at": "f:0",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C2",
+   "at": "Într",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C3",
+   "at": "peretele",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C4",
+   "at": "Și",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C5",
+   "at": "intră",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C6",
+   "at": "Sute",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C7",
+   "at": "din",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C8",
+   "at": "se",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C9",
+   "at": "Iar",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "C10",
+   "at": "alți",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C11",
+   "at": "își",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C12",
+   "at": "chiar",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C13",
+   "at": "Eu",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C14",
+   "at": "cine",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C15",
+   "at": "cimitirul",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C16",
+   "at": "Asta",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C17",
+   "at": "Hai",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "C18",
+   "at": "Foarte",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C19",
+   "at": "Acum",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C20",
+   "at": "în",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C21",
+   "at": "oamenii",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C22",
+   "at": "în",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C23",
+   "at": "Îi",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C24",
+   "at": "ca",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C25",
+   "at": "presărați",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C26",
+   "at": "alții",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C27",
+   "at": "Ce",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C28",
+   "at": "Că",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C29",
+   "at": "drumul",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C30",
+   "at": "într",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C31",
+   "at": "un",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C32",
+   "at": "pe",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C33",
+   "at": "Savanții",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C34",
+   "at": "sau",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C35",
+   "at": "Deci",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C36",
+   "at": "ori#2",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C37",
+   "at": "Alege",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C38",
+   "at": "Un",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "C39",
+   "at": "Cimitirul",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C40",
+   "at": "ani",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C41",
+   "at": "în#2",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C42",
+   "at": "Peștera",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C43",
+   "at": "Acum",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C44",
+   "at": "acolo",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C45",
+   "at": "De#2",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C46",
+   "at": "oamenii",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C47",
+   "at": "îți",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C48",
+   "at": "Acum",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C49",
+   "at": "exista",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C50",
+   "at": "intrai",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C51",
+   "at": "Iar",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C52",
+   "at": "Sub",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C53",
+   "at": "Fix",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C54",
+   "at": "Bunicul",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C55",
+   "at": "Iar",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C56",
+   "at": "îl",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C57",
+   "at": "și",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C58",
+   "at": "Imaginează",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C59",
+   "at": "vine",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C60",
+   "at": "bunicul",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C61",
+   "at": "Apoi",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "C62",
+   "at": "Mai",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C63",
+   "at": "Faraonii",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C64",
+   "at": "morminte",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C65",
+   "at": "străzi",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C66",
+   "at": "pentru",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C67",
+   "at": "Grecii",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C68",
+   "at": "necropolă",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C69",
+   "at": "orașul",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C70",
+   "at": "Cu",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C71",
+   "at": "Mâncare",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C72",
+   "at": "totul",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C73",
+   "at": "unde",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C74",
+   "at": "apar",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C75",
+   "at": "au",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C76",
+   "at": "Ți",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C77",
+   "at": "vine",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C78",
+   "at": "Asta",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C79",
+   "at": "Și",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "C80",
+   "at": "cuvântul",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C81",
+   "at": "Cimitir",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C82",
+   "at": "Și",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C83",
+   "at": "Dormitor",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C84",
+   "at": "Locul",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C85",
+   "at": "Primii",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C86",
+   "at": "morții",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C87",
+   "at": "până",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C88",
+   "at": "odihnească",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C89",
+   "at": "Nu",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C90",
+   "at": "dormi",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C91",
+   "at": "să",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C92",
+   "at": "Romanii",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "C93",
+   "at": "Pe",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C94",
+   "at": "au",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C95",
+   "at": "niciun",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C96",
+   "at": "Pentru",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C97",
+   "at": "pentru",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C98",
+   "at": "lumea",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C99",
+   "at": "toate",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C100",
+   "at": "pe",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C101",
+   "at": "Cea",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C102",
+   "at": "era",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C103",
+   "at": "Și",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C104",
+   "at": "Oprește",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C105",
+   "at": "Ca",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C106",
+   "at": "aici",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C107",
+   "at": "Primii",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C108",
+   "at": "catacombe",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C109",
+   "at": "pe",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C110",
+   "at": "sute",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C111",
+   "at": "Se",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C112",
+   "at": "acolo#2",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C113",
+   "at": "Să",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C114",
+   "at": "Apoi",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "C115",
+   "at": "Morții",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C116",
+   "at": "Lângă",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C117",
+   "at": "cât",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C118",
+   "at": "Cu",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C119",
+   "at": "Cei",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C120",
+   "at": "Cei",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C121",
+   "at": "Și",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C122",
+   "at": "groparii",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C123",
+   "at": "le",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C124",
+   "at": "În#2",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C125",
+   "at": "o",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C126",
+   "at": "Cu#2",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C127",
+   "at": "Iar",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C128",
+   "at": "vine",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C129",
+   "at": "moare",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C130",
+   "at": "Cimitirele",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C131",
+   "at": "Se",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C132",
+   "at": "Și",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C133",
+   "at": "oamenii",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C134",
+   "at": "Să",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "C135",
+   "at": "Cimitirul",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C136",
+   "at": "de",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C137",
+   "at": "Pământul",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C138",
+   "at": "Iar",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C139",
+   "at": "mirosul",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C140",
+   "at": "Și#2",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C141",
+   "at": "zidul",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C142",
+   "at": "Gata",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C143",
+   "at": "Dar",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C144",
+   "at": "Sub",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C145",
+   "at": "Kilometri",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C146",
+   "at": "timp",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C147",
+   "at": "căruțe",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C148",
+   "at": "În#2",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C149",
+   "at": "Așa",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C150",
+   "at": "șase",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C151",
+   "at": "aranjate",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C152",
+   "at": "Și#2",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C153",
+   "at": "atracție",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C154",
+   "at": "Ăsta",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C155",
+   "at": "Și",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "C156",
+   "at": "În",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C157",
+   "at": "un",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C158",
+   "at": "Père",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C159",
+   "at": "Cu",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C160",
+   "at": "statui",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C161",
+   "at": "morminte",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C162",
+   "at": "Practic",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C163",
+   "at": "Doar",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C164",
+   "at": "Era",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C165",
+   "at": "lumea",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C166",
+   "at": "Așa",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C167",
+   "at": "în",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C168",
+   "at": "rămășițele",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C169",
+   "at": "Molière",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C170",
+   "at": "toată",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C171",
+   "at": "peste",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C172",
+   "at": "Prima",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C173",
+   "at": "Și",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C174",
+   "at": "în",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C175",
+   "at": "în",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C176",
+   "at": "Lumea",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C177",
+   "at": "pentru",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C178",
+   "at": "hoții",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "C179",
+   "at": "Școlile",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C180",
+   "at": "unii",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C181",
+   "at": "În",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C182",
+   "at": "cuști",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C183",
+   "at": "să#2",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C184",
+   "at": "s",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C185",
+   "at": "trăgeai",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C186",
+   "at": "vine#2",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C187",
+   "at": "Dar",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C188",
+   "at": "Și",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "C189",
+   "at": "cu",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C190",
+   "at": "și",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C191",
+   "at": "În",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C192",
+   "at": "apare",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C193",
+   "at": "pe",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C194",
+   "at": "Acolo",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C195",
+   "at": "Iar",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C196",
+   "at": "la",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C197",
+   "at": "Cimitirul",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C198",
+   "at": "Prin",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C199",
+   "at": "un",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C200",
+   "at": "vopsite",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C201",
+   "at": "cu",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C202",
+   "at": "Sunt#2",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C203",
+   "at": "despre#2",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C204",
+   "at": "despre",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C205",
+   "at": "Singurul",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C206",
+   "at": "Asta",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C207",
+   "at": "Azi",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "C208",
+   "at": "locurile",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C209",
+   "at": "În",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C210",
+   "at": "mulți",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C211",
+   "at": "oasele",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C212",
+   "at": "În",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C213",
+   "at": "de",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C214",
+   "at": "Nu",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C215",
+   "at": "În",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C216",
+   "at": "cu",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C217",
+   "at": "Iar",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C218",
+   "at": "care",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C219",
+   "at": "urna",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C220",
+   "at": "Te",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C221",
+   "at": "Recapitulăm",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "C222",
+   "at": "întâi",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C223",
+   "at": "apoi#2",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C224",
+   "at": "apoi#2",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C225",
+   "at": "și",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C226",
+   "at": "Nimeni",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C227",
+   "at": "L",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C228",
+   "at": "ca",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C229",
+   "at": "Data",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C230",
+   "at": "un#2",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C231",
+   "at": "Și",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C232",
+   "at": "Asta",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C233",
+   "at": "Dă",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C234",
+   "at": "Hai",
+   "cam": "push",
+   "tr": "ghost"
+  }
+ ],
+ "shots": [
+  {
+   "id": "C1",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C1"
+  },
+  {
+   "id": "C2",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C2"
+  },
+  {
+   "id": "C3",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C3"
+  },
+  {
+   "id": "C4",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C4"
+  },
+  {
+   "id": "C5",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C5"
+  },
+  {
+   "id": "C6",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C6"
+  },
+  {
+   "id": "C7",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C7"
+  },
+  {
+   "id": "C8",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C8"
+  },
+  {
+   "id": "C9",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C9"
+  },
+  {
+   "id": "C10",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C10"
+  },
+  {
+   "id": "C11",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C11"
+  },
+  {
+   "id": "C12",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C12"
+  },
+  {
+   "id": "C13",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C13"
+  },
+  {
+   "id": "C14",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C14"
+  },
+  {
+   "id": "C15",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C15"
+  },
+  {
+   "id": "C16",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C16"
+  },
+  {
+   "id": "C17",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C17"
+  },
+  {
+   "id": "C18",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C18"
+  },
+  {
+   "id": "C19",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C19"
+  },
+  {
+   "id": "C20",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C20"
+  },
+  {
+   "id": "C21",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C21"
+  },
+  {
+   "id": "C22",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C22"
+  },
+  {
+   "id": "C23",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C23"
+  },
+  {
+   "id": "C24",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C24"
+  },
+  {
+   "id": "C25",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C25"
+  },
+  {
+   "id": "C26",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C26"
+  },
+  {
+   "id": "C27",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C27"
+  },
+  {
+   "id": "C28",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C28"
+  },
+  {
+   "id": "C29",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C29"
+  },
+  {
+   "id": "C30",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C30"
+  },
+  {
+   "id": "C31",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C31"
+  },
+  {
+   "id": "C32",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C32"
+  },
+  {
+   "id": "C33",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C33"
+  },
+  {
+   "id": "C34",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C34"
+  },
+  {
+   "id": "C35",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C35"
+  },
+  {
+   "id": "C36",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C36"
+  },
+  {
+   "id": "C37",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C37"
+  },
+  {
+   "id": "C38",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C38"
+  },
+  {
+   "id": "C39",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C39"
+  },
+  {
+   "id": "C40",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C40"
+  },
+  {
+   "id": "C41",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C41"
+  },
+  {
+   "id": "C42",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C42"
+  },
+  {
+   "id": "C43",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C43"
+  },
+  {
+   "id": "C44",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C44"
+  },
+  {
+   "id": "C45",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C45"
+  },
+  {
+   "id": "C46",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C46"
+  },
+  {
+   "id": "C47",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C47"
+  },
+  {
+   "id": "C48",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C48"
+  },
+  {
+   "id": "C49",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C49"
+  },
+  {
+   "id": "C50",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C50"
+  },
+  {
+   "id": "C51",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C51"
+  },
+  {
+   "id": "C52",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C52"
+  },
+  {
+   "id": "C53",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C53"
+  },
+  {
+   "id": "C54",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C54"
+  },
+  {
+   "id": "C55",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C55"
+  },
+  {
+   "id": "C56",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C56"
+  },
+  {
+   "id": "C57",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C57"
+  },
+  {
+   "id": "C58",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C58"
+  },
+  {
+   "id": "C59",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C59"
+  },
+  {
+   "id": "C60",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C60"
+  },
+  {
+   "id": "C61",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C61"
+  },
+  {
+   "id": "C62",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C62"
+  },
+  {
+   "id": "C63",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C63"
+  },
+  {
+   "id": "C64",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C64"
+  },
+  {
+   "id": "C65",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C65"
+  },
+  {
+   "id": "C66",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C66"
+  },
+  {
+   "id": "C67",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C67"
+  },
+  {
+   "id": "C68",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C68"
+  },
+  {
+   "id": "C69",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C69"
+  },
+  {
+   "id": "C70",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C70"
+  },
+  {
+   "id": "C71",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C71"
+  },
+  {
+   "id": "C72",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C72"
+  },
+  {
+   "id": "C73",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C73"
+  },
+  {
+   "id": "C74",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C74"
+  },
+  {
+   "id": "C75",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C75"
+  },
+  {
+   "id": "C76",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C76"
+  },
+  {
+   "id": "C77",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C77"
+  },
+  {
+   "id": "C78",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C78"
+  },
+  {
+   "id": "C79",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C79"
+  },
+  {
+   "id": "C80",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C80"
+  },
+  {
+   "id": "C81",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C81"
+  },
+  {
+   "id": "C82",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C82"
+  },
+  {
+   "id": "C83",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C83"
+  },
+  {
+   "id": "C84",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C84"
+  },
+  {
+   "id": "C85",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C85"
+  },
+  {
+   "id": "C86",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C86"
+  },
+  {
+   "id": "C87",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C87"
+  },
+  {
+   "id": "C88",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C88"
+  },
+  {
+   "id": "C89",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C89"
+  },
+  {
+   "id": "C90",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C90"
+  },
+  {
+   "id": "C91",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C91"
+  },
+  {
+   "id": "C92",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C92"
+  },
+  {
+   "id": "C93",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C93"
+  },
+  {
+   "id": "C94",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C94"
+  },
+  {
+   "id": "C95",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C95"
+  },
+  {
+   "id": "C96",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C96"
+  },
+  {
+   "id": "C97",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C97"
+  },
+  {
+   "id": "C98",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C98"
+  },
+  {
+   "id": "C99",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C99"
+  },
+  {
+   "id": "C100",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C100"
+  },
+  {
+   "id": "C101",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C101"
+  },
+  {
+   "id": "C102",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C102"
+  },
+  {
+   "id": "C103",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C103"
+  },
+  {
+   "id": "C104",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C104"
+  },
+  {
+   "id": "C105",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C105"
+  },
+  {
+   "id": "C106",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C106"
+  },
+  {
+   "id": "C107",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C107"
+  },
+  {
+   "id": "C108",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C108"
+  },
+  {
+   "id": "C109",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C109"
+  },
+  {
+   "id": "C110",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C110"
+  },
+  {
+   "id": "C111",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C111"
+  },
+  {
+   "id": "C112",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C112"
+  },
+  {
+   "id": "C113",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C113"
+  },
+  {
+   "id": "C114",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C114"
+  },
+  {
+   "id": "C115",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C115"
+  },
+  {
+   "id": "C116",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C116"
+  },
+  {
+   "id": "C117",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C117"
+  },
+  {
+   "id": "C118",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C118"
+  },
+  {
+   "id": "C119",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C119"
+  },
+  {
+   "id": "C120",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C120"
+  },
+  {
+   "id": "C121",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C121"
+  },
+  {
+   "id": "C122",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C122"
+  },
+  {
+   "id": "C123",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C123"
+  },
+  {
+   "id": "C124",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C124"
+  },
+  {
+   "id": "C125",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C125"
+  },
+  {
+   "id": "C126",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C126"
+  },
+  {
+   "id": "C127",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C127"
+  },
+  {
+   "id": "C128",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C128"
+  },
+  {
+   "id": "C129",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C129"
+  },
+  {
+   "id": "C130",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C130"
+  },
+  {
+   "id": "C131",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C131"
+  },
+  {
+   "id": "C132",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C132"
+  },
+  {
+   "id": "C133",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C133"
+  },
+  {
+   "id": "C134",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C134"
+  },
+  {
+   "id": "C135",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C135"
+  },
+  {
+   "id": "C136",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C136"
+  },
+  {
+   "id": "C137",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C137"
+  },
+  {
+   "id": "C138",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C138"
+  },
+  {
+   "id": "C139",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C139"
+  },
+  {
+   "id": "C140",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C140"
+  },
+  {
+   "id": "C141",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C141"
+  },
+  {
+   "id": "C142",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C142"
+  },
+  {
+   "id": "C143",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C143"
+  },
+  {
+   "id": "C144",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C144"
+  },
+  {
+   "id": "C145",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C145"
+  },
+  {
+   "id": "C146",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C146"
+  },
+  {
+   "id": "C147",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C147"
+  },
+  {
+   "id": "C148",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C148"
+  },
+  {
+   "id": "C149",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C149"
+  },
+  {
+   "id": "C150",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C150"
+  },
+  {
+   "id": "C151",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C151"
+  },
+  {
+   "id": "C152",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C152"
+  },
+  {
+   "id": "C153",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C153"
+  },
+  {
+   "id": "C154",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C154"
+  },
+  {
+   "id": "C155",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C155"
+  },
+  {
+   "id": "C156",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C156"
+  },
+  {
+   "id": "C157",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C157"
+  },
+  {
+   "id": "C158",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C158"
+  },
+  {
+   "id": "C159",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C159"
+  },
+  {
+   "id": "C160",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C160"
+  },
+  {
+   "id": "C161",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C161"
+  },
+  {
+   "id": "C162",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C162"
+  },
+  {
+   "id": "C163",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C163"
+  },
+  {
+   "id": "C164",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C164"
+  },
+  {
+   "id": "C165",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C165"
+  },
+  {
+   "id": "C166",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C166"
+  },
+  {
+   "id": "C167",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C167"
+  },
+  {
+   "id": "C168",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C168"
+  },
+  {
+   "id": "C169",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C169"
+  },
+  {
+   "id": "C170",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C170"
+  },
+  {
+   "id": "C171",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C171"
+  },
+  {
+   "id": "C172",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C172"
+  },
+  {
+   "id": "C173",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C173"
+  },
+  {
+   "id": "C174",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C174"
+  },
+  {
+   "id": "C175",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C175"
+  },
+  {
+   "id": "C176",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C176"
+  },
+  {
+   "id": "C177",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C177"
+  },
+  {
+   "id": "C178",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C178"
+  },
+  {
+   "id": "C179",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C179"
+  },
+  {
+   "id": "C180",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C180"
+  },
+  {
+   "id": "C181",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C181"
+  },
+  {
+   "id": "C182",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C182"
+  },
+  {
+   "id": "C183",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C183"
+  },
+  {
+   "id": "C184",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C184"
+  },
+  {
+   "id": "C185",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C185"
+  },
+  {
+   "id": "C186",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C186"
+  },
+  {
+   "id": "C187",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C187"
+  },
+  {
+   "id": "C188",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C188"
+  },
+  {
+   "id": "C189",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C189"
+  },
+  {
+   "id": "C190",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C190"
+  },
+  {
+   "id": "C191",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C191"
+  },
+  {
+   "id": "C192",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C192"
+  },
+  {
+   "id": "C193",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C193"
+  },
+  {
+   "id": "C194",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C194"
+  },
+  {
+   "id": "C195",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C195"
+  },
+  {
+   "id": "C196",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C196"
+  },
+  {
+   "id": "C197",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C197"
+  },
+  {
+   "id": "C198",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C198"
+  },
+  {
+   "id": "C199",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C199"
+  },
+  {
+   "id": "C200",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C200"
+  },
+  {
+   "id": "C201",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C201"
+  },
+  {
+   "id": "C202",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C202"
+  },
+  {
+   "id": "C203",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C203"
+  },
+  {
+   "id": "C204",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C204"
+  },
+  {
+   "id": "C205",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C205"
+  },
+  {
+   "id": "C206",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C206"
+  },
+  {
+   "id": "C207",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C207"
+  },
+  {
+   "id": "C208",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C208"
+  },
+  {
+   "id": "C209",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C209"
+  },
+  {
+   "id": "C210",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C210"
+  },
+  {
+   "id": "C211",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C211"
+  },
+  {
+   "id": "C212",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C212"
+  },
+  {
+   "id": "C213",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C213"
+  },
+  {
+   "id": "C214",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C214"
+  },
+  {
+   "id": "C215",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C215"
+  },
+  {
+   "id": "C216",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C216"
+  },
+  {
+   "id": "C217",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C217"
+  },
+  {
+   "id": "C218",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C218"
+  },
+  {
+   "id": "C219",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C219"
+  },
+  {
+   "id": "C220",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C220"
+  },
+  {
+   "id": "C221",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C221"
+  },
+  {
+   "id": "C222",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C222"
+  },
+  {
+   "id": "C223",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C223"
+  },
+  {
+   "id": "C224",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C224"
+  },
+  {
+   "id": "C225",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C225"
+  },
+  {
+   "id": "C226",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C226"
+  },
+  {
+   "id": "C227",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C227"
+  },
+  {
+   "id": "C228",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C228"
+  },
+  {
+   "id": "C229",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C229"
+  },
+  {
+   "id": "C230",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C230"
+  },
+  {
+   "id": "C231",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C231"
+  },
+  {
+   "id": "C232",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C232"
+  },
+  {
+   "id": "C233",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C233"
+  },
+  {
+   "id": "C234",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "C234"
+  }
+ ]
 }

@@ -1,0 +1,4460 @@
+{
+ "slug": "cimitire-long",
+ "title": "CINE A INVENTAT CIMITIRELE?",
+ "fps": 30,
+ "total": 16857,
+ "segments": [
+  {
+   "shot": "C1",
+   "a": 0,
+   "b": 82.0,
+   "t0": 0,
+   "t1": 82.0,
+   "line": "Paris, 1780.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C2",
+   "a": 82.0,
+   "b": 114.0,
+   "t0": 0,
+   "t1": 32.0,
+   "line": "Într- o noapte,",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C3",
+   "a": 114.0,
+   "b": 174.0,
+   "t0": 0,
+   "t1": 60.0,
+   "line": "peretele unei pivnițe se surpă.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C4",
+   "a": 174.0,
+   "b": 217.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "Și prin gaura din zid",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C5",
+   "a": 217.0,
+   "b": 285.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "intră în casă… morții.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C6",
+   "a": 285.0,
+   "b": 319.0,
+   "t0": 0,
+   "t1": 34.0,
+   "line": "Sute de cadavre,",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C7",
+   "a": 319.0,
+   "b": 368.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "din cimitirul de alături, care",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C8",
+   "a": 368.0,
+   "b": 425.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "se umpluse până la refuz.",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C9",
+   "a": 425.0,
+   "b": 488.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "Iar cu nouă mii de ani înainte,",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "C10",
+   "a": 488.0,
+   "b": 507.0,
+   "t0": 0,
+   "t1": 19.0,
+   "line": "alți oameni",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C11",
+   "a": 507.0,
+   "b": 537.0,
+   "t0": 0,
+   "t1": 30.0,
+   "line": "își îngropau morții",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C12",
+   "a": 537.0,
+   "b": 601.0,
+   "t0": 0,
+   "t1": 64.0,
+   "line": "chiar sub patul în care dormeau.",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C13",
+   "a": 601.0,
+   "b": 682.0,
+   "t0": 0,
+   "t1": 81.0,
+   "line": "Eu sunt Nea Vasile, și azi îți spun",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C14",
+   "a": 682.0,
+   "b": 787.0,
+   "t0": 0,
+   "t1": 105.0,
+   "line": "cine a inventat cimitirele. Și de ce, la propriu,",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C15",
+   "a": 787.0,
+   "b": 844.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "cimitirul e un dormitor.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C16",
+   "a": 844.0,
+   "b": 877.0,
+   "t0": 0,
+   "t1": 33.0,
+   "line": "Asta e pe bune.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C17",
+   "a": 877.0,
+   "b": 931.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "Hai să începem cu începutul.",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "C18",
+   "a": 931.0,
+   "b": 976.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "Foarte de la început.",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C19",
+   "a": 976.0,
+   "b": 1043.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "Acum mai bine de o sută de mii de ani,",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C20",
+   "a": 1043.0,
+   "b": 1105.0,
+   "t0": 0,
+   "t1": 62.0,
+   "line": "în peșterile din Israelul de azi,",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C21",
+   "a": 1105.0,
+   "b": 1175.0,
+   "t0": 0,
+   "t1": 70.0,
+   "line": "oamenii nu- și mai lăsau morții pur și simplu",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C22",
+   "a": 1175.0,
+   "b": 1194.0,
+   "t0": 0,
+   "t1": 19.0,
+   "line": "în urmă.",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C23",
+   "a": 1194.0,
+   "b": 1257.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "Îi puneau într- o groapă, ghemuiți,",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C24",
+   "a": 1257.0,
+   "b": 1325.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "ca pe cineva care doarme. Unii erau",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C25",
+   "a": 1325.0,
+   "b": 1386.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "presărați cu praf roșu de ocru,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C26",
+   "a": 1386.0,
+   "b": 1457.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "alții aveau lângă ei coarne de cerb.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C27",
+   "a": 1457.0,
+   "b": 1490.0,
+   "t0": 0,
+   "t1": 33.0,
+   "line": "Ce înseamnă asta?",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C28",
+   "a": 1490.0,
+   "b": 1581.0,
+   "t0": 0,
+   "t1": 91.0,
+   "line": "Că cineva i- a iubit. Și că cineva a crezut că",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C29",
+   "a": 1581.0,
+   "b": 1647.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "drumul nu se termină aici. Iar",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C30",
+   "a": 1647.0,
+   "b": 1689.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "într- o peșteră din Irak,",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C31",
+   "a": 1689.0,
+   "b": 1759.0,
+   "t0": 0,
+   "t1": 70.0,
+   "line": "un om de Neanderthal pare să fi fost îngropat",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C32",
+   "a": 1759.0,
+   "b": 1802.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "pe un pat de flori.",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C33",
+   "a": 1802.0,
+   "b": 1905.0,
+   "t0": 0,
+   "t1": 103.0,
+   "line": "Savanții încă se ceartă dacă florile au fost puse de oameni",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C34",
+   "a": 1905.0,
+   "b": 1954.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "sau aduse de rozătoare.",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C35",
+   "a": 1954.0,
+   "b": 2053.0,
+   "t0": 0,
+   "t1": 99.0,
+   "line": "Deci ori era primul buchet de înmormântare din istorie,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C36",
+   "a": 2053.0,
+   "b": 2118.0,
+   "t0": 0,
+   "t1": 65.0,
+   "line": "ori un șoarece cu simț artistic.",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C37",
+   "a": 2118.0,
+   "b": 2142.0,
+   "t0": 0,
+   "t1": 24.0,
+   "line": "Alege tu.",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C38",
+   "a": 2142.0,
+   "b": 2215.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "Un mormânt nu e încă un cimitir.",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "C39",
+   "a": 2215.0,
+   "b": 2303.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "Cimitirul înseamnă mulți morți la un loc,",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C40",
+   "a": 2303.0,
+   "b": 2422.0,
+   "t0": 0,
+   "t1": 119.0,
+   "line": "ani la rând, în același loc. Și unul dintre cele mai vechi e",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C41",
+   "a": 2422.0,
+   "b": 2488.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "în Maroc, într- o peșteră numită",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C42",
+   "a": 2488.0,
+   "b": 2538.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "Peștera Porumbeilor.",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C43",
+   "a": 2538.0,
+   "b": 2599.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "Acum vreo cincisprezece mii de ani,",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C44",
+   "a": 2599.0,
+   "b": 2672.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "acolo au fost îngropați zeci de oameni.",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C45",
+   "a": 2672.0,
+   "b": 2716.0,
+   "t0": 0,
+   "t1": 44.0,
+   "line": "De ce atunci? Pentru că",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C46",
+   "a": 2716.0,
+   "b": 2841.0,
+   "t0": 0,
+   "t1": 125.0,
+   "line": "oamenii începeau să stea mai mult într- un loc. Și când stai într- un loc,",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C47",
+   "a": 2841.0,
+   "b": 2899.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "îți îngropi morții lângă tine.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C48",
+   "a": 2899.0,
+   "b": 2984.0,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "Acum vreo nouă mii de ani, în Turcia de azi,",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C49",
+   "a": 2984.0,
+   "b": 3114.0,
+   "t0": 0,
+   "t1": 130.0,
+   "line": "exista un oraș fără străzi. Casele erau lipite una de alta și",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C50",
+   "a": 3114.0,
+   "b": 3184.0,
+   "t0": 0,
+   "t1": 70.0,
+   "line": "intrai pe acoperiș, cu scara.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C51",
+   "a": 3184.0,
+   "b": 3215.0,
+   "t0": 0,
+   "t1": 31.0,
+   "line": "Iar morții?",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C52",
+   "a": 3215.0,
+   "b": 3243.0,
+   "t0": 0,
+   "t1": 28.0,
+   "line": "Sub podea.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C53",
+   "a": 3243.0,
+   "b": 3324.0,
+   "t0": 0,
+   "t1": 81.0,
+   "line": "Fix sub platforma pe care dormea familia.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C54",
+   "a": 3324.0,
+   "b": 3440.0,
+   "t0": 0,
+   "t1": 116.0,
+   "line": "Bunicul, părinții, uneori și copiii, toți sub pat.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C55",
+   "a": 3440.0,
+   "b": 3523.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "Iar unii mai scoteau din când în când craniul,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C56",
+   "a": 3523.0,
+   "b": 3555.0,
+   "t0": 0,
+   "t1": 32.0,
+   "line": "îl tencuiau",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C57",
+   "a": 3555.0,
+   "b": 3613.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "și îl puneau la loc de cinste.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C58",
+   "a": 3613.0,
+   "b": 3648.0,
+   "t0": 0,
+   "t1": 35.0,
+   "line": "Imaginează- ți:",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C59",
+   "a": 3648.0,
+   "b": 3752.0,
+   "t0": 0,
+   "t1": 104.0,
+   "line": "vine soacra în vizită, și tu îi zici„ stai liniștită,",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C60",
+   "a": 3752.0,
+   "b": 3836.0,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "bunicul e sub pat, n- are cum să deranjeze”.",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C61",
+   "a": 3836.0,
+   "b": 3945.0,
+   "t0": 0,
+   "t1": 109.0,
+   "line": "Apoi vin egiptenii, care iau moartea foarte în serios.",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "C62",
+   "a": 3945.0,
+   "b": 4007.0,
+   "t0": 0,
+   "t1": 62.0,
+   "line": "Mai în serios decât viața, uneori.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C63",
+   "a": 4007.0,
+   "b": 4047.0,
+   "t0": 0,
+   "t1": 40.0,
+   "line": "Faraonii își construiau",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C64",
+   "a": 4047.0,
+   "b": 4158.0,
+   "t0": 0,
+   "t1": 111.0,
+   "line": "morminte cât un munte: piramidele. Iar alături,",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C65",
+   "a": 4158.0,
+   "b": 4204.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "străzi întregi de morminte",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C66",
+   "a": 4204.0,
+   "b": 4261.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "pentru nobili și slujitori.",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C67",
+   "a": 4261.0,
+   "b": 4329.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "Grecii au și un cuvânt pentru asta:",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C68",
+   "a": 4329.0,
+   "b": 4409.0,
+   "t0": 0,
+   "t1": 80.0,
+   "line": "necropolă. Adică, pe românește,",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C69",
+   "a": 4409.0,
+   "b": 4455.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "orașul morților.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C70",
+   "a": 4455.0,
+   "b": 4540.0,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "Cu străzi, cu case, cu provizii.",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C71",
+   "a": 4540.0,
+   "b": 4619.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "Mâncare, mobilă, bijuterii,",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C72",
+   "a": 4619.0,
+   "b": 4717.0,
+   "t0": 0,
+   "t1": 98.0,
+   "line": "totul pentru viața de după. Și, normal,",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C73",
+   "a": 4717.0,
+   "b": 4751.0,
+   "t0": 0,
+   "t1": 34.0,
+   "line": "unde e comoară,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C74",
+   "a": 4751.0,
+   "b": 4853.0,
+   "t0": 0,
+   "t1": 102.0,
+   "line": "apar și hoții. Aproape toate mormintele faraonilor",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C75",
+   "a": 4853.0,
+   "b": 4932.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "au fost jefuite încă din vremea lor.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C76",
+   "a": 4932.0,
+   "b": 5007.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "Ți- ai făcut piramidă de douăzeci de ani și",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C77",
+   "a": 5007.0,
+   "b": 5068.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "vine unul cu o lopată într- o noapte.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C78",
+   "a": 5068.0,
+   "b": 5123.0,
+   "t0": 0,
+   "t1": 55.0,
+   "line": "Asta da investiție.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C79",
+   "a": 5123.0,
+   "b": 5201.0,
+   "t0": 0,
+   "t1": 78.0,
+   "line": "Și acum vine partea mea preferată:",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "C80",
+   "a": 5201.0,
+   "b": 5235.0,
+   "t0": 0,
+   "t1": 34.0,
+   "line": "cuvântul.",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C81",
+   "a": 5235.0,
+   "b": 5335.0,
+   "t0": 0,
+   "t1": 100.0,
+   "line": "Cimitir vine din grecescul koimeterion.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C82",
+   "a": 5335.0,
+   "b": 5375.0,
+   "t0": 0,
+   "t1": 40.0,
+   "line": "Și știi ce înseamnă?",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C83",
+   "a": 5375.0,
+   "b": 5410.0,
+   "t0": 0,
+   "t1": 35.0,
+   "line": "Dormitor.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C84",
+   "a": 5410.0,
+   "b": 5453.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "Locul unde dormi.",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C85",
+   "a": 5453.0,
+   "b": 5550.0,
+   "t0": 0,
+   "t1": 97.0,
+   "line": "Primii creștini au luat cuvântul pentru că ei credeau că",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C86",
+   "a": 5550.0,
+   "b": 5592.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "morții doar dorm,",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C87",
+   "a": 5592.0,
+   "b": 5725.0,
+   "t0": 0,
+   "t1": 133.0,
+   "line": "până la învierea de la sfârșitul lumii. De- asta se zice și azi„",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C88",
+   "a": 5725.0,
+   "b": 5760.0,
+   "t0": 0,
+   "t1": 35.0,
+   "line": "odihnească- se în pace”.",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C89",
+   "a": 5760.0,
+   "b": 5922.0,
+   "t0": 0,
+   "t1": 162.0,
+   "line": "Nu„ s- a terminat”, ci„ doarme”. Deci data viitoare când cineva îți zice că",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C90",
+   "a": 5922.0,
+   "b": 5957.0,
+   "t0": 0,
+   "t1": 35.0,
+   "line": "dormi ca un mort,",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C91",
+   "a": 5957.0,
+   "b": 6045.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "să știi că, tehnic, e un compliment.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C92",
+   "a": 6045.0,
+   "b": 6101.0,
+   "t0": 0,
+   "t1": 56.0,
+   "line": "Romanii erau mai practici.",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "C93",
+   "a": 6101.0,
+   "b": 6174.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "Pe la 450 înainte de Hristos,",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C94",
+   "a": 6174.0,
+   "b": 6223.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "au scris o lege clară:",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C95",
+   "a": 6223.0,
+   "b": 6350.0,
+   "t0": 0,
+   "t1": 127.0,
+   "line": "niciun mort nu se îngroapă și nu se arde în oraș. De ce?",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C96",
+   "a": 6350.0,
+   "b": 6385.0,
+   "t0": 0,
+   "t1": 35.0,
+   "line": "Pentru igienă,",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C97",
+   "a": 6385.0,
+   "b": 6431.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "pentru foc, și pentru că",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C98",
+   "a": 6431.0,
+   "b": 6496.0,
+   "t0": 0,
+   "t1": 65.0,
+   "line": "lumea se temea de morți. Așa că",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C99",
+   "a": 6496.0,
+   "b": 6561.0,
+   "t0": 0,
+   "t1": 65.0,
+   "line": "toate mormintele s- au mutat afară,",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C100",
+   "a": 6561.0,
+   "b": 6607.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "pe marginea drumurilor.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C101",
+   "a": 6607.0,
+   "b": 6671.0,
+   "t0": 0,
+   "t1": 64.0,
+   "line": "Cea mai celebră, Via Appia,",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C102",
+   "a": 6671.0,
+   "b": 6767.0,
+   "t0": 0,
+   "t1": 96.0,
+   "line": "era plină de morminte, kilometri întregi.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C103",
+   "a": 6767.0,
+   "b": 6848.0,
+   "t0": 0,
+   "t1": 81.0,
+   "line": "Și pe pietre scria ceva de genul:„",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C104",
+   "a": 6848.0,
+   "b": 6933.0,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "Oprește- te, călătorule, și citește cine am fost.”",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C105",
+   "a": 6933.0,
+   "b": 7090.0,
+   "t0": 0,
+   "t1": 157.0,
+   "line": "Ca panourile publicitare de pe autostradă, doar că în loc de„ credit rapid” scria„",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C106",
+   "a": 7090.0,
+   "b": 7174.0,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "aici zace Marcus, un om bun”.",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C107",
+   "a": 7174.0,
+   "b": 7280.0,
+   "t0": 0,
+   "t1": 106.0,
+   "line": "Primii creștini din Roma au săpat, în afara orașului,",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C108",
+   "a": 7280.0,
+   "b": 7354.0,
+   "t0": 0,
+   "t1": 74.0,
+   "line": "catacombe: galerii sub pământ,",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C109",
+   "a": 7354.0,
+   "b": 7397.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "pe mai multe etaje,",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C110",
+   "a": 7397.0,
+   "b": 7482.0,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "sute de kilometri în total, după unele estimări.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C111",
+   "a": 7482.0,
+   "b": 7582.0,
+   "t0": 0,
+   "t1": 100.0,
+   "line": "Se zice că se ascundeau acolo de persecuții. De fapt,",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C112",
+   "a": 7582.0,
+   "b": 7690.0,
+   "t0": 0,
+   "t1": 108.0,
+   "line": "acolo își îngropau morții și țineau slujbe de pomenire.",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C113",
+   "a": 7690.0,
+   "b": 7757.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "Să locuiască acolo? Nu prea.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C114",
+   "a": 7757.0,
+   "b": 7882.0,
+   "t0": 0,
+   "t1": 125.0,
+   "line": "Apoi creștinismul câștigă, și totul se întoarce pe dos.",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "C115",
+   "a": 7882.0,
+   "b": 7950.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "Morții se mută înapoi în oraș.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C116",
+   "a": 7950.0,
+   "b": 8063.0,
+   "t0": 0,
+   "t1": 113.0,
+   "line": "Lângă biserică. Pentru că toată lumea voia să fie îngropată",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C117",
+   "a": 8063.0,
+   "b": 8132.0,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "cât mai aproape de sfinți și de altar.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C118",
+   "a": 8132.0,
+   "b": 8210.0,
+   "t0": 0,
+   "t1": 78.0,
+   "line": "Cu cât mai aproape, cu atât mai bine.",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C119",
+   "a": 8210.0,
+   "b": 8322.0,
+   "t0": 0,
+   "t1": 112.0,
+   "line": "Cei bogați își cumpărau loc chiar în biserică, sub podea.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C120",
+   "a": 8322.0,
+   "b": 8375.0,
+   "t0": 0,
+   "t1": 53.0,
+   "line": "Cei săraci, în curte.",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C121",
+   "a": 8375.0,
+   "b": 8433.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "Și curtea se umplea. Așa că",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C122",
+   "a": 8433.0,
+   "b": 8494.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "groparii scoteau oasele vechi și",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C123",
+   "a": 8494.0,
+   "b": 8582.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "le puneau în case speciale: osuare.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C124",
+   "a": 8582.0,
+   "b": 8636.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "În Cehia există și azi",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C125",
+   "a": 8636.0,
+   "b": 8737.0,
+   "t0": 0,
+   "t1": 101.0,
+   "line": "o capelă decorată cu oasele a zeci de mii de oameni.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C126",
+   "a": 8737.0,
+   "b": 8825.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "Cu un candelabru făcut din oase. Pe bune.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C127",
+   "a": 8825.0,
+   "b": 8898.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "Iar în 1347",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C128",
+   "a": 8898.0,
+   "b": 8968.0,
+   "t0": 0,
+   "t1": 70.0,
+   "line": "vine ciuma neagră. În câțiva ani",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C129",
+   "a": 8968.0,
+   "b": 9061.0,
+   "t0": 0,
+   "t1": 93.0,
+   "line": "moare cam o treime din Europa, poate chiar mai mult.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C130",
+   "a": 9061.0,
+   "b": 9119.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "Cimitirele nu mai fac față.",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C131",
+   "a": 9119.0,
+   "b": 9235.0,
+   "t0": 0,
+   "t1": 116.0,
+   "line": "Se sapă gropi comune, uriașe, la marginea orașelor.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C132",
+   "a": 9235.0,
+   "b": 9325.0,
+   "t0": 0,
+   "t1": 90.0,
+   "line": "Și aici apare marea problemă a cimitirelor, frate:",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C133",
+   "a": 9325.0,
+   "b": 9427.0,
+   "t0": 0,
+   "t1": 102.0,
+   "line": "oamenii mor în fiecare zi, dar pământul nu crește.",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C134",
+   "a": 9427.0,
+   "b": 9509.0,
+   "t0": 0,
+   "t1": 82.0,
+   "line": "Să ne întoarcem la Paris. În mijlocul orașului era",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "C135",
+   "a": 9509.0,
+   "b": 9575.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "Cimitirul Inocenților, unde se îngropa",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C136",
+   "a": 9575.0,
+   "b": 9618.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "de vreo opt sute de ani.",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C137",
+   "a": 9618.0,
+   "b": 9732.0,
+   "t0": 0,
+   "t1": 114.0,
+   "line": "Pământul se ridicase cu câțiva metri peste stradă, numai din morți.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C138",
+   "a": 9732.0,
+   "b": 9770.0,
+   "t0": 0,
+   "t1": 38.0,
+   "line": "Iar vecinii se plângeau că",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C139",
+   "a": 9770.0,
+   "b": 9835.0,
+   "t0": 0,
+   "t1": 65.0,
+   "line": "mirosul strica vinul și laptele.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C140",
+   "a": 9835.0,
+   "b": 9932.0,
+   "t0": 0,
+   "t1": 97.0,
+   "line": "Și în 1780 vine noaptea cu pivnița:",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C141",
+   "a": 9932.0,
+   "b": 10003.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "zidul cedează sub greutatea morților.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C142",
+   "a": 10003.0,
+   "b": 10055.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "Gata, cimitirul se închide.",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C143",
+   "a": 10055.0,
+   "b": 10113.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "Dar ce faci cu milioane de oase?",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C144",
+   "a": 10113.0,
+   "b": 10232.0,
+   "t0": 0,
+   "t1": 119.0,
+   "line": "Sub Paris erau vechile cariere de piatră, din care se construise orașul.",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C145",
+   "a": 10232.0,
+   "b": 10310.0,
+   "t0": 0,
+   "t1": 78.0,
+   "line": "Kilometri de tuneluri goale. Așa că,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C146",
+   "a": 10310.0,
+   "b": 10385.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "timp de mai mulți ani, noapte de noapte,",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C147",
+   "a": 10385.0,
+   "b": 10495.0,
+   "t0": 0,
+   "t1": 110.0,
+   "line": "căruțe acoperite cu pânză neagră au cărat oasele în subteran.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C148",
+   "a": 10495.0,
+   "b": 10570.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "În spatele lor, preoți care cântau.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C149",
+   "a": 10570.0,
+   "b": 10704.0,
+   "t0": 0,
+   "t1": 134.0,
+   "line": "Așa s- au născut Catacombele Parisului. Acolo se odihnesc azi oasele a vreo",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C150",
+   "a": 10704.0,
+   "b": 10749.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "șase milioane de oameni,",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C151",
+   "a": 10749.0,
+   "b": 10821.0,
+   "t0": 0,
+   "t1": 72.0,
+   "line": "aranjate în ziduri de cranii și tibii.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C152",
+   "a": 10821.0,
+   "b": 10942.0,
+   "t0": 0,
+   "t1": 121.0,
+   "line": "Și azi plătești bilet ca să le vizitezi. Morții din Paris au ajuns",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C153",
+   "a": 10942.0,
+   "b": 10988.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "atracție turistică.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C154",
+   "a": 10988.0,
+   "b": 11037.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "Ăsta da marketing.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C155",
+   "a": 11037.0,
+   "b": 11114.0,
+   "t0": 0,
+   "t1": 77.0,
+   "line": "Și atunci francezii inventează ceva nou.",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "C156",
+   "a": 11114.0,
+   "b": 11166.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "În 1804, deschid",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C157",
+   "a": 11166.0,
+   "b": 11265.0,
+   "t0": 0,
+   "t1": 99.0,
+   "line": "un cimitir mare, afară din oraș, pe un deal:",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C158",
+   "a": 11265.0,
+   "b": 11290.0,
+   "t0": 0,
+   "t1": 25.0,
+   "line": "Père Lachaise.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C159",
+   "a": 11290.0,
+   "b": 11334.0,
+   "t0": 0,
+   "t1": 44.0,
+   "line": "Cu alei, copaci,",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C160",
+   "a": 11334.0,
+   "b": 11353.0,
+   "t0": 0,
+   "t1": 19.0,
+   "line": "statui și",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C161",
+   "a": 11353.0,
+   "b": 11406.0,
+   "t0": 0,
+   "t1": 53.0,
+   "line": "morminte ca niște căsuțe.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C162",
+   "a": 11406.0,
+   "b": 11466.0,
+   "t0": 0,
+   "t1": 60.0,
+   "line": "Practic, un parc cu morți.",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C163",
+   "a": 11466.0,
+   "b": 11541.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "Doar că nimeni nu voia să fie îngropat acolo.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C164",
+   "a": 11541.0,
+   "b": 11581.0,
+   "t0": 0,
+   "t1": 40.0,
+   "line": "Era prea departe, și",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C165",
+   "a": 11581.0,
+   "b": 11647.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "lumea zicea că e cimitir pentru săraci.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C166",
+   "a": 11647.0,
+   "b": 11736.0,
+   "t0": 0,
+   "t1": 89.0,
+   "line": "Așa că administrația face o mișcare genială:",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C167",
+   "a": 11736.0,
+   "b": 11812.0,
+   "t0": 0,
+   "t1": 76.0,
+   "line": "în 1817 aduce acolo",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C168",
+   "a": 11812.0,
+   "b": 11878.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "rămășițele a doi scriitori celebri,",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C169",
+   "a": 11878.0,
+   "b": 11961.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "Molière și La Fontaine. Și dintr-",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C170",
+   "a": 11961.0,
+   "b": 12078.0,
+   "t0": 0,
+   "t1": 117.0,
+   "line": "odată, toată lumea voia un loc lângă vedete. Azi acolo sunt îngropați",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C171",
+   "a": 12078.0,
+   "b": 12121.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "peste un milion de oameni.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C172",
+   "a": 12121.0,
+   "b": 12210.0,
+   "t0": 0,
+   "t1": 89.0,
+   "line": "Prima campanie cu influenceri din istorie, frate.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C173",
+   "a": 12210.0,
+   "b": 12350.0,
+   "t0": 0,
+   "t1": 140.0,
+   "line": "Și influencerii erau morți de o sută de ani. Ideea se răspândește peste tot:",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C174",
+   "a": 12350.0,
+   "b": 12375.0,
+   "t0": 0,
+   "t1": 25.0,
+   "line": "în Anglia,",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C175",
+   "a": 12375.0,
+   "b": 12454.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "în America, cimitirele devin grădini.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C176",
+   "a": 12454.0,
+   "b": 12544.0,
+   "t0": 0,
+   "t1": 90.0,
+   "line": "Lumea mergea duminica acolo la plimbare, la picnic,",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C177",
+   "a": 12544.0,
+   "b": 12691.0,
+   "t0": 0,
+   "t1": 147.0,
+   "line": "pentru că parcuri publice încă nu prea existau. Dar secolul ăsta mai are o frică:",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C178",
+   "a": 12691.0,
+   "b": 12731.0,
+   "t0": 0,
+   "t1": 40.0,
+   "line": "hoții de cadavre.",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "C179",
+   "a": 12731.0,
+   "b": 12812.0,
+   "t0": 0,
+   "t1": 81.0,
+   "line": "Școlile de medicină aveau nevoie de corpuri, și",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C180",
+   "a": 12812.0,
+   "b": 12908.0,
+   "t0": 0,
+   "t1": 96.0,
+   "line": "unii furau morții proaspăt îngropați, noaptea.",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C181",
+   "a": 12908.0,
+   "b": 12985.0,
+   "t0": 0,
+   "t1": 77.0,
+   "line": "În Scoția, familiile puneau peste morminte",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C182",
+   "a": 12985.0,
+   "b": 13098.0,
+   "t0": 0,
+   "t1": 113.0,
+   "line": "cuști de fier, ca să nu fie furați morții. Și mai era o frică:",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C183",
+   "a": 13098.0,
+   "b": 13178.0,
+   "t0": 0,
+   "t1": 80.0,
+   "line": "să fii îngropat de viu. Așa că inventat",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C184",
+   "a": 13178.0,
+   "b": 13249.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "s- au sicrie cu clopoțel. Dacă te trezeai,",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C185",
+   "a": 13249.0,
+   "b": 13432.0,
+   "t0": 0,
+   "t1": 183.0,
+   "line": "trăgeai de sfoară și sunai. Se zice că de- aici vine expresia„ salvat de clopoțel”. Nu e chiar așa,",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C186",
+   "a": 13432.0,
+   "b": 13464.0,
+   "t0": 0,
+   "t1": 32.0,
+   "line": "vine de la box.",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C187",
+   "a": 13464.0,
+   "b": 13512.0,
+   "t0": 0,
+   "t1": 48.0,
+   "line": "Dar recunoaște că sună bine.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C188",
+   "a": 13512.0,
+   "b": 13639.0,
+   "t0": 0,
+   "t1": 127.0,
+   "line": "Și la noi? Satele românești și- au îngropat morții mereu lângă biserică,",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "C189",
+   "a": 13639.0,
+   "b": 13668.0,
+   "t0": 0,
+   "t1": 29.0,
+   "line": "cu cruce de lemn",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C190",
+   "a": 13668.0,
+   "b": 13696.0,
+   "t0": 0,
+   "t1": 28.0,
+   "line": "și cu pomană.",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C191",
+   "a": 13696.0,
+   "b": 13786.0,
+   "t0": 0,
+   "t1": 90.0,
+   "line": "În București, în 1858,",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C192",
+   "a": 13786.0,
+   "b": 13831.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "apare cimitirul Bellu,",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C193",
+   "a": 13831.0,
+   "b": 13885.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "pe un teren donat de un boier.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C194",
+   "a": 13885.0,
+   "b": 13947.0,
+   "t0": 0,
+   "t1": 62.0,
+   "line": "Acolo e îngropat și Eminescu.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C195",
+   "a": 13947.0,
+   "b": 13981.0,
+   "t0": 0,
+   "t1": 34.0,
+   "line": "Iar în Maramureș,",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C196",
+   "a": 13981.0,
+   "b": 14066.0,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "la Săpânța, e un cimitir unic în lume:",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C197",
+   "a": 14066.0,
+   "b": 14106.0,
+   "t0": 0,
+   "t1": 40.0,
+   "line": "Cimitirul Vesel.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "C198",
+   "a": 14106.0,
+   "b": 14170.0,
+   "t0": 0,
+   "t1": 64.0,
+   "line": "Prin 1935,",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C199",
+   "a": 14170.0,
+   "b": 14299.0,
+   "t0": 0,
+   "t1": 129.0,
+   "line": "un meșter din sat, Stan Ioan Pătraș, începe să sculpteze cruci de lemn",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C200",
+   "a": 14299.0,
+   "b": 14353.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "vopsite într- un albastru aprins,",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C201",
+   "a": 14353.0,
+   "b": 14492.0,
+   "t0": 0,
+   "t1": 139.0,
+   "line": "cu poze pictate și versuri despre cel mort. Și versurile nu sunt triste.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C202",
+   "a": 14492.0,
+   "b": 14567.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "Sunt amuzante. Despre cine bea prea mult,",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C203",
+   "a": 14567.0,
+   "b": 14604.0,
+   "t0": 0,
+   "t1": 37.0,
+   "line": "despre soacra rea,",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C204",
+   "a": 14604.0,
+   "b": 14653.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "despre cum a murit fiecare.",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C205",
+   "a": 14653.0,
+   "b": 14761.0,
+   "t0": 0,
+   "t1": 108.0,
+   "line": "Singurul cimitir din lume unde mergi la mormânt și ieși râzând.",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C206",
+   "a": 14761.0,
+   "b": 14810.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "Asta- i România, frate.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C207",
+   "a": 14810.0,
+   "b": 14922.0,
+   "t0": 0,
+   "t1": 112.0,
+   "line": "Azi, problema de la Paris e înapoi. În marile orașe,",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "C208",
+   "a": 14922.0,
+   "b": 15005.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "locurile de veci sunt scumpe ca un apartament.",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "C209",
+   "a": 15005.0,
+   "b": 15082.0,
+   "t0": 0,
+   "t1": 77.0,
+   "line": "În Grecia, de exemplu, din lipsă de loc,",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C210",
+   "a": 15082.0,
+   "b": 15153.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "mulți sunt dezgropați după câțiva ani, iar",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C211",
+   "a": 15153.0,
+   "b": 15211.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "oasele sunt mutate într- un osuar.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C212",
+   "a": 15211.0,
+   "b": 15291.0,
+   "t0": 0,
+   "t1": 80.0,
+   "line": "În Germania, mormântul e doar închiriat,",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "C213",
+   "a": 15291.0,
+   "b": 15346.0,
+   "t0": 0,
+   "t1": 55.0,
+   "line": "de obicei pe vreo douăzeci de ani.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C214",
+   "a": 15346.0,
+   "b": 15413.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "Nu plătești? Locul trece la altul.",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "C215",
+   "a": 15413.0,
+   "b": 15488.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "În Brazilia s- a construit un cimitir- bloc,",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "C216",
+   "a": 15488.0,
+   "b": 15537.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "cu peste zece etaje.",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C217",
+   "a": 15537.0,
+   "b": 15614.0,
+   "t0": 0,
+   "t1": 77.0,
+   "line": "Iar în Japonia sunt clădiri cu mii de urne",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C218",
+   "a": 15614.0,
+   "b": 15746.0,
+   "t0": 0,
+   "t1": 132.0,
+   "line": "care se luminează când vii în vizită. Iar alții vor să se întoarcă la natură:",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "C219",
+   "a": 15746.0,
+   "b": 15806.0,
+   "t0": 0,
+   "t1": 60.0,
+   "line": "urna pusă la rădăcina unui copac.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C220",
+   "a": 15806.0,
+   "b": 15842.0,
+   "t0": 0,
+   "t1": 36.0,
+   "line": "Te faci pădure.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "C221",
+   "a": 15842.0,
+   "b": 15873.0,
+   "t0": 0,
+   "t1": 31.0,
+   "line": "Recapitulăm:",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "C222",
+   "a": 15873.0,
+   "b": 15959.0,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "întâi sub pat, apoi în orașul morților,",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C223",
+   "a": 15959.0,
+   "b": 16049.0,
+   "t0": 0,
+   "t1": 90.0,
+   "line": "apoi pe marginea drumului, apoi lângă biserică,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C224",
+   "a": 16049.0,
+   "b": 16127.0,
+   "t0": 0,
+   "t1": 78.0,
+   "line": "apoi în catacombe, apoi în parc",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "C225",
+   "a": 16127.0,
+   "b": 16266.0,
+   "t0": 0,
+   "t1": 139.0,
+   "line": "și, la final, la etajul zece. Deci, cine a inventat cimitirul?",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C226",
+   "a": 16266.0,
+   "b": 16309.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "Nimeni anume. inventat",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "C227",
+   "a": 16309.0,
+   "b": 16359.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "L- am toți, pas cu pas,",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "C228",
+   "a": 16359.0,
+   "b": 16413.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "ca să nu uităm pe cine am iubit.",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "C229",
+   "a": 16413.0,
+   "b": 16563.0,
+   "t0": 0,
+   "t1": 150.0,
+   "line": "Data viitoare când treci pe lângă un cimitir, gândește- te: ăla e, la propriu,",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C230",
+   "a": 16563.0,
+   "b": 16608.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "un dormitor uriaș.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "C231",
+   "a": 16608.0,
+   "b": 16649.0,
+   "t0": 0,
+   "t1": 41.0,
+   "line": "Și să nu- i trezești.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "C232",
+   "a": 16649.0,
+   "b": 16685.0,
+   "t0": 0,
+   "t1": 36.0,
+   "line": "Asta e pe bune.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C233",
+   "a": 16685.0,
+   "b": 16774.0,
+   "t0": 0,
+   "t1": 89.0,
+   "line": "Dă follow pentru mai multe povești nebune din istorie.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "C234",
+   "a": 16774.0,
+   "b": 16857,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "Hai, pa!",
+   "cam": "push",
+   "tr": "ghost"
+  }
+ ],
+ "shots": [
+  {
+   "id": "C1",
+   "size": "story",
+   "key": 30,
+   "len": 82.0,
+   "first": 0,
+   "line": "Paris, 1780.",
+   "note": "C1"
+  },
+  {
+   "id": "C2",
+   "size": "story",
+   "key": 30,
+   "len": 32.0,
+   "first": 82.0,
+   "line": "Într- o noapte,",
+   "note": "C2"
+  },
+  {
+   "id": "C3",
+   "size": "story",
+   "key": 30,
+   "len": 60.0,
+   "first": 114.0,
+   "line": "peretele unei pivnițe se surpă.",
+   "note": "C3"
+  },
+  {
+   "id": "C4",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 174.0,
+   "line": "Și prin gaura din zid",
+   "note": "C4"
+  },
+  {
+   "id": "C5",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 217.0,
+   "line": "intră în casă… morții.",
+   "note": "C5"
+  },
+  {
+   "id": "C6",
+   "size": "story",
+   "key": 30,
+   "len": 34.0,
+   "first": 285.0,
+   "line": "Sute de cadavre,",
+   "note": "C6"
+  },
+  {
+   "id": "C7",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 319.0,
+   "line": "din cimitirul de alături, care",
+   "note": "C7"
+  },
+  {
+   "id": "C8",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 368.0,
+   "line": "se umpluse până la refuz.",
+   "note": "C8"
+  },
+  {
+   "id": "C9",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 425.0,
+   "line": "Iar cu nouă mii de ani înainte,",
+   "note": "C9"
+  },
+  {
+   "id": "C10",
+   "size": "story",
+   "key": 30,
+   "len": 19.0,
+   "first": 488.0,
+   "line": "alți oameni",
+   "note": "C10"
+  },
+  {
+   "id": "C11",
+   "size": "story",
+   "key": 30,
+   "len": 30.0,
+   "first": 507.0,
+   "line": "își îngropau morții",
+   "note": "C11"
+  },
+  {
+   "id": "C12",
+   "size": "story",
+   "key": 30,
+   "len": 64.0,
+   "first": 537.0,
+   "line": "chiar sub patul în care dormeau.",
+   "note": "C12"
+  },
+  {
+   "id": "C13",
+   "size": "story",
+   "key": 30,
+   "len": 81.0,
+   "first": 601.0,
+   "line": "Eu sunt Nea Vasile, și azi îți spun",
+   "note": "C13"
+  },
+  {
+   "id": "C14",
+   "size": "story",
+   "key": 30,
+   "len": 105.0,
+   "first": 682.0,
+   "line": "cine a inventat cimitirele. Și de ce, la propriu,",
+   "note": "C14"
+  },
+  {
+   "id": "C15",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 787.0,
+   "line": "cimitirul e un dormitor.",
+   "note": "C15"
+  },
+  {
+   "id": "C16",
+   "size": "story",
+   "key": 30,
+   "len": 33.0,
+   "first": 844.0,
+   "line": "Asta e pe bune.",
+   "note": "C16"
+  },
+  {
+   "id": "C17",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 877.0,
+   "line": "Hai să începem cu începutul.",
+   "note": "C17"
+  },
+  {
+   "id": "C18",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 931.0,
+   "line": "Foarte de la început.",
+   "note": "C18"
+  },
+  {
+   "id": "C19",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 976.0,
+   "line": "Acum mai bine de o sută de mii de ani,",
+   "note": "C19"
+  },
+  {
+   "id": "C20",
+   "size": "story",
+   "key": 30,
+   "len": 62.0,
+   "first": 1043.0,
+   "line": "în peșterile din Israelul de azi,",
+   "note": "C20"
+  },
+  {
+   "id": "C21",
+   "size": "story",
+   "key": 30,
+   "len": 70.0,
+   "first": 1105.0,
+   "line": "oamenii nu- și mai lăsau morții pur și simplu",
+   "note": "C21"
+  },
+  {
+   "id": "C22",
+   "size": "story",
+   "key": 30,
+   "len": 19.0,
+   "first": 1175.0,
+   "line": "în urmă.",
+   "note": "C22"
+  },
+  {
+   "id": "C23",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 1194.0,
+   "line": "Îi puneau într- o groapă, ghemuiți,",
+   "note": "C23"
+  },
+  {
+   "id": "C24",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 1257.0,
+   "line": "ca pe cineva care doarme. Unii erau",
+   "note": "C24"
+  },
+  {
+   "id": "C25",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 1325.0,
+   "line": "presărați cu praf roșu de ocru,",
+   "note": "C25"
+  },
+  {
+   "id": "C26",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 1386.0,
+   "line": "alții aveau lângă ei coarne de cerb.",
+   "note": "C26"
+  },
+  {
+   "id": "C27",
+   "size": "story",
+   "key": 30,
+   "len": 33.0,
+   "first": 1457.0,
+   "line": "Ce înseamnă asta?",
+   "note": "C27"
+  },
+  {
+   "id": "C28",
+   "size": "story",
+   "key": 30,
+   "len": 91.0,
+   "first": 1490.0,
+   "line": "Că cineva i- a iubit. Și că cineva a crezut că",
+   "note": "C28"
+  },
+  {
+   "id": "C29",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 1581.0,
+   "line": "drumul nu se termină aici. Iar",
+   "note": "C29"
+  },
+  {
+   "id": "C30",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 1647.0,
+   "line": "într- o peșteră din Irak,",
+   "note": "C30"
+  },
+  {
+   "id": "C31",
+   "size": "story",
+   "key": 30,
+   "len": 70.0,
+   "first": 1689.0,
+   "line": "un om de Neanderthal pare să fi fost îngropat",
+   "note": "C31"
+  },
+  {
+   "id": "C32",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 1759.0,
+   "line": "pe un pat de flori.",
+   "note": "C32"
+  },
+  {
+   "id": "C33",
+   "size": "story",
+   "key": 30,
+   "len": 103.0,
+   "first": 1802.0,
+   "line": "Savanții încă se ceartă dacă florile au fost puse de oameni",
+   "note": "C33"
+  },
+  {
+   "id": "C34",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 1905.0,
+   "line": "sau aduse de rozătoare.",
+   "note": "C34"
+  },
+  {
+   "id": "C35",
+   "size": "story",
+   "key": 30,
+   "len": 99.0,
+   "first": 1954.0,
+   "line": "Deci ori era primul buchet de înmormântare din istorie,",
+   "note": "C35"
+  },
+  {
+   "id": "C36",
+   "size": "story",
+   "key": 30,
+   "len": 65.0,
+   "first": 2053.0,
+   "line": "ori un șoarece cu simț artistic.",
+   "note": "C36"
+  },
+  {
+   "id": "C37",
+   "size": "story",
+   "key": 30,
+   "len": 24.0,
+   "first": 2118.0,
+   "line": "Alege tu.",
+   "note": "C37"
+  },
+  {
+   "id": "C38",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 2142.0,
+   "line": "Un mormânt nu e încă un cimitir.",
+   "note": "C38"
+  },
+  {
+   "id": "C39",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 2215.0,
+   "line": "Cimitirul înseamnă mulți morți la un loc,",
+   "note": "C39"
+  },
+  {
+   "id": "C40",
+   "size": "story",
+   "key": 30,
+   "len": 119.0,
+   "first": 2303.0,
+   "line": "ani la rând, în același loc. Și unul dintre cele mai vechi e",
+   "note": "C40"
+  },
+  {
+   "id": "C41",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 2422.0,
+   "line": "în Maroc, într- o peșteră numită",
+   "note": "C41"
+  },
+  {
+   "id": "C42",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 2488.0,
+   "line": "Peștera Porumbeilor.",
+   "note": "C42"
+  },
+  {
+   "id": "C43",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 2538.0,
+   "line": "Acum vreo cincisprezece mii de ani,",
+   "note": "C43"
+  },
+  {
+   "id": "C44",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 2599.0,
+   "line": "acolo au fost îngropați zeci de oameni.",
+   "note": "C44"
+  },
+  {
+   "id": "C45",
+   "size": "story",
+   "key": 30,
+   "len": 44.0,
+   "first": 2672.0,
+   "line": "De ce atunci? Pentru că",
+   "note": "C45"
+  },
+  {
+   "id": "C46",
+   "size": "story",
+   "key": 30,
+   "len": 125.0,
+   "first": 2716.0,
+   "line": "oamenii începeau să stea mai mult într- un loc. Și când stai într- un loc,",
+   "note": "C46"
+  },
+  {
+   "id": "C47",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 2841.0,
+   "line": "îți îngropi morții lângă tine.",
+   "note": "C47"
+  },
+  {
+   "id": "C48",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 2899.0,
+   "line": "Acum vreo nouă mii de ani, în Turcia de azi,",
+   "note": "C48"
+  },
+  {
+   "id": "C49",
+   "size": "story",
+   "key": 30,
+   "len": 130.0,
+   "first": 2984.0,
+   "line": "exista un oraș fără străzi. Casele erau lipite una de alta și",
+   "note": "C49"
+  },
+  {
+   "id": "C50",
+   "size": "story",
+   "key": 30,
+   "len": 70.0,
+   "first": 3114.0,
+   "line": "intrai pe acoperiș, cu scara.",
+   "note": "C50"
+  },
+  {
+   "id": "C51",
+   "size": "story",
+   "key": 30,
+   "len": 31.0,
+   "first": 3184.0,
+   "line": "Iar morții?",
+   "note": "C51"
+  },
+  {
+   "id": "C52",
+   "size": "story",
+   "key": 30,
+   "len": 28.0,
+   "first": 3215.0,
+   "line": "Sub podea.",
+   "note": "C52"
+  },
+  {
+   "id": "C53",
+   "size": "story",
+   "key": 30,
+   "len": 81.0,
+   "first": 3243.0,
+   "line": "Fix sub platforma pe care dormea familia.",
+   "note": "C53"
+  },
+  {
+   "id": "C54",
+   "size": "story",
+   "key": 30,
+   "len": 116.0,
+   "first": 3324.0,
+   "line": "Bunicul, părinții, uneori și copiii, toți sub pat.",
+   "note": "C54"
+  },
+  {
+   "id": "C55",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 3440.0,
+   "line": "Iar unii mai scoteau din când în când craniul,",
+   "note": "C55"
+  },
+  {
+   "id": "C56",
+   "size": "story",
+   "key": 30,
+   "len": 32.0,
+   "first": 3523.0,
+   "line": "îl tencuiau",
+   "note": "C56"
+  },
+  {
+   "id": "C57",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 3555.0,
+   "line": "și îl puneau la loc de cinste.",
+   "note": "C57"
+  },
+  {
+   "id": "C58",
+   "size": "story",
+   "key": 30,
+   "len": 35.0,
+   "first": 3613.0,
+   "line": "Imaginează- ți:",
+   "note": "C58"
+  },
+  {
+   "id": "C59",
+   "size": "story",
+   "key": 30,
+   "len": 104.0,
+   "first": 3648.0,
+   "line": "vine soacra în vizită, și tu îi zici„ stai liniștită,",
+   "note": "C59"
+  },
+  {
+   "id": "C60",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 3752.0,
+   "line": "bunicul e sub pat, n- are cum să deranjeze”.",
+   "note": "C60"
+  },
+  {
+   "id": "C61",
+   "size": "story",
+   "key": 30,
+   "len": 109.0,
+   "first": 3836.0,
+   "line": "Apoi vin egiptenii, care iau moartea foarte în serios.",
+   "note": "C61"
+  },
+  {
+   "id": "C62",
+   "size": "story",
+   "key": 30,
+   "len": 62.0,
+   "first": 3945.0,
+   "line": "Mai în serios decât viața, uneori.",
+   "note": "C62"
+  },
+  {
+   "id": "C63",
+   "size": "story",
+   "key": 30,
+   "len": 40.0,
+   "first": 4007.0,
+   "line": "Faraonii își construiau",
+   "note": "C63"
+  },
+  {
+   "id": "C64",
+   "size": "story",
+   "key": 30,
+   "len": 111.0,
+   "first": 4047.0,
+   "line": "morminte cât un munte: piramidele. Iar alături,",
+   "note": "C64"
+  },
+  {
+   "id": "C65",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 4158.0,
+   "line": "străzi întregi de morminte",
+   "note": "C65"
+  },
+  {
+   "id": "C66",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 4204.0,
+   "line": "pentru nobili și slujitori.",
+   "note": "C66"
+  },
+  {
+   "id": "C67",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 4261.0,
+   "line": "Grecii au și un cuvânt pentru asta:",
+   "note": "C67"
+  },
+  {
+   "id": "C68",
+   "size": "story",
+   "key": 30,
+   "len": 80.0,
+   "first": 4329.0,
+   "line": "necropolă. Adică, pe românește,",
+   "note": "C68"
+  },
+  {
+   "id": "C69",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 4409.0,
+   "line": "orașul morților.",
+   "note": "C69"
+  },
+  {
+   "id": "C70",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 4455.0,
+   "line": "Cu străzi, cu case, cu provizii.",
+   "note": "C70"
+  },
+  {
+   "id": "C71",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 4540.0,
+   "line": "Mâncare, mobilă, bijuterii,",
+   "note": "C71"
+  },
+  {
+   "id": "C72",
+   "size": "story",
+   "key": 30,
+   "len": 98.0,
+   "first": 4619.0,
+   "line": "totul pentru viața de după. Și, normal,",
+   "note": "C72"
+  },
+  {
+   "id": "C73",
+   "size": "story",
+   "key": 30,
+   "len": 34.0,
+   "first": 4717.0,
+   "line": "unde e comoară,",
+   "note": "C73"
+  },
+  {
+   "id": "C74",
+   "size": "story",
+   "key": 30,
+   "len": 102.0,
+   "first": 4751.0,
+   "line": "apar și hoții. Aproape toate mormintele faraonilor",
+   "note": "C74"
+  },
+  {
+   "id": "C75",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 4853.0,
+   "line": "au fost jefuite încă din vremea lor.",
+   "note": "C75"
+  },
+  {
+   "id": "C76",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 4932.0,
+   "line": "Ți- ai făcut piramidă de douăzeci de ani și",
+   "note": "C76"
+  },
+  {
+   "id": "C77",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 5007.0,
+   "line": "vine unul cu o lopată într- o noapte.",
+   "note": "C77"
+  },
+  {
+   "id": "C78",
+   "size": "story",
+   "key": 30,
+   "len": 55.0,
+   "first": 5068.0,
+   "line": "Asta da investiție.",
+   "note": "C78"
+  },
+  {
+   "id": "C79",
+   "size": "story",
+   "key": 30,
+   "len": 78.0,
+   "first": 5123.0,
+   "line": "Și acum vine partea mea preferată:",
+   "note": "C79"
+  },
+  {
+   "id": "C80",
+   "size": "story",
+   "key": 30,
+   "len": 34.0,
+   "first": 5201.0,
+   "line": "cuvântul.",
+   "note": "C80"
+  },
+  {
+   "id": "C81",
+   "size": "story",
+   "key": 30,
+   "len": 100.0,
+   "first": 5235.0,
+   "line": "Cimitir vine din grecescul koimeterion.",
+   "note": "C81"
+  },
+  {
+   "id": "C82",
+   "size": "story",
+   "key": 30,
+   "len": 40.0,
+   "first": 5335.0,
+   "line": "Și știi ce înseamnă?",
+   "note": "C82"
+  },
+  {
+   "id": "C83",
+   "size": "story",
+   "key": 30,
+   "len": 35.0,
+   "first": 5375.0,
+   "line": "Dormitor.",
+   "note": "C83"
+  },
+  {
+   "id": "C84",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 5410.0,
+   "line": "Locul unde dormi.",
+   "note": "C84"
+  },
+  {
+   "id": "C85",
+   "size": "story",
+   "key": 30,
+   "len": 97.0,
+   "first": 5453.0,
+   "line": "Primii creștini au luat cuvântul pentru că ei credeau că",
+   "note": "C85"
+  },
+  {
+   "id": "C86",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 5550.0,
+   "line": "morții doar dorm,",
+   "note": "C86"
+  },
+  {
+   "id": "C87",
+   "size": "story",
+   "key": 30,
+   "len": 133.0,
+   "first": 5592.0,
+   "line": "până la învierea de la sfârșitul lumii. De- asta se zice și azi„",
+   "note": "C87"
+  },
+  {
+   "id": "C88",
+   "size": "story",
+   "key": 30,
+   "len": 35.0,
+   "first": 5725.0,
+   "line": "odihnească- se în pace”.",
+   "note": "C88"
+  },
+  {
+   "id": "C89",
+   "size": "story",
+   "key": 30,
+   "len": 162.0,
+   "first": 5760.0,
+   "line": "Nu„ s- a terminat”, ci„ doarme”. Deci data viitoare când cineva îți zice că",
+   "note": "C89"
+  },
+  {
+   "id": "C90",
+   "size": "story",
+   "key": 30,
+   "len": 35.0,
+   "first": 5922.0,
+   "line": "dormi ca un mort,",
+   "note": "C90"
+  },
+  {
+   "id": "C91",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 5957.0,
+   "line": "să știi că, tehnic, e un compliment.",
+   "note": "C91"
+  },
+  {
+   "id": "C92",
+   "size": "story",
+   "key": 30,
+   "len": 56.0,
+   "first": 6045.0,
+   "line": "Romanii erau mai practici.",
+   "note": "C92"
+  },
+  {
+   "id": "C93",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 6101.0,
+   "line": "Pe la 450 înainte de Hristos,",
+   "note": "C93"
+  },
+  {
+   "id": "C94",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 6174.0,
+   "line": "au scris o lege clară:",
+   "note": "C94"
+  },
+  {
+   "id": "C95",
+   "size": "story",
+   "key": 30,
+   "len": 127.0,
+   "first": 6223.0,
+   "line": "niciun mort nu se îngroapă și nu se arde în oraș. De ce?",
+   "note": "C95"
+  },
+  {
+   "id": "C96",
+   "size": "story",
+   "key": 30,
+   "len": 35.0,
+   "first": 6350.0,
+   "line": "Pentru igienă,",
+   "note": "C96"
+  },
+  {
+   "id": "C97",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 6385.0,
+   "line": "pentru foc, și pentru că",
+   "note": "C97"
+  },
+  {
+   "id": "C98",
+   "size": "story",
+   "key": 30,
+   "len": 65.0,
+   "first": 6431.0,
+   "line": "lumea se temea de morți. Așa că",
+   "note": "C98"
+  },
+  {
+   "id": "C99",
+   "size": "story",
+   "key": 30,
+   "len": 65.0,
+   "first": 6496.0,
+   "line": "toate mormintele s- au mutat afară,",
+   "note": "C99"
+  },
+  {
+   "id": "C100",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 6561.0,
+   "line": "pe marginea drumurilor.",
+   "note": "C100"
+  },
+  {
+   "id": "C101",
+   "size": "story",
+   "key": 30,
+   "len": 64.0,
+   "first": 6607.0,
+   "line": "Cea mai celebră, Via Appia,",
+   "note": "C101"
+  },
+  {
+   "id": "C102",
+   "size": "story",
+   "key": 30,
+   "len": 96.0,
+   "first": 6671.0,
+   "line": "era plină de morminte, kilometri întregi.",
+   "note": "C102"
+  },
+  {
+   "id": "C103",
+   "size": "story",
+   "key": 30,
+   "len": 81.0,
+   "first": 6767.0,
+   "line": "Și pe pietre scria ceva de genul:„",
+   "note": "C103"
+  },
+  {
+   "id": "C104",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 6848.0,
+   "line": "Oprește- te, călătorule, și citește cine am fost.”",
+   "note": "C104"
+  },
+  {
+   "id": "C105",
+   "size": "story",
+   "key": 30,
+   "len": 157.0,
+   "first": 6933.0,
+   "line": "Ca panourile publicitare de pe autostradă, doar că în loc de„ credit rapid” scria„",
+   "note": "C105"
+  },
+  {
+   "id": "C106",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 7090.0,
+   "line": "aici zace Marcus, un om bun”.",
+   "note": "C106"
+  },
+  {
+   "id": "C107",
+   "size": "story",
+   "key": 30,
+   "len": 106.0,
+   "first": 7174.0,
+   "line": "Primii creștini din Roma au săpat, în afara orașului,",
+   "note": "C107"
+  },
+  {
+   "id": "C108",
+   "size": "story",
+   "key": 30,
+   "len": 74.0,
+   "first": 7280.0,
+   "line": "catacombe: galerii sub pământ,",
+   "note": "C108"
+  },
+  {
+   "id": "C109",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 7354.0,
+   "line": "pe mai multe etaje,",
+   "note": "C109"
+  },
+  {
+   "id": "C110",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 7397.0,
+   "line": "sute de kilometri în total, după unele estimări.",
+   "note": "C110"
+  },
+  {
+   "id": "C111",
+   "size": "story",
+   "key": 30,
+   "len": 100.0,
+   "first": 7482.0,
+   "line": "Se zice că se ascundeau acolo de persecuții. De fapt,",
+   "note": "C111"
+  },
+  {
+   "id": "C112",
+   "size": "story",
+   "key": 30,
+   "len": 108.0,
+   "first": 7582.0,
+   "line": "acolo își îngropau morții și țineau slujbe de pomenire.",
+   "note": "C112"
+  },
+  {
+   "id": "C113",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 7690.0,
+   "line": "Să locuiască acolo? Nu prea.",
+   "note": "C113"
+  },
+  {
+   "id": "C114",
+   "size": "story",
+   "key": 30,
+   "len": 125.0,
+   "first": 7757.0,
+   "line": "Apoi creștinismul câștigă, și totul se întoarce pe dos.",
+   "note": "C114"
+  },
+  {
+   "id": "C115",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 7882.0,
+   "line": "Morții se mută înapoi în oraș.",
+   "note": "C115"
+  },
+  {
+   "id": "C116",
+   "size": "story",
+   "key": 30,
+   "len": 113.0,
+   "first": 7950.0,
+   "line": "Lângă biserică. Pentru că toată lumea voia să fie îngropată",
+   "note": "C116"
+  },
+  {
+   "id": "C117",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 8063.0,
+   "line": "cât mai aproape de sfinți și de altar.",
+   "note": "C117"
+  },
+  {
+   "id": "C118",
+   "size": "story",
+   "key": 30,
+   "len": 78.0,
+   "first": 8132.0,
+   "line": "Cu cât mai aproape, cu atât mai bine.",
+   "note": "C118"
+  },
+  {
+   "id": "C119",
+   "size": "story",
+   "key": 30,
+   "len": 112.0,
+   "first": 8210.0,
+   "line": "Cei bogați își cumpărau loc chiar în biserică, sub podea.",
+   "note": "C119"
+  },
+  {
+   "id": "C120",
+   "size": "story",
+   "key": 30,
+   "len": 53.0,
+   "first": 8322.0,
+   "line": "Cei săraci, în curte.",
+   "note": "C120"
+  },
+  {
+   "id": "C121",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 8375.0,
+   "line": "Și curtea se umplea. Așa că",
+   "note": "C121"
+  },
+  {
+   "id": "C122",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 8433.0,
+   "line": "groparii scoteau oasele vechi și",
+   "note": "C122"
+  },
+  {
+   "id": "C123",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 8494.0,
+   "line": "le puneau în case speciale: osuare.",
+   "note": "C123"
+  },
+  {
+   "id": "C124",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 8582.0,
+   "line": "În Cehia există și azi",
+   "note": "C124"
+  },
+  {
+   "id": "C125",
+   "size": "story",
+   "key": 30,
+   "len": 101.0,
+   "first": 8636.0,
+   "line": "o capelă decorată cu oasele a zeci de mii de oameni.",
+   "note": "C125"
+  },
+  {
+   "id": "C126",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 8737.0,
+   "line": "Cu un candelabru făcut din oase. Pe bune.",
+   "note": "C126"
+  },
+  {
+   "id": "C127",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 8825.0,
+   "line": "Iar în 1347",
+   "note": "C127"
+  },
+  {
+   "id": "C128",
+   "size": "story",
+   "key": 30,
+   "len": 70.0,
+   "first": 8898.0,
+   "line": "vine ciuma neagră. În câțiva ani",
+   "note": "C128"
+  },
+  {
+   "id": "C129",
+   "size": "story",
+   "key": 30,
+   "len": 93.0,
+   "first": 8968.0,
+   "line": "moare cam o treime din Europa, poate chiar mai mult.",
+   "note": "C129"
+  },
+  {
+   "id": "C130",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 9061.0,
+   "line": "Cimitirele nu mai fac față.",
+   "note": "C130"
+  },
+  {
+   "id": "C131",
+   "size": "story",
+   "key": 30,
+   "len": 116.0,
+   "first": 9119.0,
+   "line": "Se sapă gropi comune, uriașe, la marginea orașelor.",
+   "note": "C131"
+  },
+  {
+   "id": "C132",
+   "size": "story",
+   "key": 30,
+   "len": 90.0,
+   "first": 9235.0,
+   "line": "Și aici apare marea problemă a cimitirelor, frate:",
+   "note": "C132"
+  },
+  {
+   "id": "C133",
+   "size": "story",
+   "key": 30,
+   "len": 102.0,
+   "first": 9325.0,
+   "line": "oamenii mor în fiecare zi, dar pământul nu crește.",
+   "note": "C133"
+  },
+  {
+   "id": "C134",
+   "size": "story",
+   "key": 30,
+   "len": 82.0,
+   "first": 9427.0,
+   "line": "Să ne întoarcem la Paris. În mijlocul orașului era",
+   "note": "C134"
+  },
+  {
+   "id": "C135",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 9509.0,
+   "line": "Cimitirul Inocenților, unde se îngropa",
+   "note": "C135"
+  },
+  {
+   "id": "C136",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 9575.0,
+   "line": "de vreo opt sute de ani.",
+   "note": "C136"
+  },
+  {
+   "id": "C137",
+   "size": "story",
+   "key": 30,
+   "len": 114.0,
+   "first": 9618.0,
+   "line": "Pământul se ridicase cu câțiva metri peste stradă, numai din morți.",
+   "note": "C137"
+  },
+  {
+   "id": "C138",
+   "size": "story",
+   "key": 30,
+   "len": 38.0,
+   "first": 9732.0,
+   "line": "Iar vecinii se plângeau că",
+   "note": "C138"
+  },
+  {
+   "id": "C139",
+   "size": "story",
+   "key": 30,
+   "len": 65.0,
+   "first": 9770.0,
+   "line": "mirosul strica vinul și laptele.",
+   "note": "C139"
+  },
+  {
+   "id": "C140",
+   "size": "story",
+   "key": 30,
+   "len": 97.0,
+   "first": 9835.0,
+   "line": "Și în 1780 vine noaptea cu pivnița:",
+   "note": "C140"
+  },
+  {
+   "id": "C141",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 9932.0,
+   "line": "zidul cedează sub greutatea morților.",
+   "note": "C141"
+  },
+  {
+   "id": "C142",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 10003.0,
+   "line": "Gata, cimitirul se închide.",
+   "note": "C142"
+  },
+  {
+   "id": "C143",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 10055.0,
+   "line": "Dar ce faci cu milioane de oase?",
+   "note": "C143"
+  },
+  {
+   "id": "C144",
+   "size": "story",
+   "key": 30,
+   "len": 119.0,
+   "first": 10113.0,
+   "line": "Sub Paris erau vechile cariere de piatră, din care se construise orașul.",
+   "note": "C144"
+  },
+  {
+   "id": "C145",
+   "size": "story",
+   "key": 30,
+   "len": 78.0,
+   "first": 10232.0,
+   "line": "Kilometri de tuneluri goale. Așa că,",
+   "note": "C145"
+  },
+  {
+   "id": "C146",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 10310.0,
+   "line": "timp de mai mulți ani, noapte de noapte,",
+   "note": "C146"
+  },
+  {
+   "id": "C147",
+   "size": "story",
+   "key": 30,
+   "len": 110.0,
+   "first": 10385.0,
+   "line": "căruțe acoperite cu pânză neagră au cărat oasele în subteran.",
+   "note": "C147"
+  },
+  {
+   "id": "C148",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 10495.0,
+   "line": "În spatele lor, preoți care cântau.",
+   "note": "C148"
+  },
+  {
+   "id": "C149",
+   "size": "story",
+   "key": 30,
+   "len": 134.0,
+   "first": 10570.0,
+   "line": "Așa s- au născut Catacombele Parisului. Acolo se odihnesc azi oasele a vreo",
+   "note": "C149"
+  },
+  {
+   "id": "C150",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 10704.0,
+   "line": "șase milioane de oameni,",
+   "note": "C150"
+  },
+  {
+   "id": "C151",
+   "size": "story",
+   "key": 30,
+   "len": 72.0,
+   "first": 10749.0,
+   "line": "aranjate în ziduri de cranii și tibii.",
+   "note": "C151"
+  },
+  {
+   "id": "C152",
+   "size": "story",
+   "key": 30,
+   "len": 121.0,
+   "first": 10821.0,
+   "line": "Și azi plătești bilet ca să le vizitezi. Morții din Paris au ajuns",
+   "note": "C152"
+  },
+  {
+   "id": "C153",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 10942.0,
+   "line": "atracție turistică.",
+   "note": "C153"
+  },
+  {
+   "id": "C154",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 10988.0,
+   "line": "Ăsta da marketing.",
+   "note": "C154"
+  },
+  {
+   "id": "C155",
+   "size": "story",
+   "key": 30,
+   "len": 77.0,
+   "first": 11037.0,
+   "line": "Și atunci francezii inventează ceva nou.",
+   "note": "C155"
+  },
+  {
+   "id": "C156",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 11114.0,
+   "line": "În 1804, deschid",
+   "note": "C156"
+  },
+  {
+   "id": "C157",
+   "size": "story",
+   "key": 30,
+   "len": 99.0,
+   "first": 11166.0,
+   "line": "un cimitir mare, afară din oraș, pe un deal:",
+   "note": "C157"
+  },
+  {
+   "id": "C158",
+   "size": "story",
+   "key": 30,
+   "len": 25.0,
+   "first": 11265.0,
+   "line": "Père Lachaise.",
+   "note": "C158"
+  },
+  {
+   "id": "C159",
+   "size": "story",
+   "key": 30,
+   "len": 44.0,
+   "first": 11290.0,
+   "line": "Cu alei, copaci,",
+   "note": "C159"
+  },
+  {
+   "id": "C160",
+   "size": "story",
+   "key": 30,
+   "len": 19.0,
+   "first": 11334.0,
+   "line": "statui și",
+   "note": "C160"
+  },
+  {
+   "id": "C161",
+   "size": "story",
+   "key": 30,
+   "len": 53.0,
+   "first": 11353.0,
+   "line": "morminte ca niște căsuțe.",
+   "note": "C161"
+  },
+  {
+   "id": "C162",
+   "size": "story",
+   "key": 30,
+   "len": 60.0,
+   "first": 11406.0,
+   "line": "Practic, un parc cu morți.",
+   "note": "C162"
+  },
+  {
+   "id": "C163",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 11466.0,
+   "line": "Doar că nimeni nu voia să fie îngropat acolo.",
+   "note": "C163"
+  },
+  {
+   "id": "C164",
+   "size": "story",
+   "key": 30,
+   "len": 40.0,
+   "first": 11541.0,
+   "line": "Era prea departe, și",
+   "note": "C164"
+  },
+  {
+   "id": "C165",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 11581.0,
+   "line": "lumea zicea că e cimitir pentru săraci.",
+   "note": "C165"
+  },
+  {
+   "id": "C166",
+   "size": "story",
+   "key": 30,
+   "len": 89.0,
+   "first": 11647.0,
+   "line": "Așa că administrația face o mișcare genială:",
+   "note": "C166"
+  },
+  {
+   "id": "C167",
+   "size": "story",
+   "key": 30,
+   "len": 76.0,
+   "first": 11736.0,
+   "line": "în 1817 aduce acolo",
+   "note": "C167"
+  },
+  {
+   "id": "C168",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 11812.0,
+   "line": "rămășițele a doi scriitori celebri,",
+   "note": "C168"
+  },
+  {
+   "id": "C169",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 11878.0,
+   "line": "Molière și La Fontaine. Și dintr-",
+   "note": "C169"
+  },
+  {
+   "id": "C170",
+   "size": "story",
+   "key": 30,
+   "len": 117.0,
+   "first": 11961.0,
+   "line": "odată, toată lumea voia un loc lângă vedete. Azi acolo sunt îngropați",
+   "note": "C170"
+  },
+  {
+   "id": "C171",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 12078.0,
+   "line": "peste un milion de oameni.",
+   "note": "C171"
+  },
+  {
+   "id": "C172",
+   "size": "story",
+   "key": 30,
+   "len": 89.0,
+   "first": 12121.0,
+   "line": "Prima campanie cu influenceri din istorie, frate.",
+   "note": "C172"
+  },
+  {
+   "id": "C173",
+   "size": "story",
+   "key": 30,
+   "len": 140.0,
+   "first": 12210.0,
+   "line": "Și influencerii erau morți de o sută de ani. Ideea se răspândește peste tot:",
+   "note": "C173"
+  },
+  {
+   "id": "C174",
+   "size": "story",
+   "key": 30,
+   "len": 25.0,
+   "first": 12350.0,
+   "line": "în Anglia,",
+   "note": "C174"
+  },
+  {
+   "id": "C175",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 12375.0,
+   "line": "în America, cimitirele devin grădini.",
+   "note": "C175"
+  },
+  {
+   "id": "C176",
+   "size": "story",
+   "key": 30,
+   "len": 90.0,
+   "first": 12454.0,
+   "line": "Lumea mergea duminica acolo la plimbare, la picnic,",
+   "note": "C176"
+  },
+  {
+   "id": "C177",
+   "size": "story",
+   "key": 30,
+   "len": 147.0,
+   "first": 12544.0,
+   "line": "pentru că parcuri publice încă nu prea existau. Dar secolul ăsta mai are o frică:",
+   "note": "C177"
+  },
+  {
+   "id": "C178",
+   "size": "story",
+   "key": 30,
+   "len": 40.0,
+   "first": 12691.0,
+   "line": "hoții de cadavre.",
+   "note": "C178"
+  },
+  {
+   "id": "C179",
+   "size": "story",
+   "key": 30,
+   "len": 81.0,
+   "first": 12731.0,
+   "line": "Școlile de medicină aveau nevoie de corpuri, și",
+   "note": "C179"
+  },
+  {
+   "id": "C180",
+   "size": "story",
+   "key": 30,
+   "len": 96.0,
+   "first": 12812.0,
+   "line": "unii furau morții proaspăt îngropați, noaptea.",
+   "note": "C180"
+  },
+  {
+   "id": "C181",
+   "size": "story",
+   "key": 30,
+   "len": 77.0,
+   "first": 12908.0,
+   "line": "În Scoția, familiile puneau peste morminte",
+   "note": "C181"
+  },
+  {
+   "id": "C182",
+   "size": "story",
+   "key": 30,
+   "len": 113.0,
+   "first": 12985.0,
+   "line": "cuști de fier, ca să nu fie furați morții. Și mai era o frică:",
+   "note": "C182"
+  },
+  {
+   "id": "C183",
+   "size": "story",
+   "key": 30,
+   "len": 80.0,
+   "first": 13098.0,
+   "line": "să fii îngropat de viu. Așa că inventat",
+   "note": "C183"
+  },
+  {
+   "id": "C184",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 13178.0,
+   "line": "s- au sicrie cu clopoțel. Dacă te trezeai,",
+   "note": "C184"
+  },
+  {
+   "id": "C185",
+   "size": "story",
+   "key": 30,
+   "len": 183.0,
+   "first": 13249.0,
+   "line": "trăgeai de sfoară și sunai. Se zice că de- aici vine expresia„ salvat de clopoțel”. Nu e chiar așa,",
+   "note": "C185"
+  },
+  {
+   "id": "C186",
+   "size": "story",
+   "key": 30,
+   "len": 32.0,
+   "first": 13432.0,
+   "line": "vine de la box.",
+   "note": "C186"
+  },
+  {
+   "id": "C187",
+   "size": "story",
+   "key": 30,
+   "len": 48.0,
+   "first": 13464.0,
+   "line": "Dar recunoaște că sună bine.",
+   "note": "C187"
+  },
+  {
+   "id": "C188",
+   "size": "story",
+   "key": 30,
+   "len": 127.0,
+   "first": 13512.0,
+   "line": "Și la noi? Satele românești și- au îngropat morții mereu lângă biserică,",
+   "note": "C188"
+  },
+  {
+   "id": "C189",
+   "size": "story",
+   "key": 30,
+   "len": 29.0,
+   "first": 13639.0,
+   "line": "cu cruce de lemn",
+   "note": "C189"
+  },
+  {
+   "id": "C190",
+   "size": "story",
+   "key": 30,
+   "len": 28.0,
+   "first": 13668.0,
+   "line": "și cu pomană.",
+   "note": "C190"
+  },
+  {
+   "id": "C191",
+   "size": "story",
+   "key": 30,
+   "len": 90.0,
+   "first": 13696.0,
+   "line": "În București, în 1858,",
+   "note": "C191"
+  },
+  {
+   "id": "C192",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 13786.0,
+   "line": "apare cimitirul Bellu,",
+   "note": "C192"
+  },
+  {
+   "id": "C193",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 13831.0,
+   "line": "pe un teren donat de un boier.",
+   "note": "C193"
+  },
+  {
+   "id": "C194",
+   "size": "story",
+   "key": 30,
+   "len": 62.0,
+   "first": 13885.0,
+   "line": "Acolo e îngropat și Eminescu.",
+   "note": "C194"
+  },
+  {
+   "id": "C195",
+   "size": "story",
+   "key": 30,
+   "len": 34.0,
+   "first": 13947.0,
+   "line": "Iar în Maramureș,",
+   "note": "C195"
+  },
+  {
+   "id": "C196",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 13981.0,
+   "line": "la Săpânța, e un cimitir unic în lume:",
+   "note": "C196"
+  },
+  {
+   "id": "C197",
+   "size": "story",
+   "key": 30,
+   "len": 40.0,
+   "first": 14066.0,
+   "line": "Cimitirul Vesel.",
+   "note": "C197"
+  },
+  {
+   "id": "C198",
+   "size": "story",
+   "key": 30,
+   "len": 64.0,
+   "first": 14106.0,
+   "line": "Prin 1935,",
+   "note": "C198"
+  },
+  {
+   "id": "C199",
+   "size": "story",
+   "key": 30,
+   "len": 129.0,
+   "first": 14170.0,
+   "line": "un meșter din sat, Stan Ioan Pătraș, începe să sculpteze cruci de lemn",
+   "note": "C199"
+  },
+  {
+   "id": "C200",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 14299.0,
+   "line": "vopsite într- un albastru aprins,",
+   "note": "C200"
+  },
+  {
+   "id": "C201",
+   "size": "story",
+   "key": 30,
+   "len": 139.0,
+   "first": 14353.0,
+   "line": "cu poze pictate și versuri despre cel mort. Și versurile nu sunt triste.",
+   "note": "C201"
+  },
+  {
+   "id": "C202",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 14492.0,
+   "line": "Sunt amuzante. Despre cine bea prea mult,",
+   "note": "C202"
+  },
+  {
+   "id": "C203",
+   "size": "story",
+   "key": 30,
+   "len": 37.0,
+   "first": 14567.0,
+   "line": "despre soacra rea,",
+   "note": "C203"
+  },
+  {
+   "id": "C204",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 14604.0,
+   "line": "despre cum a murit fiecare.",
+   "note": "C204"
+  },
+  {
+   "id": "C205",
+   "size": "story",
+   "key": 30,
+   "len": 108.0,
+   "first": 14653.0,
+   "line": "Singurul cimitir din lume unde mergi la mormânt și ieși râzând.",
+   "note": "C205"
+  },
+  {
+   "id": "C206",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 14761.0,
+   "line": "Asta- i România, frate.",
+   "note": "C206"
+  },
+  {
+   "id": "C207",
+   "size": "story",
+   "key": 30,
+   "len": 112.0,
+   "first": 14810.0,
+   "line": "Azi, problema de la Paris e înapoi. În marile orașe,",
+   "note": "C207"
+  },
+  {
+   "id": "C208",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 14922.0,
+   "line": "locurile de veci sunt scumpe ca un apartament.",
+   "note": "C208"
+  },
+  {
+   "id": "C209",
+   "size": "story",
+   "key": 30,
+   "len": 77.0,
+   "first": 15005.0,
+   "line": "În Grecia, de exemplu, din lipsă de loc,",
+   "note": "C209"
+  },
+  {
+   "id": "C210",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 15082.0,
+   "line": "mulți sunt dezgropați după câțiva ani, iar",
+   "note": "C210"
+  },
+  {
+   "id": "C211",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 15153.0,
+   "line": "oasele sunt mutate într- un osuar.",
+   "note": "C211"
+  },
+  {
+   "id": "C212",
+   "size": "story",
+   "key": 30,
+   "len": 80.0,
+   "first": 15211.0,
+   "line": "În Germania, mormântul e doar închiriat,",
+   "note": "C212"
+  },
+  {
+   "id": "C213",
+   "size": "story",
+   "key": 30,
+   "len": 55.0,
+   "first": 15291.0,
+   "line": "de obicei pe vreo douăzeci de ani.",
+   "note": "C213"
+  },
+  {
+   "id": "C214",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 15346.0,
+   "line": "Nu plătești? Locul trece la altul.",
+   "note": "C214"
+  },
+  {
+   "id": "C215",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 15413.0,
+   "line": "În Brazilia s- a construit un cimitir- bloc,",
+   "note": "C215"
+  },
+  {
+   "id": "C216",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 15488.0,
+   "line": "cu peste zece etaje.",
+   "note": "C216"
+  },
+  {
+   "id": "C217",
+   "size": "story",
+   "key": 30,
+   "len": 77.0,
+   "first": 15537.0,
+   "line": "Iar în Japonia sunt clădiri cu mii de urne",
+   "note": "C217"
+  },
+  {
+   "id": "C218",
+   "size": "story",
+   "key": 30,
+   "len": 132.0,
+   "first": 15614.0,
+   "line": "care se luminează când vii în vizită. Iar alții vor să se întoarcă la natură:",
+   "note": "C218"
+  },
+  {
+   "id": "C219",
+   "size": "story",
+   "key": 30,
+   "len": 60.0,
+   "first": 15746.0,
+   "line": "urna pusă la rădăcina unui copac.",
+   "note": "C219"
+  },
+  {
+   "id": "C220",
+   "size": "story",
+   "key": 30,
+   "len": 36.0,
+   "first": 15806.0,
+   "line": "Te faci pădure.",
+   "note": "C220"
+  },
+  {
+   "id": "C221",
+   "size": "story",
+   "key": 30,
+   "len": 31.0,
+   "first": 15842.0,
+   "line": "Recapitulăm:",
+   "note": "C221"
+  },
+  {
+   "id": "C222",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 15873.0,
+   "line": "întâi sub pat, apoi în orașul morților,",
+   "note": "C222"
+  },
+  {
+   "id": "C223",
+   "size": "story",
+   "key": 30,
+   "len": 90.0,
+   "first": 15959.0,
+   "line": "apoi pe marginea drumului, apoi lângă biserică,",
+   "note": "C223"
+  },
+  {
+   "id": "C224",
+   "size": "story",
+   "key": 30,
+   "len": 78.0,
+   "first": 16049.0,
+   "line": "apoi în catacombe, apoi în parc",
+   "note": "C224"
+  },
+  {
+   "id": "C225",
+   "size": "story",
+   "key": 30,
+   "len": 139.0,
+   "first": 16127.0,
+   "line": "și, la final, la etajul zece. Deci, cine a inventat cimitirul?",
+   "note": "C225"
+  },
+  {
+   "id": "C226",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 16266.0,
+   "line": "Nimeni anume. inventat",
+   "note": "C226"
+  },
+  {
+   "id": "C227",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 16309.0,
+   "line": "L- am toți, pas cu pas,",
+   "note": "C227"
+  },
+  {
+   "id": "C228",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 16359.0,
+   "line": "ca să nu uităm pe cine am iubit.",
+   "note": "C228"
+  },
+  {
+   "id": "C229",
+   "size": "story",
+   "key": 30,
+   "len": 150.0,
+   "first": 16413.0,
+   "line": "Data viitoare când treci pe lângă un cimitir, gândește- te: ăla e, la propriu,",
+   "note": "C229"
+  },
+  {
+   "id": "C230",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 16563.0,
+   "line": "un dormitor uriaș.",
+   "note": "C230"
+  },
+  {
+   "id": "C231",
+   "size": "story",
+   "key": 30,
+   "len": 41.0,
+   "first": 16608.0,
+   "line": "Și să nu- i trezești.",
+   "note": "C231"
+  },
+  {
+   "id": "C232",
+   "size": "story",
+   "key": 30,
+   "len": 36.0,
+   "first": 16649.0,
+   "line": "Asta e pe bune.",
+   "note": "C232"
+  },
+  {
+   "id": "C233",
+   "size": "story",
+   "key": 30,
+   "len": 89.0,
+   "first": 16685.0,
+   "line": "Dă follow pentru mai multe povești nebune din istorie.",
+   "note": "C233"
+  },
+  {
+   "id": "C234",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 16774.0,
+   "line": "Hai, pa!",
+   "note": "C234"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "cimitire-long/voice.wav"
+ }
+}
