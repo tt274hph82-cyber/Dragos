@@ -1,0 +1,336 @@
+{
+ "id": "CimitireLong",
+ "slug": "cimitire-long",
+ "topic": "Who invented cemeteries? 16:9 long documentary, no chapters, v2 sober style (black silhouettes with eyes and mouth, muted palette), narrator George yt [angry], mascot Nea Vasile",
+ "title": [
+  "CINE A INVENTAT",
+  "CIMITIRELE?"
+ ],
+ "accent": "CIMITIRELE?",
+ "lead": 1.0,
+ "tail": 2.0,
+ "gap": 0.14,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "ro",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true
+  }
+ },
+ "script": [
+  {
+   "beat": "story",
+   "text": "[angry] Paris, 1780. Într-o noapte, peretele unei pivnițe se surpă. Și prin gaura din zid intră în casă… morții."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Sute de cadavre, din cimitirul de alături, care se umpluse până la refuz."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Iar cu nouă mii de ani înainte, alți oameni își îngropau morții chiar sub patul în care dormeau."
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Eu sunt Nea Vasile, și azi îți spun cine a inventat cimitirele. Și de ce, la propriu, cimitirul e un dormitor. Asta e pe bune."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Hai să începem cu începutul. Foarte de la început."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Acum mai bine de o sută de mii de ani, în peșterile din Israelul de azi, oamenii nu-și mai lăsau morții pur și simplu în urmă."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Îi puneau într-o groapă, ghemuiți, ca pe cineva care doarme. Unii erau presărați cu praf roșu de ocru, alții aveau lângă ei coarne de cerb."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Ce înseamnă asta? Că cineva i-a iubit. Și că cineva a crezut că drumul nu se termină aici."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Iar într-o peșteră din Irak, un om de Neanderthal pare să fi fost îngropat pe un pat de flori. Savanții încă se ceartă dacă florile au fost puse de oameni sau aduse de rozătoare."
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Deci ori era primul buchet de înmormântare din istorie, ori un șoarece cu simț artistic. Alege tu."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Un mormânt nu e încă un cimitir. Cimitirul înseamnă mulți morți la un loc, ani la rând, în același loc."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și unul dintre cele mai vechi e în Maroc, într-o peșteră numită Peștera Porumbeilor. Acum vreo cincisprezece mii de ani, acolo au fost îngropați zeci de oameni."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] De ce atunci? Pentru că oamenii începeau să stea mai mult într-un loc. Și când stai într-un loc, îți îngropi morții lângă tine."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Acum vreo nouă mii de ani, în Turcia de azi, exista un oraș fără străzi. Casele erau lipite una de alta și intrai pe acoperiș, cu scara."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Iar morții? Sub podea. Fix sub platforma pe care dormea familia."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Bunicul, părinții, uneori și copiii, toți sub pat. Iar unii mai scoteau din când în când craniul, îl tencuiau și îl puneau la loc de cinste."
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Imaginează-ți: vine soacra în vizită, și tu îi zici „stai liniștită, bunicul e sub pat, n-are cum să deranjeze”."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Apoi vin egiptenii, care iau moartea foarte în serios. Mai în serios decât viața, uneori."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Faraonii își construiau morminte cât un munte: piramidele. Iar alături, străzi întregi de morminte pentru nobili și slujitori."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Grecii au și un cuvânt pentru asta: necropolă. Adică, pe românește, orașul morților."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Cu străzi, cu case, cu provizii. Mâncare, mobilă, bijuterii, totul pentru viața de după."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și, normal, unde e comoară, apar și hoții. Aproape toate mormintele faraonilor au fost jefuite încă din vremea lor."
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Ți-ai făcut piramidă de douăzeci de ani și vine unul cu o lopată într-o noapte. Asta da investiție."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și acum vine partea mea preferată: cuvântul."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Cimitir vine din grecescul koimeterion. Și știi ce înseamnă? Dormitor. Locul unde dormi."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Primii creștini au luat cuvântul pentru că ei credeau că morții doar dorm, până la învierea de la sfârșitul lumii."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] De-asta se zice și azi „odihnească-se în pace”. Nu „s-a terminat”, ci „doarme”."
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Deci data viitoare când cineva îți zice că dormi ca un mort, să știi că, tehnic, e un compliment."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Romanii erau mai practici. Pe la 450 înainte de Hristos, au scris o lege clară: niciun mort nu se îngroapă și nu se arde în oraș."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] De ce? Pentru igienă, pentru foc, și pentru că lumea se temea de morți."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Așa că toate mormintele s-au mutat afară, pe marginea drumurilor. Cea mai celebră, Via Appia, era plină de morminte, kilometri întregi."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și pe pietre scria ceva de genul: „Oprește-te, călătorule, și citește cine am fost.”"
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Ca panourile publicitare de pe autostradă, doar că în loc de „credit rapid” scria „aici zace Marcus, un om bun”."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Primii creștini din Roma au săpat, în afara orașului, catacombe: galerii sub pământ, pe mai multe etaje, sute de kilometri în total, după unele estimări."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Se zice că se ascundeau acolo de persecuții. De fapt, acolo își îngropau morții și țineau slujbe de pomenire. Să locuiască acolo? Nu prea."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Apoi creștinismul câștigă, și totul se întoarce pe dos. Morții se mută înapoi în oraș. Lângă biserică."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Pentru că toată lumea voia să fie îngropată cât mai aproape de sfinți și de altar. Cu cât mai aproape, cu atât mai bine."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Cei bogați își cumpărau loc chiar în biserică, sub podea. Cei săraci, în curte."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și curtea se umplea. Așa că groparii scoteau oasele vechi și le puneau în case speciale: osuare."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] În Cehia există și azi o capelă decorată cu oasele a zeci de mii de oameni. Cu un candelabru făcut din oase. Pe bune."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Iar în 1347 vine ciuma neagră. În câțiva ani moare cam o treime din Europa, poate chiar mai mult."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Cimitirele nu mai fac față. Se sapă gropi comune, uriașe, la marginea orașelor."
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Și aici apare marea problemă a cimitirelor, frate: oamenii mor în fiecare zi, dar pământul nu crește."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Să ne întoarcem la Paris. În mijlocul orașului era Cimitirul Inocenților, unde se îngropa de vreo opt sute de ani."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Pământul se ridicase cu câțiva metri peste stradă, numai din morți. Iar vecinii se plângeau că mirosul strica vinul și laptele."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și în 1780 vine noaptea cu pivnița: zidul cedează sub greutatea morților."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Gata, cimitirul se închide. Dar ce faci cu milioane de oase?"
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Sub Paris erau vechile cariere de piatră, din care se construise orașul. Kilometri de tuneluri goale."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Așa că, timp de mai mulți ani, noapte de noapte, căruțe acoperite cu pânză neagră au cărat oasele în subteran. În spatele lor, preoți care cântau."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Așa s-au născut Catacombele Parisului. Acolo se odihnesc azi oasele a vreo șase milioane de oameni, aranjate în ziduri de cranii și tibii."
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Și azi plătești bilet ca să le vizitezi. Morții din Paris au ajuns atracție turistică. Ăsta da marketing."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și atunci francezii inventează ceva nou. În 1804, deschid un cimitir mare, afară din oraș, pe un deal: Père Lachaise."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Cu alei, copaci, statui și morminte ca niște căsuțe. Practic, un parc cu morți."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Doar că nimeni nu voia să fie îngropat acolo. Era prea departe, și lumea zicea că e cimitir pentru săraci."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Așa că administrația face o mișcare genială: în 1817 aduce acolo rămășițele a doi scriitori celebri, Molière și La Fontaine."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și dintr-odată, toată lumea voia un loc lângă vedete. Azi acolo sunt îngropați peste un milion de oameni."
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Prima campanie cu influenceri din istorie, frate. Și influencerii erau morți de o sută de ani."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Ideea se răspândește peste tot: în Anglia, în America, cimitirele devin grădini. Lumea mergea duminica acolo la plimbare, la picnic, pentru că parcuri publice încă nu prea existau."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Dar secolul ăsta mai are o frică: hoții de cadavre. Școlile de medicină aveau nevoie de corpuri, și unii furau morții proaspăt îngropați, noaptea."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] În Scoția, familiile puneau peste morminte cuști de fier, ca să nu fie furați morții."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și mai era o frică: să fii îngropat de viu. Așa că s-au inventat sicrie cu clopoțel. Dacă te trezeai, trăgeai de sfoară și sunai."
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Se zice că de-aici vine expresia „salvat de clopoțel”. Nu e chiar așa, vine de la box. Dar recunoaște că sună bine."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și la noi? Satele românești și-au îngropat morții mereu lângă biserică, cu cruce de lemn și cu pomană."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] În București, în 1858, apare cimitirul Bellu, pe un teren donat de un boier. Acolo e îngropat și Eminescu."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Iar în Maramureș, la Săpânța, e un cimitir unic în lume: Cimitirul Vesel."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Prin 1935, un meșter din sat, Stan Ioan Pătraș, începe să sculpteze cruci de lemn vopsite într-un albastru aprins, cu poze pictate și versuri despre cel mort."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Și versurile nu sunt triste. Sunt amuzante. Despre cine bea prea mult, despre soacra rea, despre cum a murit fiecare."
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Singurul cimitir din lume unde mergi la mormânt și ieși râzând. Asta-i România, frate."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Azi, problema de la Paris e înapoi. În marile orașe, locurile de veci sunt scumpe ca un apartament."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] În Grecia, de exemplu, din lipsă de loc, mulți sunt dezgropați după câțiva ani, iar oasele sunt mutate într-un osuar."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] În Germania, mormântul e doar închiriat, de obicei pe vreo douăzeci de ani. Nu plătești? Locul trece la altul."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] În Brazilia s-a construit un cimitir-bloc, cu peste zece etaje. Iar în Japonia sunt clădiri cu mii de urne care se luminează când vii în vizită."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Iar alții vor să se întoarcă la natură: urna pusă la rădăcina unui copac. Te faci pădure."
+  },
+  {
+   "beat": "NV",
+   "text": "[angry] Recapitulăm: întâi sub pat, apoi în orașul morților, apoi pe marginea drumului, apoi lângă biserică, apoi în catacombe, apoi în parc și, la final, la etajul zece."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Deci, cine a inventat cimitirul? Nimeni anume. L-am inventat toți, pas cu pas, ca să nu uităm pe cine am iubit."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Data viitoare când treci pe lângă un cimitir, gândește-te: ăla e, la propriu, un dormitor uriaș. Și să nu-i trezești."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Asta e pe bune. Dă follow pentru mai multe povești nebune din istorie. Hai, pa!"
+  }
+ ],
+ "voice_tempo": 1.12
+}
