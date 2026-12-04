@@ -64,11 +64,29 @@ export const PS: React.FC<{ t: number; pose: PiratePose; id: string; v?: number;
       <g filter={bust ? 'url(#gsB6)' : undefined}><Cabin t={t} id={id} v={v} spotX={x} /></g>
       {bust ? <rect x={-200} y={-200} width={2400} height={1500} fill="#0A0604" opacity={0.35} /> : null}
       {extra}
-      <Pirate pose={pose} t={t} x={x} bottom={bust ? 1090 : 900} height={bust ? 880 : 780} flip={flip} id={id} />
-      {line ? <Head t={t - 3} text={line} c={c} y={200} s={88} kicker={kicker} /> : null}
+      <Pirate pose={pose} t={t} x={x} bottom={bust ? 1080 : 900} height={bust ? 800 : 780} flip={flip} id={id} />
+      {bust ? <CaptTable t={t} v={v} x={x} /> : null}
+      {line ? <Head t={t - 3} text={line} c={c} y={bust ? 150 : 200} s={bust ? 80 : 88} kicker={kicker} /> : null}
     </g>
   );
 };
+
+/** The captain's table in front of the pirate's bust shots, so he sits at it instead of floating: a thick plank top in
+ *  perspective with a lit front edge, and props that change with `v` (candle, chart, mug, coins, compass). */
+const CaptTable: React.FC<{ t: number; v: number; x: number }> = ({ t, v, x }) => (
+  <g transform="translate(0 150)">
+    <ellipse cx={x} cy={800} rx={760} ry={70} fill="#000" opacity={0.45} filter="url(#gsB24)" />
+    <path d="M -100 820 L 2020 820 L 2100 900 L -180 900 Z" fill="#5A3820" stroke="#1A0E08" strokeWidth={6} />
+    {Array.from({ length: 7 }, (_, i) => <line key={i} x1={-100} y1={832 + i * 11} x2={2060} y2={832 + i * 11} stroke="#3A2414" strokeWidth={2} opacity={0.6} />)}
+    <rect x={-200} y={900} width={2320} height={300} fill="#3A2214" stroke="#1A0E08" strokeWidth={6} />
+    <rect x={-200} y={900} width={2320} height={10} fill="#8A5A30" opacity={0.7} />
+    {v % 4 === 0 ? <g transform="translate(560 860) rotate(-4)"><path d="M -190 -40 L 190 -46 L 200 30 L -200 36 Z" fill="#D8C090" stroke="#5A3A20" strokeWidth={4} /><path d="M -120 0 Q -40 -30 30 0 T 150 -10" stroke="#8A3A20" strokeWidth={4} fill="none" strokeDasharray="10 8" /><path d="M 140 -24 l 16 16 m 0 -16 l -16 16" stroke="#C8402E" strokeWidth={5} /></g> : null}
+    {v % 4 === 1 ? <g transform="translate(1440 860)">{Array.from({ length: 7 }, (_, i) => <ellipse key={i} cx={(i % 4) * 34 - 50} cy={-Math.floor(i / 4) * 12} rx={22} ry={8} fill="#E8B04A" stroke="#6A4A10" strokeWidth={3} />)}</g> : null}
+    {v % 4 === 2 ? <g transform="translate(1400 860)"><circle r={60} fill="#C8A060" stroke="#3A2414" strokeWidth={6} /><circle r={46} fill="#E8DCC0" /><path d={`M 0 -40 L 8 0 L 0 40 L -8 0 Z`} fill="#C8402E" transform={`rotate(${Math.sin(t * 0.05) * 20})`} /></g> : null}
+    {v % 4 === 3 ? <g transform="translate(600 870)"><path d="M -50 -110 L 50 -110 L 44 0 L -44 0 Z" fill="#6A4428" stroke="#1A0E08" strokeWidth={5} /><path d="M 50 -90 Q 90 -60 46 -30" stroke="#6A4428" strokeWidth={14} fill="none" /><rect x={-50} y={-110} width={100} height={16} fill="#E8E0C8" /></g> : null}
+    <g transform={`translate(${v % 2 ? 420 : 1520} 850)`}><rect x={-22} y={-120} width={44} height={120} fill="#EDE4CF" stroke="#5A4A30" strokeWidth={3} /><path d={`M 0 -170 Q ${12 + Math.sin(t * 0.7) * 4} -140 0 -122 Q -12 -140 0 -170 Z`} fill="#FFC870" /><circle cy={-140} r={70} fill="#FFC870" opacity={0.25} filter="url(#gsB12)" /><ellipse rx={40} ry={10} fill="#2A1A10" /></g>
+  </g>
+);
 
 // ---------------------------------------------------------------- Rome
 /** A Roman latrine: a long marble bench with keyhole holes, people seated behind it (only their top halves show),
