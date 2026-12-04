@@ -1,0 +1,135 @@
+{
+ "id": "ToiletEn",
+ "slug": "toilet-en",
+ "topic": "Who invented the toilet? English story Short in the Caritas/cimitire style, narrator George yt [angry], street-talk script, no character name",
+ "title": [
+  "WHO INVENTED",
+  "THE TOILET?"
+ ],
+ "accent": "THE TOILET?",
+ "lead": 1.0,
+ "tail": 1.6,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "en",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true,
+   "speed": 1.18
+  }
+ },
+ "script": [
+  {
+   "beat": "hook",
+   "text": "[angry] Two thousand years ago in Rome, you'd sit down to do your business… right next to twenty strangers. No walls. No doors. Nothin'!"
+  },
+  {
+   "beat": "hook",
+   "text": "[angry] And then you'd wipe with a sponge on a stick. And that sponge? Most likely, it wasn't just yours. That's for real!"
+  },
+  {
+   "beat": "q",
+   "text": "[angry] So who invented the toilet? Short answer: a whole lotta people, and every one of 'em had a nose."
+  },
+  {
+   "beat": "old",
+   "text": "[angry] Way back, over four thousand years ago, in the Indus Valley, houses already had a toilet hooked up to drains under the street. Fancy, right?"
+  },
+  {
+   "beat": "rome",
+   "text": "[angry] Then come the Romans. Big public toilets, long stone benches full of holes, water runnin' underneath to wash it all away."
+  },
+  {
+   "beat": "rome",
+   "text": "[angry] Folks sat there and chatted, made deals, gossiped. Like a group chat, but with your pants down."
+  },
+  {
+   "beat": "dark",
+   "text": "[angry] Then Rome falls, and so do the toilets. For about a thousand years, it's the pot under the bed."
+  },
+  {
+   "beat": "dark",
+   "text": "[angry] And in the mornin'? Out the window, straight into the street. You better watch your head, buddy!"
+  },
+  {
+   "beat": "castle",
+   "text": "[angry] In castles, the toilet was a hole in the wall hangin' over the moat. Wanna attack that castle? Good luck swimmin' in that."
+  },
+  {
+   "beat": "castle",
+   "text": "[angry] And they hung their clothes right next to it, 'cause the stink kept the moths away. That's where they got the word wardrobe from."
+  },
+  {
+   "beat": "flush",
+   "text": "[angry] Then in 1596, an English poet, the Queen's godson, builds the first flushin' toilet. A water tank, a valve, and whoosh!"
+  },
+  {
+   "beat": "flush",
+   "text": "[angry] He even put one in for the Queen. And you know what everybody else said? Nah. Too complicated."
+  },
+  {
+   "beat": "smell",
+   "text": "[angry] Real problem was the smell. The pipe went straight down to the sewer, and the stink came right back up into the house."
+  },
+  {
+   "beat": "smell",
+   "text": "[angry] In 1775, a Scottish watchmaker bends the pipe. That's it! A little water stays in the bend and blocks the smell. That bend is still in your bathroom right now."
+  },
+  {
+   "beat": "crapper",
+   "text": "[angry] And then there's Thomas Crapper, the London plumber. Everybody thinks the word crap comes from him. Wrong!"
+  },
+  {
+   "beat": "crapper",
+   "text": "[angry] The word was around way before him. The man just had the perfect last name for the job."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] So, real quick: first a hole by the house, then a bench with your neighbors, then the window, then the moat, and only then a throne with a flush."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] And get this: even today, around three and a half billion people still don't have a safe toilet. That's for real."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] So next time you flush, say thanks to a poet, a watchmaker and a guy named Crapper. Follow for more crazy stories from history. Peace!"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Roman public latrines (foricae): long benches with holes, no partitions; the tersorium/xylospongium, a sponge on a stick, was probably used for wiping, possibly shared and rinsed in water or vinegar.",
+   "hedge": "'most likely'"
+  },
+  {
+   "claim": "Indus Valley (Mohenjo-daro, Harappa, c. 2500 BC): many houses had latrines connected to covered street drains.",
+   "hedge": "'over four thousand years ago'"
+  },
+  {
+   "claim": "Medieval chamber pots were emptied into streets; castles had garderobes, shafts over moats or pits; clothes were stored there, ammonia was thought to deter moths; garderobe is the source of 'wardrobe'.",
+   "hedge": "garderobe/wardrobe share an Old French root"
+  },
+  {
+   "claim": "1596: Sir John Harington, poet and godson of Elizabeth I, described a flushing toilet (Ajax) and installed one at Richmond Palace.",
+   "hedge": ""
+  },
+  {
+   "claim": "1775: Alexander Cumming, Scottish watchmaker, patented the S-bend trap.",
+   "hedge": ""
+  },
+  {
+   "claim": "Thomas Crapper, London plumber, popularised flush toilets and held plumbing patents; 'crap' predates him.",
+   "hedge": ""
+  },
+  {
+   "claim": "WHO/UNICEF JMP 2022: about 3.5 billion people lacked safely managed sanitation.",
+   "hedge": "'around three and a half billion'"
+  }
+ ],
+ "voice_tempo": 1.12,
+ "voice_cut": "removed 124.25-134.9 s (toilet paper line) and atempo 1.12 after voice.py"
+}
