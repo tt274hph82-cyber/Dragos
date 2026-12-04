@@ -18,6 +18,7 @@ scale = float(sys.argv[sys.argv.index('--scale') + 1]) if '--scale' in sys.argv 
 NAMES = ['front', 'three_q', 'side', 'back', 'smug', 'yell', 'confused', 'laugh', 'shock', 'facepalm',
          'detective', 'point', 'arms_crossed', 'sitting', 'scold', 'wave']
 GAP = 2
+MINHOLE = int(sys.argv[sys.argv.index('--minhole') + 1]) if '--minhole' in sys.argv else 250   # enclosed paper holes at least this big are background
 if NAMES_ARG: NAMES = NAMES_ARG
 GRID = '--grid' in sys.argv   # plain rows of figures (no turnaround/heads layout)
 
@@ -34,11 +35,11 @@ bg = np.isin(lab, list(border))
 warm = ((np.abs(a - paper).max(-1) < 7) if neutral else ((a[..., 0] - a[..., 2] > 14) & (a[..., 2] < 236) & (np.abs(a - paper).max(-1) < 26)))
 hl, nh = ndi.label(warm & ~bg)
 hs = ndi.sum(warm, hl, range(1, nh + 1))
-bg |= np.isin(hl, [i + 1 for i, v in enumerate(hs) if v >= 250])
+bg |= np.isin(hl, [i + 1 for i, v in enumerate(hs) if v >= MINHOLE])
 fg = ~bg
 fg = ndi.binary_erosion(fg, iterations=1)
 fg = ndi.binary_opening(fg, iterations=1)
-if not GRID: fg[int(a.shape[0] * 0.938):, int(a.shape[1] * 0.74):] = False   # the colour palette in the bottom-right corner
+if not GRID and '--rows' not in sys.argv: fg[int(a.shape[0] * 0.938):, int(a.shape[1] * 0.74):] = False   # the colour palette in the bottom-right corner
 grow = ndi.binary_dilation(fg, iterations=GAP)
 blobs, n = ndi.label(grow)
 sizes = ndi.sum(fg, blobs, range(1, n + 1))
@@ -71,7 +72,11 @@ bot = sorted([o for o in objs if cy(o) >= a.shape[0] * 0.5], key=cx)
 order = top + bot
 if '--single' in sys.argv:   # one pose per image: the biggest figure
     order = [max(objs, key=lambda o: o[1].sum())]
-if GRID:
+if '--rows' in sys.argv:   # N plain rows of figures; solid colour swatches dropped
+    N = int(sys.argv[sys.argv.index('--rows') + 1])
+    objs = [o for o in objs if o[1].mean() < 0.8]
+    order = sorted(objs, key=lambda o: (int(cy(o) / (a.shape[0] / N)), cx(o)))
+elif GRID:
     rows = sorted(objs, key=cy)
     order = sorted(objs, key=lambda o: (cy(o) > a.shape[0] * 0.5, cx(o)))
 print(f'{len(order)} figures found')
