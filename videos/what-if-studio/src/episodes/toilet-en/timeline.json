@@ -1,0 +1,1443 @@
+{
+ "slug": "toilet-en",
+ "title": "WHO INVENTED THE TOILET?",
+ "fps": 30,
+ "total": 4088,
+ "segments": [
+  {
+   "shot": "V1",
+   "a": 0,
+   "b": 60,
+   "t0": 0,
+   "t1": 60,
+   "line": "Two thousand years ago in Rome,",
+   "cam": "push"
+  },
+  {
+   "shot": "V2",
+   "a": 60,
+   "b": 120,
+   "t0": 0,
+   "t1": 60,
+   "line": "you'd sit down to do your business…",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V3",
+   "a": 120,
+   "b": 180,
+   "t0": 0,
+   "t1": 60,
+   "line": "right next to twenty strangers.",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V4",
+   "a": 180,
+   "b": 207,
+   "t0": 0,
+   "t1": 27,
+   "line": "No walls.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V5",
+   "a": 207,
+   "b": 240,
+   "t0": 0,
+   "t1": 33,
+   "line": "No doors.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V6",
+   "a": 240,
+   "b": 261,
+   "t0": 0,
+   "t1": 21,
+   "line": "Nothin'!",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V7",
+   "a": 261,
+   "b": 330,
+   "t0": 0,
+   "t1": 69,
+   "line": "And then you'd wipe with a sponge on a stick.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V8",
+   "a": 330,
+   "b": 366,
+   "t0": 0,
+   "t1": 36,
+   "line": "And that sponge?",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V9",
+   "a": 366,
+   "b": 435,
+   "t0": 0,
+   "t1": 69,
+   "line": "Most likely, it wasn't just yours.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V10",
+   "a": 435,
+   "b": 474,
+   "t0": 0,
+   "t1": 39,
+   "line": "That's for real!",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V11",
+   "a": 474,
+   "b": 531,
+   "t0": 0,
+   "t1": 57,
+   "line": "So who invented the toilet?",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V12",
+   "a": 531,
+   "b": 594,
+   "t0": 0,
+   "t1": 63,
+   "line": "Short answer: a whole lotta people,",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V13",
+   "a": 594,
+   "b": 657,
+   "t0": 0,
+   "t1": 63,
+   "line": "and every one of 'em had a nose.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V14",
+   "a": 657,
+   "b": 732,
+   "t0": 0,
+   "t1": 75,
+   "line": "Way back, over four thousand years ago,",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V15",
+   "a": 732,
+   "b": 768,
+   "t0": 0,
+   "t1": 36,
+   "line": "in the Indus Valley,",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V16",
+   "a": 768,
+   "b": 813,
+   "t0": 0,
+   "t1": 45,
+   "line": "houses already had a toilet",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V17",
+   "a": 813,
+   "b": 873,
+   "t0": 0,
+   "t1": 60,
+   "line": "hooked up to drains under the street.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V18",
+   "a": 873,
+   "b": 906,
+   "t0": 0,
+   "t1": 33,
+   "line": "Fancy, right?",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V19",
+   "a": 906,
+   "b": 954,
+   "t0": 0,
+   "t1": 48,
+   "line": "Then come the Romans.",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V20",
+   "a": 954,
+   "b": 999,
+   "t0": 0,
+   "t1": 45,
+   "line": "Big public toilets,",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V21",
+   "a": 999,
+   "b": 1065,
+   "t0": 0,
+   "t1": 66,
+   "line": "long stone benches full of holes,",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V22",
+   "a": 1065,
+   "b": 1143,
+   "t0": 0,
+   "t1": 78,
+   "line": "water runnin' underneath to wash it all away.",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V23",
+   "a": 1143,
+   "b": 1194,
+   "t0": 0,
+   "t1": 51,
+   "line": "Folks sat there and chatted,",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V24",
+   "a": 1194,
+   "b": 1224,
+   "t0": 0,
+   "t1": 30,
+   "line": "made deals,",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V25",
+   "a": 1224,
+   "b": 1248,
+   "t0": 0,
+   "t1": 24,
+   "line": "gossiped.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V26",
+   "a": 1248,
+   "b": 1317,
+   "t0": 0,
+   "t1": 69,
+   "line": "Like a group chat, but with your pants down.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V27",
+   "a": 1317,
+   "b": 1362,
+   "t0": 0,
+   "t1": 45,
+   "line": "Then Rome falls,",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V28",
+   "a": 1362,
+   "b": 1410,
+   "t0": 0,
+   "t1": 48,
+   "line": "and so do the toilets.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V29",
+   "a": 1410,
+   "b": 1455,
+   "t0": 0,
+   "t1": 45,
+   "line": "For about a thousand years,",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V30",
+   "a": 1455,
+   "b": 1503,
+   "t0": 0,
+   "t1": 48,
+   "line": "it's the pot under the bed.",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V31",
+   "a": 1503,
+   "b": 1536,
+   "t0": 0,
+   "t1": 33,
+   "line": "And in the mornin'?",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V32",
+   "a": 1536,
+   "b": 1569,
+   "t0": 0,
+   "t1": 33,
+   "line": "Out the window,",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V33",
+   "a": 1569,
+   "b": 1605,
+   "t0": 0,
+   "t1": 36,
+   "line": "straight into the street.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V34",
+   "a": 1605,
+   "b": 1653,
+   "t0": 0,
+   "t1": 48,
+   "line": "You better watch your head, buddy!",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V35",
+   "a": 1653,
+   "b": 1686,
+   "t0": 0,
+   "t1": 33,
+   "line": "In castles, the",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V36",
+   "a": 1686,
+   "b": 1770,
+   "t0": 0,
+   "t1": 84,
+   "line": "toilet was a hole in the wall hangin' over the moat.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V37",
+   "a": 1770,
+   "b": 1809,
+   "t0": 0,
+   "t1": 39,
+   "line": "Wanna attack that castle?",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V38",
+   "a": 1809,
+   "b": 1848,
+   "t0": 0,
+   "t1": 39,
+   "line": "Good luck swimmin' in that.",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V39",
+   "a": 1848,
+   "b": 1929,
+   "t0": 0,
+   "t1": 81,
+   "line": "And they hung their clothes right next to it, the",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V40",
+   "a": 1929,
+   "b": 1974,
+   "t0": 0,
+   "t1": 45,
+   "line": "'cause stink kept the moths away.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V41",
+   "a": 1974,
+   "b": 2040,
+   "t0": 0,
+   "t1": 66,
+   "line": "That's where they got the word wardrobe from.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V42",
+   "a": 2040,
+   "b": 2097,
+   "t0": 0,
+   "t1": 57,
+   "line": "Then in 1596,",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V43",
+   "a": 2097,
+   "b": 2175,
+   "t0": 0,
+   "t1": 78,
+   "line": "an English poet, the Queen's godson,",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V44",
+   "a": 2175,
+   "b": 2235,
+   "t0": 0,
+   "t1": 60,
+   "line": "builds the first flushin' toilet.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V45",
+   "a": 2235,
+   "b": 2283,
+   "t0": 0,
+   "t1": 48,
+   "line": "A water tank, a valve,",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V46",
+   "a": 2283,
+   "b": 2316,
+   "t0": 0,
+   "t1": 33,
+   "line": "and whoosh!",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V47",
+   "a": 2316,
+   "b": 2373,
+   "t0": 0,
+   "t1": 57,
+   "line": "He even put one in for the Queen.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V48",
+   "a": 2373,
+   "b": 2439,
+   "t0": 0,
+   "t1": 66,
+   "line": "And you know what everybody else said? Nah.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V49",
+   "a": 2439,
+   "b": 2475,
+   "t0": 0,
+   "t1": 36,
+   "line": "Too complicated.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V50",
+   "a": 2475,
+   "b": 2532,
+   "t0": 0,
+   "t1": 57,
+   "line": "Real problem was the smell.",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V51",
+   "a": 2532,
+   "b": 2592,
+   "t0": 0,
+   "t1": 60,
+   "line": "The pipe went straight down to the sewer,",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V52",
+   "a": 2592,
+   "b": 2673,
+   "t0": 0,
+   "t1": 81,
+   "line": "and the stink came right back up into the house.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V53",
+   "a": 2673,
+   "b": 2727,
+   "t0": 0,
+   "t1": 54,
+   "line": "In 1775,",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V54",
+   "a": 2727,
+   "b": 2766,
+   "t0": 0,
+   "t1": 39,
+   "line": "a Scottish watchmaker",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V55",
+   "a": 2766,
+   "b": 2796,
+   "t0": 0,
+   "t1": 30,
+   "line": "bends the pipe.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V56",
+   "a": 2796,
+   "b": 2817,
+   "t0": 0,
+   "t1": 21,
+   "line": "That's it!",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V57",
+   "a": 2817,
+   "b": 2910,
+   "t0": 0,
+   "t1": 93,
+   "line": "A little water stays in the bend and blocks the smell.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V58",
+   "a": 2910,
+   "b": 2991,
+   "t0": 0,
+   "t1": 81,
+   "line": "That bend is still in your bathroom right now.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V59",
+   "a": 2991,
+   "b": 3084,
+   "t0": 0,
+   "t1": 93,
+   "line": "And then there's Thomas Crapper, the London plumber.",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V60",
+   "a": 3084,
+   "b": 3156,
+   "t0": 0,
+   "t1": 72,
+   "line": "Everybody thinks the word crap comes from him.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V61",
+   "a": 3156,
+   "b": 3186,
+   "t0": 0,
+   "t1": 30,
+   "line": "Wrong!",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V62",
+   "a": 3186,
+   "b": 3246,
+   "t0": 0,
+   "t1": 60,
+   "line": "The word was around way before him.",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V63",
+   "a": 3246,
+   "b": 3327,
+   "t0": 0,
+   "t1": 81,
+   "line": "The man just had the perfect last name for the job.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V64",
+   "a": 3327,
+   "b": 3363,
+   "t0": 0,
+   "t1": 36,
+   "line": "So, real quick:",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V65",
+   "a": 3363,
+   "b": 3456,
+   "t0": 0,
+   "t1": 93,
+   "line": "first a hole by the house, then a bench with your neighbors,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V66",
+   "a": 3456,
+   "b": 3510,
+   "t0": 0,
+   "t1": 54,
+   "line": "then the window, then the moat,",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V67",
+   "a": 3510,
+   "b": 3588,
+   "t0": 0,
+   "t1": 78,
+   "line": "and only then a throne with a flush.",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V68",
+   "a": 3588,
+   "b": 3618,
+   "t0": 0,
+   "t1": 30,
+   "line": "And get this:",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "V69",
+   "a": 3618,
+   "b": 3708,
+   "t0": 0,
+   "t1": 90,
+   "line": "even today, around three and a half billion people",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V70",
+   "a": 3708,
+   "b": 3765,
+   "t0": 0,
+   "t1": 57,
+   "line": "still don't have a safe toilet.",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V71",
+   "a": 3765,
+   "b": 3798,
+   "t0": 0,
+   "t1": 33,
+   "line": "That's for real.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V72",
+   "a": 3798,
+   "b": 3843,
+   "t0": 0,
+   "t1": 45,
+   "line": "So next time you flush,",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V73",
+   "a": 3843,
+   "b": 3957,
+   "t0": 0,
+   "t1": 114,
+   "line": "say thanks to a poet, a watchmaker and a guy named Crapper.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V74",
+   "a": 3957,
+   "b": 4026,
+   "t0": 0,
+   "t1": 69,
+   "line": "Follow for more crazy stories from history.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V75",
+   "a": 4026,
+   "b": 4088,
+   "t0": 0,
+   "t1": 62,
+   "line": "Peace!",
+   "cam": "panL",
+   "tr": "whip"
+  }
+ ],
+ "shots": [
+  {
+   "id": "V1",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 0,
+   "line": "Two thousand years ago in Rome,",
+   "note": "V1"
+  },
+  {
+   "id": "V2",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 60,
+   "line": "you'd sit down to do your business…",
+   "note": "V2"
+  },
+  {
+   "id": "V3",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 120,
+   "line": "right next to twenty strangers.",
+   "note": "V3"
+  },
+  {
+   "id": "V4",
+   "size": "story",
+   "key": 30,
+   "len": 27,
+   "first": 180,
+   "line": "No walls.",
+   "note": "V4"
+  },
+  {
+   "id": "V5",
+   "size": "story",
+   "key": 30,
+   "len": 33,
+   "first": 207,
+   "line": "No doors.",
+   "note": "V5"
+  },
+  {
+   "id": "V6",
+   "size": "story",
+   "key": 30,
+   "len": 21,
+   "first": 240,
+   "line": "Nothin'!",
+   "note": "V6"
+  },
+  {
+   "id": "V7",
+   "size": "story",
+   "key": 30,
+   "len": 69,
+   "first": 261,
+   "line": "And then you'd wipe with a sponge on a stick.",
+   "note": "V7"
+  },
+  {
+   "id": "V8",
+   "size": "story",
+   "key": 30,
+   "len": 36,
+   "first": 330,
+   "line": "And that sponge?",
+   "note": "V8"
+  },
+  {
+   "id": "V9",
+   "size": "story",
+   "key": 30,
+   "len": 69,
+   "first": 366,
+   "line": "Most likely, it wasn't just yours.",
+   "note": "V9"
+  },
+  {
+   "id": "V10",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 435,
+   "line": "That's for real!",
+   "note": "V10"
+  },
+  {
+   "id": "V11",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 474,
+   "line": "So who invented the toilet?",
+   "note": "V11"
+  },
+  {
+   "id": "V12",
+   "size": "story",
+   "key": 30,
+   "len": 63,
+   "first": 531,
+   "line": "Short answer: a whole lotta people,",
+   "note": "V12"
+  },
+  {
+   "id": "V13",
+   "size": "story",
+   "key": 30,
+   "len": 63,
+   "first": 594,
+   "line": "and every one of 'em had a nose.",
+   "note": "V13"
+  },
+  {
+   "id": "V14",
+   "size": "story",
+   "key": 30,
+   "len": 75,
+   "first": 657,
+   "line": "Way back, over four thousand years ago,",
+   "note": "V14"
+  },
+  {
+   "id": "V15",
+   "size": "story",
+   "key": 30,
+   "len": 36,
+   "first": 732,
+   "line": "in the Indus Valley,",
+   "note": "V15"
+  },
+  {
+   "id": "V16",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 768,
+   "line": "houses already had a toilet",
+   "note": "V16"
+  },
+  {
+   "id": "V17",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 813,
+   "line": "hooked up to drains under the street.",
+   "note": "V17"
+  },
+  {
+   "id": "V18",
+   "size": "story",
+   "key": 30,
+   "len": 33,
+   "first": 873,
+   "line": "Fancy, right?",
+   "note": "V18"
+  },
+  {
+   "id": "V19",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 906,
+   "line": "Then come the Romans.",
+   "note": "V19"
+  },
+  {
+   "id": "V20",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 954,
+   "line": "Big public toilets,",
+   "note": "V20"
+  },
+  {
+   "id": "V21",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 999,
+   "line": "long stone benches full of holes,",
+   "note": "V21"
+  },
+  {
+   "id": "V22",
+   "size": "story",
+   "key": 30,
+   "len": 78,
+   "first": 1065,
+   "line": "water runnin' underneath to wash it all away.",
+   "note": "V22"
+  },
+  {
+   "id": "V23",
+   "size": "story",
+   "key": 30,
+   "len": 51,
+   "first": 1143,
+   "line": "Folks sat there and chatted,",
+   "note": "V23"
+  },
+  {
+   "id": "V24",
+   "size": "story",
+   "key": 30,
+   "len": 30,
+   "first": 1194,
+   "line": "made deals,",
+   "note": "V24"
+  },
+  {
+   "id": "V25",
+   "size": "story",
+   "key": 30,
+   "len": 24,
+   "first": 1224,
+   "line": "gossiped.",
+   "note": "V25"
+  },
+  {
+   "id": "V26",
+   "size": "story",
+   "key": 30,
+   "len": 69,
+   "first": 1248,
+   "line": "Like a group chat, but with your pants down.",
+   "note": "V26"
+  },
+  {
+   "id": "V27",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 1317,
+   "line": "Then Rome falls,",
+   "note": "V27"
+  },
+  {
+   "id": "V28",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 1362,
+   "line": "and so do the toilets.",
+   "note": "V28"
+  },
+  {
+   "id": "V29",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 1410,
+   "line": "For about a thousand years,",
+   "note": "V29"
+  },
+  {
+   "id": "V30",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 1455,
+   "line": "it's the pot under the bed.",
+   "note": "V30"
+  },
+  {
+   "id": "V31",
+   "size": "story",
+   "key": 30,
+   "len": 33,
+   "first": 1503,
+   "line": "And in the mornin'?",
+   "note": "V31"
+  },
+  {
+   "id": "V32",
+   "size": "story",
+   "key": 30,
+   "len": 33,
+   "first": 1536,
+   "line": "Out the window,",
+   "note": "V32"
+  },
+  {
+   "id": "V33",
+   "size": "story",
+   "key": 30,
+   "len": 36,
+   "first": 1569,
+   "line": "straight into the street.",
+   "note": "V33"
+  },
+  {
+   "id": "V34",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 1605,
+   "line": "You better watch your head, buddy!",
+   "note": "V34"
+  },
+  {
+   "id": "V35",
+   "size": "story",
+   "key": 30,
+   "len": 33,
+   "first": 1653,
+   "line": "In castles, the",
+   "note": "V35"
+  },
+  {
+   "id": "V36",
+   "size": "story",
+   "key": 30,
+   "len": 84,
+   "first": 1686,
+   "line": "toilet was a hole in the wall hangin' over the moat.",
+   "note": "V36"
+  },
+  {
+   "id": "V37",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 1770,
+   "line": "Wanna attack that castle?",
+   "note": "V37"
+  },
+  {
+   "id": "V38",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 1809,
+   "line": "Good luck swimmin' in that.",
+   "note": "V38"
+  },
+  {
+   "id": "V39",
+   "size": "story",
+   "key": 30,
+   "len": 81,
+   "first": 1848,
+   "line": "And they hung their clothes right next to it, the",
+   "note": "V39"
+  },
+  {
+   "id": "V40",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 1929,
+   "line": "'cause stink kept the moths away.",
+   "note": "V40"
+  },
+  {
+   "id": "V41",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 1974,
+   "line": "That's where they got the word wardrobe from.",
+   "note": "V41"
+  },
+  {
+   "id": "V42",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 2040,
+   "line": "Then in 1596,",
+   "note": "V42"
+  },
+  {
+   "id": "V43",
+   "size": "story",
+   "key": 30,
+   "len": 78,
+   "first": 2097,
+   "line": "an English poet, the Queen's godson,",
+   "note": "V43"
+  },
+  {
+   "id": "V44",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 2175,
+   "line": "builds the first flushin' toilet.",
+   "note": "V44"
+  },
+  {
+   "id": "V45",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 2235,
+   "line": "A water tank, a valve,",
+   "note": "V45"
+  },
+  {
+   "id": "V46",
+   "size": "story",
+   "key": 30,
+   "len": 33,
+   "first": 2283,
+   "line": "and whoosh!",
+   "note": "V46"
+  },
+  {
+   "id": "V47",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 2316,
+   "line": "He even put one in for the Queen.",
+   "note": "V47"
+  },
+  {
+   "id": "V48",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 2373,
+   "line": "And you know what everybody else said? Nah.",
+   "note": "V48"
+  },
+  {
+   "id": "V49",
+   "size": "story",
+   "key": 30,
+   "len": 36,
+   "first": 2439,
+   "line": "Too complicated.",
+   "note": "V49"
+  },
+  {
+   "id": "V50",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 2475,
+   "line": "Real problem was the smell.",
+   "note": "V50"
+  },
+  {
+   "id": "V51",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 2532,
+   "line": "The pipe went straight down to the sewer,",
+   "note": "V51"
+  },
+  {
+   "id": "V52",
+   "size": "story",
+   "key": 30,
+   "len": 81,
+   "first": 2592,
+   "line": "and the stink came right back up into the house.",
+   "note": "V52"
+  },
+  {
+   "id": "V53",
+   "size": "story",
+   "key": 30,
+   "len": 54,
+   "first": 2673,
+   "line": "In 1775,",
+   "note": "V53"
+  },
+  {
+   "id": "V54",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 2727,
+   "line": "a Scottish watchmaker",
+   "note": "V54"
+  },
+  {
+   "id": "V55",
+   "size": "story",
+   "key": 30,
+   "len": 30,
+   "first": 2766,
+   "line": "bends the pipe.",
+   "note": "V55"
+  },
+  {
+   "id": "V56",
+   "size": "story",
+   "key": 30,
+   "len": 21,
+   "first": 2796,
+   "line": "That's it!",
+   "note": "V56"
+  },
+  {
+   "id": "V57",
+   "size": "story",
+   "key": 30,
+   "len": 93,
+   "first": 2817,
+   "line": "A little water stays in the bend and blocks the smell.",
+   "note": "V57"
+  },
+  {
+   "id": "V58",
+   "size": "story",
+   "key": 30,
+   "len": 81,
+   "first": 2910,
+   "line": "That bend is still in your bathroom right now.",
+   "note": "V58"
+  },
+  {
+   "id": "V59",
+   "size": "story",
+   "key": 30,
+   "len": 93,
+   "first": 2991,
+   "line": "And then there's Thomas Crapper, the London plumber.",
+   "note": "V59"
+  },
+  {
+   "id": "V60",
+   "size": "story",
+   "key": 30,
+   "len": 72,
+   "first": 3084,
+   "line": "Everybody thinks the word crap comes from him.",
+   "note": "V60"
+  },
+  {
+   "id": "V61",
+   "size": "story",
+   "key": 30,
+   "len": 30,
+   "first": 3156,
+   "line": "Wrong!",
+   "note": "V61"
+  },
+  {
+   "id": "V62",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 3186,
+   "line": "The word was around way before him.",
+   "note": "V62"
+  },
+  {
+   "id": "V63",
+   "size": "story",
+   "key": 30,
+   "len": 81,
+   "first": 3246,
+   "line": "The man just had the perfect last name for the job.",
+   "note": "V63"
+  },
+  {
+   "id": "V64",
+   "size": "story",
+   "key": 30,
+   "len": 36,
+   "first": 3327,
+   "line": "So, real quick:",
+   "note": "V64"
+  },
+  {
+   "id": "V65",
+   "size": "story",
+   "key": 30,
+   "len": 93,
+   "first": 3363,
+   "line": "first a hole by the house, then a bench with your neighbors,",
+   "note": "V65"
+  },
+  {
+   "id": "V66",
+   "size": "story",
+   "key": 30,
+   "len": 54,
+   "first": 3456,
+   "line": "then the window, then the moat,",
+   "note": "V66"
+  },
+  {
+   "id": "V67",
+   "size": "story",
+   "key": 30,
+   "len": 78,
+   "first": 3510,
+   "line": "and only then a throne with a flush.",
+   "note": "V67"
+  },
+  {
+   "id": "V68",
+   "size": "story",
+   "key": 30,
+   "len": 30,
+   "first": 3588,
+   "line": "And get this:",
+   "note": "V68"
+  },
+  {
+   "id": "V69",
+   "size": "story",
+   "key": 30,
+   "len": 90,
+   "first": 3618,
+   "line": "even today, around three and a half billion people",
+   "note": "V69"
+  },
+  {
+   "id": "V70",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 3708,
+   "line": "still don't have a safe toilet.",
+   "note": "V70"
+  },
+  {
+   "id": "V71",
+   "size": "story",
+   "key": 30,
+   "len": 33,
+   "first": 3765,
+   "line": "That's for real.",
+   "note": "V71"
+  },
+  {
+   "id": "V72",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 3798,
+   "line": "So next time you flush,",
+   "note": "V72"
+  },
+  {
+   "id": "V73",
+   "size": "story",
+   "key": 30,
+   "len": 114,
+   "first": 3843,
+   "line": "say thanks to a poet, a watchmaker and a guy named Crapper.",
+   "note": "V73"
+  },
+  {
+   "id": "V74",
+   "size": "story",
+   "key": 30,
+   "len": 69,
+   "first": 3957,
+   "line": "Follow for more crazy stories from history.",
+   "note": "V74"
+  },
+  {
+   "id": "V75",
+   "size": "story",
+   "key": 30,
+   "len": 62,
+   "first": 4026,
+   "line": "Peace!",
+   "note": "V75"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.2129,
+  "musicVol": 0.1374,
+  "voice": "toilet-en/voice.wav",
+  "sfx": "toilet-en/sfx.wav",
+  "music": "toilet-en/music.wav"
+ }
+}

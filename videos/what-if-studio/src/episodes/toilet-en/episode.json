@@ -1,7 +1,7 @@
 {
  "id": "ToiletEn",
  "slug": "toilet-en",
- "topic": "Who invented the toilet? English story Short in the Caritas/cimitire style, narrator George yt [angry], street-talk script, no character name",
+ "topic": "Who invented the toilet? English story Short in the Caritas/cimitire style, narrator George yt [angry], street-talk script, no character name; new toon silhouettes (sil-kit.tsx)",
  "title": [
   "WHO INVENTED",
   "THE TOILET?"
@@ -25,7 +25,7 @@
  "script": [
   {
    "beat": "hook",
-   "text": "[angry] Two thousand years ago in Rome, you'd sit down to do your business… right next to twenty strangers. No walls. No doors. Nothin'!"
+   "text": "[angry] Two thousand years ago in Rome, you'd sit down to do your business\u2026 right next to twenty strangers. No walls. No doors. Nothin'!"
   },
   {
    "beat": "hook",
@@ -131,5 +131,2241 @@
   }
  ],
  "voice_tempo": 1.12,
- "voice_cut": "removed 124.25-134.9 s (toilet paper line) and atempo 1.12 after voice.py"
+ "voice_cut": "removed 124.25-134.9 s (toilet paper line) and atempo 1.12 after voice.py",
+ "edit": [
+  {
+   "shot": "V1",
+   "at": "f:0",
+   "cam": "push"
+  },
+  {
+   "shot": "V2",
+   "at": "s:2.0",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V3",
+   "at": "s:4.0",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V4",
+   "at": "s:6.0",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V5",
+   "at": "s:6.9",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V6",
+   "at": "s:8.0",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V7",
+   "at": "s:8.7",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V8",
+   "at": "s:11.0",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V9",
+   "at": "s:12.2",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V10",
+   "at": "s:14.5",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V11",
+   "at": "s:15.8",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V12",
+   "at": "s:17.7",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V13",
+   "at": "s:19.8",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V14",
+   "at": "s:21.9",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V15",
+   "at": "s:24.4",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V16",
+   "at": "s:25.6",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V17",
+   "at": "s:27.1",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V18",
+   "at": "s:29.1",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V19",
+   "at": "s:30.2",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V20",
+   "at": "s:31.8",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V21",
+   "at": "s:33.3",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V22",
+   "at": "s:35.5",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V23",
+   "at": "s:38.1",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V24",
+   "at": "s:39.8",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V25",
+   "at": "s:40.8",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V26",
+   "at": "s:41.6",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V27",
+   "at": "s:43.9",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V28",
+   "at": "s:45.4",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V29",
+   "at": "s:47.0",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V30",
+   "at": "s:48.5",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V31",
+   "at": "s:50.1",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V32",
+   "at": "s:51.2",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V33",
+   "at": "s:52.3",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V34",
+   "at": "s:53.5",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V35",
+   "at": "s:55.1",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V36",
+   "at": "s:56.2",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V37",
+   "at": "s:59.0",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V38",
+   "at": "s:60.3",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V39",
+   "at": "s:61.6",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V40",
+   "at": "s:64.3",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V41",
+   "at": "s:65.8",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V42",
+   "at": "s:68.0",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V43",
+   "at": "s:69.9",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V44",
+   "at": "s:72.5",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V45",
+   "at": "s:74.5",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V46",
+   "at": "s:76.1",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V47",
+   "at": "s:77.2",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V48",
+   "at": "s:79.1",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V49",
+   "at": "s:81.3",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V50",
+   "at": "s:82.5",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V51",
+   "at": "s:84.4",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V52",
+   "at": "s:86.4",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V53",
+   "at": "s:89.1",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V54",
+   "at": "s:90.9",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V55",
+   "at": "s:92.2",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V56",
+   "at": "s:93.2",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V57",
+   "at": "s:93.9",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V58",
+   "at": "s:97.0",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V59",
+   "at": "s:99.7",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V60",
+   "at": "s:102.8",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V61",
+   "at": "s:105.2",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V62",
+   "at": "s:106.2",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V63",
+   "at": "s:108.2",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V64",
+   "at": "s:110.9",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V65",
+   "at": "s:112.1",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V66",
+   "at": "s:115.2",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V67",
+   "at": "s:117.0",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V68",
+   "at": "s:119.6",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "V69",
+   "at": "s:120.6",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V70",
+   "at": "s:123.6",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V71",
+   "at": "s:125.5",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V72",
+   "at": "s:126.6",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V73",
+   "at": "s:128.1",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V74",
+   "at": "s:131.9",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V75",
+   "at": "s:134.2",
+   "cam": "panL",
+   "tr": "whip"
+  }
+ ],
+ "shots": [
+  {
+   "id": "V1",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V1"
+  },
+  {
+   "id": "V2",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V2"
+  },
+  {
+   "id": "V3",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V3"
+  },
+  {
+   "id": "V4",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V4"
+  },
+  {
+   "id": "V5",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V5"
+  },
+  {
+   "id": "V6",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V6"
+  },
+  {
+   "id": "V7",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V7"
+  },
+  {
+   "id": "V8",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V8"
+  },
+  {
+   "id": "V9",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V9"
+  },
+  {
+   "id": "V10",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V10"
+  },
+  {
+   "id": "V11",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V11"
+  },
+  {
+   "id": "V12",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V12"
+  },
+  {
+   "id": "V13",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V13"
+  },
+  {
+   "id": "V14",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V14"
+  },
+  {
+   "id": "V15",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V15"
+  },
+  {
+   "id": "V16",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V16"
+  },
+  {
+   "id": "V17",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V17"
+  },
+  {
+   "id": "V18",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V18"
+  },
+  {
+   "id": "V19",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V19"
+  },
+  {
+   "id": "V20",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V20"
+  },
+  {
+   "id": "V21",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V21"
+  },
+  {
+   "id": "V22",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V22"
+  },
+  {
+   "id": "V23",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V23"
+  },
+  {
+   "id": "V24",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V24"
+  },
+  {
+   "id": "V25",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V25"
+  },
+  {
+   "id": "V26",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V26"
+  },
+  {
+   "id": "V27",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V27"
+  },
+  {
+   "id": "V28",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V28"
+  },
+  {
+   "id": "V29",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V29"
+  },
+  {
+   "id": "V30",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V30"
+  },
+  {
+   "id": "V31",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V31"
+  },
+  {
+   "id": "V32",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V32"
+  },
+  {
+   "id": "V33",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V33"
+  },
+  {
+   "id": "V34",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V34"
+  },
+  {
+   "id": "V35",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V35"
+  },
+  {
+   "id": "V36",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V36"
+  },
+  {
+   "id": "V37",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V37"
+  },
+  {
+   "id": "V38",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V38"
+  },
+  {
+   "id": "V39",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V39"
+  },
+  {
+   "id": "V40",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V40"
+  },
+  {
+   "id": "V41",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V41"
+  },
+  {
+   "id": "V42",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V42"
+  },
+  {
+   "id": "V43",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V43"
+  },
+  {
+   "id": "V44",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V44"
+  },
+  {
+   "id": "V45",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V45"
+  },
+  {
+   "id": "V46",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V46"
+  },
+  {
+   "id": "V47",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V47"
+  },
+  {
+   "id": "V48",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V48"
+  },
+  {
+   "id": "V49",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V49"
+  },
+  {
+   "id": "V50",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V50"
+  },
+  {
+   "id": "V51",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V51"
+  },
+  {
+   "id": "V52",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V52"
+  },
+  {
+   "id": "V53",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V53"
+  },
+  {
+   "id": "V54",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V54"
+  },
+  {
+   "id": "V55",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V55"
+  },
+  {
+   "id": "V56",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V56"
+  },
+  {
+   "id": "V57",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V57"
+  },
+  {
+   "id": "V58",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V58"
+  },
+  {
+   "id": "V59",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V59"
+  },
+  {
+   "id": "V60",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V60"
+  },
+  {
+   "id": "V61",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V61"
+  },
+  {
+   "id": "V62",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V62"
+  },
+  {
+   "id": "V63",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V63"
+  },
+  {
+   "id": "V64",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V64"
+  },
+  {
+   "id": "V65",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V65"
+  },
+  {
+   "id": "V66",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V66"
+  },
+  {
+   "id": "V67",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V67"
+  },
+  {
+   "id": "V68",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V68"
+  },
+  {
+   "id": "V69",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V69"
+  },
+  {
+   "id": "V70",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V70"
+  },
+  {
+   "id": "V71",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V71"
+  },
+  {
+   "id": "V72",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V72"
+  },
+  {
+   "id": "V73",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V73"
+  },
+  {
+   "id": "V74",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V74"
+  },
+  {
+   "id": "V75",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V75"
+  }
+ ],
+ "sound": {
+  "clips": {
+   "score": [
+    "an ancient Roman documentary score with a cheeky streetwise swagger: deep frame drums, a plucked lyre and oud, low brass swells, a slow head-nodding groove, mischievous, no vocals",
+    198,
+    "music"
+   ],
+   "score_b": [
+    "a dark medieval comic documentary score: hurdy-gurdy, a bouncy bass recorder, tolling bell, pizzicato strings and a sneaky groove, gritty and funny, no vocals",
+    120,
+    "music"
+   ],
+   "score_c": [
+    "a Victorian to modern documentary score: brisk pizzicato strings and a music-hall piano that grows into a warm, proud cinematic finale with soft brass, no vocals",
+    212,
+    "music"
+   ],
+   "chatter": [
+    "a crowd of men chatting and laughing in an echoing stone room",
+    2.0
+   ],
+   "drip": [
+    "water dripping and trickling in an echoing stone channel",
+    1.5
+   ],
+   "squelch": [
+    "a wet sponge squelch, gross and comic",
+    0.6
+   ],
+   "tap": [
+    "water running from a tap and hands scrubbing with soap",
+    1.5
+   ],
+   "rustle": [
+    "a bush rustling hard",
+    0.8
+   ],
+   "flies": [
+    "flies buzzing around",
+    1.5
+   ],
+   "wind": [
+    "cold howling wind and sideways rain on the sea",
+    2.0
+   ],
+   "fire": [
+    "a fireplace crackling warmly",
+    1.5
+   ],
+   "stamp": [
+    "a rubber stamp slammed hard on paper, punchy thud",
+    0.5
+   ],
+   "pigs": [
+    "pigs oinking and grunting happily",
+    1.5
+   ],
+   "march": [
+    "roman soldiers marching in step with armor clanking",
+    2.0
+   ],
+   "river": [
+    "a big river flowing through a stone tunnel",
+    2.0
+   ],
+   "rat": [
+    "rats squeaking and scurrying",
+    1.0
+   ],
+   "whoomp": [
+    "a sudden gas flame whoomp ignition",
+    0.8
+   ],
+   "growl": [
+    "a low demonic growl echoing from a pit",
+    1.5
+   ],
+   "coin": [
+    "a single coin flipped with a bright ring",
+    0.6
+   ],
+   "sniff": [
+    "a man sniffing loudly",
+    0.6
+   ],
+   "collapse": [
+    "stone columns collapsing in a dust storm, heavy rumble",
+    2.0
+   ],
+   "rooster": [
+    "a rooster crowing at dawn",
+    1.5
+   ],
+   "splash": [
+    "a big wet splash of liquid on cobblestones, gross",
+    0.8
+   ],
+   "shout": [
+    "a woman shouting a warning from a window",
+    1.0
+   ],
+   "moth": [
+    "tiny wings fluttering away fast",
+    0.6
+   ],
+   "arrows": [
+    "arrows thudding and bouncing off a stone wall",
+    1.0
+   ],
+   "quill": [
+    "a quill scratching on parchment",
+    1.2
+   ],
+   "clang": [
+    "a sword clang and a surprised yell echoing in a stone room",
+    1.0
+   ],
+   "shovel": [
+    "a shovel digging into wet muck, squelchy",
+    1.0
+   ],
+   "coins": [
+    "coins pouring into a leather pouch",
+    1.0
+   ],
+   "curtain": [
+    "heavy theatre curtains opening with a drum roll",
+    1.5
+   ],
+   "flush": [
+    "an old toilet flushing with a big whoosh of water",
+    1.5
+   ],
+   "laugh": [
+    "a small crowd laughing",
+    1.5
+   ],
+   "buzzer": [
+    "a loud cartoon wrong answer buzzer",
+    0.8
+   ],
+   "gears": [
+    "clockwork gears ticking",
+    1.2
+   ],
+   "ding": [
+    "a bright idea ding",
+    0.6
+   ],
+   "bend": [
+    "a metal pipe creaking as it bends",
+    1.0
+   ],
+   "heartbeat": [
+    "a slow ominous heartbeat",
+    1.5
+   ],
+   "crowd": [
+    "a busy Victorian crowd murmuring",
+    2.0
+   ],
+   "dig": [
+    "many shovels and pickaxes digging, construction",
+    2.0
+   ],
+   "rewind": [
+    "a VHS tape rewinding fast",
+    1.0
+   ],
+   "register": [
+    "an old cash register cha-ching",
+    0.8
+   ],
+   "paper": [
+    "toilet paper unrolling fast",
+    0.8
+   ],
+   "music_box": [
+    "a soft chime and a gentle electronic melody from a smart toilet",
+    1.5
+   ],
+   "space": [
+    "a deep space ambient whoosh hum",
+    1.5
+   ],
+   "counter": [
+    "a fast slot machine counter ticking up with a cha-ching at the end",
+    1.5
+   ],
+   "fanfare": [
+    "a short triumphant brass fanfare",
+    1.5
+   ],
+   "scroll": [
+    "a phone screen scroll swipe tick",
+    0.6
+   ],
+   "tr_whoosh": [
+    "a fast airy cinematic whoosh, a short swoosh transition",
+    0.8
+   ],
+   "tr_zoom": [
+    "a fast zoom-in whoosh rising in pitch, a cinematic swoosh transition, short",
+    1.0
+   ],
+   "tr_flash": [
+    "a bright camera flash pop with a shimmering reverse whoosh, a cinematic transition hit, short",
+    1.2
+   ],
+   "tr_whip": [
+    "a very quick whip pan swish, short",
+    0.5
+   ],
+   "tr_ghost": [
+    "a soft breathy reverse whoosh, gentle and airy, short",
+    1.0
+   ],
+   "tr_riser": [
+    "a short tense whoosh riser swelling up, cinematic, short",
+    1.4
+   ],
+   "tr_impact": [
+    "a deep punchy cinematic boom impact hit for a title, short",
+    1.2
+   ],
+   "tr_tick": [
+    "a fast mechanical counter ticking up, short",
+    1.2
+   ],
+   "tr_cut": [
+    "a very short punchy swish pop for a hard cut, cartoon, crisp",
+    0.6
+   ],
+   "tr_hit": [
+    "a short punchy cartoon impact thump with a tiny whoosh, crisp, for a key word",
+    0.6
+   ],
+   "tr_push": [
+    "a soft low cinematic air swell, a slow camera push-in whoosh, gentle, short",
+    1.2
+   ],
+   "tr_pan": [
+    "a soft quick sideways air swish, a camera pan, short",
+    0.7
+   ],
+   "tr_thunder": [
+    "a huge close thunder crack with a long rolling thunder rumble, cinematic storm",
+    6.0
+   ]
+  },
+  "music": [
+   {
+    "clip": "score",
+    "from": "f:0",
+    "until": "V27",
+    "fade_in": 0.5,
+    "fade_out": 2.0
+   },
+   {
+    "clip": "score_b",
+    "from": "V27",
+    "until": "V42",
+    "fade_in": 1.0,
+    "fade_out": 1.5
+   },
+   {
+    "clip": "score_c",
+    "from": "V42",
+    "fade_in": 1.0,
+    "fade_out": 2.5
+   }
+  ],
+  "levels": {
+   "sfx_lu": -13.0,
+   "music_lu": -15.0
+  },
+  "events": [
+   [
+    "V1",
+    "tr_thunder",
+    0.55
+   ],
+   [
+    "V1+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V2",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V2+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V3",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V3+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V4",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "V4+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V5",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "V5+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V6",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V6+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V7",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V7+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "V8",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V8+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V9",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V9+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V10",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V10+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V11",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "V11+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V12",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "V12+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V13",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "V13+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V14",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V14+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V15",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V15+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "V16",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V16+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V17",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V17+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V18",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V18+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V19",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "V19+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V20",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "V20+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V21",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "V21+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V22",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V22+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V23",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V23+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "V24",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V24+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V25",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V25+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V26",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V26+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V27",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "V27+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V28",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "V28+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V29",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "V29+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V30",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V30+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V31",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V31+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "V32",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V32+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V33",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V33+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V34",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V34+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V35",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "V35+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V36",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "V36+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V37",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "V37+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V38",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V38+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V39",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V39+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "V40",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V40+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V41",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V41+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V42",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "V42+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V43",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V43+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V44",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "V44+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V45",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "V45+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V46",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V46+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V47",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V47+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "V48",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V48+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V49",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V49+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V50",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "V50+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V51",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V51+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V52",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "V52+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V53",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "V53+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V54",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V54+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V55",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V55+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "V56",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V56+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V57",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V57+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V58",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V58+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V59",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "V59+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V60",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "V60+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V61",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "V61+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V62",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V62+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V63",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V63+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "V64",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "V64+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V65",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V65+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V66",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V66+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V67",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V67+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V68",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "V68+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V69",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "V69+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V70",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V70+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V71",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V71+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "V72",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V72+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V73",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "V73+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V74",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "V74+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "V75",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "V75+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "V3+6",
+    "chatter",
+    0.3
+   ],
+   [
+    "V7+8",
+    "squelch",
+    0.3
+   ],
+   [
+    "V9+2",
+    "laugh",
+    0.25
+   ],
+   [
+    "V13+4",
+    "sniff",
+    0.3
+   ],
+   [
+    "V17+4",
+    "river",
+    0.25
+   ],
+   [
+    "V19",
+    "march",
+    0.3
+   ],
+   [
+    "V19+6",
+    "fanfare",
+    0.22
+   ],
+   [
+    "V22",
+    "river",
+    0.3
+   ],
+   [
+    "V23+2",
+    "chatter",
+    0.3
+   ],
+   [
+    "V24+4",
+    "coins",
+    0.3
+   ],
+   [
+    "V27+6",
+    "collapse",
+    0.35
+   ],
+   [
+    "V31+2",
+    "rooster",
+    0.3
+   ],
+   [
+    "V32+8",
+    "splash",
+    0.35
+   ],
+   [
+    "V33",
+    "splash",
+    0.3
+   ],
+   [
+    "V34+6",
+    "shout",
+    0.3
+   ],
+   [
+    "V38+2",
+    "flies",
+    0.3
+   ],
+   [
+    "V40+2",
+    "moth",
+    0.3
+   ],
+   [
+    "V44+4",
+    "clang",
+    0.3
+   ],
+   [
+    "V46",
+    "flush",
+    0.4
+   ],
+   [
+    "V47+4",
+    "fanfare",
+    0.22
+   ],
+   [
+    "V48+4",
+    "crowd",
+    0.25
+   ],
+   [
+    "V54+2",
+    "gears",
+    0.3
+   ],
+   [
+    "V55+4",
+    "bend",
+    0.3
+   ],
+   [
+    "V57+6",
+    "drip",
+    0.25
+   ],
+   [
+    "V60+4",
+    "laugh",
+    0.3
+   ],
+   [
+    "V61",
+    "buzzer",
+    0.35
+   ],
+   [
+    "V62+4",
+    "paper",
+    0.3
+   ],
+   [
+    "V63+6",
+    "ding",
+    0.3
+   ],
+   [
+    "V69+4",
+    "counter",
+    0.3
+   ],
+   [
+    "V72+12",
+    "flush",
+    0.4
+   ],
+   [
+    "V73+4",
+    "ding",
+    0.25
+   ]
+  ]
+ }
 }
