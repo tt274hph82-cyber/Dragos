@@ -1,0 +1,402 @@
+{
+ "id": "ToiletLong",
+ "slug": "toilet-long",
+ "topic": "Who invented the toilet? English 16:9 long documentary, no chapters, sober style, narrator George yt [angry] street talk, old pirate mascot (no name) with a blinking free eye",
+ "title": [
+  "WHO INVENTED",
+  "THE TOILET?"
+ ],
+ "accent": "THE TOILET?",
+ "lead": 1.0,
+ "tail": 2.0,
+ "gap": 0.14,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "en",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true
+  }
+ },
+ "script": [
+  {
+   "beat": "story",
+   "text": "[angry] Rome, two thousand years ago. You walk into a public toilet, and there's twenty guys already sittin' there. Side by side. No walls. No doors."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] They're chattin', laughin', makin' deals. And in the middle of it all, there's a bucket with a sponge on a stick. For wipin'."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And that sponge? Most likely, the next guy used it too."
+  },
+  {
+   "beat": "P",
+   "text": "[angry] Today I'm tellin' you who invented the toilet. And trust me, buddy, you're gonna wash your hands twice after this one. That's for real."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Let's start at the start. Like, way back."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] For hundreds of thousands of years, the toilet was simple. A bush. A river. Behind a rock. Wherever you were when nature called."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Then people settle down in villages, and boom, we got a problem. Same place, every day, more and more people. You know where this is goin'."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] About five thousand years ago, on a cold, windy island up in Scotland, folks built stone houses with little drains in the walls. Some experts think those were the first indoor toilets."
+  },
+  {
+   "beat": "P",
+   "text": "[angry] Can you imagine? Freezin' wind, rain sideways, and you got a toilet inside the house. That's luxury, baby."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] But the real pros were in the Indus Valley, in today's Pakistan, more than four thousand years ago."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Whole cities planned in a grid. Lots of houses had their own brick toilet, hooked up to covered drains runnin' under the street."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Four thousand years ago! There's places today that still ain't got that."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] On the island of Crete, in a palace, the toilet got washed with water poured from a jar. Basically, a flush by hand."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] In Egypt, the rich had a seat made of limestone with a hole in it, and under it, a pot of sand. Everybody else? A hole in the ground."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And in old China, some houses had the toilet right on top of the pig pen. You do your business, and the pigs take care of the rest."
+  },
+  {
+   "beat": "P",
+   "text": "[angry] I'm not makin' this up. Clay models of these pig toilets got found in tombs. They took the pig toilet with 'em to the afterlife."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And now, the champions: the Romans."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Rome had a giant sewer, the Cloaca Maxima, big enough that a boat could float through it. And they even had a goddess of the sewer, Cloacina."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] In the city there were public toilets everywhere. Long stone benches, a row of holes, and underneath, water runnin' all day long to wash everything away."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] In front of your feet, a little channel of clean water. That's where you rinsed the sponge. On a stick. Remember the sponge."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And the toilet was a social thing. You'd sit there half an hour, talk politics, get invited to dinner. Like a group chat, but with your pants down."
+  },
+  {
+   "beat": "P",
+   "text": "[angry] Imagine closin' a business deal like that. Shake on it? Nah, buddy. Not today."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] But Roman toilets had a dark side. Rats crawlin' up from the sewer. Bad gas that sometimes caught fire. And people believed demons lived down in that hole."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] That's why folks painted the goddess of luck on the wall. You go in, say a little prayer, and hope you come out in one piece."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And the emperor Vespasian? He put a tax on pee. For real. The urine from public toilets got sold to the guys who washed clothes, 'cause it cleaned wool."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] His son told him that's disgustin'. Vespasian held up a coin and asked him: does it smell? Money don't stink."
+  },
+  {
+   "beat": "P",
+   "text": "[angry] Two thousand years later, that's still how taxes work. If it moves, they tax it. If it smells, they tax it too."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Then Rome falls. And the toilets fall with it."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] For about a thousand years in Europe, the toilet is a pot. The chamber pot. You keep it under the bed, and in the mornin'…"
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Out the window! Straight into the street. In some cities, they'd yell a warning first: watch out for the water! Some folks say that's where the word loo comes from. Others say no. Nobody knows for sure."
+  },
+  {
+   "beat": "P",
+   "text": "[angry] So you're walkin' to work in the mornin', all dressed up, and splash. Welcome to the Middle Ages."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] In the castles it was fancier. The toilet was a little stone room stickin' out of the wall, with a hole that dropped straight down into the moat."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] They even hung their clothes in there, 'cause they figured the stink kept the moths away. That little room is where the word wardrobe comes from."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And here's the best part. In twelve hundred and four, in France, there's a castle that nobody can take. Big walls, deep moat."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And the story goes, the attackers got in… through the toilet chute. They climbed up the hole, right into the castle."
+  },
+  {
+   "beat": "P",
+   "text": "[angry] Imagine you're the guard, sittin' there peaceful, and a guy pops up under you with a sword. Worst day of his life, buddy."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Meanwhile, in London, somebody had to clean all this. They were called gong farmers. They dug out the cesspits at night, by lantern, up to their knees in it."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] They got paid real good. Because nobody, and I mean nobody, wanted that job."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And now, the man. Fifteen ninety-six. An English poet, John Harington, the godson of Queen Elizabeth the First."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] He builds a toilet with a water tank on top and a valve. You pull, and whoosh, the water washes it all down. The first flush toilet."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] He puts one in for himself, and one for the Queen, in her palace. And then he writes a whole book about it, full of toilet jokes."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And what does everybody say? Nah. Too complicated. Too expensive. Give me my pot back."
+  },
+  {
+   "beat": "P",
+   "text": "[angry] The man invents the flush toilet, and the world says no thanks. For almost two hundred years. Talk about bad timin'."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] The real problem with a flush toilet was the smell. The pipe went straight down to the cesspit, and the stink came straight back up into your house."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Then in seventeen seventy-five, a Scottish watchmaker, Alexander Cumming, does somethin' genius. He bends the pipe."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] That's it. An S-shaped bend. A little water stays in the bend, and that water blocks the smell. Simple as that."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Look under any sink or toilet today. That bend is still there. Two hundred and fifty years later."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] A few years after, a locksmith improves the valve and sells thousands of these toilets. Now the rich got flush toilets."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] But there's a catch. All that water goes… where? Straight into the cesspits and the river. And people drink from that river."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] In London, cholera kills tens of thousands. In eighteen fifty-four, a doctor named John Snow figures out the disease comes from dirty water, from one single pump."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And in the hot summer of eighteen fifty-eight, the river Thames stinks so bad, they call it the Great Stink. Parliament can't even work."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] So the city builds a giant network of sewers, more than a thousand miles of tunnels. And that's when flush toilets finally make sense."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Oh, and seven years before, at the Great Exhibition in London, a plumber put public flush toilets in the main hall. One penny per visit."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Hundreds of thousands of people paid that penny. That's where the British saying comes from: to spend a penny."
+  },
+  {
+   "beat": "P",
+   "text": "[angry] Pay to pee. Some things never change, buddy. Go to any train station in Europe today."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And now, the name everybody knows. Thomas Crapper, a plumber from London."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Did he invent the toilet? No. But he had a big shop full of toilets, he made 'em better, he got patents, and he put toilets in royal palaces."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And everybody thinks the word crap comes from him. Wrong! The word was around way before he was born."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] The man just had the perfect last name for the job. Like a dentist named Dr. Tooth."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And toilet paper? In China, more than a thousand years ago, people already used paper. For the emperor's court, they made sheets bigger than your arm."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] In Europe and America? Leaves. Moss. Old newspapers. Corn cobs. A shell. Don't ask."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] The first toilet paper sold in a pack? America, eighteen fifty-seven. And the roll came a few years later."
+  },
+  {
+   "beat": "P",
+   "text": "[angry] Some of the first toilet paper ads proudly said: no splinters. Think about that. No splinters. That was the sellin' point."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] Today you got toilets that heat the seat, wash you, dry you, play music and open the lid when you walk in."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And in space? The new toilet on the space station cost about twenty-three million dollars. Most expensive throne in history."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] But here's the thing nobody tells you. Even today, around three and a half billion people still don't have a safe toilet."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] And doctors once voted clean water and sewers the biggest medical breakthrough of the last two hundred years. Bigger than antibiotics. Bigger than vaccines."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] The toilet saved more lives than almost any medicine. That's real."
+  },
+  {
+   "beat": "P",
+   "text": "[angry] So, real quick, let's recap."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] First the bush. Then the drain by the house. Then the bench with twenty neighbors and a shared sponge. Then the pot out the window. Then the castle hole over the moat. Then the poet's flush, the watchmaker's bend, the sewers. And only then, your throne."
+  },
+  {
+   "beat": "story",
+   "text": "[angry] So next time you're sittin' there scrollin' on your phone, say thanks to a poet, a watchmaker and a guy named Crapper."
+  },
+  {
+   "beat": "P",
+   "text": "[angry] That's for real. Follow for more crazy stories from history. Peace!"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Roman public latrines: long benches with holes over a flowing channel, no partitions; the tersorium (sponge on a stick) probably used for wiping, likely shared, rinsed in the channel in front.",
+   "hedge": "most likely"
+  },
+  {
+   "claim": "Skara Brae, Orkney (c. 3180-2500 BC): drains under the houses and wall cells, possibly toilets.",
+   "hedge": "some experts think"
+  },
+  {
+   "claim": "Indus Valley (Mohenjo-daro, Harappa, c. 2600-1900 BC): many houses had latrines connected to covered street drains.",
+   "hedge": "lots of houses"
+  },
+  {
+   "claim": "Knossos, Crete: palace drainage; a latrine flushed by pouring water.",
+   "hedge": ""
+  },
+  {
+   "claim": "Egypt (Amarna): limestone toilet seats over a pot of sand for the wealthy.",
+   "hedge": ""
+  },
+  {
+   "claim": "Han dynasty China: pigsty latrines; clay tomb models of them.",
+   "hedge": ""
+  },
+  {
+   "claim": "Cloaca Maxima; goddess Cloacina; latrine fears of rats, gas flames, demons; Fortuna painted in latrines.",
+   "hedge": ""
+  },
+  {
+   "claim": "Vespasian's urine tax; 'pecunia non olet' (Suetonius).",
+   "hedge": ""
+  },
+  {
+   "claim": "Gardyloo ('gardez l'eau') warning in Edinburgh; link to 'loo' disputed.",
+   "hedge": "nobody knows for sure"
+  },
+  {
+   "claim": "Garderobe = medieval castle latrine; clothes stored there; 'wardrobe' shares the root.",
+   "hedge": "they figured"
+  },
+  {
+   "claim": "Chateau Gaillard, 1204: attackers reportedly entered via a latrine chute (accounts differ).",
+   "hedge": "the story goes"
+  },
+  {
+   "claim": "Gong farmers in Tudor England cleaned cesspits at night, well paid.",
+   "hedge": ""
+  },
+  {
+   "claim": "1596 Sir John Harington, godson of Elizabeth I: flush toilet 'Ajax' at Kelston and Richmond Palace; book 'The Metamorphosis of Ajax'.",
+   "hedge": ""
+  },
+  {
+   "claim": "1775 Alexander Cumming patents the S-bend; 1778 Joseph Bramah (locksmith) improved valve closet, sold thousands.",
+   "hedge": ""
+  },
+  {
+   "claim": "London cholera; 1854 John Snow and the Broad Street pump; 1858 Great Stink; Bazalgette's sewers (about 1,100 miles of street sewers plus 82 miles of intercepting sewers).",
+   "hedge": "more than a thousand miles"
+  },
+  {
+   "claim": "1851 Great Exhibition: George Jennings's public flush toilets, 1 penny; about 827,000 visits; 'spend a penny'.",
+   "hedge": "hundreds of thousands"
+  },
+  {
+   "claim": "Thomas Crapper: London plumber, showroom, patents, royal contracts; 'crap' predates him.",
+   "hedge": ""
+  },
+  {
+   "claim": "Toilet paper in China from the 6th century; 1393 imperial court sheets about 2 x 3 feet; Joseph Gayetty packaged paper 1857; rolls from the 1880s; 'splinter-free' ads 1930s.",
+   "hedge": "a few years later"
+  },
+  {
+   "claim": "NASA's Universal Waste Management System (2020) cost about $23 million.",
+   "hedge": "about"
+  },
+  {
+   "claim": "WHO/UNICEF JMP 2022: about 3.5 billion people lack safely managed sanitation.",
+   "hedge": "around"
+  },
+  {
+   "claim": "BMJ 2007 readers' poll: the sanitary revolution voted the greatest medical milestone since 1840, ahead of antibiotics and vaccines.",
+   "hedge": "doctors once voted"
+  }
+ ],
+ "voice_tempo": 1.12
+}
