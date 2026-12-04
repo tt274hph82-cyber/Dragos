@@ -8,6 +8,7 @@ import { HeroOptions } from './HeroOptions';
 import { SetCheck } from './SetCheck';
 import { PauseThumb } from './PauseThumb';
 import { PetThumb } from './PetThumb';
+import { ToonSheet } from './ToonSheet';
 import { ChannelLogo, ChannelBanner } from './Channel';
 
 // Every episode gets two compositions: <Id> (the film) and <Id>Board (one frame per shot, at its key frame, for the
@@ -32,6 +33,7 @@ export const Root: React.FC = () => {
       <Composition id="ChannelLogo" component={ChannelLogo} durationInFrames={1} fps={STUDIO.fps} width={800} height={800} />
       <Composition id="ChannelBanner" component={ChannelBanner} durationInFrames={1} fps={STUDIO.fps} width={2560} height={1440} />
       <Composition id="PetThumb" component={PetThumb} durationInFrames={1} {...common} />
+      <Composition id="ToonSheet" component={ToonSheet} durationInFrames={1} {...common} defaultProps={{ page: 'scene' as const }} />
       <Composition id="SetCheck" component={SetCheck} durationInFrames={1} {...common} defaultProps={{ kind: 'street' as const }} />
     </>
   );

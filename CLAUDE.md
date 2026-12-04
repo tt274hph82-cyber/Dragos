@@ -30,6 +30,13 @@ Rules:
 - **3D voxel + Blocky What If format** (the user asked to combine them): model `videos/voxel-family/` ("What if your whole FAMILY joined your game?", 40 s). `src/story.ts` is the shot table (cut times on the word times, camera from/to, per-shot `talk`, `faces`, `arms`, `ry`), with a snap-zoom FOV punch on every cut; `src/Scene.tsx` has an outdoor voxel meadow, `House` built block by block, `Person` with hair styles (kid cap, mom bun, dad beard, sister pigtails), `Chicken`, glowing-eyed monsters, day/night/dawn lighting; `src/Overlay.tsx` is the game layer (Montserrat pop captions with keyword colours and speaker tags, PARTY HUD, PLAYER JOINED cards, impact words). `scripts/voice.py` makes the cast (narrator Austin, kid Josh, mom Rachel, dad Adam, sister Elli) and re-times words; `scripts/audio.py` adds a swish on every cut (`public/cuts.json`), game effects and day/night/win chiptune.
 - Frame each shot with stills first (9:16 is narrow: keep the camera back, and outside the room for wide shots). The full render takes about 10-15 minutes in the sandbox.
 
+## Toon silhouettes (default people for future projects)
+- The user's reference (Dec 2026, the Roman-latrine thumbnail): solid black cartoon people with big white eyes and black pupils that look somewhere, white eyebrows, white mouths with teeth lines, real hands with fingers, clothes shown only by dark-grey fold lines, colour only on gear (a Roman helmet's grey metal and red crest, a gold crown or wreath), a soft rim light and contact shadow.
+- **Use them for the people in all future projects** (they replace `Sil` from `sober-kit.tsx` in new work): `<Toon>` and `<ToonRow>` in `videos/what-if-studio/src/episodes/sil-kit.tsx`. Needs `FxDefs` (the `gsB6` blur) mounted.
+  - Props: `pose` (stand, talk, raise, point, shock, shrug, cover, wave, cross, lap, hold), `face` (neutral, happy, laugh, grin, worried, shock, scared, sad, angry, disgust, talk, smug, sleep), `kind` (toga, tunic, robe, dress, coat, modern, worker), `hair` (bald, short, curly, bun, long, spiky, beard), `hat` (helmet, tricorn, top, cap, hood, wreath, brim, crown), `sit` (seat at feet - 130·s), `look` (pupil direction), `hold` (a prop in the right hand), `rim`, `flip`, `seed`.
+  - `ToonRow` places a seated bench or a standing queue with seeded variety; override single people with `each(i)`.
+- Preview sheet: composition `ToonSheet` (props `page`: scene, faces, poses).
+
 ## Cartoon explainer style
 For the flat cartoon look (bold outlines, round-headed stick-limb characters, one-word captions), copy `videos/cartoon-doctor/`. It is the same stack, with a reusable style kit (`src/toon.tsx`) and character (`src/Character.tsx`).
 
