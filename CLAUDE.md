@@ -37,6 +37,9 @@ Rules:
   - `ToonRow` places a seated bench or a standing queue with seeded variety; override single people with `each(i)`.
 - Preview sheet: composition `ToonSheet` (props `page`: scene, faces, poses).
 
+## 3D "Who invented" Short (Three.js, toon silhouettes)
+- Model: `videos/ice-cream-3d/` ("Who invented ice cream?", 129 s, 61 shots, George yt). `src/kit.tsx` = 3D toon silhouettes (`Toon`: black body, rim outline, white eyes/brows/teeth mouth, hands with fingers, gear hats) and the pirate PNG as a plane (`Pirate`, free-eye blink; PNGs preloaded before `ThreeCanvas` with `usePngPreload`); `sets-a/b.tsx` = 21 sets; `story.ts` = shot table cued with `wt(word, n)` (case-sensitive); `Overlay.tsx` = pop words, karaoke captions, flashes. Stills: `node scripts/stills.mjs out/x <frames>` + `scripts/sheet.py`; sound: cues from the library (`public/cues.json`) + `scripts/audio.py`. Full render ~55 min at concurrency 3.
+
 ## Cartoon explainer style
 For the flat cartoon look (bold outlines, round-headed stick-limb characters, one-word captions), copy `videos/cartoon-doctor/`. It is the same stack, with a reusable style kit (`src/toon.tsx`) and character (`src/Character.tsx`).
 
