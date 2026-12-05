@@ -1,0 +1,1896 @@
+{
+ "id": "GumEn",
+ "slug": "gum-en",
+ "topic": "Who invented chewing gum? English story Short in the toilet-en style (George yt [angry], street-talk, toon silhouettes, the pirate host)",
+ "title": [
+  "WHO INVENTED",
+  "CHEWING GUM?"
+ ],
+ "accent": "CHEWING GUM?",
+ "lead": 1.0,
+ "tail": 1.6,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "en",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true,
+   "speed": 1.18
+  }
+ },
+ "science": [
+  {
+   "claim": "Huseby Klev, Sweden: lumps of chewed birch-bark pitch about 10,000 years old with tooth marks; ancient DNA from three people was recovered from them (Kashuba et al., 2019).",
+   "hedge": "'about ten thousand years ago'"
+  },
+  {
+   "claim": "Ancient Greeks chewed mastic resin; the Maya and Aztecs chewed chicle; Aztec custom frowned on adults chewing in public.",
+   "hedge": "'chewin' in public was for kids'"
+  },
+  {
+   "claim": "1848: John B. Curtis sold State of Maine Pure Spruce Gum, often called the first commercial chewing gum.",
+   "hedge": ""
+  },
+  {
+   "claim": "Antonio Lopez de Santa Anna, in exile in New York in the late 1860s, brought chicle to Thomas Adams hoping to make a rubber substitute; Adams failed, then sold it as gum; 1871 patent for a gum-making machine. The drugstore girl and river story is a popular tale.",
+   "hedge": "'the story goes'"
+  },
+  {
+   "claim": "William Wrigley Jr. sold soap, gave baking powder as a premium, then gum (1892); he mailed free gum to millions of phone-book addresses (1915, 1919).",
+   "hedge": ""
+  },
+  {
+   "claim": "Gum was in US WWII rations.",
+   "hedge": ""
+  },
+  {
+   "claim": "Singapore banned the import and sale of chewing gum in 1992, partly after gum was stuck on MRT train door sensors.",
+   "hedge": ""
+  }
+ ],
+ "script": [
+  {
+   "beat": "hook",
+   "text": "[angry] Ten thousand years ago in Sweden, a bunch of teenagers chewed on a lump of tree tar. Then they spat it out. Scientists dug it up, and found their DNA inside. That's for real!"
+  },
+  {
+   "beat": "q",
+   "text": "[angry] So who invented chewing gum? Spoiler: a broke general, a failed inventor, and a guy sellin' soap."
+  },
+  {
+   "beat": "old",
+   "text": "[angry] The ancient Greeks chewed resin from the mastic tree. The Maya chewed chicle, the sap of a jungle tree. And the Aztecs? Chewin' in public was for kids. A grown man doin' it? Real rude."
+  },
+  {
+   "beat": "spruce",
+   "text": "[angry] In America, folks chewed spruce sap. In 1848, a guy named John Curtis boiled it down and sold the first gum you could buy in a store."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] Now here's where it gets weird. An old Mexican general, Santa Anna, the guy from the Alamo, is livin' in New York. Broke. And he's sittin' on a pile of chicle."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] His plan? Turn it into rubber for carriage tires, and get rich. He hands it to an inventor named Thomas Adams."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] Adams tries for a whole year. Tires, toys, boots. Nothin' works. The story goes, he was about to dump the whole pile in the river."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] Then he sees a little girl buyin' gum at a drugstore. And it hits him. Don't drive on it. Chew it!"
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] In 1871, he patents a gum machine, and his gum sells out. Santa Anna? Never saw a dime."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] Then comes William Wrigley. He sells soap. To get stores to buy it, he throws in free baking powder. Folks want the baking powder more."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] So he sells baking powder, and throws in two packs of gum. Guess what folks wanted? The gum. So he sells the gum."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] Then he mails free gum to every address in the phone book. Millions of 'em."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] In World War Two, soldiers got gum in their rations. And get this: in Singapore, sellin' gum has been banned since 1992, 'cause folks stuck it on the train doors. That's for real."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] So next time you chew, thank a broke general, a failed inventor, and a soap salesman. And don't stick it under the desk. Follow for more crazy stories from history. Peace!"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "V1",
+   "at": "f:0",
+   "cam": "push"
+  },
+  {
+   "shot": "V2",
+   "at": "teenagers",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V3",
+   "at": "lump",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V4",
+   "at": "then",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "V5",
+   "at": "scientists",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V6",
+   "at": "dna",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V7",
+   "at": "that's",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V8",
+   "at": "so",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "V9",
+   "at": "broke",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "V10",
+   "at": "failed",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "V11",
+   "at": "guy",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V12",
+   "at": "ancient",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "V13",
+   "at": "maya",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V14",
+   "at": "and",
+   "cam": "pull",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V15",
+   "at": "chewin'",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V16",
+   "at": "a",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V17",
+   "at": "in",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "V18",
+   "at": "1848",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V19",
+   "at": "john",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "V20",
+   "at": "sold",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "V21",
+   "at": "now",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V22",
+   "at": "an",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "V23",
+   "at": "the",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V24",
+   "at": "is",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "V25",
+   "at": "broke",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V26",
+   "at": "and",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "V27",
+   "at": "his",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V28",
+   "at": "get",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V29",
+   "at": "he",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "V30",
+   "at": "adams#2",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "V31",
+   "at": "tires",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "V32",
+   "at": "works",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V33",
+   "at": "story",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V34",
+   "at": "then",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V35",
+   "at": "and",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V36",
+   "at": "don't",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "V37",
+   "at": "chew",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V38",
+   "at": "in",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "V39",
+   "at": "and",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "V40",
+   "at": "santa",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V41",
+   "at": "then",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V42",
+   "at": "he",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V43",
+   "at": "to",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "V44",
+   "at": "folks",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V45",
+   "at": "so",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V46",
+   "at": "guess",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V47",
+   "at": "the",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V48",
+   "at": "then",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "V49",
+   "at": "millions",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V50",
+   "at": "in",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V51",
+   "at": "and",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V52",
+   "at": "in",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V53",
+   "at": "banned",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V54",
+   "at": "'cause",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "V55",
+   "at": "that's",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V56",
+   "at": "so",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "V57",
+   "at": "thank",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "V58",
+   "at": "and#2",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V59",
+   "at": "follow",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V60",
+   "at": "peace",
+   "cam": "static",
+   "tr": "cut"
+  }
+ ],
+ "shots": [
+  {
+   "id": "V1",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V1"
+  },
+  {
+   "id": "V2",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V2"
+  },
+  {
+   "id": "V3",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V3"
+  },
+  {
+   "id": "V4",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V4"
+  },
+  {
+   "id": "V5",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V5"
+  },
+  {
+   "id": "V6",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V6"
+  },
+  {
+   "id": "V7",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V7"
+  },
+  {
+   "id": "V8",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V8"
+  },
+  {
+   "id": "V9",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V9"
+  },
+  {
+   "id": "V10",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V10"
+  },
+  {
+   "id": "V11",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V11"
+  },
+  {
+   "id": "V12",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V12"
+  },
+  {
+   "id": "V13",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V13"
+  },
+  {
+   "id": "V14",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V14"
+  },
+  {
+   "id": "V15",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V15"
+  },
+  {
+   "id": "V16",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V16"
+  },
+  {
+   "id": "V17",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V17"
+  },
+  {
+   "id": "V18",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V18"
+  },
+  {
+   "id": "V19",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V19"
+  },
+  {
+   "id": "V20",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V20"
+  },
+  {
+   "id": "V21",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V21"
+  },
+  {
+   "id": "V22",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V22"
+  },
+  {
+   "id": "V23",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V23"
+  },
+  {
+   "id": "V24",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V24"
+  },
+  {
+   "id": "V25",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V25"
+  },
+  {
+   "id": "V26",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V26"
+  },
+  {
+   "id": "V27",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V27"
+  },
+  {
+   "id": "V28",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V28"
+  },
+  {
+   "id": "V29",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V29"
+  },
+  {
+   "id": "V30",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V30"
+  },
+  {
+   "id": "V31",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V31"
+  },
+  {
+   "id": "V32",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V32"
+  },
+  {
+   "id": "V33",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V33"
+  },
+  {
+   "id": "V34",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V34"
+  },
+  {
+   "id": "V35",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V35"
+  },
+  {
+   "id": "V36",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V36"
+  },
+  {
+   "id": "V37",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V37"
+  },
+  {
+   "id": "V38",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V38"
+  },
+  {
+   "id": "V39",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V39"
+  },
+  {
+   "id": "V40",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V40"
+  },
+  {
+   "id": "V41",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V41"
+  },
+  {
+   "id": "V42",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V42"
+  },
+  {
+   "id": "V43",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V43"
+  },
+  {
+   "id": "V44",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V44"
+  },
+  {
+   "id": "V45",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V45"
+  },
+  {
+   "id": "V46",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V46"
+  },
+  {
+   "id": "V47",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V47"
+  },
+  {
+   "id": "V48",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V48"
+  },
+  {
+   "id": "V49",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V49"
+  },
+  {
+   "id": "V50",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V50"
+  },
+  {
+   "id": "V51",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V51"
+  },
+  {
+   "id": "V52",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V52"
+  },
+  {
+   "id": "V53",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V53"
+  },
+  {
+   "id": "V54",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V54"
+  },
+  {
+   "id": "V55",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V55"
+  },
+  {
+   "id": "V56",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V56"
+  },
+  {
+   "id": "V57",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V57"
+  },
+  {
+   "id": "V58",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V58"
+  },
+  {
+   "id": "V59",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V59"
+  },
+  {
+   "id": "V60",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "V60"
+  }
+ ],
+ "sound": {
+  "clips": {
+   "score": [
+    "a primal stone-age and ancient-world documentary score with a cheeky swagger: deep tribal drums, wooden flutes, plucked strings, a slow head-nodding groove, mischievous, no vocals",
+    62,
+    "music"
+   ],
+   "score_b": [
+    "a sneaky 1860s New York documentary score: honky-tonk saloon piano, pizzicato strings, a tuba bass line and a ticking clock groove, comic and scheming, no vocals",
+    42,
+    "music"
+   ],
+   "score_c": [
+    "a bouncy early-1900s American advertising jingle score that grows into a warm proud cinematic finale: ragtime piano, brass band, glockenspiel, upbeat, no vocals",
+    52,
+    "music"
+   ],
+   "fire": [
+    "a campfire crackling",
+    1.5
+   ],
+   "chew": [
+    "loud wet gum chewing, comic",
+    1.2
+   ],
+   "spit": [
+    "a comic spit and a wet plop",
+    0.8
+   ],
+   "dig": [
+    "a trowel scraping in dirt and a small brush",
+    1.2
+   ],
+   "dna": [
+    "a sci-fi shimmering glowing chime reveal",
+    1.2
+   ],
+   "bubble": [
+    "a chewing gum bubble stretching then popping",
+    1.0
+   ],
+   "gasp": [
+    "a small crowd gasping in shock",
+    1.0
+   ],
+   "pour": [
+    "thick sap bubbling in a kettle",
+    1.5
+   ],
+   "cash": [
+    "an old cash register ka-ching",
+    0.8
+   ],
+   "moth": [
+    "a moth fluttering out of an empty wallet with a sad whistle",
+    1.0
+   ],
+   "coins": [
+    "gold coins raining and jingling",
+    1.5
+   ],
+   "calendar": [
+    "calendar pages ripping off fast",
+    1.2
+   ],
+   "buzzer": [
+    "a wrong-answer buzzer",
+    0.6
+   ],
+   "river": [
+    "a dark river flowing at night",
+    1.5
+   ],
+   "bell": [
+    "a shop door bell jingle",
+    0.8
+   ],
+   "bulb": [
+    "a lightbulb pinging on, bright idea ding",
+    0.8
+   ],
+   "machine": [
+    "an old clanking gear machine running",
+    1.5
+   ],
+   "stamp": [
+    "a rubber stamp slammed hard on paper, punchy thud",
+    0.5
+   ],
+   "crowd": [
+    "an excited crowd cheering in a shop",
+    1.5
+   ],
+   "train": [
+    "a train arriving at a station with steam",
+    1.5
+   ],
+   "bubbles": [
+    "soap bubbles popping softly",
+    1.0
+   ],
+   "mail": [
+    "a flurry of envelopes and paper flapping",
+    1.2
+   ],
+   "march": [
+    "soldiers marching with gear clanking",
+    1.5
+   ],
+   "beep": [
+    "subway train door alarm beeping",
+    1.2
+   ],
+   "pop": [
+    "a cartoon pop",
+    0.5
+   ],
+   "tr_whoosh": [
+    "a fast airy cinematic whoosh, a short swoosh transition",
+    0.8
+   ],
+   "tr_zoom": [
+    "a fast zoom-in whoosh rising in pitch, a cinematic swoosh transition, short",
+    1.0
+   ],
+   "tr_flash": [
+    "a bright camera flash pop with a shimmering reverse whoosh, a cinematic transition hit, short",
+    1.2
+   ],
+   "tr_whip": [
+    "a very quick whip pan swish, short",
+    0.5
+   ],
+   "tr_ghost": [
+    "a soft breathy reverse whoosh, gentle and airy, short",
+    1.0
+   ],
+   "tr_riser": [
+    "a short tense whoosh riser swelling up, cinematic, short",
+    1.4
+   ],
+   "tr_impact": [
+    "a deep punchy cinematic boom impact hit for a title, short",
+    1.2
+   ],
+   "tr_tick": [
+    "a fast mechanical counter ticking up, short",
+    1.2
+   ],
+   "tr_cut": [
+    "a very short punchy swish pop for a hard cut, cartoon, crisp",
+    0.6
+   ],
+   "tr_hit": [
+    "a short punchy cartoon impact thump with a tiny whoosh, crisp, for a key word",
+    0.6
+   ],
+   "tr_push": [
+    "a soft low cinematic air swell, a slow camera push-in whoosh, gentle, short",
+    1.2
+   ],
+   "tr_pan": [
+    "a soft quick sideways air swish, a camera pan, short",
+    0.7
+   ],
+   "tr_thunder": [
+    "a huge close thunder crack with a long rolling thunder rumble, cinematic storm",
+    6.0
+   ]
+  },
+  "music": [
+   {
+    "clip": "score",
+    "from": "f:0",
+    "until": "V21",
+    "fade_in": 0.5,
+    "fade_out": 2.0
+   },
+   {
+    "clip": "score_b",
+    "from": "V21",
+    "until": "V41",
+    "fade_in": 1.0,
+    "fade_out": 1.5
+   },
+   {
+    "clip": "score_c",
+    "from": "V41",
+    "fade_in": 1.0,
+    "fade_out": 2.5
+   }
+  ],
+  "levels": {
+   "sfx_lu": -13.0,
+   "music_lu": -15.0
+  },
+  "events": [
+   [
+    "V1",
+    "tr_thunder",
+    0.55
+   ],
+   [
+    "V1+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V2",
+    "tr_zoom",
+    0.26,
+    "peak"
+   ],
+   [
+    "V2+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V3",
+    "tr_whip",
+    0.22,
+    "peak"
+   ],
+   [
+    "V3+5",
+    "tr_pan",
+    0.14
+   ],
+   [
+    "V4",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V4+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V5",
+    "tr_ghost",
+    0.16,
+    "peak"
+   ],
+   [
+    "V5+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V6",
+    "tr_zoom",
+    0.26,
+    "peak"
+   ],
+   [
+    "V6+4",
+    "tr_riser",
+    0.13
+   ],
+   [
+    "V7",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V8",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "V8+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V9",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V9+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V10",
+    "tr_whip",
+    0.22,
+    "peak"
+   ],
+   [
+    "V10+5",
+    "tr_pan",
+    0.14
+   ],
+   [
+    "V11",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V11+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V12",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "V12+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V13",
+    "tr_whip",
+    0.22,
+    "peak"
+   ],
+   [
+    "V13+5",
+    "tr_pan",
+    0.14
+   ],
+   [
+    "V14",
+    "tr_whoosh",
+    0.22,
+    "peak"
+   ],
+   [
+    "V14+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V15",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V15+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V16",
+    "tr_zoom",
+    0.26,
+    "peak"
+   ],
+   [
+    "V16+4",
+    "tr_riser",
+    0.13
+   ],
+   [
+    "V17",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "V17+5",
+    "tr_pan",
+    0.14
+   ],
+   [
+    "V18",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V18+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V19",
+    "tr_whip",
+    0.22,
+    "peak"
+   ],
+   [
+    "V19+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V20",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V20+5",
+    "tr_pan",
+    0.14
+   ],
+   [
+    "V21",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V22",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "V22+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V23",
+    "tr_whoosh",
+    0.22,
+    "peak"
+   ],
+   [
+    "V23+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V24",
+    "tr_whip",
+    0.22,
+    "peak"
+   ],
+   [
+    "V24+5",
+    "tr_pan",
+    0.14
+   ],
+   [
+    "V25",
+    "tr_zoom",
+    0.26,
+    "peak"
+   ],
+   [
+    "V25+4",
+    "tr_riser",
+    0.13
+   ],
+   [
+    "V26",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V26+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V27",
+    "tr_whip",
+    0.22,
+    "peak"
+   ],
+   [
+    "V27+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V28",
+    "tr_zoom",
+    0.26,
+    "peak"
+   ],
+   [
+    "V28+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V29",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V29+5",
+    "tr_pan",
+    0.14
+   ],
+   [
+    "V30",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "V30+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V31",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V31+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V32",
+    "tr_zoom",
+    0.26,
+    "peak"
+   ],
+   [
+    "V32+4",
+    "tr_riser",
+    0.13
+   ],
+   [
+    "V33",
+    "tr_whoosh",
+    0.22,
+    "peak"
+   ],
+   [
+    "V33+5",
+    "tr_pan",
+    0.14
+   ],
+   [
+    "V34",
+    "tr_whip",
+    0.22,
+    "peak"
+   ],
+   [
+    "V34+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V35",
+    "tr_zoom",
+    0.26,
+    "peak"
+   ],
+   [
+    "V35+4",
+    "tr_riser",
+    0.13
+   ],
+   [
+    "V36",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V36+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V37",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V38",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "V38+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V39",
+    "tr_whip",
+    0.22,
+    "peak"
+   ],
+   [
+    "V39+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V40",
+    "tr_whoosh",
+    0.22,
+    "peak"
+   ],
+   [
+    "V40+4",
+    "tr_riser",
+    0.13
+   ],
+   [
+    "V41",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "V41+5",
+    "tr_pan",
+    0.14
+   ],
+   [
+    "V42",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V42+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V43",
+    "tr_whip",
+    0.22,
+    "peak"
+   ],
+   [
+    "V43+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V44",
+    "tr_zoom",
+    0.26,
+    "peak"
+   ],
+   [
+    "V44+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V45",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V45+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V46",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V47",
+    "tr_zoom",
+    0.26,
+    "peak"
+   ],
+   [
+    "V47+4",
+    "tr_riser",
+    0.13
+   ],
+   [
+    "V48",
+    "tr_whip",
+    0.22,
+    "peak"
+   ],
+   [
+    "V48+5",
+    "tr_pan",
+    0.14
+   ],
+   [
+    "V49",
+    "tr_zoom",
+    0.26,
+    "peak"
+   ],
+   [
+    "V49+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V50",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "V50+5",
+    "tr_pan",
+    0.14
+   ],
+   [
+    "V51",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V52",
+    "tr_ghost",
+    0.16,
+    "peak"
+   ],
+   [
+    "V52+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V53",
+    "tr_zoom",
+    0.26,
+    "peak"
+   ],
+   [
+    "V53+4",
+    "tr_riser",
+    0.13
+   ],
+   [
+    "V54",
+    "tr_whip",
+    0.22,
+    "peak"
+   ],
+   [
+    "V54+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V55",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V56",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "V56+5",
+    "tr_push",
+    0.12
+   ],
+   [
+    "V57",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V57+5",
+    "tr_pan",
+    0.14
+   ],
+   [
+    "V58",
+    "tr_zoom",
+    0.26,
+    "peak"
+   ],
+   [
+    "V58+4",
+    "tr_riser",
+    0.13
+   ],
+   [
+    "V59",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V60",
+    "tr_cut",
+    0.16,
+    "peak"
+   ],
+   [
+    "V1+2",
+    "fire",
+    0.3
+   ],
+   [
+    "V2+2",
+    "chew",
+    0.35
+   ],
+   [
+    "V3+4",
+    "pour",
+    0.3
+   ],
+   [
+    "V4+8",
+    "spit",
+    0.4
+   ],
+   [
+    "V5+4",
+    "dig",
+    0.35
+   ],
+   [
+    "V6+4",
+    "dna",
+    0.35
+   ],
+   [
+    "V8+6",
+    "bubble",
+    0.35
+   ],
+   [
+    "V12+6",
+    "chew",
+    0.3
+   ],
+   [
+    "V16+6",
+    "gasp",
+    0.35
+   ],
+   [
+    "V16+16",
+    "stamp",
+    0.4
+   ],
+   [
+    "V19+2",
+    "pour",
+    0.3
+   ],
+   [
+    "V20+12",
+    "cash",
+    0.35
+   ],
+   [
+    "V25+2",
+    "moth",
+    0.3
+   ],
+   [
+    "V28",
+    "coins",
+    0.35
+   ],
+   [
+    "V30+2",
+    "calendar",
+    0.35
+   ],
+   [
+    "V31+8",
+    "buzzer",
+    0.3
+   ],
+   [
+    "V32+4",
+    "buzzer",
+    0.3
+   ],
+   [
+    "V33+2",
+    "river",
+    0.3
+   ],
+   [
+    "V34",
+    "bell",
+    0.35
+   ],
+   [
+    "V35+6",
+    "bulb",
+    0.4
+   ],
+   [
+    "V36+6",
+    "buzzer",
+    0.3
+   ],
+   [
+    "V38",
+    "machine",
+    0.3
+   ],
+   [
+    "V38+30",
+    "stamp",
+    0.4
+   ],
+   [
+    "V39+4",
+    "crowd",
+    0.3
+   ],
+   [
+    "V39+10",
+    "stamp",
+    0.4
+   ],
+   [
+    "V40+10",
+    "pop",
+    0.3
+   ],
+   [
+    "V41",
+    "train",
+    0.3
+   ],
+   [
+    "V42+2",
+    "bubbles",
+    0.3
+   ],
+   [
+    "V43+12",
+    "pop",
+    0.35
+   ],
+   [
+    "V47",
+    "coins",
+    0.3
+   ],
+   [
+    "V48+4",
+    "mail",
+    0.35
+   ],
+   [
+    "V49+2",
+    "pop",
+    0.3
+   ],
+   [
+    "V50",
+    "march",
+    0.3
+   ],
+   [
+    "V53+8",
+    "stamp",
+    0.45
+   ],
+   [
+    "V54+4",
+    "beep",
+    0.3
+   ],
+   [
+    "V56+34",
+    "bubble",
+    0.4
+   ]
+  ]
+ },
+ "voice_tempo": 1.12,
+ "voice_note": "atempo 1.12 applied to voice.wav and words.json after voice.py"
+}

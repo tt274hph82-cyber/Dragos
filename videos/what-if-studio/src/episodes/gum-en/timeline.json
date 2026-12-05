@@ -1,0 +1,1158 @@
+{
+ "slug": "gum-en",
+ "title": "WHO INVENTED CHEWING GUM?",
+ "fps": 30,
+ "total": 3466,
+ "segments": [
+  {
+   "shot": "V1",
+   "a": 0,
+   "b": 87.0,
+   "t0": 0,
+   "t1": 87.0,
+   "line": "Ten thousand years ago in Sweden, a bunch of",
+   "cam": "push"
+  },
+  {
+   "shot": "V2",
+   "a": 87.0,
+   "b": 122.0,
+   "t0": 0,
+   "t1": 35.0,
+   "line": "teenagers chewed on",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V3",
+   "a": 122.0,
+   "b": 159.0,
+   "t0": 0,
+   "t1": 37.0,
+   "line": "a lump of tree tar.",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V4",
+   "a": 159.0,
+   "b": 200.0,
+   "t0": 0,
+   "t1": 41.0,
+   "line": "Then they spat it out.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "V5",
+   "a": 200.0,
+   "b": 257.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "Scientists dug it up, and found their",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V6",
+   "a": 257.0,
+   "b": 294.0,
+   "t0": 0,
+   "t1": 37.0,
+   "line": "DNA inside.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V7",
+   "a": 294.0,
+   "b": 325.0,
+   "t0": 0,
+   "t1": 31.0,
+   "line": "That's for real!",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V8",
+   "a": 325.0,
+   "b": 408.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "So who invented chewing gum? Spoiler: a",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "V9",
+   "a": 408.0,
+   "b": 441.0,
+   "t0": 0,
+   "t1": 33.0,
+   "line": "broke general, a",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "V10",
+   "a": 441.0,
+   "b": 475.0,
+   "t0": 0,
+   "t1": 34.0,
+   "line": "failed inventor, and a",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "V11",
+   "a": 475.0,
+   "b": 517.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "guy sellin' soap. The",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V12",
+   "a": 517.0,
+   "b": 602.0,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "ancient Greeks chewed resin from the mastic tree. The",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "V13",
+   "a": 602.0,
+   "b": 688.0,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "Maya chewed chicle, the sap of a jungle tree.",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V14",
+   "a": 688.0,
+   "b": 722.0,
+   "t0": 0,
+   "t1": 34.0,
+   "line": "And the Aztecs?",
+   "cam": "pull",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V15",
+   "a": 722.0,
+   "b": 778.0,
+   "t0": 0,
+   "t1": 56.0,
+   "line": "Chewin' in public was for kids.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V16",
+   "a": 778.0,
+   "b": 848.0,
+   "t0": 0,
+   "t1": 70.0,
+   "line": "A grown man doin' it? Real rude.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V17",
+   "a": 848.0,
+   "b": 930.0,
+   "t0": 0,
+   "t1": 82.0,
+   "line": "In America, folks chewed spruce sap. In",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "V18",
+   "a": 930.0,
+   "b": 983.0,
+   "t0": 0,
+   "t1": 53.0,
+   "line": "1848, a guy named",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V19",
+   "a": 983.0,
+   "b": 1039.0,
+   "t0": 0,
+   "t1": 56.0,
+   "line": "John Curtis boiled it down and",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "V20",
+   "a": 1039.0,
+   "b": 1115.0,
+   "t0": 0,
+   "t1": 76.0,
+   "line": "sold the first gum you could buy in a store.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "V21",
+   "a": 1115.0,
+   "b": 1168.0,
+   "t0": 0,
+   "t1": 53.0,
+   "line": "Now here's where it gets weird.",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V22",
+   "a": 1168.0,
+   "b": 1237.0,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "An old Mexican general, Santa Anna,",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "V23",
+   "a": 1237.0,
+   "b": 1273.0,
+   "t0": 0,
+   "t1": 36.0,
+   "line": "the guy from the Alamo,",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V24",
+   "a": 1273.0,
+   "b": 1314.0,
+   "t0": 0,
+   "t1": 41.0,
+   "line": "is livin' in New York.",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "V25",
+   "a": 1314.0,
+   "b": 1331.0,
+   "t0": 0,
+   "t1": 17.0,
+   "line": "Broke.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V26",
+   "a": 1331.0,
+   "b": 1393.0,
+   "t0": 0,
+   "t1": 62.0,
+   "line": "And he's sittin' on a pile of chicle.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "V27",
+   "a": 1393.0,
+   "b": 1485.0,
+   "t0": 0,
+   "t1": 92.0,
+   "line": "His plan? Turn it into rubber for carriage tires, and",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V28",
+   "a": 1485.0,
+   "b": 1510.0,
+   "t0": 0,
+   "t1": 25.0,
+   "line": "get rich.",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V29",
+   "a": 1510.0,
+   "b": 1595.0,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "He hands it to an inventor named Thomas Adams.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "V30",
+   "a": 1595.0,
+   "b": 1653.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "Adams tries for a whole year.",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "V31",
+   "a": 1653.0,
+   "b": 1728.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "Tires, toys, boots.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "V32",
+   "a": 1728.0,
+   "b": 1749.0,
+   "t0": 0,
+   "t1": 21.0,
+   "line": "Nothin' works. The",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V33",
+   "a": 1749.0,
+   "b": 1851.0,
+   "t0": 0,
+   "t1": 102.0,
+   "line": "story goes, he was about to dump the whole pile in the river.",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V34",
+   "a": 1851.0,
+   "b": 1942.0,
+   "t0": 0,
+   "t1": 91.0,
+   "line": "Then he sees a little girl buyin' gum at a drugstore.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V35",
+   "a": 1942.0,
+   "b": 1969.0,
+   "t0": 0,
+   "t1": 27.0,
+   "line": "And it hits him.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V36",
+   "a": 1969.0,
+   "b": 2004.0,
+   "t0": 0,
+   "t1": 35.0,
+   "line": "Don't drive on it.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "V37",
+   "a": 2004.0,
+   "b": 2024.0,
+   "t0": 0,
+   "t1": 20.0,
+   "line": "Chew it!",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V38",
+   "a": 2024.0,
+   "b": 2107.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "In 1871, he patents a gum machine,",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "V39",
+   "a": 2107.0,
+   "b": 2154.0,
+   "t0": 0,
+   "t1": 47.0,
+   "line": "and his gum sells out.",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "V40",
+   "a": 2154.0,
+   "b": 2228.0,
+   "t0": 0,
+   "t1": 74.0,
+   "line": "Santa Anna? Never saw a dime.",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "V41",
+   "a": 2228.0,
+   "b": 2281.0,
+   "t0": 0,
+   "t1": 53.0,
+   "line": "Then comes William Wrigley.",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V42",
+   "a": 2281.0,
+   "b": 2311.0,
+   "t0": 0,
+   "t1": 30.0,
+   "line": "He sells soap.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V43",
+   "a": 2311.0,
+   "b": 2404.0,
+   "t0": 0,
+   "t1": 93.0,
+   "line": "To get stores to buy it, he throws in free baking powder.",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "V44",
+   "a": 2404.0,
+   "b": 2463.0,
+   "t0": 0,
+   "t1": 59.0,
+   "line": "Folks want the baking powder more.",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V45",
+   "a": 2463.0,
+   "b": 2561.0,
+   "t0": 0,
+   "t1": 98.0,
+   "line": "So he sells baking powder, and throws in two packs of gum.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "V46",
+   "a": 2561.0,
+   "b": 2598.0,
+   "t0": 0,
+   "t1": 37.0,
+   "line": "Guess what folks wanted?",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V47",
+   "a": 2598.0,
+   "b": 2666.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "The gum. So he sells the gum.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V48",
+   "a": 2666.0,
+   "b": 2762.0,
+   "t0": 0,
+   "t1": 96.0,
+   "line": "Then he mails free gum to every address in the phone book.",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "V49",
+   "a": 2762.0,
+   "b": 2790.0,
+   "t0": 0,
+   "t1": 28.0,
+   "line": "Millions of",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V50",
+   "a": 2790.0,
+   "b": 2887.0,
+   "t0": 0,
+   "t1": 97.0,
+   "line": "'em. In World War Two, soldiers got gum in their rations.",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V51",
+   "a": 2887.0,
+   "b": 2915.0,
+   "t0": 0,
+   "t1": 28.0,
+   "line": "And get this:",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V52",
+   "a": 2915.0,
+   "b": 2974.0,
+   "t0": 0,
+   "t1": 59.0,
+   "line": "in Singapore, sellin' gum has been",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V53",
+   "a": 2974.0,
+   "b": 3031.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "banned since 1992,",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V54",
+   "a": 3031.0,
+   "b": 3094.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "'cause folks stuck it on the train doors.",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "V55",
+   "a": 3094.0,
+   "b": 3126.0,
+   "t0": 0,
+   "t1": 32.0,
+   "line": "That's for real.",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V56",
+   "a": 3126.0,
+   "b": 3167.0,
+   "t0": 0,
+   "t1": 41.0,
+   "line": "So next time you chew,",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "V57",
+   "a": 3167.0,
+   "b": 3278.0,
+   "t0": 0,
+   "t1": 111.0,
+   "line": "thank a broke general, a failed inventor, and a soap salesman.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "V58",
+   "a": 3278.0,
+   "b": 3328.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "And don't stick it under the desk.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "V59",
+   "a": 3328.0,
+   "b": 3403.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "Follow for more crazy stories from history.",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "V60",
+   "a": 3403.0,
+   "b": 3466,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "Peace!",
+   "cam": "static",
+   "tr": "cut"
+  }
+ ],
+ "shots": [
+  {
+   "id": "V1",
+   "size": "story",
+   "key": 30,
+   "len": 87.0,
+   "first": 0,
+   "line": "Ten thousand years ago in Sweden, a bunch of",
+   "note": "V1"
+  },
+  {
+   "id": "V2",
+   "size": "story",
+   "key": 30,
+   "len": 35.0,
+   "first": 87.0,
+   "line": "teenagers chewed on",
+   "note": "V2"
+  },
+  {
+   "id": "V3",
+   "size": "story",
+   "key": 30,
+   "len": 37.0,
+   "first": 122.0,
+   "line": "a lump of tree tar.",
+   "note": "V3"
+  },
+  {
+   "id": "V4",
+   "size": "story",
+   "key": 30,
+   "len": 41.0,
+   "first": 159.0,
+   "line": "Then they spat it out.",
+   "note": "V4"
+  },
+  {
+   "id": "V5",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 200.0,
+   "line": "Scientists dug it up, and found their",
+   "note": "V5"
+  },
+  {
+   "id": "V6",
+   "size": "story",
+   "key": 30,
+   "len": 37.0,
+   "first": 257.0,
+   "line": "DNA inside.",
+   "note": "V6"
+  },
+  {
+   "id": "V7",
+   "size": "story",
+   "key": 30,
+   "len": 31.0,
+   "first": 294.0,
+   "line": "That's for real!",
+   "note": "V7"
+  },
+  {
+   "id": "V8",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 325.0,
+   "line": "So who invented chewing gum? Spoiler: a",
+   "note": "V8"
+  },
+  {
+   "id": "V9",
+   "size": "story",
+   "key": 30,
+   "len": 33.0,
+   "first": 408.0,
+   "line": "broke general, a",
+   "note": "V9"
+  },
+  {
+   "id": "V10",
+   "size": "story",
+   "key": 30,
+   "len": 34.0,
+   "first": 441.0,
+   "line": "failed inventor, and a",
+   "note": "V10"
+  },
+  {
+   "id": "V11",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 475.0,
+   "line": "guy sellin' soap. The",
+   "note": "V11"
+  },
+  {
+   "id": "V12",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 517.0,
+   "line": "ancient Greeks chewed resin from the mastic tree. The",
+   "note": "V12"
+  },
+  {
+   "id": "V13",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 602.0,
+   "line": "Maya chewed chicle, the sap of a jungle tree.",
+   "note": "V13"
+  },
+  {
+   "id": "V14",
+   "size": "story",
+   "key": 30,
+   "len": 34.0,
+   "first": 688.0,
+   "line": "And the Aztecs?",
+   "note": "V14"
+  },
+  {
+   "id": "V15",
+   "size": "story",
+   "key": 30,
+   "len": 56.0,
+   "first": 722.0,
+   "line": "Chewin' in public was for kids.",
+   "note": "V15"
+  },
+  {
+   "id": "V16",
+   "size": "story",
+   "key": 30,
+   "len": 70.0,
+   "first": 778.0,
+   "line": "A grown man doin' it? Real rude.",
+   "note": "V16"
+  },
+  {
+   "id": "V17",
+   "size": "story",
+   "key": 30,
+   "len": 82.0,
+   "first": 848.0,
+   "line": "In America, folks chewed spruce sap. In",
+   "note": "V17"
+  },
+  {
+   "id": "V18",
+   "size": "story",
+   "key": 30,
+   "len": 53.0,
+   "first": 930.0,
+   "line": "1848, a guy named",
+   "note": "V18"
+  },
+  {
+   "id": "V19",
+   "size": "story",
+   "key": 30,
+   "len": 56.0,
+   "first": 983.0,
+   "line": "John Curtis boiled it down and",
+   "note": "V19"
+  },
+  {
+   "id": "V20",
+   "size": "story",
+   "key": 30,
+   "len": 76.0,
+   "first": 1039.0,
+   "line": "sold the first gum you could buy in a store.",
+   "note": "V20"
+  },
+  {
+   "id": "V21",
+   "size": "story",
+   "key": 30,
+   "len": 53.0,
+   "first": 1115.0,
+   "line": "Now here's where it gets weird.",
+   "note": "V21"
+  },
+  {
+   "id": "V22",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 1168.0,
+   "line": "An old Mexican general, Santa Anna,",
+   "note": "V22"
+  },
+  {
+   "id": "V23",
+   "size": "story",
+   "key": 30,
+   "len": 36.0,
+   "first": 1237.0,
+   "line": "the guy from the Alamo,",
+   "note": "V23"
+  },
+  {
+   "id": "V24",
+   "size": "story",
+   "key": 30,
+   "len": 41.0,
+   "first": 1273.0,
+   "line": "is livin' in New York.",
+   "note": "V24"
+  },
+  {
+   "id": "V25",
+   "size": "story",
+   "key": 30,
+   "len": 17.0,
+   "first": 1314.0,
+   "line": "Broke.",
+   "note": "V25"
+  },
+  {
+   "id": "V26",
+   "size": "story",
+   "key": 30,
+   "len": 62.0,
+   "first": 1331.0,
+   "line": "And he's sittin' on a pile of chicle.",
+   "note": "V26"
+  },
+  {
+   "id": "V27",
+   "size": "story",
+   "key": 30,
+   "len": 92.0,
+   "first": 1393.0,
+   "line": "His plan? Turn it into rubber for carriage tires, and",
+   "note": "V27"
+  },
+  {
+   "id": "V28",
+   "size": "story",
+   "key": 30,
+   "len": 25.0,
+   "first": 1485.0,
+   "line": "get rich.",
+   "note": "V28"
+  },
+  {
+   "id": "V29",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 1510.0,
+   "line": "He hands it to an inventor named Thomas Adams.",
+   "note": "V29"
+  },
+  {
+   "id": "V30",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 1595.0,
+   "line": "Adams tries for a whole year.",
+   "note": "V30"
+  },
+  {
+   "id": "V31",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 1653.0,
+   "line": "Tires, toys, boots.",
+   "note": "V31"
+  },
+  {
+   "id": "V32",
+   "size": "story",
+   "key": 30,
+   "len": 21.0,
+   "first": 1728.0,
+   "line": "Nothin' works. The",
+   "note": "V32"
+  },
+  {
+   "id": "V33",
+   "size": "story",
+   "key": 30,
+   "len": 102.0,
+   "first": 1749.0,
+   "line": "story goes, he was about to dump the whole pile in the river.",
+   "note": "V33"
+  },
+  {
+   "id": "V34",
+   "size": "story",
+   "key": 30,
+   "len": 91.0,
+   "first": 1851.0,
+   "line": "Then he sees a little girl buyin' gum at a drugstore.",
+   "note": "V34"
+  },
+  {
+   "id": "V35",
+   "size": "story",
+   "key": 30,
+   "len": 27.0,
+   "first": 1942.0,
+   "line": "And it hits him.",
+   "note": "V35"
+  },
+  {
+   "id": "V36",
+   "size": "story",
+   "key": 30,
+   "len": 35.0,
+   "first": 1969.0,
+   "line": "Don't drive on it.",
+   "note": "V36"
+  },
+  {
+   "id": "V37",
+   "size": "story",
+   "key": 30,
+   "len": 20.0,
+   "first": 2004.0,
+   "line": "Chew it!",
+   "note": "V37"
+  },
+  {
+   "id": "V38",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 2024.0,
+   "line": "In 1871, he patents a gum machine,",
+   "note": "V38"
+  },
+  {
+   "id": "V39",
+   "size": "story",
+   "key": 30,
+   "len": 47.0,
+   "first": 2107.0,
+   "line": "and his gum sells out.",
+   "note": "V39"
+  },
+  {
+   "id": "V40",
+   "size": "story",
+   "key": 30,
+   "len": 74.0,
+   "first": 2154.0,
+   "line": "Santa Anna? Never saw a dime.",
+   "note": "V40"
+  },
+  {
+   "id": "V41",
+   "size": "story",
+   "key": 30,
+   "len": 53.0,
+   "first": 2228.0,
+   "line": "Then comes William Wrigley.",
+   "note": "V41"
+  },
+  {
+   "id": "V42",
+   "size": "story",
+   "key": 30,
+   "len": 30.0,
+   "first": 2281.0,
+   "line": "He sells soap.",
+   "note": "V42"
+  },
+  {
+   "id": "V43",
+   "size": "story",
+   "key": 30,
+   "len": 93.0,
+   "first": 2311.0,
+   "line": "To get stores to buy it, he throws in free baking powder.",
+   "note": "V43"
+  },
+  {
+   "id": "V44",
+   "size": "story",
+   "key": 30,
+   "len": 59.0,
+   "first": 2404.0,
+   "line": "Folks want the baking powder more.",
+   "note": "V44"
+  },
+  {
+   "id": "V45",
+   "size": "story",
+   "key": 30,
+   "len": 98.0,
+   "first": 2463.0,
+   "line": "So he sells baking powder, and throws in two packs of gum.",
+   "note": "V45"
+  },
+  {
+   "id": "V46",
+   "size": "story",
+   "key": 30,
+   "len": 37.0,
+   "first": 2561.0,
+   "line": "Guess what folks wanted?",
+   "note": "V46"
+  },
+  {
+   "id": "V47",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 2598.0,
+   "line": "The gum. So he sells the gum.",
+   "note": "V47"
+  },
+  {
+   "id": "V48",
+   "size": "story",
+   "key": 30,
+   "len": 96.0,
+   "first": 2666.0,
+   "line": "Then he mails free gum to every address in the phone book.",
+   "note": "V48"
+  },
+  {
+   "id": "V49",
+   "size": "story",
+   "key": 30,
+   "len": 28.0,
+   "first": 2762.0,
+   "line": "Millions of",
+   "note": "V49"
+  },
+  {
+   "id": "V50",
+   "size": "story",
+   "key": 30,
+   "len": 97.0,
+   "first": 2790.0,
+   "line": "'em. In World War Two, soldiers got gum in their rations.",
+   "note": "V50"
+  },
+  {
+   "id": "V51",
+   "size": "story",
+   "key": 30,
+   "len": 28.0,
+   "first": 2887.0,
+   "line": "And get this:",
+   "note": "V51"
+  },
+  {
+   "id": "V52",
+   "size": "story",
+   "key": 30,
+   "len": 59.0,
+   "first": 2915.0,
+   "line": "in Singapore, sellin' gum has been",
+   "note": "V52"
+  },
+  {
+   "id": "V53",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 2974.0,
+   "line": "banned since 1992,",
+   "note": "V53"
+  },
+  {
+   "id": "V54",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 3031.0,
+   "line": "'cause folks stuck it on the train doors.",
+   "note": "V54"
+  },
+  {
+   "id": "V55",
+   "size": "story",
+   "key": 30,
+   "len": 32.0,
+   "first": 3094.0,
+   "line": "That's for real.",
+   "note": "V55"
+  },
+  {
+   "id": "V56",
+   "size": "story",
+   "key": 30,
+   "len": 41.0,
+   "first": 3126.0,
+   "line": "So next time you chew,",
+   "note": "V56"
+  },
+  {
+   "id": "V57",
+   "size": "story",
+   "key": 30,
+   "len": 111.0,
+   "first": 3167.0,
+   "line": "thank a broke general, a failed inventor, and a soap salesman.",
+   "note": "V57"
+  },
+  {
+   "id": "V58",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 3278.0,
+   "line": "And don't stick it under the desk.",
+   "note": "V58"
+  },
+  {
+   "id": "V59",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 3328.0,
+   "line": "Follow for more crazy stories from history.",
+   "note": "V59"
+  },
+  {
+   "id": "V60",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 3403.0,
+   "line": "Peace!",
+   "note": "V60"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "gum-en/voice.wav",
+  "sfx": "gum-en/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.253,
+  "music": "gum-en/music.wav",
+  "musicVol": 0.1183
+ }
+}
