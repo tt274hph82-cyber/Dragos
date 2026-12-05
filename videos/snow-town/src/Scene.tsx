@@ -255,7 +255,7 @@ const Street: React.FC<{ t: number; f: number; L: Look; mood: Mood }> = ({ t, f,
             <Panel p={[0, 0, -0.012]} r={[0, PI, 0]} s={[0.5, 0.24]} map={textTex("closed", ["CLOSED"], "#A8202A", "#FFFFFF", 256, 128, 60)} />
           </group>
           <Box p={[-1.0, 2.2 - shut * 0.7, 0.1]} s={[0.95, 0.04 + shut * 1.4, 0.05]} c="#8A8E96" />
-          {t >= T.shops ? <Person p={[0.55, 0, 0.55]} ry={PI} shirt={L.X.gi} pants={L.X.dadPants} face="neutral" hair="bald" armR={flip < 1 ? 1.3 : 0.3} /> : null}
+          {t >= T.shops ? <Person p={[0.3, 0, 0.6]} ry={0.35} shirt={L.X.gi} pants={L.X.dadPants} face="neutral" hair="dad" hairC="#7A7A82" armR={flip < 1 ? 1.3 : 0.3} /> : null}
         </group>;
       })()}
       {/* a door slams and locks */}
