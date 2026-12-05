@@ -1,94 +1,99 @@
-// The shot table for "In this town, it snows one night a year": each cut lands on the first word of the phrase it shows
-// (times from public/words.json, re-timed from the audio), with the camera's move inside the shot.
+// The shot table for "In this town, the ice cream truck comes at 3 a.m.": each cut lands on a spoken word (times from
+// public/words.json, re-timed from the audio). Cues are picked by word + occurrence, so they survive a re-take.
 import words from "../public/words.json";
 
 export type V3 = [number, number, number];
 const W = words as { w: string; s: number; e: number; who: string; line: number }[];
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9']/g, "");
-/** Start time of the occurrence of a word nearest to an approximate time (so cues survive a re-take). */
-export const wa = (w: string, near: number) => {
-  const hits = W.filter((x) => norm(x.w) === norm(w));
-  if (!hits.length) throw new Error(`word ${w} not found`);
-  return hits.reduce((a, b) => (Math.abs(b.s - near) < Math.abs(a.s - near) ? b : a)).s;
+/** Start time of the n-th occurrence of a word, or of the word `back` places before it. */
+export const cue = (w: string, n = 0, back = 0) => {
+  const idx = W.map((x, i) => (norm(x.w) === norm(w) ? i : -1)).filter((i) => i >= 0);
+  if (idx.length <= n) throw new Error(`word ${w} #${n} not found`);
+  return W[idx[n] + back].s;
 };
-export const TOTAL = W[W.length - 1].e + 2.2;
+export const TOTAL = W[W.length - 1].e + 2.4;
 
-// set origins (x)
-export const OX = { street: 0, room: 40, yard: 60, hall: 80, mom: 100, field: 120 } as const;
-export type Set = keyof typeof OX;
-export type Mood = "night" | "dawn" | "morning" | "inside" | "dark" | "past";
-export type Shot = { from: number; set: Set; mood: Mood; pos: [V3, V3]; look: [V3, V3]; fov: number; shake?: number };
+export type Set = "street" | "kitchen";
+export type Mood = "night" | "past" | "pastday" | "morning";
+export type Shot = { from: number; set: Set; mood: Mood; pos: [V3, V3]; look: [V3, V3]; fov: number; shake?: number; tz?: [number, number]; rel?: boolean };
 const s = (from: number, set: Set, mood: Mood, pos: [V3, V3], look: [V3, V3] | V3, fov = 46, extra: Partial<Shot> = {}): Shot =>
   ({ from, set, mood, pos, look: Array.isArray(look[0]) ? (look as [V3, V3]) : [look as V3, look as V3], fov, ...extra });
 
 export const T = {
-  snows: wa("snows", 1.1), nobody: wa("and", 3.2), first: wa("when", 6.2), church: wa("the", 7.8), shops: wa("shops", 9.3), doors: wa("doors", 10.5),
-  curtain: wa("every", 11.7), because: wa("because", 13.2), follows: wa("follows", 15.4),
-  vey: wa("old", 17.1), tall: wa("something", 19.2), forty: wa("she", 22.4),
-  harlow: wa("last", 25.1), morningH: wa("in", 28.3), prints: wa("footprints", 30.6), none: wa("none", 32.4),
-  nine: wa("this", 33.5), sat: wa("i", 36.0), bark: wa("then", 39.0), biscuit: wa("biscuit", 40.6),
-  mom: wa("mom", 43.8), dad: wa("dad", 45.2), boots: wa("so", 46.9),
-  followed: wa("i", 48.6), grabbed: wa("grabbed", 50.5), turned: wa("and", 51.7),
-  saw: wa("that's", 52.9), second: wa("a", 54.3), bare: wa("bare", 56.4), stepping: wa("stepping", 58.4),
-  ran: wa("i", 60.1), through: wa("through", 60.9), locked: wa("locked", 61.9), pulled: wa("pulled", 62.6),
-  hour: wa("for", 63.4), knocks: wa("then", 65.8), voice: wa("and", 67.8), sweetie: wa("sweetie", 69.1),
-  upstairs: wa("but", 72.9), melted: wa("this", 75.7), except: wa("except", 79.0), stop: wa("and", 84.9), window: wa("window", 86.4),
+  town: cue("maple"), every: cue("every"), nobody: cue("nobody", 0, -1),
+  song: cue("you"), slow: cue("slow"), tune: cue("out"), closer: cue("getting"),
+  dogs: cue("then"), stops: cue("stops"), porch: cue("porch", 0, -2),
+  rules: cue("rules", 0, -1), win: cue("don't", 0), driver: cue("don't", 1), never: cue("never", 0, -1),
+  grady: cue("old"), stopped: cue("truck", 1, -1), morningG: cue("morning", 0, -2), melted: cue("melted", 0, -3), gone: cue("grady", 1, -2),
+  last: cue("last"), at3: cue("3:00", 1, -1), peek: cue("peeked", 0, -1), parked: cue("parked", 0, -3), lights: cue("its"),
+  open: cue("window", 1, -1), standing: cue("standing", 0, -1), huge: cue("huge", 0, -2), holding: cue("holding"), me: cue("holding", 1),
+  didnt: cue("didn't", 0, -1), swear: cue("swear", 0, -1), but: cue("but"), waving: cue("waving"),
+  songStop: cue("song", 2, -1), wider: cue("driver's", 0, -1), door: cue("door", 0, -3),
+  grabbed: cue("grabbed", 0, -1), slammed: cue("slammed"), hid: cue("hid", 0, -2),
+  morning2: cue("this", 1), fine: cue("brother's", 0, -1), cereal: cue("downstairs", 0, -1),
+  cone: cue("but", 1), cold: cue("still"), name: cue("name", 0, -2),
 };
 
+// World: Maple Street runs along z (road x -3..3). The hero's house is on the left at z 0 (front wall x -7, upstairs
+// window z -0.2..1.6, y 3.3..4.5, bedroom floor y 2.6). Mr. Grady's house is on the left at z -18. The truck drives
+// toward +z in the lane at x -1.4, serving window on its -x side. `tz` = truck z over the shot; `rel` = camera follows it.
 export const SHOTS: Shot[] = [
-  // 0. the hook: the tall thing at the end of the giant prints, the kid's window lit behind the camera
-  s(0, "yard", "night", [[-1.0, 1.0, 2.0], [-1.0, 1.05, 2.8]], [[-0.7, 2.3, 10.0], [-0.7, 2.4, 10.0]], 46),
-  // 1. the town under the one snow of the year
-  s(T.snows, "street", "night", [[0, 9, 8], [0, 8, 5]], [[0, 0, -14], [0, 0, -16]], 50),
-  s(T.nobody, "street", "night", [[0.6, 0.25, 0], [0.6, 0.28, -1.4]], [[0.0, 0.6, -14], [0, 0.6, -14]], 46),
-  // 2. the bell, the shops, the doors, the curtains
-  s(T.first, "street", "night", [[1.2, 2.0, -3.4], [1.3, 2.0, -3.8]], [[2.3, 2.9, -6.4], [2.3, 2.7, -6.4]], 40),
-  s(T.church, "street", "night", [[0, 3.0, -21], [0, 3.6, -22]], [[0, 9.2, -32], [0, 9.0, -32]], 44, { shake: 0.3 }),
-  s(T.shops, "street", "night", [[-1.0, 1.5, -1.0], [-1.0, 1.45, -1.6]], [[3.0, 1.4, -3.6], [3.0, 1.4, -3.6]], 44),
-  s(T.doors, "street", "night", [[-1.6, 1.2, -9.0], [-1.7, 1.2, -9.3]], [[-3.0, 1.1, -11.6], [-3.0, 1.1, -11.6]], 38),
-  s(T.curtain, "street", "night", [[1.2, 2.4, -12.0], [1.0, 2.4, -16.0]], [[-3.0, 2.2, -16.0], [-3.0, 2.2, -20.0]], 46),
-  // 3. whatever walks in that snow follows your footprints home
-  s(T.because, "street", "night", [[-0.4, 0.3, 2.0], [-0.4, 0.4, 0.6]], [[-1.2, 0.0, -6.0], [-1.6, 0.2, -8.0]], 48),
-  s(T.follows, "street", "night", [[0.6, 1.0, -14.5], [0.3, 1.1, -15.6]], [[-3.0, 0.6, -20.6], [-3.0, 0.9, -20.6]], 44),
-  // 4. old Missus Vey and the thing at the end of her tracks
-  s(T.vey, "field", "night", [[7.0, 1.62, 0.6], [7.0, 1.6, 0.1]], [[6.98, 1.58, -2.0], [6.98, 1.58, -2.0]], 38),
-  s(T.tall, "field", "past", [[0.5, 1.7, 2.6], [0.4, 1.6, 1.6]], [[0.0, 1.4, -14], [0.0, 1.6, -14]], 40),
-  s(T.forty, "field", "night", [[5.4, 1.3, 3.6], [5.9, 1.4, 2.0]], [[6.98, 1.7, -1.95], [6.98, 1.6, -1.95]], 42),
-  // 5. the Harlow boy
-  s(T.harlow, "street", "night", [[-1.0, 1.2, -16.4], [-0.8, 1.1, -17.6]], [[-3.0, 0.7, -22.0], [-1.8, 0.5, -24.0]], 48),
-  s(T.morningH, "street", "dawn", [[1.6, 1.6, -16.0], [1.2, 1.5, -17.0]], [[-3.0, 1.0, -20.6], [-3.0, 1.0, -20.6]], 44),
-  s(T.prints, "street", "dawn", [[-0.2, 6.0, -19.0], [-0.4, 5.2, -19.4]], [[-1.6, 0, -21.8], [-1.8, 0, -21.6]], 48),
-  s(T.none, "street", "dawn", [[-1.6, 2.6, -19.6], [-1.8, 2.4, -19.9]], [[-2.9, 0, -20.6], [-2.95, 0.1, -20.6]], 46),
-  // 6. this year: the kid at the window
-  s(T.nine, "room", "inside", [[1.6, 1.8, 1.6], [1.3, 1.7, 1.1]], [[-0.4, 1.4, -2.5], [-0.4, 1.4, -2.5]], 46),
-  s(T.sat, "yard", "night", [[-1.4, 1.5, 3.4], [-1.45, 1.5, 2.4]], [[-1.5, 1.3, 0], [-1.5, 1.3, 0]], 40),
-  s(T.bark, "room", "inside", [[-0.4, 1.15, -2.42], [-0.4, 1.15, -2.38]], [[-0.4, 1.15, -1.6], [-0.4, 1.15, -1.6]], 60, { shake: 0.4 }),
-  s(T.biscuit, "yard", "night", [[-0.6, 0.6, 7.2], [-0.7, 0.55, 7.8]], [[-1.0, 0.3, 9.4], [-1.0, 0.3, 9.4]], 44),
-  // 7. mom asleep, dad on nights, boots on
-  s(T.mom, "mom", "dark", [[1.4, 2.2, 1.4], [1.2, 2.0, 1.0]], [[0, 0.7, -1.1], [0, 0.7, -1.1]], 42),
-  s(T.dad, "hall", "inside", [[-0.9, 1.6, 0.8], [-1.1, 1.6, 0.5]], [[-1.4, 1.5, -1.95], [-1.4, 1.5, -1.95]], 42),
-  s(T.boots, "yard", "night", [[2.4, 0.25, 1.6], [2.3, 0.3, 1.9]], [[1.5, 0.05, 0.9], [1.5, 0.05, 1.1]], 40),
-  // 8. out to the fence
-  s(T.followed, "yard", "night", [[1.6, 1.8, -0.2], [1.0, 1.7, 1.4]], [[-0.4, 0.4, 7.0], [-0.8, 0.4, 8.6]], 48),
-  s(T.grabbed, "yard", "night", [[1.6, 1.5, 6.8], [1.4, 1.45, 7.1]], [[-1.0, 0.5, 9.4], [-1.0, 0.5, 9.4]], 42),
-  s(T.turned, "yard", "night", [[-2.2, 1.9, 11.6], [-2.2, 1.95, 12.0]], [[0.2, 0.6, 5.0], [0.2, 0.6, 5.0]], 46),
-  // 9. the second set of prints
-  s(T.saw, "yard", "night", [[-0.8, 1.3, 7.4], [-0.8, 1.3, 7.6]], [[-0.85, 1.2, 8.9], [-0.85, 1.2, 8.9]], 44, { shake: 0.5 }),
-  s(T.second, "yard", "night", [[0.4, 6.5, 6.2], [0.2, 4.6, 6.0]], [[0.2, 0, 4.8], [0.1, 0, 5.2]], 46),
-  s(T.bare, "yard", "night", [[0.9, 1.0, 6.4], [0.5, 0.8, 5.6]], [[0.5, 0, 4.4], [0.2, 0, 3.6]], 40),
-  s(T.stepping, "yard", "night", [[0.9, 0.2, 1.2], [0.9, 0.22, 2.0]], [[-0.2, 0.25, 6.0], [-0.4, 0.4, 8.0]], 44),
-  // 10. run, lock, curtain, wait
-  s(T.ran, "yard", "night", [[-1.6, 1.6, 11.0], [0.6, 1.5, 4.5]], [[-0.4, 0.9, 7.0], [1.5, 1.0, 0.4]], 54, { shake: 0.6 }),
-  s(T.through, "hall", "inside", [[0.4, 1.5, 2.6], [0.3, 1.4, 2.2]], [[0, 1.2, -1.9], [0, 1.2, -1.9]], 44, { shake: 0.7 }),
-  s(T.pulled, "hall", "inside", [[0.4, 1.6, 1.2], [0.6, 1.55, 0.9]], [[1.7, 1.5, -1.9], [1.7, 1.5, -1.9]], 40),
-  s(T.hour, "hall", "dark", [[-1.6, 2.6, 2.2], [-1.4, 2.5, 1.9]], [[0.2, 0.4, -1.2], [0.2, 0.4, -1.2]], 46),
-  s(T.knocks, "hall", "dark", [[0.2, 1.3, 0.9], [0.15, 1.3, 0.6]], [[0, 1.3, -1.9], [0, 1.3, -1.9]], 40),
-  s(T.voice, "hall", "dark", [[1.1, 1.4, 1.0], [1.2, 1.4, 0.4]], [[1.7, 1.45, -1.9], [1.7, 1.45, -1.9]], 42),
-  s(T.sweetie, "hall", "dark", [[0.2, 0.9, -0.7], [0.15, 0.88, -0.85]], [[-0.05, 0.82, -1.58], [-0.05, 0.82, -1.58]], 40),
-  s(T.upstairs, "mom", "dark", [[0.5, 1.8, -0.2], [0.45, 1.7, -0.4]], [[0, 0.9, -1.4], [0, 0.9, -1.4]], 46),
-  // 11. the morning: the trail around the house that stops under his window
-  s(T.melted, "yard", "morning", [[4.0, 2.4, 9.0], [3.4, 2.2, 8.2]], [[0, 1.0, -2.0], [0, 1.0, -2.0]], 48),
-  s(T.except, "yard", "morning", [[0, 18.0, 1.0], [0, 16.0, 0.5]], [[0, 0, -3.0], [0, 0, -3.0]], 56),
-  s(T.stop, "yard", "morning", [[-0.6, 0.5, 2.6], [-0.9, 0.5, 1.8]], [[-1.7, 0.1, 0.6], [-1.5, 1.1, 0.1]], 46),
-  s(T.window, "yard", "morning", [[-1.5, 1.45, 1.4], [-1.5, 1.45, 1.0]], [[-1.5, 1.45, 0], [-1.5, 1.45, 0]], 40),
+  // 0. hook: the grinning driver holds out a cone
+  s(0, "street", "night", [[-3.9, 2.45, 2.0], [-3.6, 2.4, 1.7]], [[-1.85, 2.05, -0.1], [-1.85, 2.05, -0.1]], 40, { tz: [0.6, 0.6] }),
+  // 1. Maple Street, every night at three
+  s(T.town, "street", "night", [[6, 9, 8], [5, 8.4, 5]], [[-1, 0, -26], [-1, 0, -28]], 50, { tz: [-40, -36] }),
+  s(T.nobody, "street", "night", [[3.9, 0.6, -12], [3.9, 0.7, -13.6]], [[-1.4, 1.6, -22], [-1.4, 1.6, -22]], 46, { tz: [-28, -24] }),
+  // 2. the song
+  s(T.song, "street", "night", [[1.6, 3.6, 3.2], [1.2, 3.7, 2.2]], [[-1.4, 3.5, -0.4], [-1.4, 3.6, -0.4]], 44, { tz: [-22, -20], rel: true }),
+  s(T.slow, "street", "night", [[1.9, 0.6, 4.2], [1.8, 0.6, 3.6]], [[-0.4, 0.5, 1.4], [-0.4, 0.5, 1.4]], 44, { tz: [-20, -19], rel: true }),
+  s(T.tune, "street", "night", [[-1.1, 0.35, -5.5], [-1.1, 0.4, -5.8]], [[-1.4, 1.2, -14], [-1.4, 1.2, -14]], 46, { tz: [-17, -13] }),
+  s(T.closer, "street", "night", [[-5.2, 6.2, -1.5], [-5.2, 6.4, -2.4]], [[-1.4, 0, -11], [-1.4, 0, -12]], 46, { tz: [-15, -12] }),
+  // 3. dogs go quiet, porch lights die
+  s(T.dogs, "street", "night", [[2.9, 0.95, -4.0], [3.1, 0.9, -4.15]], [[4.9, 0.4, -4.5], [4.9, 0.4, -4.5]], 44, { tz: [-11, -9] }),
+  s(T.stops, "street", "night", [[-2.9, 0.95, -8.5], [-3.1, 0.9, -8.6]], [[-4.9, 0.35, -9.0], [-4.9, 0.35, -9.0]], 44, { tz: [-9, -7] }),
+  s(T.porch, "street", "night", [[-2.2, 1.6, 4.0], [-2.2, 1.7, 2.4]], [[7, 1.8, -14], [7, 1.8, -14]], 44, { tz: [-7, -5] }),
+  // 4. the rules
+  s(T.rules, "street", "night", [[1.7, 1.9, 2.8], [2.1, 1.85, 2.35]], [[3.6, 1.6, 2.0], [3.6, 1.6, 2.0]], 44, { tz: [-5, -4] }),
+  s(T.win, "street", "night", [[4.0, 3.0, -13.6], [4.4, 3.1, -13.9]], [[7.0, 3.35, -14.5], [7.0, 3.35, -14.5]], 42, { tz: [-4, -3] }),
+  s(T.driver, "street", "night", [[-3.5, 2.3, 2.6], [-3.2, 2.3, 2.3]], [[-1.85, 2.2, 1.4], [-1.85, 2.2, 1.4]], 40, { tz: [2, 2] }),
+  s(T.never, "street", "night", [[1.5, 1.35, 2.1], [1.65, 1.33, 2.08]], [[3.6, 1.15, 2.05], [3.6, 1.15, 2.05]], 44, { tz: [-3, -2] }),
+  // 5. Mr. Grady (sepia flashback)
+  s(T.grady, "street", "past", [[-3.6, 1.8, -19.6], [-3.9, 1.75, -19.3]], [[-6.8, 1.2, -17.4], [-6.8, 1.2, -17.4]], 42, { tz: [-28, -23] }),
+  s(T.stopped, "street", "past", [[3.4, 2.2, -10.5], [3.1, 2.3, -11.4]], [[-4.2, 1.2, -19], [-4.2, 1.2, -19]], 44, { tz: [-21, -18] }),
+  s(T.morningG, "street", "pastday", [[-4.4, 1.5, -15.9], [-4.8, 1.4, -16.4]], [[-6.6, 0.35, -17.7], [-6.6, 0.35, -17.7]], 44),
+  s(T.melted, "street", "pastday", [[-6.0, 2.6, -16.9], [-6.15, 2.2, -17.2]], [[-6.55, 0.25, -17.8], [-6.55, 0.25, -17.8]], 46),
+  s(T.gone, "street", "pastday", [[-2.8, 1.9, -15.8], [-3.1, 1.8, -16.2]], [[-7.0, 1.2, -18], [-7.0, 1.2, -18]], 42),
+  // 6. last night: awake at three
+  s(T.last, "street", "night", [[-9.2, 4.45, -0.95], [-9.55, 4.25, -1.15]], [[-10.55, 3.3, -1.4], [-10.55, 3.3, -1.4]], 44, { tz: [-30, -28] }),
+  s(T.at3, "street", "night", [[-10.0, 3.4, 0.05], [-10.12, 3.38, -0.12]], [[-10.62, 3.25, -0.4], [-10.62, 3.25, -0.4]], 42, { tz: [-24, -20] }),
+  s(T.peek, "street", "night", [[-8.4, 4.5, 1.7], [-8.25, 4.4, 1.55]], [[-7.2, 3.8, 0.3], [-7.2, 3.8, 0.3]], 46, { tz: [-6, -2] }),
+  s(T.parked, "street", "night", [[-7.25, 3.88, 0.4], [-7.0, 3.82, 0.45]], [[-1.6, 1.6, 0.6], [-1.6, 1.6, 0.6]], 44, { tz: [-0.6, 0.6] }),
+  s(T.lights, "street", "night", [[1.9, 1.6, 4.8], [1.6, 1.7, 4.0]], [[-1.4, 2.0, 0.6], [-1.4, 2.0, 0.6]], 46, { tz: [0.6, 0.6] }),
+  s(T.open, "street", "night", [[-5.2, 2.3, 1.7], [-4.9, 2.25, 1.5]], [[-2.4, 2.0, -0.1], [-2.4, 2.0, -0.1]], 44, { tz: [0.6, 0.6] }),
+  // 7. the man in the window
+  s(T.standing, "street", "night", [[-6.0, 3.0, 0.9], [-5.7, 2.9, 0.8]], [[-2.0, 2.0, 0.0], [-2.0, 2.0, 0.0]], 40, { tz: [0.6, 0.6] }),
+  s(T.huge, "street", "night", [[-3.9, 2.15, 0.25], [-3.6, 2.12, 0.2]], [[-1.8, 2.08, -0.1], [-1.8, 2.08, -0.1]], 38, { tz: [0.6, 0.6] }),
+  s(T.holding, "street", "night", [[-4.3, 1.55, 1.6], [-4.0, 1.6, 1.4]], [[-2.0, 1.9, -0.1], [-2.0, 1.9, -0.1]], 42, { tz: [0.6, 0.6] }),
+  s(T.me, "street", "night", [[-2.6, 2.3, 0.2], [-3.0, 2.5, 0.3]], [[-7.0, 3.9, 0.7], [-7.0, 3.9, 0.7]], 40, { tz: [0.6, 0.6] }),
+  // 8. I didn't wave. My brother did.
+  s(T.didnt, "street", "night", [[-5.5, 3.9, 0.15], [-5.9, 3.9, 0.25]], [[-7.3, 3.8, 0.35], [-7.3, 3.8, 0.35]], 40, { tz: [0.6, 0.6] }),
+  s(T.swear, "street", "night", [[-7.65, 3.9, -1.35], [-7.7, 3.9, -1.15]], [[-7.4, 3.8, 0.35], [-7.4, 3.8, 0.35]], 44, { tz: [0.6, 0.6] }),
+  s(T.but, "street", "night", [[-5.6, 3.3, 2.7], [-5.8, 3.35, 2.5]], [[-7.3, 3.55, 1.1], [-7.3, 3.55, 1.1]], 46, { tz: [0.6, 0.6] }),
+  s(T.waving, "street", "night", [[-4.8, 3.5, 1.2], [-5.3, 3.55, 1.15]], [[-7.3, 3.5, 1.1], [-7.3, 3.5, 1.1]], 42, { tz: [0.6, 0.6] }),
+  // 9. the song stops, the smile grows, the door slides open
+  s(T.songStop, "street", "night", [[-3.5, 3.9, 2.6], [-3.3, 3.8, 2.3]], [[-1.4, 3.6, 0.4], [-1.4, 3.6, 0.4]], 44, { tz: [0.6, 0.6] }),
+  s(T.wider, "street", "night", [[-3.2, 2.1, -0.15], [-2.95, 2.1, -0.12]], [[-1.8, 2.08, -0.1], [-1.8, 2.08, -0.1]], 36, { tz: [0.6, 0.6] }),
+  s(T.door, "street", "night", [[-5.6, 1.6, 3.8], [-5.3, 1.55, 3.5]], [[-2.4, 1.5, 1.2], [-2.4, 1.5, 1.2]], 44, { tz: [0.6, 0.6] }),
+  // 10. grab, slam, hide
+  s(T.grabbed, "street", "night", [[-8.7, 3.85, 1.9], [-8.6, 3.8, 1.8]], [[-7.4, 3.6, 0.7], [-7.4, 3.6, 0.7]], 46, { tz: [0.6, 0.6], shake: 0.6 }),
+  s(T.slammed, "street", "night", [[-8.0, 3.9, 0.7], [-7.9, 3.9, 0.7]], [[-7.05, 3.9, 0.7], [-7.05, 3.9, 0.7]], 50, { tz: [0.6, 0.6], shake: 1 }),
+  s(T.hid, "street", "night", [[-8.0, 2.8, -1.4], [-8.3, 2.8, -1.4]], [[-10.0, 2.82, -1.4], [-10.0, 2.82, -1.4]], 46, { tz: [0.6, 0.6] }),
+  // 11. the morning
+  s(T.morning2, "street", "morning", [[2.4, 2.4, 7], [2.2, 2.6, 6]], [[-1.4, 0.5, -2], [-1.4, 0.5, -2]], 46),
+  s(T.fine, "kitchen", "morning", [[1.3, 1.35, 1.5], [1.1, 1.3, 1.25]], [[0, 0.8, -0.6], [0, 0.8, -0.6]], 44),
+  s(T.cereal, "kitchen", "morning", [[0.35, 1.05, 0.35], [0.3, 0.98, 0.25]], [[0, 0.62, -0.3], [0, 0.62, -0.3]], 44),
+  s(T.cone, "street", "morning", [[-4.9, 1.0, -1.0], [-5.3, 0.85, -1.1]], [[-6.5, 0.35, -1.2], [-6.5, 0.35, -1.2]], 44),
+  s(T.cold, "street", "morning", [[-5.95, 0.55, -0.85], [-6.05, 0.52, -0.95]], [[-6.5, 0.42, -1.2], [-6.5, 0.42, -1.2]], 42),
+  s(T.name, "street", "morning", [[-6.2, 1.25, -0.95], [-6.32, 0.95, -1.08]], [[-6.45, 0.25, -1.35], [-6.45, 0.25, -1.35]], 44),
 ];
+export const shotAt = (t: number) => { let i = 0; for (let k = 0; k < SHOTS.length; k++) if (SHOTS[k].from <= t + 1e-6) i = k; return i; };

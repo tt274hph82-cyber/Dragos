@@ -131,8 +131,8 @@ export const Panel: React.FC<{ p: V3; s: [number, number]; map: THREE.Texture; r
   <mesh position={p} rotation={r}><planeGeometry args={s} /><meshBasicMaterial map={map} toneMapped={false} transparent={transparent} depthWrite={!transparent} color={new THREE.Color(glow, glow, glow)} /></mesh>
 );
 
-export type Face = "neutral" | "happy" | "shock" | "sad" | "smug" | "grin" | "talk" | "sleep" | "focus" | "shy";
-export type Hair = "spiky" | "mom" | "dad" | "sis" | "cap" | "gran" | "bald" | "short" | "none";
+export type Face = "neutral" | "happy" | "shock" | "sad" | "smug" | "grin" | "talk" | "sleep" | "focus" | "shy" | "creep";
+export type Hair = "spiky" | "mom" | "dad" | "sis" | "cap" | "gran" | "bald" | "short" | "none" | "paper";
 export const Head: React.FC<{ face: Face; skin?: string; hair: Hair; hairC?: string; blink?: number; mouthOpen?: number }> = ({ face, skin = "#F2D2B4", hair, hairC = "#5A3A22", blink = 0, mouthOpen = 0 }) => {
   const S = 0.42, u = S / 8, z = S / 2 + 0.004;
   const shut = face === "grin" || face === "sleep" || face === "shy";
@@ -141,15 +141,26 @@ export const Head: React.FC<{ face: Face; skin?: string; hair: Hair; hairC?: str
   const browC = hair === "bald" ? "#F4F4F0" : hairC;
   const eye = (sx: number) => (
     <group position={[sx * 1.7 * u, 0.3 * u, z]}>
-      {!shut && blink < 0.5 ? <>
+      {face === "creep" ? <>
+        <Box p={[0, 0, 0]} s={[2.1 * u, 2.0 * u, 0.01]} c="#FFFFFF" shadow={false} />
+        <Box p={[0, 0, 0.004]} s={[0.55 * u, 0.55 * u, 0.01]} c="#120A10" shadow={false} />
+      </> : !shut && blink < 0.5 ? <>
         <Box p={[0, 0, 0]} s={[2 * u, (face === "focus" ? 1.0 : 1.6) * u * wide, 0.01]} c="#FFFFFF" shadow={false} />
         <Box p={[sx * -0.3 * u, face === "sad" ? -0.2 * u : 0, 0.004]} s={[0.9 * u, (face === "focus" ? 0.8 : 1.1) * u, 0.01]} c="#2A1E1A" shadow={false} />
       </> : <Box p={[0, -0.2 * u, 0]} s={[2 * u, 0.4 * u, 0.01]} c="#2A1E1A" shadow={false} r={[0, 0, face === "grin" ? sx * -0.4 : face === "shy" ? sx * 0.3 : 0]} />}
-      {hair !== "none" ? <Box p={[0, (wide > 1 ? 2.0 : 1.5) * u, 0.002]} s={[(hair === "bald" ? 2.8 : 2.2) * u, (hair === "bald" ? 0.8 : 0.45) * u, 0.01]} c={browC} r={[0, 0, sx * (face === "smug" || face === "focus" ? 0.3 : wide > 1 ? -0.3 : face === "sad" ? -0.35 : -0.05)]} shadow={false} /> : null}
+      {hair !== "none" && face !== "creep" ? <Box p={[0, (wide > 1 ? 2.0 : 1.5) * u, 0.002]} s={[(hair === "bald" ? 2.8 : 2.2) * u, (hair === "bald" ? 0.8 : 0.45) * u, 0.01]} c={browC} r={[0, 0, sx * (face === "smug" || face === "focus" ? 0.3 : wide > 1 ? -0.3 : face === "sad" ? -0.35 : -0.05)]} shadow={false} /> : null}
     </group>
   );
   const talking = face === "talk" ? mouthOpen : 0;
-  const mouth = face === "shock" ? <Box p={[0, -2.3 * u, z]} s={[1.6 * u, 1.8 * u, 0.01]} c="#3A1418" shadow={false} />
+  const gw = 4.4 + mouthOpen * 2.6;
+  const mouth = face === "creep" ? <group position={[0, -2.0 * u, z]}>
+      <Box p={[0, 0, 0]} s={[gw * u, 1.5 * u, 0.01]} c="#2A0A14" shadow={false} />
+      <Box p={[0, 0.25 * u, 0.003]} s={[(gw - 0.4) * u, 0.7 * u, 0.01]} c="#FFFFFF" shadow={false} />
+      {Array.from({ length: Math.round(gw) }, (_, i) => <Box key={i} p={[(-gw / 2 + 0.5 + i) * u, 0.25 * u, 0.006]} s={[0.1 * u, 0.7 * u, 0.01]} c="#8A7A80" shadow={false} />)}
+      <Box p={[-(gw / 2 + 0.3) * u, 0.55 * u, 0]} s={[0.7 * u, 0.6 * u, 0.01]} c="#2A0A14" shadow={false} />
+      <Box p={[(gw / 2 + 0.3) * u, 0.55 * u, 0]} s={[0.7 * u, 0.6 * u, 0.01]} c="#2A0A14" shadow={false} />
+    </group>
+    : face === "shock" ? <Box p={[0, -2.3 * u, z]} s={[1.6 * u, 1.8 * u, 0.01]} c="#3A1418" shadow={false} />
     : face === "talk" ? <Box p={[0, -2.3 * u, z]} s={[2.2 * u, (0.4 + talking * 1.5) * u, 0.01]} c="#3A1418" shadow={false} />
     : face === "happy" || face === "grin" ? <><Box p={[0, -2.4 * u, z]} s={[3 * u, 0.7 * u, 0.01]} c="#7A2A2A" shadow={false} /><Box p={[-1.8 * u, -1.9 * u, z]} s={[0.6 * u, 0.6 * u, 0.01]} c="#7A2A2A" shadow={false} /><Box p={[1.8 * u, -1.9 * u, z]} s={[0.6 * u, 0.6 * u, 0.01]} c="#7A2A2A" shadow={false} /></>
     : face === "sad" ? <><Box p={[0, -2.2 * u, z]} s={[2.4 * u, 0.5 * u, 0.01]} c="#7A2A2A" shadow={false} /><Box p={[-1.3 * u, -2.6 * u, z]} s={[0.5 * u, 0.6 * u, 0.01]} c="#7A2A2A" shadow={false} /><Box p={[1.3 * u, -2.6 * u, z]} s={[0.5 * u, 0.6 * u, 0.01]} c="#7A2A2A" shadow={false} /></>
@@ -183,6 +194,11 @@ export const Head: React.FC<{ face: Face; skin?: string; hair: Hair; hairC?: str
           <Box p={[-1.3 * u, 0, 0]} s={[0.3 * u, 2.6 * u, 0.01]} c="#2A1E1A" shadow={false} /><Box p={[1.3 * u, 0, 0]} s={[0.3 * u, 2.6 * u, 0.01]} c="#2A1E1A" shadow={false} />
         </group>)}
         <Box p={[0, 0.3 * u, z + 0.012]} s={[0.8 * u, 0.3 * u, 0.01]} c="#2A1E1A" shadow={false} />
+      </> : null}
+      {hair === "paper" ? <>
+        <Box p={[0, S * 0.66, 0]} s={[S * 1.04, S * 0.36, S * 0.5]} c="#F4F2F6" />
+        <Box p={[0, S * 0.56, 0]} s={[S * 1.06, S * 0.08, S * 0.52]} c="#E040C0" em="#C020A0" emI={0.6} />
+        <Box p={[0, S * 0.1, -S * 0.36]} s={[S * 1.04, S * 0.5, S * 0.34]} c={hairC} />
       </> : null}
       {hair === "bald" ? <Box p={[0, S * 0.02, -S * 0.36]} s={[S * 1.04, S * 0.3, S * 0.36]} c="#E8E8EC" /> : null}
       {eye(-1)}{eye(1)}
