@@ -36,6 +36,7 @@ Rules:
   - Props: `pose` (stand, talk, raise, point, shock, shrug, cover, wave, cross, lap, hold), `face` (neutral, happy, laugh, grin, worried, shock, scared, sad, angry, disgust, talk, smug, sleep), `kind` (toga, tunic, robe, dress, coat, modern, worker), `hair` (bald, short, curly, bun, long, spiky, beard), `hat` (helmet, tricorn, top, cap, hood, wreath, brim, crown), `sit` (seat at feet - 130·s), `look` (pupil direction), `hold` (a prop in the right hand), `rim`, `flip`, `seed`.
   - `ToonRow` places a seated bench or a standing queue with seeded variety; override single people with `each(i)`.
 - Preview sheet: composition `ToonSheet` (props `page`: scene, faces, poses).
+- **Motion rig v2 (approved by the user, Dec 2026: "perfect for silhouettes"):** for any silhouette that moves (walks, bends, sits, runs), use `Rig` from `videos/what-if-studio/src/episodes/rig-test/rig.tsx` instead of posing `Toon` frame by frame. It has two-bone IK legs with feet planted on the floor, a gait cycle (`walk`, `sneak`, `run` by distance travelled), `stand`, `bend`, `sitPose`, elbow-bent arms, head lag, `mix()` blends, `settle()` overshoot and anticipation. Props: `dir` (1 right, -1 left; flip through ~0 to turn), `face`, `look`, `hat`, `rim`, `hold`. Demo: composition `RigTest` (`youtube/rig-test-9x16.mp4`); footsteps go on the foot contacts (every `D / speed` s).
 
 ## 3D "Who invented" Short (Three.js, toon silhouettes)
 - **The user prefers the 2D style of `toilet-en` (Dec 2026): keep that as the default for English Shorts; use this 3D look only when asked.**
