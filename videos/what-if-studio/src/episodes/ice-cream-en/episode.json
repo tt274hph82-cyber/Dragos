@@ -1,0 +1,872 @@
+{
+ "id": "IceCreamEn",
+ "slug": "ice-cream-en",
+ "topic": "Who invented ice cream? 2D remake of ice-cream-3d in the toilet-en style: George yt, toon silhouettes on rig v2, props with physics; the 3D voice and mix are reused",
+ "title": [
+  "WHO INVENTED",
+  "ICE CREAM?"
+ ],
+ "accent": "ICE CREAM?",
+ "lead": 0,
+ "tail": 0,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "en"
+ },
+ "script": [
+  {
+   "beat": "line",
+   "text": "[angry] Middle of the desert. Hot as an oven. No fridge, no power\u2026 and these folks are eatin' ice-cold dessert. In summer!"
+  },
+  {
+   "beat": "line",
+   "text": "[angry] How? Giant mud domes called yakhchals. They froze ice on winter nights and kept it cold all summer long."
+  },
+  {
+   "beat": "line",
+   "text": "[angry] So who invented ice cream? Buckle up, 'cause nobody gets a clean answer here."
+  },
+  {
+   "beat": "line",
+   "text": "[angry] The Persians mixed that ice with rosewater, fruit\u2026 and noodles. Yeah, noodles! It's called faloodeh, and folks still eat it today."
+  },
+  {
+   "beat": "line",
+   "text": "[angry] Then Rome. The story goes, Emperor Nero sent runners up the mountains for snow, and mixed it with honey and fruit. Maybe. Historians ain't sure."
+  },
+  {
+   "beat": "line",
+   "text": "[angry] Over in China, they had frozen milk treats more than a thousand years ago."
+  },
+  {
+   "beat": "line",
+   "text": "[angry] And you heard Marco Polo brought ice cream back to Italy? Wrong! That's a tall tale somebody cooked up way later."
+  },
+  {
+   "beat": "line",
+   "text": "[angry] The real game changer? Salt. Throw salt on ice, and it gets way colder. Cold enough to freeze cream. Boom. Science."
+  },
+  {
+   "beat": "line",
+   "text": "[angry] For a long time, only kings and rich folks got a taste. George Washington spent about two hundred bucks on ice cream in one summer. Back in 1790!"
+  },
+  {
+   "beat": "line",
+   "text": "[angry] Then, 1843. A woman named Nancy Johnson patents a hand-crank freezer. A bucket, a crank, some salt and ice. Now anybody can make it."
+  },
+  {
+   "beat": "line",
+   "text": "[angry] And the cone? It blew up at the 1904 World's Fair. Legend says an ice cream guy ran out of cups, so the waffle guy next door rolled him some cones."
+  },
+  {
+   "beat": "line",
+   "text": "[angry] So who invented it? Persia kept the ice, China froze the milk, salt did the science, and Nancy Johnson gave it to everybody."
+  },
+  {
+   "beat": "line",
+   "text": "[angry] Today, the average American eats around twenty pounds of ice cream and frozen treats a year. That's for real!"
+  },
+  {
+   "beat": "line",
+   "text": "[angry] So next time your cone drips all over your hand, remember: somebody ran up a mountain for that. Follow for more crazy stories from history. Peace!"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "V1",
+   "at": "f:0",
+   "cam": "push"
+  },
+  {
+   "shot": "V2",
+   "at": "s:1.80",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V3",
+   "at": "s:3.06",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V4",
+   "at": "s:5.30",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V5",
+   "at": "s:8.14",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V6",
+   "at": "s:9.18",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "V7",
+   "at": "s:11.58",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V8",
+   "at": "s:13.12",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V9",
+   "at": "s:15.20",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V10",
+   "at": "s:17.84",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V11",
+   "at": "s:20.36",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V12",
+   "at": "s:23.78",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "V13",
+   "at": "s:26.70",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V14",
+   "at": "s:27.48",
+   "cam": "panR",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V15",
+   "at": "s:28.70",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V16",
+   "at": "s:30.30",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V17",
+   "at": "s:31.84",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V18",
+   "at": "s:33.82",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V19",
+   "at": "s:35.36",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V20",
+   "at": "s:37.94",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V21",
+   "at": "s:40.56",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V22",
+   "at": "s:43.02",
+   "cam": "panR",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V23",
+   "at": "s:43.88",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V24",
+   "at": "s:45.46",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V25",
+   "at": "s:47.20",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V26",
+   "at": "s:50.44",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V27",
+   "at": "s:52.00",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V28",
+   "at": "s:54.18",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V29",
+   "at": "s:55.16",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V30",
+   "at": "s:58.24",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "V31",
+   "at": "s:60.18",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V32",
+   "at": "s:61.02",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V33",
+   "at": "s:64.20",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V34",
+   "at": "s:66.28",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V35",
+   "at": "s:67.14",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V36",
+   "at": "s:68.06",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "V37",
+   "at": "s:69.46",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V38",
+   "at": "s:72.32",
+   "cam": "panR",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V39",
+   "at": "s:73.82",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V40",
+   "at": "s:76.80",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V41",
+   "at": "s:78.74",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "V42",
+   "at": "s:81.52",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "V43",
+   "at": "s:83.30",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V44",
+   "at": "s:85.56",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V45",
+   "at": "s:88.72",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V46",
+   "at": "s:90.48",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "V47",
+   "at": "s:91.80",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V48",
+   "at": "s:95.10",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "V49",
+   "at": "s:98.18",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V50",
+   "at": "s:99.86",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V51",
+   "at": "s:101.40",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V52",
+   "at": "s:103.26",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V53",
+   "at": "s:104.88",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V54",
+   "at": "s:106.52",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "V55",
+   "at": "s:108.14",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V56",
+   "at": "s:110.58",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V57",
+   "at": "s:113.18",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V58",
+   "at": "s:116.72",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V59",
+   "at": "s:118.04",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V60",
+   "at": "s:120.98",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "V61",
+   "at": "s:124.58",
+   "cam": "push",
+   "tr": "ghost"
+  }
+ ],
+ "shots": [
+  {
+   "id": "V1",
+   "size": "story",
+   "set": "desert",
+   "key": 30,
+   "note": "desert hook"
+  },
+  {
+   "id": "V2",
+   "size": "story",
+   "set": "desert",
+   "key": 30,
+   "note": "desert day"
+  },
+  {
+   "id": "V3",
+   "size": "story",
+   "set": "desert",
+   "key": 30,
+   "note": "desert top"
+  },
+  {
+   "id": "V4",
+   "size": "story",
+   "set": "desert",
+   "key": 30,
+   "note": "desert bowl"
+  },
+  {
+   "id": "V5",
+   "size": "story",
+   "set": "desert",
+   "key": 30,
+   "note": "desert eat"
+  },
+  {
+   "id": "V6",
+   "size": "story",
+   "set": "desert",
+   "key": 30,
+   "note": "desert day"
+  },
+  {
+   "id": "V7",
+   "size": "story",
+   "set": "desert",
+   "key": 30,
+   "note": "desert day"
+  },
+  {
+   "id": "V8",
+   "size": "story",
+   "set": "desert",
+   "key": 30,
+   "note": "desert night"
+  },
+  {
+   "id": "V9",
+   "size": "story",
+   "set": "icehouse",
+   "key": 30,
+   "note": "icehouse "
+  },
+  {
+   "id": "V10",
+   "size": "story",
+   "set": "parlour",
+   "key": 30,
+   "note": "parlour think"
+  },
+  {
+   "id": "V11",
+   "size": "story",
+   "set": "parlour",
+   "key": 30,
+   "note": "parlour smug"
+  },
+  {
+   "id": "V12",
+   "size": "story",
+   "set": "persia",
+   "key": 30,
+   "note": "persia cook"
+  },
+  {
+   "id": "V13",
+   "size": "story",
+   "set": "persia",
+   "key": 30,
+   "note": "persia fruit"
+  },
+  {
+   "id": "V14",
+   "size": "story",
+   "set": "persia",
+   "key": 30,
+   "note": "persia top"
+  },
+  {
+   "id": "V15",
+   "size": "story",
+   "set": "persia",
+   "key": 30,
+   "note": "persia guest"
+  },
+  {
+   "id": "V16",
+   "size": "story",
+   "set": "persia",
+   "key": 30,
+   "note": "persia hero"
+  },
+  {
+   "id": "V17",
+   "size": "story",
+   "set": "cafe",
+   "key": 30,
+   "note": "cafe "
+  },
+  {
+   "id": "V18",
+   "size": "story",
+   "set": "rome",
+   "key": 30,
+   "note": "rome wide"
+  },
+  {
+   "id": "V19",
+   "size": "story",
+   "set": "rome",
+   "key": 30,
+   "note": "rome smug"
+  },
+  {
+   "id": "V20",
+   "size": "story",
+   "set": "mountain",
+   "key": 30,
+   "note": "mountain day"
+  },
+  {
+   "id": "V21",
+   "size": "story",
+   "set": "rome",
+   "key": 30,
+   "note": "rome honey"
+  },
+  {
+   "id": "V22",
+   "size": "story",
+   "set": "mountain",
+   "key": 30,
+   "note": "mountain dusk"
+  },
+  {
+   "id": "V23",
+   "size": "story",
+   "set": "library",
+   "key": 30,
+   "note": "library "
+  },
+  {
+   "id": "V24",
+   "size": "story",
+   "set": "china",
+   "key": 30,
+   "note": "china wide"
+  },
+  {
+   "id": "V25",
+   "size": "story",
+   "set": "china",
+   "key": 30,
+   "note": "china bowl"
+  },
+  {
+   "id": "V26",
+   "size": "story",
+   "set": "sea",
+   "key": 30,
+   "note": "sea ship"
+  },
+  {
+   "id": "V27",
+   "size": "story",
+   "set": "map",
+   "key": 30,
+   "note": "map route"
+  },
+  {
+   "id": "V28",
+   "size": "story",
+   "set": "sea",
+   "key": 30,
+   "note": "sea pirate"
+  },
+  {
+   "id": "V29",
+   "size": "story",
+   "set": "map",
+   "key": 30,
+   "note": "map myth"
+  },
+  {
+   "id": "V30",
+   "size": "story",
+   "set": "lab",
+   "key": 30,
+   "note": "lab wide"
+  },
+  {
+   "id": "V31",
+   "size": "story",
+   "set": "lab",
+   "key": 30,
+   "note": "lab salt"
+  },
+  {
+   "id": "V32",
+   "size": "story",
+   "set": "lab",
+   "key": 30,
+   "note": "lab thermo"
+  },
+  {
+   "id": "V33",
+   "size": "story",
+   "set": "lab",
+   "key": 30,
+   "note": "lab can"
+  },
+  {
+   "id": "V34",
+   "size": "story",
+   "set": "lab",
+   "key": 30,
+   "note": "lab boom"
+  },
+  {
+   "id": "V35",
+   "size": "story",
+   "set": "lab",
+   "key": 30,
+   "note": "lab sci"
+  },
+  {
+   "id": "V36",
+   "size": "story",
+   "set": "palace",
+   "key": 30,
+   "note": "palace poor"
+  },
+  {
+   "id": "V37",
+   "size": "story",
+   "set": "palace",
+   "key": 30,
+   "note": "palace king"
+  },
+  {
+   "id": "V38",
+   "size": "story",
+   "set": "dining",
+   "key": 30,
+   "note": "dining "
+  },
+  {
+   "id": "V39",
+   "size": "story",
+   "set": "dining",
+   "key": 30,
+   "note": "dining ledger"
+  },
+  {
+   "id": "V40",
+   "size": "story",
+   "set": "dining",
+   "key": 30,
+   "note": "dining candle"
+  },
+  {
+   "id": "V41",
+   "size": "story",
+   "set": "kitchen",
+   "key": 30,
+   "note": "kitchen wide"
+  },
+  {
+   "id": "V42",
+   "size": "story",
+   "set": "kitchen",
+   "key": 30,
+   "note": "kitchen nancy"
+  },
+  {
+   "id": "V43",
+   "size": "story",
+   "set": "kitchen",
+   "key": 30,
+   "note": "kitchen patent"
+  },
+  {
+   "id": "V44",
+   "size": "story",
+   "set": "kitchen",
+   "key": 30,
+   "note": "kitchen crank"
+  },
+  {
+   "id": "V45",
+   "size": "story",
+   "set": "street",
+   "key": 30,
+   "note": "street "
+  },
+  {
+   "id": "V46",
+   "size": "story",
+   "set": "cone",
+   "key": 30,
+   "note": "cone "
+  },
+  {
+   "id": "V47",
+   "size": "story",
+   "set": "fair",
+   "key": 30,
+   "note": "fair wide"
+  },
+  {
+   "id": "V48",
+   "size": "story",
+   "set": "fair",
+   "key": 30,
+   "note": "fair cups"
+  },
+  {
+   "id": "V49",
+   "size": "story",
+   "set": "fair",
+   "key": 30,
+   "note": "fair roll"
+  },
+  {
+   "id": "V50",
+   "size": "story",
+   "set": "fair",
+   "key": 30,
+   "note": "fair close"
+  },
+  {
+   "id": "V51",
+   "size": "story",
+   "set": "recap",
+   "key": 30,
+   "note": "recap "
+  },
+  {
+   "id": "V52",
+   "size": "story",
+   "set": "recap",
+   "key": 30,
+   "note": "recap "
+  },
+  {
+   "id": "V53",
+   "size": "story",
+   "set": "recap",
+   "key": 30,
+   "note": "recap "
+  },
+  {
+   "id": "V54",
+   "size": "story",
+   "set": "recap",
+   "key": 30,
+   "note": "recap "
+  },
+  {
+   "id": "V55",
+   "size": "story",
+   "set": "recap",
+   "key": 30,
+   "note": "recap "
+  },
+  {
+   "id": "V56",
+   "size": "story",
+   "set": "aisle",
+   "key": 30,
+   "note": "aisle "
+  },
+  {
+   "id": "V57",
+   "size": "story",
+   "set": "aisle",
+   "key": 30,
+   "note": "aisle scale"
+  },
+  {
+   "id": "V58",
+   "size": "story",
+   "set": "boardwalk",
+   "key": 30,
+   "note": "boardwalk thumbs"
+  },
+  {
+   "id": "V59",
+   "size": "story",
+   "set": "boardwalk",
+   "key": 30,
+   "note": "boardwalk hand"
+  },
+  {
+   "id": "V60",
+   "size": "story",
+   "set": "mountain",
+   "key": 30,
+   "note": "mountain summit"
+  },
+  {
+   "id": "V61",
+   "size": "story",
+   "set": "boardwalk",
+   "key": 30,
+   "note": "boardwalk point"
+  }
+ ]
+}

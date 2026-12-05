@@ -1,0 +1,1172 @@
+{
+ "slug": "ice-cream-en",
+ "title": "WHO INVENTED ICE CREAM?",
+ "fps": 30,
+ "total": 3840,
+ "segments": [
+  {
+   "shot": "V1",
+   "a": 0,
+   "b": 54,
+   "t0": 0,
+   "t1": 54,
+   "line": "Middle of the desert,",
+   "cam": "push"
+  },
+  {
+   "shot": "V2",
+   "a": 54,
+   "b": 92,
+   "t0": 0,
+   "t1": 38,
+   "line": "hot as an oven,",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V3",
+   "a": 92,
+   "b": 159,
+   "t0": 0,
+   "t1": 67,
+   "line": "no fridge, no power,",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V4",
+   "a": 159,
+   "b": 244,
+   "t0": 0,
+   "t1": 85,
+   "line": "and these folks are eating ice-cold dessert",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V5",
+   "a": 244,
+   "b": 275,
+   "t0": 0,
+   "t1": 31,
+   "line": "in summer.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V6",
+   "a": 275,
+   "b": 347,
+   "t0": 0,
+   "t1": 72,
+   "line": "How? Giant mud domes",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "V7",
+   "a": 347,
+   "b": 394,
+   "t0": 0,
+   "t1": 47,
+   "line": "called yakhchals.",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V8",
+   "a": 394,
+   "b": 456,
+   "t0": 0,
+   "t1": 62,
+   "line": "They froze ice on winter nights",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V9",
+   "a": 456,
+   "b": 535,
+   "t0": 0,
+   "t1": 79,
+   "line": "and kept it cold all summer long.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V10",
+   "a": 535,
+   "b": 611,
+   "t0": 0,
+   "t1": 76,
+   "line": "So who invented ice cream?",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V11",
+   "a": 611,
+   "b": 713,
+   "t0": 0,
+   "t1": 102,
+   "line": "Buckle up, 'cause nobody gets a clean answer here.",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V12",
+   "a": 713,
+   "b": 801,
+   "t0": 0,
+   "t1": 88,
+   "line": "The Persians mixed that ice with rose water,",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "V13",
+   "a": 801,
+   "b": 824,
+   "t0": 0,
+   "t1": 23,
+   "line": "fruit,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V14",
+   "a": 824,
+   "b": 861,
+   "t0": 0,
+   "t1": 37,
+   "line": "and noodles.",
+   "cam": "panR",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V15",
+   "a": 861,
+   "b": 909,
+   "t0": 0,
+   "t1": 48,
+   "line": "Yeah, noodles.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V16",
+   "a": 909,
+   "b": 955,
+   "t0": 0,
+   "t1": 46,
+   "line": "It's called faloodeh,",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V17",
+   "a": 955,
+   "b": 1015,
+   "t0": 0,
+   "t1": 60,
+   "line": "and folks still eat it today.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V18",
+   "a": 1015,
+   "b": 1061,
+   "t0": 0,
+   "t1": 46,
+   "line": "Then Rome.",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V19",
+   "a": 1061,
+   "b": 1138,
+   "t0": 0,
+   "t1": 77,
+   "line": "The story goes, Emperor Nero",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V20",
+   "a": 1138,
+   "b": 1217,
+   "t0": 0,
+   "t1": 79,
+   "line": "sent runners up the mountains for snow",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V21",
+   "a": 1217,
+   "b": 1291,
+   "t0": 0,
+   "t1": 74,
+   "line": "and mixed it with honey and fruit.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V22",
+   "a": 1291,
+   "b": 1316,
+   "t0": 0,
+   "t1": 25,
+   "line": "Maybe.",
+   "cam": "panR",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V23",
+   "a": 1316,
+   "b": 1364,
+   "t0": 0,
+   "t1": 48,
+   "line": "Historians ain't sure.",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V24",
+   "a": 1364,
+   "b": 1416,
+   "t0": 0,
+   "t1": 52,
+   "line": "Over in China, they had",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V25",
+   "a": 1416,
+   "b": 1513,
+   "t0": 0,
+   "t1": 97,
+   "line": "frozen milk treats more than a thousand years ago.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V26",
+   "a": 1513,
+   "b": 1560,
+   "t0": 0,
+   "t1": 47,
+   "line": "And you heard Marco Polo",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V27",
+   "a": 1560,
+   "b": 1625,
+   "t0": 0,
+   "t1": 65,
+   "line": "brought ice cream back to Italy?",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "V28",
+   "a": 1625,
+   "b": 1655,
+   "t0": 0,
+   "t1": 30,
+   "line": "Wrong.",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V29",
+   "a": 1655,
+   "b": 1747,
+   "t0": 0,
+   "t1": 92,
+   "line": "That's a tall tale somebody cooked up way later.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V30",
+   "a": 1747,
+   "b": 1805,
+   "t0": 0,
+   "t1": 58,
+   "line": "The real game changer?",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "V31",
+   "a": 1805,
+   "b": 1831,
+   "t0": 0,
+   "t1": 26,
+   "line": "Salt.",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V32",
+   "a": 1831,
+   "b": 1926,
+   "t0": 0,
+   "t1": 95,
+   "line": "Throw salt on ice, and it gets way colder.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V33",
+   "a": 1926,
+   "b": 1988,
+   "t0": 0,
+   "t1": 62,
+   "line": "Cold enough to freeze cream.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V34",
+   "a": 1988,
+   "b": 2014,
+   "t0": 0,
+   "t1": 26,
+   "line": "Boom.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V35",
+   "a": 2014,
+   "b": 2042,
+   "t0": 0,
+   "t1": 28,
+   "line": "Science.",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V36",
+   "a": 2042,
+   "b": 2084,
+   "t0": 0,
+   "t1": 42,
+   "line": "For a long time,",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "V37",
+   "a": 2084,
+   "b": 2170,
+   "t0": 0,
+   "t1": 86,
+   "line": "only kings and rich folks got a taste.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V38",
+   "a": 2170,
+   "b": 2215,
+   "t0": 0,
+   "t1": 45,
+   "line": "George Washington spent about",
+   "cam": "panR",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V39",
+   "a": 2215,
+   "b": 2304,
+   "t0": 0,
+   "t1": 89,
+   "line": "200 bucks on ice cream in one summer",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "V40",
+   "a": 2304,
+   "b": 2362,
+   "t0": 0,
+   "t1": 58,
+   "line": "back in 1790.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V41",
+   "a": 2362,
+   "b": 2446,
+   "t0": 0,
+   "t1": 84,
+   "line": "Then 1843, a",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "V42",
+   "a": 2446,
+   "b": 2499,
+   "t0": 0,
+   "t1": 53,
+   "line": "woman named Nancy Johnson",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "V43",
+   "a": 2499,
+   "b": 2567,
+   "t0": 0,
+   "t1": 68,
+   "line": "patents a hand crank freezer.",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V44",
+   "a": 2567,
+   "b": 2662,
+   "t0": 0,
+   "t1": 95,
+   "line": "A bucket, a crank, some salt and ice.",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V45",
+   "a": 2662,
+   "b": 2714,
+   "t0": 0,
+   "t1": 52,
+   "line": "Now anybody can make it.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V46",
+   "a": 2714,
+   "b": 2754,
+   "t0": 0,
+   "t1": 40,
+   "line": "And the cone?",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "V47",
+   "a": 2754,
+   "b": 2853,
+   "t0": 0,
+   "t1": 99,
+   "line": "It blew up at the 1904 World's Fair.",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V48",
+   "a": 2853,
+   "b": 2945,
+   "t0": 0,
+   "t1": 92,
+   "line": "Legend says an ice cream guy ran out of cups,",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "V49",
+   "a": 2945,
+   "b": 2996,
+   "t0": 0,
+   "t1": 51,
+   "line": "so the waffle guy next door",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V50",
+   "a": 2996,
+   "b": 3042,
+   "t0": 0,
+   "t1": 46,
+   "line": "rolled him some cones.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V51",
+   "a": 3042,
+   "b": 3098,
+   "t0": 0,
+   "t1": 56,
+   "line": "So who invented it?",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "V52",
+   "a": 3098,
+   "b": 3146,
+   "t0": 0,
+   "t1": 48,
+   "line": "Persia kept the ice,",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V53",
+   "a": 3146,
+   "b": 3196,
+   "t0": 0,
+   "t1": 50,
+   "line": "China froze the milk,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V54",
+   "a": 3196,
+   "b": 3244,
+   "t0": 0,
+   "t1": 48,
+   "line": "salt did the science, and",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "V55",
+   "a": 3244,
+   "b": 3317,
+   "t0": 0,
+   "t1": 73,
+   "line": "Nancy Johnson gave it to everybody.",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V56",
+   "a": 3317,
+   "b": 3395,
+   "t0": 0,
+   "t1": 78,
+   "line": "Today, the average American eats around",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "V57",
+   "a": 3395,
+   "b": 3502,
+   "t0": 0,
+   "t1": 107,
+   "line": "20 pounds of ice cream and frozen treats a year.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "V58",
+   "a": 3502,
+   "b": 3541,
+   "t0": 0,
+   "t1": 39,
+   "line": "That's for real.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V59",
+   "a": 3541,
+   "b": 3629,
+   "t0": 0,
+   "t1": 88,
+   "line": "So next time your cone drips all over your hand,",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "V60",
+   "a": 3629,
+   "b": 3737,
+   "t0": 0,
+   "t1": 108,
+   "line": "remember, somebody ran up a mountain for that.",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "V61",
+   "a": 3737,
+   "b": 3840,
+   "t0": 0,
+   "t1": 103,
+   "line": "Follow for more crazy stories from history. Peace.",
+   "cam": "push",
+   "tr": "ghost"
+  }
+ ],
+ "shots": [
+  {
+   "id": "V1",
+   "size": "story",
+   "key": 30,
+   "len": 54,
+   "first": 0,
+   "line": "Middle of the desert,",
+   "note": "desert hook"
+  },
+  {
+   "id": "V2",
+   "size": "story",
+   "key": 30,
+   "len": 38,
+   "first": 54,
+   "line": "hot as an oven,",
+   "note": "desert day"
+  },
+  {
+   "id": "V3",
+   "size": "story",
+   "key": 30,
+   "len": 67,
+   "first": 92,
+   "line": "no fridge, no power,",
+   "note": "desert top"
+  },
+  {
+   "id": "V4",
+   "size": "story",
+   "key": 30,
+   "len": 85,
+   "first": 159,
+   "line": "and these folks are eating ice-cold dessert",
+   "note": "desert bowl"
+  },
+  {
+   "id": "V5",
+   "size": "story",
+   "key": 30,
+   "len": 31,
+   "first": 244,
+   "line": "in summer.",
+   "note": "desert eat"
+  },
+  {
+   "id": "V6",
+   "size": "story",
+   "key": 30,
+   "len": 72,
+   "first": 275,
+   "line": "How? Giant mud domes",
+   "note": "desert day"
+  },
+  {
+   "id": "V7",
+   "size": "story",
+   "key": 30,
+   "len": 47,
+   "first": 347,
+   "line": "called yakhchals.",
+   "note": "desert day"
+  },
+  {
+   "id": "V8",
+   "size": "story",
+   "key": 30,
+   "len": 62,
+   "first": 394,
+   "line": "They froze ice on winter nights",
+   "note": "desert night"
+  },
+  {
+   "id": "V9",
+   "size": "story",
+   "key": 30,
+   "len": 79,
+   "first": 456,
+   "line": "and kept it cold all summer long.",
+   "note": "icehouse "
+  },
+  {
+   "id": "V10",
+   "size": "story",
+   "key": 30,
+   "len": 76,
+   "first": 535,
+   "line": "So who invented ice cream?",
+   "note": "parlour think"
+  },
+  {
+   "id": "V11",
+   "size": "story",
+   "key": 30,
+   "len": 102,
+   "first": 611,
+   "line": "Buckle up, 'cause nobody gets a clean answer here.",
+   "note": "parlour smug"
+  },
+  {
+   "id": "V12",
+   "size": "story",
+   "key": 30,
+   "len": 88,
+   "first": 713,
+   "line": "The Persians mixed that ice with rose water,",
+   "note": "persia cook"
+  },
+  {
+   "id": "V13",
+   "size": "story",
+   "key": 30,
+   "len": 23,
+   "first": 801,
+   "line": "fruit,",
+   "note": "persia fruit"
+  },
+  {
+   "id": "V14",
+   "size": "story",
+   "key": 30,
+   "len": 37,
+   "first": 824,
+   "line": "and noodles.",
+   "note": "persia top"
+  },
+  {
+   "id": "V15",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 861,
+   "line": "Yeah, noodles.",
+   "note": "persia guest"
+  },
+  {
+   "id": "V16",
+   "size": "story",
+   "key": 30,
+   "len": 46,
+   "first": 909,
+   "line": "It's called faloodeh,",
+   "note": "persia hero"
+  },
+  {
+   "id": "V17",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 955,
+   "line": "and folks still eat it today.",
+   "note": "cafe "
+  },
+  {
+   "id": "V18",
+   "size": "story",
+   "key": 30,
+   "len": 46,
+   "first": 1015,
+   "line": "Then Rome.",
+   "note": "rome wide"
+  },
+  {
+   "id": "V19",
+   "size": "story",
+   "key": 30,
+   "len": 77,
+   "first": 1061,
+   "line": "The story goes, Emperor Nero",
+   "note": "rome smug"
+  },
+  {
+   "id": "V20",
+   "size": "story",
+   "key": 30,
+   "len": 79,
+   "first": 1138,
+   "line": "sent runners up the mountains for snow",
+   "note": "mountain day"
+  },
+  {
+   "id": "V21",
+   "size": "story",
+   "key": 30,
+   "len": 74,
+   "first": 1217,
+   "line": "and mixed it with honey and fruit.",
+   "note": "rome honey"
+  },
+  {
+   "id": "V22",
+   "size": "story",
+   "key": 30,
+   "len": 25,
+   "first": 1291,
+   "line": "Maybe.",
+   "note": "mountain dusk"
+  },
+  {
+   "id": "V23",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 1316,
+   "line": "Historians ain't sure.",
+   "note": "library "
+  },
+  {
+   "id": "V24",
+   "size": "story",
+   "key": 30,
+   "len": 52,
+   "first": 1364,
+   "line": "Over in China, they had",
+   "note": "china wide"
+  },
+  {
+   "id": "V25",
+   "size": "story",
+   "key": 30,
+   "len": 97,
+   "first": 1416,
+   "line": "frozen milk treats more than a thousand years ago.",
+   "note": "china bowl"
+  },
+  {
+   "id": "V26",
+   "size": "story",
+   "key": 30,
+   "len": 47,
+   "first": 1513,
+   "line": "And you heard Marco Polo",
+   "note": "sea ship"
+  },
+  {
+   "id": "V27",
+   "size": "story",
+   "key": 30,
+   "len": 65,
+   "first": 1560,
+   "line": "brought ice cream back to Italy?",
+   "note": "map route"
+  },
+  {
+   "id": "V28",
+   "size": "story",
+   "key": 30,
+   "len": 30,
+   "first": 1625,
+   "line": "Wrong.",
+   "note": "sea pirate"
+  },
+  {
+   "id": "V29",
+   "size": "story",
+   "key": 30,
+   "len": 92,
+   "first": 1655,
+   "line": "That's a tall tale somebody cooked up way later.",
+   "note": "map myth"
+  },
+  {
+   "id": "V30",
+   "size": "story",
+   "key": 30,
+   "len": 58,
+   "first": 1747,
+   "line": "The real game changer?",
+   "note": "lab wide"
+  },
+  {
+   "id": "V31",
+   "size": "story",
+   "key": 30,
+   "len": 26,
+   "first": 1805,
+   "line": "Salt.",
+   "note": "lab salt"
+  },
+  {
+   "id": "V32",
+   "size": "story",
+   "key": 30,
+   "len": 95,
+   "first": 1831,
+   "line": "Throw salt on ice, and it gets way colder.",
+   "note": "lab thermo"
+  },
+  {
+   "id": "V33",
+   "size": "story",
+   "key": 30,
+   "len": 62,
+   "first": 1926,
+   "line": "Cold enough to freeze cream.",
+   "note": "lab can"
+  },
+  {
+   "id": "V34",
+   "size": "story",
+   "key": 30,
+   "len": 26,
+   "first": 1988,
+   "line": "Boom.",
+   "note": "lab boom"
+  },
+  {
+   "id": "V35",
+   "size": "story",
+   "key": 30,
+   "len": 28,
+   "first": 2014,
+   "line": "Science.",
+   "note": "lab sci"
+  },
+  {
+   "id": "V36",
+   "size": "story",
+   "key": 30,
+   "len": 42,
+   "first": 2042,
+   "line": "For a long time,",
+   "note": "palace poor"
+  },
+  {
+   "id": "V37",
+   "size": "story",
+   "key": 30,
+   "len": 86,
+   "first": 2084,
+   "line": "only kings and rich folks got a taste.",
+   "note": "palace king"
+  },
+  {
+   "id": "V38",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 2170,
+   "line": "George Washington spent about",
+   "note": "dining "
+  },
+  {
+   "id": "V39",
+   "size": "story",
+   "key": 30,
+   "len": 89,
+   "first": 2215,
+   "line": "200 bucks on ice cream in one summer",
+   "note": "dining ledger"
+  },
+  {
+   "id": "V40",
+   "size": "story",
+   "key": 30,
+   "len": 58,
+   "first": 2304,
+   "line": "back in 1790.",
+   "note": "dining candle"
+  },
+  {
+   "id": "V41",
+   "size": "story",
+   "key": 30,
+   "len": 84,
+   "first": 2362,
+   "line": "Then 1843, a",
+   "note": "kitchen wide"
+  },
+  {
+   "id": "V42",
+   "size": "story",
+   "key": 30,
+   "len": 53,
+   "first": 2446,
+   "line": "woman named Nancy Johnson",
+   "note": "kitchen nancy"
+  },
+  {
+   "id": "V43",
+   "size": "story",
+   "key": 30,
+   "len": 68,
+   "first": 2499,
+   "line": "patents a hand crank freezer.",
+   "note": "kitchen patent"
+  },
+  {
+   "id": "V44",
+   "size": "story",
+   "key": 30,
+   "len": 95,
+   "first": 2567,
+   "line": "A bucket, a crank, some salt and ice.",
+   "note": "kitchen crank"
+  },
+  {
+   "id": "V45",
+   "size": "story",
+   "key": 30,
+   "len": 52,
+   "first": 2662,
+   "line": "Now anybody can make it.",
+   "note": "street "
+  },
+  {
+   "id": "V46",
+   "size": "story",
+   "key": 30,
+   "len": 40,
+   "first": 2714,
+   "line": "And the cone?",
+   "note": "cone "
+  },
+  {
+   "id": "V47",
+   "size": "story",
+   "key": 30,
+   "len": 99,
+   "first": 2754,
+   "line": "It blew up at the 1904 World's Fair.",
+   "note": "fair wide"
+  },
+  {
+   "id": "V48",
+   "size": "story",
+   "key": 30,
+   "len": 92,
+   "first": 2853,
+   "line": "Legend says an ice cream guy ran out of cups,",
+   "note": "fair cups"
+  },
+  {
+   "id": "V49",
+   "size": "story",
+   "key": 30,
+   "len": 51,
+   "first": 2945,
+   "line": "so the waffle guy next door",
+   "note": "fair roll"
+  },
+  {
+   "id": "V50",
+   "size": "story",
+   "key": 30,
+   "len": 46,
+   "first": 2996,
+   "line": "rolled him some cones.",
+   "note": "fair close"
+  },
+  {
+   "id": "V51",
+   "size": "story",
+   "key": 30,
+   "len": 56,
+   "first": 3042,
+   "line": "So who invented it?",
+   "note": "recap "
+  },
+  {
+   "id": "V52",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 3098,
+   "line": "Persia kept the ice,",
+   "note": "recap "
+  },
+  {
+   "id": "V53",
+   "size": "story",
+   "key": 30,
+   "len": 50,
+   "first": 3146,
+   "line": "China froze the milk,",
+   "note": "recap "
+  },
+  {
+   "id": "V54",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 3196,
+   "line": "salt did the science, and",
+   "note": "recap "
+  },
+  {
+   "id": "V55",
+   "size": "story",
+   "key": 30,
+   "len": 73,
+   "first": 3244,
+   "line": "Nancy Johnson gave it to everybody.",
+   "note": "recap "
+  },
+  {
+   "id": "V56",
+   "size": "story",
+   "key": 30,
+   "len": 78,
+   "first": 3317,
+   "line": "Today, the average American eats around",
+   "note": "aisle "
+  },
+  {
+   "id": "V57",
+   "size": "story",
+   "key": 30,
+   "len": 107,
+   "first": 3395,
+   "line": "20 pounds of ice cream and frozen treats a year.",
+   "note": "aisle scale"
+  },
+  {
+   "id": "V58",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 3502,
+   "line": "That's for real.",
+   "note": "boardwalk thumbs"
+  },
+  {
+   "id": "V59",
+   "size": "story",
+   "key": 30,
+   "len": 88,
+   "first": 3541,
+   "line": "So next time your cone drips all over your hand,",
+   "note": "boardwalk hand"
+  },
+  {
+   "id": "V60",
+   "size": "story",
+   "key": 30,
+   "len": 108,
+   "first": 3629,
+   "line": "remember, somebody ran up a mountain for that.",
+   "note": "mountain summit"
+  },
+  {
+   "id": "V61",
+   "size": "story",
+   "key": 30,
+   "len": 103,
+   "first": 3737,
+   "line": "Follow for more crazy stories from history. Peace.",
+   "note": "boardwalk point"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "ice-cream-en/voice.wav"
+ }
+}
