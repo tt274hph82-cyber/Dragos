@@ -22,7 +22,7 @@ SCRIPT = [
     ('narrator', "This morning, the truck was gone. My brother's fine. He's downstairs eating cereal."),
     ('narrator', "But there's a cone on our doorstep. Still cold. And my name is written on the napkin."),
 ]
-SR, GAP, TEMPO = 44100, 0.18, 1.06
+SR, GAP, TEMPO = 44100, 0.14, 1.17
 out, spans = array.array('h'), []
 for i, (who, text) in enumerate(SCRIPT):
     st, sty, sp = SET[who]
