@@ -120,7 +120,7 @@ export const screenTex = (kind: Screen) => canvasTex(`scr${kind}`, 512, 320, (c)
 export const CastCtx = createContext(true);
 export const Box: React.FC<{ p: V3; s: V3; c?: string; map?: THREE.Texture | null; r?: V3; em?: string; emI?: number; shadow?: boolean; o?: number; emMap?: THREE.Texture | null }> = ({ p, s, c = "#ffffff", map, r, em, emI = 1, shadow, o = 1, emMap }) => {
   const cast = useContext(CastCtx);
-  return <mesh position={p} rotation={r} castShadow={(shadow ?? true) && cast} receiveShadow>
+  return <mesh position={p} rotation={r} castShadow={(shadow ?? true) && cast} receiveShadow={cast}>
     <boxGeometry args={s} />
     <meshStandardMaterial color={c} map={map ?? null} roughness={0.85} emissive={em ?? "#000000"} emissiveIntensity={em ? emI : 0} emissiveMap={emMap ?? null} transparent={o < 1} opacity={o} />
   </mesh>;

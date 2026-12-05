@@ -88,6 +88,10 @@ const Snowfall: React.FC<{ t: number; c: V3; box: V3; n?: number; zMax?: number 
   return <points geometry={geo}><pointsMaterial map={flake} size={0.06} transparent depthWrite={false} color="#FFFFFF" sizeAttenuation /></points>;
 };
 
+const eyeGlow = () => canvasTex("eyeglow", 64, 64, (g) => {
+  const r = g.createRadialGradient(32, 32, 0, 32, 32, 32); r.addColorStop(0, "rgba(255,255,255,1)"); r.addColorStop(0.3, "rgba(255,255,255,0.35)"); r.addColorStop(1, "rgba(255,255,255,0)");
+  g.fillStyle = r; g.fillRect(0, 0, 64, 64);
+});
 // ------------------------------------------------------------------ the thing: very tall, thin, dark, two pale eyes
 const INK = "#0B0D14";
 const Thing: React.FC<{ p: V3; ry?: number; s?: number; eyes?: number; stoop?: number; headRy?: number; armR?: number }> = ({ p, ry = 0, s = 1, eyes = 1, stoop = 0, headRy = 0, armR = 0 }) => (
@@ -100,7 +104,10 @@ const Thing: React.FC<{ p: V3; ry?: number; s?: number; eyes?: number; stoop?: n
       <group position={[0, 1.22, 0.04]} rotation={[0.15, headRy, 0]}>
         <Box p={[0, 0, 0]} s={[0.34, 0.42, 0.32]} c={INK} />
         {eyes > 0.01 ? [-1, 1].map((k) => (
-          <mesh key={k} position={[k * 0.08, 0.04, 0.162]}><planeGeometry args={[0.055, 0.035 * eyes]} /><meshBasicMaterial color={new THREE.Color(3, 3, 3.2)} toneMapped={false} /></mesh>
+          <group key={k}>
+            <mesh position={[k * 0.08, 0.04, 0.162]}><planeGeometry args={[0.07, 0.045 * eyes]} /><meshBasicMaterial color={new THREE.Color(3, 3, 3.2)} toneMapped={false} /></mesh>
+            <mesh position={[k * 0.08, 0.04, 0.17]}><planeGeometry args={[0.32, 0.32]} /><meshBasicMaterial map={eyeGlow()} color="#CFE0FF" transparent opacity={0.7 * eyes} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} fog={false} /></mesh>
+          </group>
         )) : null}
       </group>
     </group>
@@ -124,7 +131,7 @@ const useLook = () => {
     lady: pixelTex("lady", ["#5A6A8A", "#506080"], 8),
     curtain: pixelTex("cur", ["#A8323A", "#9C2C34"], 8, [1, 1], (x) => (x % 3 === 0 ? "#7A1E24" : null)),
     curtainG: pixelTex("curg", ["#3A6A4A", "#346042"], 8, [1, 1], (x) => (x % 3 === 0 ? "#22442E" : null)),
-    dusty: pixelTex("dusty", ["#7A6A5A", "#706050", "#84746A"], 8, [1, 1], (x, y) => (x % 3 === 0 ? "#5A4A3E" : (x * y) % 7 === 0 ? "#9A8A7A" : null)),
+    dusty: pixelTex("dusty", ["#E8DCC0", "#DED2B4", "#F0E6CC"], 8, [1, 1], (x, y) => ((x + y) % 4 === 0 ? "#C8B894" : (x * y) % 7 === 0 ? "#B8A888" : null)),
     floor: pixelTex("flo", ["#7A5434", "#6E4A2C", "#86603C"], 16, [6, 6], (x, y) => (y % 4 === 3 ? "#5A3A20" : null)),
     wall: pixelTex("wal", ["#C8B8A0", "#BEAE96"], 16, [5, 3], (x) => (x % 6 === 0 ? "#B4A48C" : null)),
     wallB: pixelTex("walb", ["#8A9AB8", "#8090AE"], 16, [5, 3], (x) => (x % 6 === 0 ? "#76869E" : null)),
@@ -315,8 +322,10 @@ const Field: React.FC<{ t: number; f: number; L: Look; mood: Mood }> = ({ t, f, 
         <House p={[0, 0, 0]} ry={0} L={L} t={t} f={f} tex={L.sidingR} lit={false} />
         <group position={[-1.02, 1.5, 1.56]}>
           <Box p={[0, 0, -0.03]} s={[0.8, 0.9, 0.02]} c="#1A120C" shadow={false} />
+          {[0.49, -0.49].map((y) => <Box key={y} p={[0, y, 0.08]} s={[0.94, 0.08, 0.06]} c="#2A1E16" shadow={false} />)}
+          {[-0.47, 0.47].map((x) => <Box key={x} p={[x, 0, 0.08]} s={[0.08, 1.06, 0.06]} c="#2A1E16" shadow={false} />)}
           <pointLight position={[0, 0, 0.3]} intensity={1.2} distance={1.6} color="#FFB060" />
-          {[-1, 1].map((k) => <Box key={k} p={[k * (0.25 - 0.06 * shut), 0, 0.1]} s={[0.28 + shut * 0.12, 0.86, 0.02]} map={L.dusty} shadow={false} />)}
+          {[-1, 1].map((k) => <Box key={k} p={[k * (0.3 - 0.11 * shut), 0, 0.1]} s={[0.18 + shut * 0.22, 0.86, 0.02]} map={L.dusty} em="#C88A40" emI={0.25} shadow={false} />)}
           {shut < 1 ? <group position={[0, 0.02, -0.08]}><group scale={0.55}><Head face="neutral" hair="gran" blink={(t % 3.1) < 0.12 ? 1 : 0} /></group></group> : null}
           <Flame p={[0.14, -0.3, 0.02]} f={f} light={0.9} />
           {/* cobwebs and frost on the glass */}

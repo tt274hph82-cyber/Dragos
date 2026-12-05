@@ -37,7 +37,7 @@ export const T = {
 
 export const SHOTS: Shot[] = [
   // 0. the hook: the tall thing at the end of the giant prints, the kid's window lit behind the camera
-  s(0, "yard", "night", [[-1.0, 1.0, 2.0], [-1.0, 1.05, 2.8]], [[-0.7, 1.2, 10.0], [-0.7, 1.3, 10.0]], 44),
+  s(0, "yard", "night", [[-1.0, 1.0, 2.0], [-1.0, 1.05, 2.8]], [[-0.7, 2.3, 10.0], [-0.7, 2.4, 10.0]], 46),
   // 1. the town under the one snow of the year
   s(T.snows, "street", "night", [[0, 9, 8], [0, 8, 5]], [[0, 0, -14], [0, 0, -16]], 50),
   s(T.nobody, "street", "night", [[0.6, 0.25, 0], [0.6, 0.28, -1.4]], [[0.0, 0.6, -14], [0, 0.6, -14]], 46),
