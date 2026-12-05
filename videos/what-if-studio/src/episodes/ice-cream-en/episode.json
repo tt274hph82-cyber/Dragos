@@ -83,277 +83,277 @@
    "shot": "V2",
    "at": "s:1.80",
    "cam": "pull",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V3",
    "at": "s:3.06",
    "cam": "panL",
-   "tr": "whip"
+   "tr": "snap"
   },
   {
    "shot": "V4",
    "at": "s:5.30",
    "cam": "rise",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V5",
    "at": "s:8.14",
    "cam": "push",
-   "tr": "ghost"
+   "tr": "snap"
   },
   {
    "shot": "V6",
    "at": "s:9.18",
    "cam": "panR",
-   "tr": "whip"
+   "tr": "cut"
   },
   {
    "shot": "V7",
    "at": "s:11.58",
    "cam": "dive",
-   "tr": "ghost"
+   "tr": "slide"
   },
   {
    "shot": "V8",
    "at": "s:13.12",
    "cam": "pull",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V9",
    "at": "s:15.20",
    "cam": "push",
-   "tr": "whip"
+   "tr": "flash4"
   },
   {
    "shot": "V10",
    "at": "s:17.84",
    "cam": "pull",
-   "tr": "flash"
+   "tr": "flash4"
   },
   {
    "shot": "V11",
    "at": "s:20.36",
    "cam": "panL",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V12",
    "at": "s:23.78",
    "cam": "rise",
-   "tr": "whip"
+   "tr": "snap"
   },
   {
    "shot": "V13",
    "at": "s:26.70",
    "cam": "push",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V14",
    "at": "s:27.48",
    "cam": "panR",
-   "tr": "ghost"
+   "tr": "whip"
   },
   {
    "shot": "V15",
    "at": "s:28.70",
    "cam": "dive",
-   "tr": "whip"
+   "tr": "snap"
   },
   {
    "shot": "V16",
    "at": "s:30.30",
    "cam": "pull",
-   "tr": "ghost"
+   "tr": "dip"
   },
   {
    "shot": "V17",
    "at": "s:31.84",
    "cam": "push",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V18",
    "at": "s:33.82",
    "cam": "pull",
-   "tr": "flash"
+   "tr": "flash4"
   },
   {
    "shot": "V19",
    "at": "s:35.36",
    "cam": "panL",
-   "tr": "ghost"
+   "tr": "snap"
   },
   {
    "shot": "V20",
    "at": "s:37.94",
    "cam": "rise",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V21",
    "at": "s:40.56",
    "cam": "push",
-   "tr": "whip"
+   "tr": "glitch"
   },
   {
    "shot": "V22",
    "at": "s:43.02",
    "cam": "panR",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V23",
    "at": "s:43.88",
    "cam": "dive",
-   "tr": "ghost"
+   "tr": "slide"
   },
   {
    "shot": "V24",
    "at": "s:45.46",
    "cam": "pull",
-   "tr": "flash"
+   "tr": "flash4"
   },
   {
    "shot": "V25",
    "at": "s:47.20",
    "cam": "push",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V26",
    "at": "s:50.44",
    "cam": "pull",
-   "tr": "ghost"
+   "tr": "flash4"
   },
   {
    "shot": "V27",
    "at": "s:52.00",
    "cam": "panL",
-   "tr": "whip"
+   "tr": "cut"
   },
   {
    "shot": "V28",
    "at": "s:54.18",
    "cam": "rise",
-   "tr": "ghost"
+   "tr": "glitch"
   },
   {
    "shot": "V29",
    "at": "s:55.16",
    "cam": "push",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V30",
    "at": "s:58.24",
    "cam": "panR",
-   "tr": "flash"
+   "tr": "flash4"
   },
   {
    "shot": "V31",
    "at": "s:60.18",
    "cam": "dive",
-   "tr": "ghost"
+   "tr": "snap"
   },
   {
    "shot": "V32",
    "at": "s:61.02",
    "cam": "pull",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V33",
    "at": "s:64.20",
    "cam": "push",
-   "tr": "whip"
+   "tr": "dip"
   },
   {
    "shot": "V34",
    "at": "s:66.28",
    "cam": "pull",
-   "tr": "ghost"
+   "tr": "snap"
   },
   {
    "shot": "V35",
    "at": "s:67.14",
    "cam": "panL",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V36",
    "at": "s:68.06",
    "cam": "rise",
-   "tr": "flash"
+   "tr": "flash4"
   },
   {
    "shot": "V37",
    "at": "s:69.46",
    "cam": "push",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V38",
    "at": "s:72.32",
    "cam": "panR",
-   "tr": "ghost"
+   "tr": "glitch"
   },
   {
    "shot": "V39",
    "at": "s:73.82",
    "cam": "dive",
-   "tr": "whip"
+   "tr": "cut"
   },
   {
    "shot": "V40",
    "at": "s:76.80",
    "cam": "pull",
-   "tr": "ghost"
+   "tr": "slide"
   },
   {
    "shot": "V41",
    "at": "s:78.74",
    "cam": "push",
-   "tr": "flash"
+   "tr": "flash4"
   },
   {
    "shot": "V42",
    "at": "s:81.52",
    "cam": "pull",
-   "tr": "whip"
+   "tr": "cut"
   },
   {
    "shot": "V43",
    "at": "s:83.30",
    "cam": "panL",
-   "tr": "ghost"
+   "tr": "flash4"
   },
   {
    "shot": "V44",
    "at": "s:85.56",
    "cam": "rise",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V45",
    "at": "s:88.72",
    "cam": "push",
-   "tr": "whip"
+   "tr": "snap"
   },
   {
    "shot": "V46",
    "at": "s:90.48",
    "cam": "panR",
-   "tr": "flash"
+   "tr": "flash4"
   },
   {
    "shot": "V47",
    "at": "s:91.80",
    "cam": "dive",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V48",
@@ -365,79 +365,79 @@
    "shot": "V49",
    "at": "s:98.18",
    "cam": "push",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V50",
    "at": "s:99.86",
    "cam": "pull",
-   "tr": "ghost"
+   "tr": "dip"
   },
   {
    "shot": "V51",
    "at": "s:101.40",
    "cam": "panL",
-   "tr": "flash"
+   "tr": "flash4"
   },
   {
    "shot": "V52",
    "at": "s:103.26",
    "cam": "rise",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V53",
    "at": "s:104.88",
    "cam": "push",
-   "tr": "ghost"
+   "tr": "snap"
   },
   {
    "shot": "V54",
    "at": "s:106.52",
    "cam": "panR",
-   "tr": "whip"
+   "tr": "cut"
   },
   {
    "shot": "V55",
    "at": "s:108.14",
    "cam": "dive",
-   "tr": "ghost"
+   "tr": "glitch"
   },
   {
    "shot": "V56",
    "at": "s:110.58",
    "cam": "pull",
-   "tr": "flash"
+   "tr": "flash4"
   },
   {
    "shot": "V57",
    "at": "s:113.18",
    "cam": "push",
-   "tr": "whip"
+   "tr": "cut"
   },
   {
    "shot": "V58",
    "at": "s:116.72",
    "cam": "pull",
-   "tr": "ghost"
+   "tr": "snap"
   },
   {
    "shot": "V59",
    "at": "s:118.04",
    "cam": "panL",
-   "tr": "ghost"
+   "tr": "cut"
   },
   {
    "shot": "V60",
    "at": "s:120.98",
    "cam": "rise",
-   "tr": "whip"
+   "tr": "flash4"
   },
   {
    "shot": "V61",
    "at": "s:124.58",
    "cam": "push",
-   "tr": "ghost"
+   "tr": "slide"
   }
  ],
  "shots": [

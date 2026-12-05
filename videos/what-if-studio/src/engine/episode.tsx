@@ -252,12 +252,13 @@ export const STORY = { w: 1080, h: 1920, capY: 1200, capSize: 58, dissolve: 4 };
 /** The frame a story is drawn in: 1080 x 1920 for Reels, 1920 x 1080 for long-form (defineStory `landscape`). */
 export const DimCtx = React.createContext({ w: 1080, h: 1920 });
 export type StoryCam = 'push' | 'dive' | 'pull' | 'panL' | 'panR' | 'rise' | 'static' | 'tiltDown' | 'zoomOut' | 'drift';
-export type StoryTr = 'cut' | 'dissolve' | 'ghost' | 'zoom' | 'flash' | 'whip';
+export type StoryTr = 'cut' | 'dissolve' | 'ghost' | 'zoom' | 'flash' | 'whip' | 'flash4' | 'glitch' | 'slide' | 'snap' | 'dip';
 /** The automatic rotation when the edit doesn't name a move or a transition. */
 const AUTO_CAM: StoryCam[] = ['push', 'panL', 'dive', 'pull', 'panR', 'push', 'rise'];
 const SNAPPY_CAM: StoryCam[] = ['dive', 'panL', 'zoomOut', 'push', 'tiltDown', 'panR', 'dive', 'drift', 'rise'];
 const AUTO_TR: StoryTr[] = ['ghost', 'dissolve', 'zoom', 'dissolve', 'ghost', 'whip', 'dissolve'];
-const TR_LEN: Record<StoryTr, number> = { cut: 0, dissolve: 4, ghost: 7, zoom: 7, flash: 9, whip: 6 };
+// flash4/glitch/slide/snap/dip: the fast transitions of the user's 'doctor' reference (3-7 frames)
+const TR_LEN: Record<StoryTr, number> = { cut: 0, dissolve: 4, ghost: 7, zoom: 7, flash: 9, whip: 6, flash4: 7, glitch: 5, slide: 6, snap: 5, dip: 6 };
 
 /** The camera on one segment at frame f: offset and scale around the frame centre. */
 const camAt = (seg: Seg & { cam?: StoryCam }, idx: number, f: number, snappy = false) => {
@@ -428,6 +429,23 @@ const StoryEpisodeIn: React.FC<React.ComponentProps<typeof StoryEpisode>> = ({ t
     const h = 3 / L;
     if (k < h) { out = P(1, { xs: 1 + 0.06 * (k / h) }); inn = null; white = k / h; }
     else { inn = N(1, { xs: lerp(1.06, 1, (k - h) / (1 - h)) }); white = 1 - easeOut((k - h) / (1 - h)); }
+  }
+  else if (tr === 'flash4') {
+    const h = 3 / L;
+    if (k < h) { out = P(1, { xs: 1 + 0.03 * (k / h) }); inn = null; white = 0.92 * (k / h); }
+    else { inn = N(1, { xs: lerp(1.04, 1, easeOut((k - h) / (1 - h))) }); white = 0.92 * (1 - easeOut((k - h) / (1 - h))); }
+  }
+  else if (tr === 'slide') { out = P(1, { dx: -easeInOut(k) * D.w }); inn = N(1, { dx: (1 - easeInOut(k)) * D.w }); }
+  else if (tr === 'snap') { inn = N(1, { xs: lerp(1.22, 1, easeOut(k)), blur: (1 - k) * 8 }); }
+  else if (tr === 'dip') { if (k < 0.5) out = P(1 - k * 2, {}); else inn = N((k - 0.5) * 2, {}); }
+  else if (tr === 'glitch') {
+    const fr = Math.floor(k * L), sh = [40, -70, 30, -20, 10][fr] ?? 0;
+    inn = <AbsoluteFill>
+      {k < 0.4 ? P(1, {}) : N(1, {})}
+      {[0, 1, 2, 3].map((b) => <AbsoluteFill key={b} style={{ clipPath: `inset(${(b * 23 + fr * 17) % 90}% 0 ${100 - ((b * 23 + fr * 17) % 90) - 6}% 0)`, transform: `translateX(${(b % 2 ? sh : -sh) * 2}px)` }}>{N(1, {})}</AbsoluteFill>)}
+      <AbsoluteFill style={{ mixBlendMode: 'screen', opacity: 0.5, transform: `translateX(${sh}px)`, background: 'rgba(255,0,60,0.25)' }} />
+      <AbsoluteFill style={{ mixBlendMode: 'screen', opacity: 0.5, transform: `translateX(${-sh}px)`, background: 'rgba(0,200,255,0.2)' }} />
+    </AbsoluteFill>;
   }
   else { out = P(1, {}); inn = N(k, {}); }
   return (

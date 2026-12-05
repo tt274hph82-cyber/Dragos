@@ -8,7 +8,7 @@ import { Rig, stand, walk, run, bend, sitPose, mix, ease } from '../rig-test/rig
 import {
   R, scr, GOLD, RED, PINK, CREAM, MINT, CHOC, ICE, BERRY, G, since, bounceH, toss, kick, Drips, Bg, Floor, Glow, Txt, Tag, BigX, Stars, Moon, Sun, Heat, Speech,
   Scoop, Cone, IceCone, Bowl, IceBlock, Yakhchal, Dunes, Palm, Peaks, Snow, Frost, Basket, Honey, Column, Lantern, Ship, Sea, Parchment, Stamp, SaltSack, Thermo,
-  Freezer, Crown, Coin, Candle, Waffle, Wheel, Firework, Scale, Host,
+  Freezer, Crown, Coin, Candle, Waffle, Wheel, Firework, Scale, Host, Ribbon,
 } from './kit';
 
 // "Who invented ice cream?" in the 2D toilet-en look: 61 shots on the cut times of the 3D version (same voice and
@@ -49,8 +49,8 @@ export const V2: S = ({ t }) => {   // "hot as an oven": an egg drops on a rock 
         <g transform="translate(520 884)"><path d={`M ${-110 * fried} 0 Q ${-90 * fried} ${-40 * fried} ${-20} ${-38 * fried} Q ${60 * fried} ${-50 * fried} ${100 * fried} ${-10 * fried} Q ${90 * fried} ${20} 0 ${12} Q ${-80 * fried} ${20} ${-110 * fried} 0 Z`} fill="#FFFDF4" stroke={INK} strokeWidth={4} />
           <circle cx={0} cy={-22 * fried} r={30} fill="#FFB020" stroke={INK} strokeWidth={4} /><circle cx={-8} cy={-30 * fried} r={8} fill="#FFF" opacity={0.7} />
           {Array.from({ length: 6 }, (_, i) => { const k = ((t + i * 9) % 30) / 30; return <circle key={i} cx={-90 + i * 36} cy={-20 - k * 120} r={6 * (1 - k) + 2} fill="#FFF" opacity={0.6 * (1 - k)} />; })}</g>}
-      <Thermo x={880} y={760} v={lerp(10, 30, easeOut(clamp(ts / 1)))} s={0.9} />
-      <Txt y={420} s={110} c={GOLD}>HOT AS</Txt><Txt y={540} s={130}>AN OVEN</Txt>
+      <Thermo x={860} y={760} v={lerp(10, 30, easeOut(clamp(ts / 1)))} s={0.9} />
+      <Ribbon t={t - 6} text="50°C" />
     </g>
   );
 };
@@ -71,7 +71,6 @@ export const V3: S = ({ f, t }) => {   // "no fridge, no power": an old fridge h
         <rect x={10} y={-30} width={90} height={70} rx={12} fill="#3A3A44" stroke={INK} strokeWidth={6} />
         {[-12, 12].map((d) => <rect key={d} x={98} y={2 + d - 6} width={44} height={12} rx={3} fill="#C8C8D4" stroke={INK} strokeWidth={3} />)}
       </g>
-      <Txt x={380} y={460} s={84}>NO FRIDGE</Txt><Txt x={760} y={720} s={84}>NO POWER</Txt>
       <BigX t={since(f, 'fridge')} x={330} y={830} r={130} /><BigX t={since(f, 'power')} x={790} y={920} r={110} />
     </g>
   );
@@ -91,7 +90,6 @@ export const V4: S = ({ t }) => {   // "these folks are eating ice-cold dessert"
       <ToonRow n={4} x0={170} dx={250} feet={1100} t={t} s={1.0} sit seed="v4" rim="#FFE0A0" kinds={['robe', 'tunic']} hats={['hood', 'none', 'none']} hairs={['beard', 'short', 'curly', 'bun']}
         each={(i) => ({ pose: 'hold', face: (['happy', 'laugh', 'grin', 'happy'] as const)[i], hold: <Bowl x={0} y={0} s={0.3} mound={[[PINK, MINT, CREAM, BERRY][i]]} c={['#2A6AB8', '#E8A030', '#3A9A6A', '#B83A6A'][i]} /> })} />
       <rect x={-300} y={1090} width={1700} height={40} fill="#B88A50" />
-      <Txt y={420} s={92} c={GOLD}>ICE-COLD DESSERT</Txt>
     </g>
   );
 };
@@ -103,7 +101,6 @@ export const V5: S = ({ f, t }) => {   // "in summer": close on one happy eater;
       <Glow x={540} y={700} r={500} c="#FFF0C0" o={0.4} />
       <Toon x={540} feet={1500} t={t} s={2.4} pose="hold" face={bite > 0.6 ? 'laugh' : 'happy'} kind="robe" hair="curly" hat="hood" rim="#FFF4D0" seed="v5" look={[0.6, 0.6]}
         hold={<g transform={`translate(0 ${-40 * bite})`}><Bowl x={0} y={0} s={0.45} mound={[MINT]} c="#2A6AB8" spoon t={t} /></g>} />
-      <Tag t={k} x={540} y={420} text="IN SUMMER!" s={70} />
     </g>
   );
 };
@@ -119,8 +116,6 @@ export const V6: S = ({ f, t }) => {   // "How? Giant mud domes": low angle, the
         <path d="M 760 1120 L 760 760 Q 900 700 1100 720 L 1100 1120 Z" fill="#B88048" stroke={INK} strokeWidth={7} />
         {Array.from({ length: 5 }, (_, i) => <line key={i} x1={760} y1={800 + i * 64} x2={1100} y2={790 + i * 64} stroke="#8A5A2E" strokeWidth={4} />)}
       </g>
-      <Burst t={since(f, 'How?')} text="HOW?" y={420} size={120} color={RED} />
-      <Tag t={since(f, 'domes')} x={470} y={560} text="GIANT MUD DOMES" s={52} />
     </g>
   );
 };
@@ -135,7 +130,7 @@ export const V7: S = ({ f, t }) => {   // "called yakhchals": cutaway diagram: t
       {Array.from({ length: 8 }, (_, i) => <IceBlock key={i} x={420 + (i % 4) * 82} y={1080 - Math.floor(i / 4) * 70} w={78} h={64} seed={`v7${i}`} crack={0.2} />)}
       <Yakhchal x={540} base={800} s={0.95} />
       {[0, 1, 2].map((i) => { const k = ((ts * 0.8 + i * 0.33) % 1); return <path key={i} d={`M ${300 + i * 20} ${500 + k * 400} q 60 30 0 60`} stroke="#9AD8FF" strokeWidth={8} fill="none" opacity={Math.sin(k * Math.PI)} />; })}
-      <Tag t={since(f, 'yakhchals')} x={540} y={300} text="YAKHCHAL" s={84} c={ICE} />
+      <Ribbon t={since(f, 'yakhchals')} text="YAKHCHAL" />
       <Txt x={880} y={980} s={44} c={ICE}>ICE PIT</Txt>
     </g>
   );
@@ -156,7 +151,6 @@ export const V8: S = ({ t }) => {   // "froze ice on winter nights": night, a sh
       {Array.from({ length: 5 }, (_, i) => <ellipse key={i} cx={100 + i * 220} cy={980} rx={60} ry={8} fill="#FFF" opacity={0.25 * (1 - fr)} />)}
       <Rig t={ts} x={720} floor={900} s={0.9} dir={-1} pose={bend(ts, 0.55 + 0.25 * Math.sin(ts * 3))} face="neutral" hat="cap" rim="#9AC8FF" seed="v8" />
       <Snow t={t} n={30} seed="v8s" c="#E8F4FF" speed={0.6} />
-      <Txt y={420} s={96} c={ICE}>WINTER NIGHTS</Txt>
     </g>
   );
 };
@@ -176,13 +170,12 @@ export const V9: S = ({ t }) => {   // "kept it cold all summer long": blocks sl
         const p = toss(a - 0.35, 520 - i * 90, 200, 1090 - 184 - i * 0 - (sy + 0), 0.25, 8, 220);
         return <IceBlock key={i} x={sx + p.x} y={sy + p.y} w={112} h={86} rot={24 + p.a} seed={`v9m${i}`} crack={i === 1 ? clamp((ts - 0.77) * 3) : 0.1} />; })}
       <Thermo x={960} y={760} v={-6} s={0.7} />
-      <Txt y={400} s={88} c={ICE}>ALL SUMMER LONG</Txt>
     </g>
   );
 };
 // ================================================================ the question (host)
 export const V10: S = ({ t }) => <Host t={t} pose="think" id="v10" v={0} lines={['WHO INVENTED', 'ICE CREAM?']} prop={<IceCone x={880} y={1060} s={0.5} scoops={[PINK]} />} />;
-export const V11: S = ({ t }) => <Host t={t} pose="smug" id="v11" v={1} lines={['BUCKLE UP.']} c={RED} prop={<Bowl x={220} y={1090} s={0.45} mound={[MINT, PINK]} />} />;
+export const V11: S = ({ t }) => <Host t={t} pose="smug" id="v11" v={1} prop={<Bowl x={220} y={1090} s={0.45} mound={[MINT, PINK]} />} />;
 // ================================================================ Persia
 const Tent: React.FC<{ t: number }> = ({ t }) => (
   <g>
@@ -207,7 +200,6 @@ export const V12: S = ({ t }) => {   // "mixed that ice with rose water": a cook
       {pour ? Array.from({ length: 14 }, (_, i) => { const a = ((ts - 1.7) * 3 + i / 14) % 1, x = 500 + 240 * a, y = 740 + 0.5 * G * (a * 0.32) ** 2; return <circle key={i} cx={x} cy={y} r={7} fill="#F8B8D0" opacity={0.9} />; }) : null}
       {Array.from({ length: 10 }, (_, i) => { const y = ((ts * (60 + i * 6) + R(`v12p${i}`) * 900) % 900) + 260, x = R(`v12x${i}`) * W + Math.sin(ts * 2 + i) * 40; const r = Math.sin(ts * 3 + i) * 60;
         return <path key={i} d="M 0 0 q 14 -16 26 0 q -12 14 -26 0" fill="#F48AA8" stroke={INK} strokeWidth={2} transform={`translate(${x} ${y}) rotate(${r}) scale(${Math.cos(ts * 4 + i)} 1)`} />; })}
-      <Tag t={t - 4} x={540} y={430} text="+ ROSE WATER" s={66} c={PINK} />
     </g>
   );
 };
@@ -220,7 +212,6 @@ export const V13: S = ({ t }) => {   // "fruit,": close: cherries drop into the 
       <Bowl x={540} y={980} s={1.6} mound={[ICE, PINK]} c="#2A6AB8" />
       {[0, 1, 2].map((i) => { const h = bounceH(ts - i * 0.18, 560, 0, 0.45); const x = 440 + i * 100;
         return <g key={i} transform={`translate(${x} ${820 - h})`}><path d="M 0 -26 q 10 -40 40 -50" stroke="#3A6A2A" strokeWidth={5} fill="none" /><circle r={30} fill="#C8203A" stroke={INK} strokeWidth={5} /><circle cx={-9} cy={-9} r={8} fill="#FFF" opacity={0.6} /></g>; })}
-      <Txt y={420} s={120} c={RED}>FRUIT</Txt>
     </g>
   );
 };
@@ -235,7 +226,6 @@ export const V14: S = ({ f, t }) => {   // "and noodles.": top-down: thin rice n
       {Array.from({ length: 12 }, (_, i) => { const a = R(`v14a${i}`) * 6.28, d = R(`v14d${i}`) * 200, kk = clamp(k * 1.6 - i * 0.05); const x = 540 + Math.cos(a) * d, y = 780 + Math.sin(a) * d;
         return kk > 0 ? <path key={i} d={`M ${x - 120 * kk} ${y} q ${40 * kk} ${-50} ${80 * kk} 0 t ${80 * kk} 0 t ${80 * kk} 0`} stroke="#FFFBF0" strokeWidth={9} fill="none" strokeLinecap="round" transform={`rotate(${a * 57} ${x} ${y})`} /> : null; })}
       <circle cx={420} cy={700} r={26} fill="#C8203A" stroke={INK} strokeWidth={4} /><circle cx={660} cy={860} r={26} fill="#C8203A" stroke={INK} strokeWidth={4} />
-      <Burst t={since(f, 'noodles')} text="NOODLES?!" y={330} size={96} color={GOLD} />
     </g>
   );
 };
@@ -262,7 +252,7 @@ export const V16: S = ({ f, t }) => {   // "It's called faloodeh": the hero bowl
       <Glow x={540} y={830} r={320} c="#FFD8E8" o={0.5} />
       <g transform={`translate(540 900) scale(${1.25 + 0.03 * Math.sin(ts * 4)}) translate(-540 -900)`}><Bowl x={540} y={900} s={1} mound={[ICE, PINK]} noodles fruit c="#2A6AB8" /></g>
       {Array.from({ length: 16 }, (_, i) => { const a = (i / 16) * 6.28 + ts * 1.2, r = 260 + 30 * Math.sin(ts * 3 + i); return <path key={i} d="M 0 -14 L 4 -4 L 14 0 L 4 4 L 0 14 L -4 4 L -14 0 L -4 -4 Z" fill="#FFF" transform={`translate(${540 + Math.cos(a) * r} ${820 + Math.sin(a) * r * 0.5}) scale(${0.6 + 0.5 * Math.abs(Math.sin(ts * 5 + i))})`} style={scr} />; })}
-      <Tag t={since(f, 'faloodeh')} x={540} y={420} text="FALOODEH" s={96} />
+      <Ribbon t={since(f, 'faloodeh')} text="FALOODEH" />
     </g>
   );
 };
@@ -281,7 +271,6 @@ export const V17: S = ({ t }) => {   // "folks still eat it today": a modern caf
       <Bowl x={740} y={930} s={0.3} mound={[PINK]} noodles c="#E8E8F0" />
       <rect x={430} y={950} width={90} height={14} rx={4} fill="#6A4A2A" /><rect x={430} y={964} width={10} height={116} fill="#4A3220" /><rect x={510} y={964} width={10} height={116} fill="#4A3220" />
       <Rig t={ts} x={sitting > 0 ? 480 : 180 + d} floor={1080} s={0.95} dir={1} pose={sitting > 0 ? sitPose(ts, sitting, 128) : mix(walk(d), stand(ts), clamp((ts - 0.95) / 0.2))} face="happy" hat="cap" rim="#FF8AC8" seed="v17" />
-      <Txt y={300} s={70} c={GOLD}>STILL TODAY</Txt>
     </g>
   );
 };
@@ -295,7 +284,6 @@ export const V18: S = ({ t }) => (   // "Then Rome.": the forum at sunset: colum
     {[140, 320, 500, 680, 860].map((x) => <Column key={x} x={x + 40} base={1120} h={300} />)}
     <rect x={-300} y={1120} width={1700} height={500} fill="#8A6A5A" />
     {Array.from({ length: 2 }, (_, i) => <path key={i} d={`M ${250 + i * 520} 820 L ${330 + i * 520} 820 L ${330 + i * 520} ${1000 + Math.sin(t * 0.1 + i) * 8} L ${290 + i * 520} ${970 + Math.sin(t * 0.1 + i) * 8} L ${250 + i * 520} ${1000 + Math.sin(t * 0.1 + i) * 8} Z`} fill="#B8203A" stroke={INK} strokeWidth={4} />)}
-    <Punch t={t + 6} lines={['ROME']} y={220} size={170} color={GOLD} />
   </g>
 );
 export const V19: S = ({ f, t }) => (   // "Emperor Nero": Nero reclines on a couch, wreath on, a servant fans him
@@ -307,7 +295,7 @@ export const V19: S = ({ f, t }) => (   // "Emperor Nero": Nero reclines on a co
     <path d="M 220 1000 Q 200 900 260 880 L 300 1000 Z" fill="#A83A4A" stroke={INK} strokeWidth={6} />
     <Toon x={500} feet={1130} t={t} s={1.45} sit pose="hold" face="smug" kind="toga" hair="curly" hat="wreath" rim="#FFC890" seed="v19" look={[1, 0]} hold={<g><path d="M -30 -30 Q 0 10 30 -30 Z" fill={GOLD} stroke={INK} strokeWidth={4} /><circle cx={-10} cy={-36} r={10} fill="#6A2A8A" /><circle cx={8} cy={-38} r={10} fill="#6A2A8A" /></g>} />
     <Toon x={840} feet={1100} t={t} s={1.2} pose="raise" face="worried" kind="tunic" hair="short" seed="v19b" flip rim="#FFC890" hold={<path d={`M 0 0 L ${-50 + Math.sin(t * 0.3) * 40} -160 Q ${-120 + Math.sin(t * 0.3) * 40} -200 ${-80 + Math.sin(t * 0.3) * 40} -120 Z`} fill="#3A8A4A" stroke={INK} strokeWidth={4} />} />
-    <Tag t={since(f, 'Nero')} x={540} y={420} text="EMPEROR NERO" s={68} />
+    <Ribbon t={since(f, 'Nero')} text="EMPEROR NERO" />
   </g>
 );
 export const V20: S = ({ t }) => {   // "sent runners up the mountains for snow": three runners sprint up a slope toward the white peaks
@@ -321,7 +309,6 @@ export const V20: S = ({ t }) => {   // "sent runners up the mountains for snow"
       {Array.from({ length: 12 }, (_, i) => <path key={i} d={`M ${i * 100} ${slope(i * 100) + 30} l 10 -20 l 10 20`} stroke="#4A5A2A" strokeWidth={5} fill="none" />)}
       {[0, 1, 2].map((i) => { const d = 330 * ts + i * 70; const x = 100 + d - i * 230; const p = run(d * 1.2); p.lean += 0.25;
         return <Rig key={i} t={ts} x={x} floor={slope(x)} s={0.75} dir={1} pose={p} face="worried" hat="none" rim="#FFF4D0" seed={`v20${i}`} hold={<Basket x={0} y={0} s={0.6} snow={false} />} />; })}
-      <Txt y={420} s={84} c="#FFF">UP THE MOUNTAINS</Txt><Txt y={520} s={84} c={ICE}>FOR SNOW</Txt>
     </g>
   );
 };
@@ -337,7 +324,6 @@ export const V21: S = ({ t }) => {   // "mixed it with honey and fruit": honey d
       <g transform={`rotate(${-20 + Math.sin(ts * 2) * 3} 560 520)`}><rect x={440} y={500} width={240} height={16} rx={8} fill="#8A5A30" stroke={INK} strokeWidth={4} />{[0, 1, 2, 3].map((i) => <ellipse key={i} cx={460 + i * 14} cy={508} rx={6} ry={20} fill="#C8843A" stroke={INK} strokeWidth={3} />)}</g>
       <Drips ts={ts} x={440} y={540} fy={850} c="#FFB020" seed="v21" every={0.45} r={11} />
       {[0, 1].map((i) => { const p = toss(ts - 0.2 - i * 0.3, -180 - i * 60, -200, 140, 0.3, 4, -500); return <g key={i} transform={`translate(${720 + p.x} ${880 + p.y}) rotate(${p.a})`}><circle r={28} fill="#7A3A6A" stroke={INK} strokeWidth={4} /><path d="M 0 -28 l 6 -12" stroke="#3A6A2A" strokeWidth={5} /></g>; })}
-      <Txt y={420} s={86} c={GOLD}>+ HONEY + FRUIT</Txt>
     </g>
   );
 };
@@ -350,7 +336,6 @@ export const V22: S = ({ f, t }) => {   // "Maybe.": a runner stops on a dusk ri
       <path d="M -300 1080 Q 540 980 1400 1080 L 1400 2000 L -300 2000 Z" fill="#2A2040" />
       <Rig t={ts} x={540} floor={1040} s={1.1} dir={1} pose={(() => { const p = stand(ts); p.ar = [1.4, 1.6]; p.al = [1.4, 1.6]; p.head = -0.1 + 0.15 * Math.sin(ts * 6) * Math.exp(-ts * 2); return p; })()} face="worried" rim="#FFB890" seed="v22" />
       <Basket x={680} y={1000} s={0.9} />
-      <Burst t={since(f, 'Maybe')} text="MAYBE?" y={440} size={110} color="#C9A2FF" />
     </g>
   );
 };
@@ -366,7 +351,7 @@ export const V23: S = ({ t }) => {   // "Historians ain't sure.": a scholar reac
         return <rect key={i} x={-60 + i * 82 + p.x} y={360 + p.y} width={60} height={110} fill={['#7A2A2A', '#2A4A6A', '#3A5A2A'][k]} stroke={INK} strokeWidth={4} transform={`rotate(${p.a} ${-30 + i * 82 + p.x} ${415 + p.y})`} />; })}
       <Floor y={1120} c="#2A1A0E" />
       <Toon x={300} feet={1150} t={t} s={1.35} pose="shrug" face="worried" kind="robe" hair="beard" seed="v23" rim="#FFC870" look={[1, -0.6]} />
-      <Txt x={540} y={330} s={80} c={GOLD}>HISTORIANS: ???</Txt>
+      {[0, 1, 2].map((i) => <text key={i} x={240 + i * 70} y={560 - i * 30 + Math.sin(t * 0.2 + i) * 8} fontFamily={FONT.title} fontWeight={800} fontSize={90 - i * 10} fill={GOLD} stroke={INK} strokeWidth={10} paintOrder="stroke" opacity={clamp((t - i * 6) / 6)}>?</text>)}
     </g>
   );
 };
@@ -395,7 +380,6 @@ export const V24: S = ({ f, t }) => {   // "Over in China": a pagoda against a p
         {hit > 0 && hit < 1 ? [1, 2].map((k) => <circle key={k} cx={0} cy={-60} r={80 + (hit * 200 + k * 40)} fill="none" stroke="#FFF4D0" strokeWidth={5} opacity={1 - hit} />) : null}
       </g>
       <Floor y={1120} c="#4A5A3A" />
-      <Punch t={t + 4} lines={['CHINA']} y={200} size={150} color={RED} />
     </g>
   );
 };
@@ -411,7 +395,7 @@ export const V25: S = ({ f, t }) => {   // "frozen milk treats ... a thousand ye
       <Bowl x={540} y={820} s={0.85} mound={[lerp(0, 1, fr) > 0.5 ? '#F4F8FF' : '#FFF8E8']} c="#E8E8F0" />
       <Frost x={540} y={850} k={fr} seed="v25f" r={240} />
       <Toon x={810} feet={1150} t={t} s={1.3} pose="hold" face="happy" kind="robe" hair="bun" seed="v25c" flip rim="#9AD8FF" hold={<rect x={-6} y={-140} width={12} height={150} rx={6} fill="#C8A070" stroke={INK} strokeWidth={3} transform={`rotate(${Math.sin(ts * 6) * 14})`} />} />
-      <Counter t={since(f, 'thousand')} from={0} to={1000} dur={16} y={430} sub="+ YEARS AGO" />
+      <Ribbon t={since(f, 'thousand')} text="1,000+ YEARS AGO" />
     </g>
   );
 };
@@ -425,7 +409,7 @@ export const V26: S = ({ f, t }) => {   // "Marco Polo": his ship on a bright se
       <Sea y={940} t={t} />
       <Ship x={560} y={930} s={1.05} t={t} />
       {[0, 1, 2].map((i) => <Gull key={i} x={200 + ((ts * 120 + i * 300) % 900)} y={420 + i * 60 + Math.sin(ts * 2 + i) * 20} s={0.8} flap={Math.sin(ts * 12 + i)} />)}
-      <Tag t={since(f, 'Marco')} x={540} y={300} text="MARCO POLO?" s={72} />
+      <Ribbon t={since(f, 'Marco')} text="MARCO POLO" />
     </g>
   );
 };
@@ -444,14 +428,13 @@ export const V27: S = ({ f, t }) => {   // "brought ice cream back to Italy?": a
       {Array.from({ length: n }, (_, i) => { const u = (i / 40) * (pts.length - 1), a = Math.floor(u), b = Math.min(a + 1, pts.length - 1), m = u - a;
         return <circle key={i} cx={lerp(pts[a][0], pts[b][0], m)} cy={lerp(pts[a][1], pts[b][1], m)} r={7} fill={RED} />; })}
       {k > 0.95 ? <IceCone x={230} y={600} s={0.4} /> : null}
-      <Txt y={380} s={70} c={GOLD}>ICE CREAM TO ITALY?</Txt>
     </g>
   );
 };
 export const V28: S = ({ f, t }) => (   // "Wrong.": the pirate, arms crossed; WRONG! starburst
   <g>
     <Host t={t} pose="arms_crossed" id="v28" v={2} />
-    <Burst t={since(f, 'Wrong')} text="WRONG!" y={420} size={130} color={RED} />
+    <Ribbon t={since(f, 'Wrong')} text="WRONG!" s={1.3} />
   </g>
 );
 export const V29: S = ({ f, t }) => (   // "a tall tale ... cooked up way later": a printed book of travels opens on his portrait; MYTH stamp slams
@@ -466,7 +449,6 @@ export const V29: S = ({ f, t }) => (   // "a tall tale ... cooked up way later"
       <text x={210} y={-220} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={40} fill="#5A2A1A">TRAVELS</text>
     </g>
     <Stamp t={since(f, 'tall')} x={540} y={760} text="MYTH" s={1.4} />
-    <Txt y={380} s={78} c={GOLD}>A TALL TALE</Txt>
   </g>
 );
 // ================================================================ salt
@@ -489,7 +471,6 @@ export const V30: S = ({ t }) => {   // "The real game changer?": a scientist wa
       <path d="M 860 1020 L 860 920 L 980 920 L 980 1020" fill="#B8E8FF" opacity={0.7} stroke={INK} strokeWidth={4} />
       <Rig t={ts} x={60 + d} floor={1020} s={1.0} dir={1} pose={mix(walk(d), stand(ts), ease(stop))} face="sly" hat="none" rim="#7AD8FF" seed="v30"
         hold={<g><rect x={-60} y={-4} width={120} height={12} rx={4} fill="#C8C8D8" stroke={INK} strokeWidth={3} /><path d={`M -50 -4 Q 0 -70 50 -4`} fill="#E8E8F0" stroke={INK} strokeWidth={4} transform={`translate(0 ${-60 * stop}) rotate(${-30 * stop})`} /></g>} />
-      <Punch t={t + 4} lines={['THE REAL', 'GAME CHANGER?']} y={190} size={96} color={GOLD} />
     </g>
   );
 };
@@ -504,7 +485,6 @@ export const V31: S = ({ f, t }) => {   // "Salt.": a sack tips; grains stream o
       {ts > 0.25 ? Array.from({ length: 60 }, (_, i) => { const a = ((ts - 0.25) * 2 + i / 60) % 1; const x = 430 + 110 * a + Math.sin(i) * 10, y = 560 + 0.5 * G * (a * 0.48) ** 2;
         return y < 1080 ? <rect key={i} x={x} y={y} width={6} height={6} fill="#FFF" transform={`rotate(${i * 30} ${x + 3} ${y + 3})`} /> : null; }) : null}
       <path d={`M ${560 - 160 * clamp(ts / 0.8)} 1100 Q 560 ${1100 - 90 * clamp(ts / 0.8)} ${560 + 160 * clamp(ts / 0.8)} 1100 Z`} fill="#F4F8FF" stroke="#B8C8D8" strokeWidth={3} />
-      <Burst t={since(f, 'Salt')} text="SALT." y={380} size={140} color="#FFFFFF" />
     </g>
   );
 };
@@ -518,8 +498,7 @@ export const V32: S = ({ f, t }) => {   // "Throw salt on ice ... way colder": s
         return ts > t0 ? <rect key={i} x={360 + R(`v32s${i}`) * 120 + p.x} y={400 + p.y} width={9} height={9} fill="#FFF" stroke="#9AB" strokeWidth={1} /> : null; })}
       <Frost x={420} y={800} k={k} seed="v32f" r={180} />
       <Thermo x={820} y={940} v={lerp(0, -21, k)} s={1.05} />
-      <Txt x={820} y={460} s={72} c={k > 0.5 ? '#9AD8FF' : '#FFF'}>{`${Math.round(lerp(0, -21, k))}°C`}</Txt>
-      <Txt y={360} s={72} c={GOLD}>SALT + ICE = COLDER</Txt>
+      <Ribbon t={since(f, 'colder')} text={`${Math.round(lerp(0, -21, k))}°C`} c="#1A6AC8" />
     </g>
   );
 };
@@ -534,7 +513,6 @@ export const V33: S = ({ f, t }) => {   // "Cold enough to freeze cream": top-do
       <circle cx={540} cy={760} r={270} fill={k > 0.6 ? '#FFF8EE' : '#FFF4E0'} />
       {k < 1 ? Array.from({ length: 5 }, (_, i) => <path key={i} d={`M 540 760 m ${-200 + i * 20} 0 a ${200 - i * 30} ${200 - i * 30} 0 0 1 ${400 - i * 60} 0`} stroke="#E8D8B8" strokeWidth={8} fill="none" transform={`rotate(${ts * 200 * (1 - k) + i * 40} 540 760)`} opacity={1 - k} />) : null}
       <Frost x={540} y={760} k={k} seed="v33" r={270} />
-      <Txt y={330} s={84} c={ICE}>FREEZE THE CREAM</Txt>
     </g>
   );
 };
@@ -550,7 +528,6 @@ export const V34: S = ({ f, t }) => {   // "Boom.": the lid pops off the can, fl
       <Scoop x={540} y={720} r={110} c={CREAM} seed="v34" />
       {hit > 0 ? Array.from({ length: 24 }, (_, i) => { const a = -Math.PI * (0.1 + 0.8 * R(`v34a${i}`)), v = 300 + R(`v34v${i}`) * 500; return <circle key={i} cx={540 + Math.cos(a) * v * hit} cy={700 + Math.sin(a) * v * hit + 0.5 * 900 * hit * hit} r={8} fill="#F4FBFF" opacity={clamp(1 - hit)} />; }) : null}
       <g transform={`translate(${540 + p.x} ${680 + p.y}) rotate(${p.a})`}><rect x={-150} y={-18} width={300} height={36} rx={10} fill="#7A7A88" stroke={INK} strokeWidth={6} /></g>
-      <Burst t={since(f, 'Boom')} text="BOOM!" y={380} size={140} color={RED} />
     </g>
   );
 };
@@ -559,8 +536,7 @@ export const V35: S = ({ f, t }) => (   // "Science.": the scientist in goggles 
     <Bg id="v35" a="#1A3A5A" b="#0A1828" />
     <Rays x={540} y={420} t={t} n={10} o={0.25} />
     <Toon x={540} feet={1250} t={t} s={2.0} pose="raise" face="laugh" kind="coat" hair="spiky" seed="v35" rim="#7AD8FF" hold={<IceCone x={0} y={40} s={0.7} scoops={[CREAM]} />} />
-        <Tag t={since(f, 'Science')} x={540} y={380} text="SCIENCE." s={96} c={ICE} />
-  </g>
+      </g>
 );
 // ================================================================ kings and George Washington
 export const V36: S = ({ t }) => (   // "For a long time,": outside the palace gates at sunset: poor folks look through the bars
@@ -573,7 +549,6 @@ export const V36: S = ({ t }) => (   // "For a long time,": outside the palace g
     {Array.from({ length: 13 }, (_, i) => <g key={i}><rect x={20 + i * 82} y={800} width={14} height={290} fill="#1A1A22" /><path d={`M ${20 + i * 82 - 6} 800 l 13 -26 l 13 26 Z`} fill={GOLD} stroke={INK} strokeWidth={3} /></g>)}
     <rect x={0} y={860} width={1080} height={12} fill="#1A1A22" />
     <ToonRow n={4} x0={150} dx={260} feet={1170} t={t} s={1.15} seed="v36" rim="#FFC890" faces={['sad', 'worried', 'sad', 'sad']} poses={['stand', 'point', 'stand', 'cover']} kinds={['tunic', 'worker']} />
-    <Txt y={400} s={88} c="#FFF">FOR A LONG TIME...</Txt>
   </g>
 );
 export const V37: S = ({ t }) => (   // "only kings and rich folks": the king on his throne eats from a golden bowl; a courtier bows with a second
@@ -585,7 +560,6 @@ export const V37: S = ({ t }) => (   // "only kings and rich folks": the king on
     <path d="M 380 1080 L 380 600 Q 540 500 700 600 L 700 1080 Z" fill="#8A1A3A" />
     <Toon x={540} feet={1150} t={t} s={1.45} sit pose="hold" face="smug" kind="robe" hair="beard" hat="crown" rim="#FFD870" seed="v37" look={[0, 0.5]} hold={<Bowl x={0} y={0} s={0.3} c={GOLD} mound={[PINK]} />} />
     <Toon x={880} feet={1150} t={t} s={1.15} pose="hold" face="worried" kind="coat" hair="short" flip seed="v37b" rim="#FFD870" lean={14} hold={<Bowl x={0} y={0} s={0.26} c={GOLD} mound={[MINT]} />} />
-    <Punch t={t - 4} lines={['ONLY KINGS']} y={190} size={110} color={GOLD} />
   </g>
 );
 export const V38: S = ({ f, t }) => (   // "George Washington spent about": a 1790 dining room, a tall man in a powdered wig at the table, bowls of ice cream
@@ -599,7 +573,7 @@ export const V38: S = ({ f, t }) => (   // "George Washington spent about": a 17
     <Toon x={540} feet={1200} t={t} s={1.5} sit pose="hold" face="happy" kind="coat" hair="bun" hat="tricorn" rim="#FFC880" seed="v38" look={[0, 0.6]} hold={<rect x={-4} y={-90} width={8} height={90} fill="#D8D8E0" />} />
     <rect x={-300} y={980} width={1700} height={40} fill="#5A3A20" stroke={INK} strokeWidth={6} />
     {[330, 540, 750].map((x, i) => <Bowl key={x} x={x} y={950} s={0.28} c="#F4F0E8" mound={[[PINK, CREAM, MINT][i]]} />)}
-    <Tag t={since(f, 'George')} x={540} y={300} text="GEORGE WASHINGTON" s={58} />
+    <Ribbon t={since(f, 'George')} text="GEORGE WASHINGTON" s={0.85} />
   </g>
 );
 export const V39: S = ({ f, t }) => {   // "$200 on ice cream in one summer": coins rain onto the table, bounce and spin; a counter rolls to $200
@@ -612,7 +586,7 @@ export const V39: S = ({ f, t }) => {   // "$200 on ice cream in one summer": co
       <rect x={-300} y={1080} width={1700} height={900} fill="#3A2414" />
       {Array.from({ length: 22 }, (_, i) => { const t0 = 0.1 + i * 0.08; const p = toss(ts - t0, (R(`v39x${i}`) - 0.5) * 300, 0, 760 - R(`v39h${i}`) * 200, 0.4, 4, 700);
         return ts > t0 ? <Coin key={i} x={150 + R(`v39s${i}`) * 780 + p.x} y={260 + R(`v39h${i}`) * 200 + p.y} r={34} a={p.a} /> : null; })}
-      <Counter t={since(f, '200')} from={0} to={200} dur={24} y={480} sub="BUCKS ON ICE CREAM" />
+      <Counter t={since(f, '200')} from={0} to={200} dur={24} y={480} />
       <text x={540} y={480} textAnchor="middle" dx={-260} fontFamily={FONT.title} fontWeight={800} fontSize={150} fill={GOLD} stroke={INK} strokeWidth={20} paintOrder="stroke" opacity={since(f, '200') > 0 ? 1 : 0}>$</text>
     </g>
   );
@@ -648,7 +622,7 @@ export const V41: S = ({ f, t }) => (   // "Then 1843": a farmhouse kitchen, the
     <Kitchen t={t} id="v41" />
     <rect x={80} y={900} width={460} height={30} rx={6} fill="#8A5A30" stroke={INK} strokeWidth={6} /><rect x={110} y={930} width={20} height={150} fill="#6A4020" /><rect x={490} y={930} width={20} height={150} fill="#6A4020" />
     <g transform="translate(200 900)"><path d="M -50 0 L -40 -70 L 40 -70 L 50 0 Z" fill="#E8E0D0" stroke={INK} strokeWidth={4} /></g>
-    <BigNumber t={since(f, '1843')} text="1843" y={560} />
+    <Ribbon t={since(f, '1843')} text="1843" s={1.3} />
   </g>
 );
 export const V42: S = ({ f, t }) => (   // "a woman named Nancy Johnson": close on Nancy in her bonnet, warm smile, name tag
@@ -657,7 +631,7 @@ export const V42: S = ({ f, t }) => (   // "a woman named Nancy Johnson": close 
     <Glow x={540} y={640} r={520} c="#FFE0B0" o={0.45} />
     <rect x={720} y={380} width={240} height={320} fill="#9AC8E8" stroke="#5A3A20" strokeWidth={12} /><line x1={840} y1={380} x2={840} y2={700} stroke="#5A3A20" strokeWidth={8} />
     <Toon x={500} feet={1520} t={t} s={2.4} pose="talk" face="happy" kind="dress" hair="bun" hat="brim" rim="#FFF0D0" seed="v42" look={[0.6, 0]} />
-    <Tag t={since(f, 'Nancy')} x={540} y={330} text="NANCY JOHNSON" s={70} c={PINK} />
+    <Ribbon t={since(f, 'Nancy')} text="NANCY JOHNSON" />
   </g>
 );
 export const V43: S = ({ f, t }) => (   // "patents a hand crank freezer": the patent drawing, PATENT stamp slams, little gears turn
@@ -704,7 +678,6 @@ export const V45: S = ({ t }) => {   // "Now anybody can make it.": a busy 1850s
         {[-90, 90].map((x) => <circle key={x} cx={x} cy={-30} r={34} fill="none" stroke={INK} strokeWidth={8} />)}<text y={-100} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={40} fill={RED}>ICE CREAM</text></g>
       {[0, 1].map((i) => { const d = 150 * ts + i * 400; return <Rig key={i} t={ts} x={-80 + d} floor={1080} s={0.8} dir={1} pose={walk(d)} face="happy" hat={i ? 'top' : 'bowler'} rim="#FFF4D0" seed={`v45${i}`} hold={<IceCone x={0} y={-20} s={0.22} scoops={[[PINK, MINT][i]]} />} />; })}
       {(() => { const d = 420 * ts; return <Rig t={ts} x={1100 - d} floor={1090} s={0.55} dir={-1} pose={run(d)} face="happy" hat="cap" rim="#FFF4D0" seed="v45k" hold={<IceCone x={0} y={-20} s={0.18} scoops={[BERRY]} />} />; })()}
-      <Txt y={330} s={82} c={GOLD}>NOW ANYBODY!</Txt>
     </g>
   );
 };
@@ -717,7 +690,6 @@ export const V46: S = ({ t }) => {   // "And the cone?": one empty cone spins in
       <path d="M 440 0 L 640 0 L 900 1150 L 180 1150 Z" fill="#FFF4D0" opacity={0.12} />
       <ellipse cx={540} cy={1130} rx={300} ry={40} fill="#FFF4D0" opacity={0.2} />
       <g transform={`translate(540 640) scale(${Math.cos(ts * 3)} 1)`}><Cone x={0} y={0} w={260} h={440} /></g>
-      <Txt y={420} s={130} c={GOLD}>THE CONE?</Txt>
     </g>
   );
 };
@@ -733,7 +705,7 @@ export const V47: S = ({ t }) => {   // "It blew up at the 1904 World's Fair": t
       {[0.9, 1.25, 1.7, 2.2].map((t0, i) => <Firework key={i} ts={ts} ts0={t0} x={[300, 820, 520, 180][i]} y={[420, 380, 300, 460][i]} c={['#FF5A8A', GOLD, '#5AC8FF', '#8AF08A'][i]} seed={`v47${i}`} />)}
       <Floor y={1080} c="#2A2040" />
       <ToonRow n={6} x0={60} dx={190} feet={1180} t={t} s={0.75} seed="v47r" rim="#FFB0E0" kinds={['coat', 'dress', 'modern']} hats={['top', 'brim', 'none']} faces={['happy', 'laugh', 'grin']} poses={['wave', 'stand', 'point']} />
-      <Punch t={t + 4} lines={['1904', "WORLD'S FAIR"]} y={250} size={96} color={GOLD} />
+      <Ribbon t={t + 4} text="1904 WORLD'S FAIR" y={300} s={0.9} />
     </g>
   );
 };
@@ -764,7 +736,6 @@ export const V49: S = ({ f, t }) => {   // "so the waffle guy next door": steam 
         {Array.from({ length: 6 }, (_, i) => { const k = ((t * 1.4 + i * 15) % 60) / 60; return <path key={i} d={`M ${-100 + i * 40} ${-80 - k * 300} q 20 -30 0 -60`} stroke="#FFF" strokeWidth={8} fill="none" opacity={0.5 * Math.sin(k * Math.PI)} />; })}
         <Waffle x={0} y={-90 - 60 * ease(clamp((ts - 0.6) / 0.5))} k={0} s={0.9} /></g>
       <Toon x={280} feet={1150} t={t} s={1.4} pose="point" face="smug" kind="worker" hair="spiky" hat="cap" rim="#FFC870" seed="v49" look={[1, 0.3]} />
-      <Tag t={since(f, 'waffle')} x={540} y={360} text="THE WAFFLE GUY" s={64} />
     </g>
   );
 };
@@ -776,7 +747,6 @@ export const V50: S = ({ f, t }) => {   // "rolled him some cones.": hands roll 
       <Rays x={540} y={600} t={t} n={10} o={0.25} />
       <Waffle x={540} y={800} k={k} s={1.5} />
       {ts > 0.75 ? <Scoop x={540} y={630 - h} r={95} c={PINK} seed="v50" sprinkles /> : null}
-      <Burst t={since(f, 'cones')} text="CONES!" y={360} size={110} color={GOLD} />
     </g>
   );
 };
@@ -797,7 +767,6 @@ export const V51: S = ({ t }) => (   // "So who invented it?": four empty card s
   <g>
     <Bg id="v51" a="#1E1430" b="#0A0614" />
     {[[300, 620], [780, 620], [300, 1000], [780, 1000]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y}) scale(${popIn(t - i * 3, 6) * 0.72})`}><rect x={-210} y={-230} width={420} height={460} rx={26} fill="none" stroke="#5A4A7A" strokeWidth={8} strokeDasharray="30 20" /><text y={60} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={200} fill="#5A4A7A">?</text></g>)}
-    <Punch t={t + 4} lines={['SO WHO', 'INVENTED IT?']} y={130} size={96} color={GOLD} />
   </g>
 );
 export const V52: S = ({ t }) => <g><Bg id="v52" a="#3A2210" b="#1A0E06" /><Sun x={900} y={360} r={60} t={t} /><Card t={t} x={540} y={780} title="PERSIA: ICE" c={SKY_D} s={1.5}><CardA /></Card></g>;
@@ -810,7 +779,6 @@ export const V55: S = ({ t }) => (   // "Nancy Johnson gave it to everybody": al
     <Card t={99} x={780} y={600} title="CHINA" c={RED} s={0.72}><CardB /></Card>
     <Card t={99} x={300} y={960} title="SALT" c={ICE} s={0.72}><CardC /></Card>
     <Card t={t - 4} x={780} y={960} title="NANCY" c={PINK} s={0.72}><CardD /></Card>
-    <Txt y={330} s={76} c={GOLD}>...FOR EVERYBODY</Txt>
   </g>
 );
 // ================================================================ today
@@ -843,11 +811,11 @@ export const V57: S = ({ f, t }) => {   // "20 pounds ... a year": tubs drop one
       <Scale x={540} base={1100} lb={lb} wob={wob} />
       {Array.from({ length: n }, (_, i) => { const top = 1100 - 84 - i * 66; const h = bounceH(ts - 0.3 - i * 0.4, 560 - i * 60, 0, 0.25);
         return ts > 0.3 + i * 0.4 ? <g key={i} transform={`translate(${540 + (i % 2 ? 14 : -10)} ${top - h + wob * 8})`}><path d="M -110 -66 L 110 -66 L 96 0 L -96 0 Z" fill={[PINK, CREAM, CHOC, MINT, BERRY][i]} stroke={INK} strokeWidth={5} /><rect x={-116} y={-78} width={232} height={18} rx={6} fill="#FFF" stroke={INK} strokeWidth={4} /></g> : null; })}
-      <Counter t={since(f, '20')} from={0} to={20} dur={20} y={430} sub="POUNDS A YEAR" />
+      <Counter t={since(f, '20')} from={0} to={20} dur={20} y={430} sub="LB / YEAR" />
     </g>
   );
 };
-export const V58: S = ({ t }) => <Host t={t} pose="thumbs" id="v58" v={3} lines={["THAT'S", 'FOR REAL!']} />;
+export const V58: S = ({ t }) => <Host t={t} pose="thumbs" id="v58" v={3} />;
 const HandCone: React.FC<{ ts: number }> = ({ ts }) => (
   <g>
     <IceCone x={560} y={560} s={1.6} scoops={[PINK, CREAM]} melt={0.4 + 0.2 * Math.sin(ts)} seed="hc" />
@@ -885,12 +853,11 @@ export const V60: S = ({ t }) => {   // "somebody ran up a mountain for that": w
       <path d="M -300 1300 L 540 860 L 1400 1300 Z" fill="#3A3A5A" stroke={INK} strokeWidth={8} />
       <path d="M 400 935 L 540 860 L 680 935 L 620 920 L 560 950 L 500 920 Z" fill="#F4F8FF" />
       <Rig t={ts} x={300 + 240 * Math.min(1, ts)} floor={1000 - 140 * Math.min(1, ts)} s={1.05} dir={1} pose={p} face={up > 0.5 ? 'happy' : 'worried'} rim="#FFB890" seed="v60" hold={<Basket x={0} y={-10} s={0.7} />} />
-      <Txt y={380} s={84} c="#FFF">UP A MOUNTAIN</Txt><Txt y={480} s={84} c={GOLD}>FOR THAT!</Txt>
     </g>
   );
 };
 export const V61: S = ({ t }) => (   // "Follow for more": the pirate points at the viewer; a cone sits on his table
   <g>
-    <Host t={t} pose="point" id="v61" v={4} lines={['FOLLOW', 'FOR MORE!']} />
+    <Host t={t} pose="point" id="v61" v={4} />
   </g>
 );

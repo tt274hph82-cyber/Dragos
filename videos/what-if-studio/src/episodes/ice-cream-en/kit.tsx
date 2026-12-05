@@ -432,3 +432,16 @@ export const Host: React.FC<{ t: number; pose: PiratePose; id: string; v?: numbe
     </g>
   );
 };
+
+/** The reference's key-fact banner: a red slanted ribbon with white bold italic text, popping in near the top. */
+export const Ribbon: React.FC<{ t: number; text: string; y?: number; c?: string; s?: number }> = ({ t, text, y = 330, c = '#D8262E', s = 1 }) => {
+  if (t < 0) return null;
+  const k = popIn(t, 5), w = text.length * 40 + 90;
+  return (
+    <g transform={`translate(540 ${y}) rotate(-3) scale(${k * s})`}>
+      <path d={`M ${-w / 2 - 18} 8 L ${-w / 2} -52 L ${w / 2 + 18} -58 L ${w / 2} 4 Z`} fill="#000" opacity={0.35} transform="translate(8 10)" />
+      <path d={`M ${-w / 2 - 18} 8 L ${-w / 2} -52 L ${w / 2 + 18} -58 L ${w / 2} 4 Z`} fill={c} stroke="#FFF" strokeWidth={5} strokeLinejoin="round" />
+      <text y={-8} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontStyle="italic" fontSize={64} fill="#FFF" stroke="#5A0A0E" strokeWidth={6} paintOrder="stroke" transform="skewX(-8)">{text}</text>
+    </g>
+  );
+};
