@@ -37,7 +37,7 @@ export const Root: React.FC = () => {
       <Composition id="PetThumb" component={PetThumb} durationInFrames={1} {...common} />
       <Composition id="ToonSheet" component={ToonSheet} durationInFrames={1} {...common} defaultProps={{ page: 'scene' as const }} />
       <Composition id="LiveCover" component={LiveCover} durationInFrames={180} fps={30} width={1080} height={1920} />
-      <Composition id="RigTest" component={RigTest} durationInFrames={360} fps={30} width={1080} height={1920} />
+      <Composition id="RigTest" component={RigTest} durationInFrames={390} fps={30} width={1080} height={1920} />
       <Composition id="SetCheck" component={SetCheck} durationInFrames={1} {...common} defaultProps={{ kind: 'street' as const }} />
     </>
   );

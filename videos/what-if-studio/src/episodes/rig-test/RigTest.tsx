@@ -1,30 +1,16 @@
 import React from 'react';
 import { AbsoluteFill, useCurrentFrame, random } from 'remotion';
+import { FLOOR, world, jarFall, shard, slosh, quake, JAR0, CHAIR0, LAMP } from './phys';
+import { Book2, Jar2, Chair2, Lamp, Table, Moth, Motes, Puff } from './objects';
 import { Rig, Pose, stand, walk, sneak, run, bend, sitPose, mix, ease, eout, clamp, settle, lerp, backOut } from './rig';
 
 // Rig v2 test (12 s, 9:16): an original night scene in an old apothecary. A man walks in, stops, bends down for a
 // dropped book, walks to a chair, turns, sits and reads; a thief sneaks in behind him, reaches up for a glowing jar,
 // freezes when the man jumps, turns and runs; the man stands up, turns and points.
 
-const FLOOR = 1300;
 const seg = (t: number, a: number, b: number) => clamp((t - a) / (b - a));
 
 type St = { x: number; face: number; pose: Pose; f?: any; hold?: React.ReactNode; holdL?: React.ReactNode; look?: [number, number] };
-
-const Book: React.FC<{ open?: number; r?: number }> = ({ open = 0, r = 0 }) => (
-  <g transform={`rotate(${r})`}>
-    <rect x={-22} y={-14} width={44} height={30} rx={3} fill="#7A2A2A" stroke="#2A0A0A" strokeWidth={3} />
-    {open > 0 ? <rect x={-20} y={-12} width={40 * open} height={26} fill="#EADFC4" /> : <rect x={-18} y={10} width={38} height={5} fill="#EADFC4" />}
-  </g>
-);
-const Jar: React.FC<{ c?: string; glow?: number }> = ({ c = '#6AF0A0', glow = 1 }) => (
-  <g>
-    <circle cx={0} cy={0} r={46} fill={c} opacity={0.18 * glow} filter="url(#rtB8)" />
-    <rect x={-14} y={-26} width={28} height={8} rx={2} fill="#8A6A3A" />
-    <path d="M -16 -18 Q -20 -6 -18 16 Q -16 22 0 22 Q 16 22 18 16 Q 20 -6 16 -18 Z" fill={c} opacity={0.85} stroke="#0A2A1A" strokeWidth={2} />
-    <ellipse cx={-6} cy={-4} rx={4} ry={9} fill="#FFF" opacity={0.5} />
-  </g>
-);
 
 const A = (t: number): St => {
   // walk in
@@ -35,17 +21,17 @@ const A = (t: number): St => {
     const k = t < 3.9 ? ease(seg(t, 3.25, 3.85)) : 1 - ease(seg(t, 4.0, 4.75));
     const p = bend(t, k);
     if (t > 4.75) p.lean += 0.06 * (1 - settle(t - 4.75));
-    return { x: 488, face: 1, pose: p, f: 'neutral', look: [0.5, 0.9], hold: t > 3.9 ? <Book r={-10} /> : undefined };
+    return { x: 488, face: 1, pose: p, f: 'neutral', look: [0.5, 0.9], hold: t > 3.9 ? <Book2 r={-10} /> : undefined };
   }
   // walk to the chair
-  if (t < 5.75) { const d = 150 * (t - 4.9); const k = Math.min(seg(t, 4.9, 5.1), 1 - seg(t, 5.55, 5.75)); return { x: 488 + d, face: 1, pose: mix(stand(t), walk(d), ease(k)), f: 'neutral', hold: <Book r={-10} /> }; }
+  if (t < 5.75) { const d = 150 * (t - 4.9); const k = Math.min(seg(t, 4.9, 5.1), 1 - seg(t, 5.55, 5.75)); return { x: 488 + d, face: 1, pose: mix(stand(t), walk(d), ease(k)), f: 'neutral', hold: <Book2 r={-10} /> }; }
   // turn around
-  if (t < 6.0) { const k = seg(t, 5.75, 6.0); return { x: 615, face: Math.cos(k * Math.PI) || 0.01, pose: stand(t), f: 'neutral', hold: <Book r={-10} /> }; }
+  if (t < 6.0) { const k = seg(t, 5.75, 6.0); return { x: 615, face: Math.cos(k * Math.PI) || 0.01, pose: stand(t), f: 'neutral', hold: <Book2 r={-10} /> }; }
   // sit down (anticipation, lower, settle)
-  if (t < 7.1) { const k = seg(t, 6.0, 6.85); const p = sitPose(t, k); if (t > 6.85) p.py -= 6 * Math.sin((t - 6.85) * 18) * Math.exp(-(t - 6.85) * 10); return { x: 615, face: -1, pose: p, f: 'neutral', hold: <Book r={-10} /> }; }
+  if (t < 7.1) { const k = seg(t, 6.0, 6.85); const p = sitPose(t, k); if (t > 6.85) p.py -= 6 * Math.sin((t - 6.85) * 18) * Math.exp(-(t - 6.85) * 10); return { x: 615, face: -1, pose: p, f: 'neutral', hold: <Book2 r={-10} /> }; }
   // reading
   const read = (p: Pose, tt: number) => { p.ar = [1.05, 1.0]; p.al = [0.95, 1.1]; p.head = 0.28 + 0.03 * Math.sin(tt * 2.5); return p; };
-  if (t < 8.7) { const k = ease(seg(t, 7.1, 7.5)); const p = sitPose(t, 1); const r = read(sitPose(t, 1), t); return { x: 615, face: -1, pose: mix(p, r, k), f: 'read', hold: <Book open={k} r={-80} /> }; }
+  if (t < 8.7) { const k = ease(seg(t, 7.1, 7.5)); const p = sitPose(t, 1); const r = read(sitPose(t, 1), t); return { x: 615, face: -1, pose: mix(p, r, k), f: 'read', hold: <Book2 open={0.5 + k / 2} r={-80} /> }; }
   // startle: jumps in the seat, book flies
   if (t < 9.3) { const k = t - 8.7; const p = read(sitPose(t, 1), t); p.py += 34 * Math.exp(-k * 7) * Math.abs(Math.cos(k * 14)); p.head = lerp(0.28, -0.25, eout(k / 0.15)); p.ar = [lerp(1.05, 2.2, eout(k / 0.12)), 0.6]; p.al = [lerp(0.95, 1.9, eout(k / 0.12)), 0.7]; return { x: 615, face: -1, pose: p, f: 'shock', look: [-0.8, -0.2] }; }
   // stand up (lean forward first), turn, point
@@ -66,19 +52,19 @@ const B = (t: number): St | null => {
     const p = mix(mix(sneak(264), stand(t), ease(seg(t, 7.4, 7.7))), stand(t), 0);
     p.ar = [lerp(0.6, 2.75, k), lerp(1.2, 0.15, k)]; p.lean = lerp(0.3, -0.12, k); p.head = -0.35 * k;
     if (t > 7.8) { p.fr = { x: 22, y: 8 * Math.min(1, k) }; p.tr = 0.6 * k; p.py += 8 * k; }
-    return { x: sx(7.4), face: -1, pose: p, f: 'sly', look: [0.4, -0.9], hold: t > 8.05 ? <Jar /> : undefined };
+    return { x: sx(7.4), face: -1, pose: p, f: 'sly', look: [0.4, -0.9], hold: t > 8.05 ? 'jar' : undefined };
   }
   // freeze when the man jumps
-  if (t < 9.05) { const p = stand(t); p.ar = [1.6, 0.9]; p.lean = -0.08; p.py += 6; return { x: sx(7.4), face: -1, pose: p, f: 'shock', look: [1, 0], hold: <Jar /> }; }
-  if (t < 9.2) { const k = seg(t, 9.05, 9.2); const p = stand(t); p.ar = [1.6, 0.9]; return { x: sx(7.4), face: -Math.cos(k * Math.PI) || 0.01, pose: p, f: 'shock', hold: <Jar /> }; }
+  if (t < 9.05) { const p = stand(t); p.ar = [1.6, 0.9]; p.lean = -0.08; p.py += 6; return { x: sx(7.4), face: -1, pose: p, f: 'shock', look: [1, 0], hold: 'jar' }; }
+  if (t < 9.2) { const k = seg(t, 9.05, 9.2); const p = stand(t); p.ar = [1.6, 0.9]; return { x: sx(7.4), face: -Math.cos(k * Math.PI) || 0.01, pose: p, f: 'shock', hold: 'jar' }; }
   // run away, accelerating
   const dt = t - 9.2, d = 620 * dt - 120 * (1 - Math.exp(-dt / 0.19));
   if (sx(7.4) + d > 1400) return null;
   const p = mix(stand(t), run(d), ease(dt / 0.15)); p.ar = [1.4, 1.6];
-  return { x: sx(7.4) + d, face: 1, pose: p, f: 'shock', look: [1, 0], hold: <Jar /> };
+  return { x: sx(7.4) + d, face: 1, pose: p, f: 'shock', look: [1, 0], hold: 'jar' };
 };
 
-const Room: React.FC<{ t: number }> = ({ t }) => {
+const Room: React.FC<{ t: number; W: ReturnType<typeof world>; q: number }> = ({ t, W, q }) => {
   const fl = 0.9 + 0.1 * Math.sin(t * 13) * Math.sin(t * 5.1);
   const jars = ['#6AF0A0', '#FFB84A', '#7AB8FF', '#FF7A8A', '#D8E86A'];
   return (
@@ -106,53 +92,79 @@ const Room: React.FC<{ t: number }> = ({ t }) => {
         {[[-80, 120, 40, 70], [-30, 100, 34, 90], [30, 120, 50, 60]].map(([x, y, w, h], i) => <rect key={i} x={x} y={y - h + 40} width={w} height={h} fill="#08121E" />)}
         <path d="M 0 -130 L 0 160 M -110 30 L 110 30" stroke="#3A2A1A" strokeWidth={10} />
       </g>
-      {/* shelves with jars */}
+      {/* shelves with jars: they rattle when a jar is grabbed and when the shelf is bumped */}
       {[560, 760].map((y, r) => (
-        <g key={y}>
+        <g key={y} transform={`translate(0 ${r === 0 ? 2 * Math.max(0, Math.exp(-8 * (t - JAR0.tTip))) * Math.sin(60 * (t - JAR0.tTip)) * (t > JAR0.tTip ? 1 : 0) : 0})`}>
           <rect x={640} y={y} width={440} height={16} fill="#5A3A20" /><rect x={640} y={y + 16} width={440} height={6} fill="#2A1A0C" />
-          {Array.from({ length: 7 }, (_, i) => { const c = jars[(i + r * 2) % 5], h = 40 + random(`jh${r}${i}`) * 40, x = 670 + i * 58; const gone = r === 0 && i === 4 && t > 8.05;
-            return gone ? null : <g key={i}><rect x={x} y={y - h} width={40} height={h} rx={6} fill={c} opacity={0.75} /><rect x={x + 4} y={y - h - 8} width={32} height={10} rx={2} fill="#7A5A30" /><rect x={x + 8} y={y - h + 8} width={6} height={h - 16} fill="#FFF" opacity={0.3} /><circle cx={x + 20} cy={y - h / 2} r={30} fill={c} opacity={0.12} filter="url(#rtB8)" /></g>; })}
+          <path d={`M 660 ${y + 22} L 676 ${y + 60} L 676 ${y + 22} Z M 1040 ${y + 22} L 1056 ${y + 22} L 1056 ${y + 60} Z`} fill="#3A2412" />
+          {Array.from({ length: 7 }, (_, i) => { const c = jars[(i + r * 2) % 5], h = 44 + random(`jh${r}${i}`) * 34, w = 38 + random(`jw${r}${i}`) * 8, x = 670 + i * 58 + 20;
+            if (r === 0 && i === 4 && t > 8.05) return null;
+            if (r === 0 && i === 5 && t >= JAR0.tTip) return null;
+            const kick = (t0: number, amp: number) => (t > t0 ? amp * Math.exp(-5 * (t - t0)) * Math.sin(2 * Math.PI * 3.2 * (t - t0)) : 0);
+            const wob = (r === 0 && (i === 3 || i === 5) ? kick(8.05, i === 3 ? -5 : 6) : 0) + kick(JAR0.tTip, (r === 0 ? 7 : 3) * (random(`jk${r}${i}`) - 0.3)) + 2.5 * q * (random(`jq${r}${i}`) - 0.5);
+            return <g key={i} transform={`rotate(${wob} ${x + (wob > 0 ? w / 2 : -w / 2)} ${y}) translate(${x} ${y - h / 2})`}><Jar2 id={`s${r}${i}`} c={c} t={t} w={w} h={h} level={0.5 + random(`jl${r}${i}`) * 0.3} slosh={(-wob * Math.PI) / 180 * 1.6} glow={0.7} /></g>; })}
         </g>
       ))}
-      {/* the hanging lamp and its light */}
-      <path d="M 540 200 L 540 360" stroke="#1A1A1A" strokeWidth={4} />
-      <path d="M 500 360 L 580 360 L 600 400 L 480 400 Z" fill="#2A2A30" />
-      <circle cx={540} cy={402} r={14} fill="#FFF0C8" />
-      <path d="M 480 400 L 600 400 L 900 1300 L 180 1300 Z" fill="url(#rtCone)" opacity={fl} />
-      <circle cx={540} cy={420} r={260} fill="url(#rtLamp)" opacity={fl} />
+      <Lamp th={W.lamp} fl={fl} t={t} />
+      <Moth bx={LAMP.px + Math.sin(W.lamp) * (LAMP.len + 30)} by={LAMP.py + Math.cos(W.lamp) * (LAMP.len + 30)} t={t} />
       {/* floor */}
       <rect x={-200} y={FLOOR} width={1480} height={620} fill="url(#rtBoard)" />
       <rect x={-200} y={FLOOR} width={1480} height={620} fill="#000" opacity={0.35} />
-      <ellipse cx={540} cy={FLOOR + 40} rx={420} ry={60} fill="#FFC870" opacity={0.08 * fl} filter="url(#rtB20)" />
+      <ellipse cx={540 + Math.sin(W.lamp) * 1100} cy={FLOOR + 40} rx={420} ry={60} fill="#FFC870" opacity={0.08 * fl} filter="url(#rtB20)" />
       <rect x={-200} y={FLOOR - 6} width={1480} height={10} fill="#2A1A0C" />
     </g>
   );
 };
-const Chair: React.FC = () => (
-  <g transform={`translate(655 ${FLOOR})`}>
-    <rect x={-50} y={-136} width={100} height={14} rx={4} fill="#4A2E18" stroke="#FFC870" strokeWidth={2} strokeOpacity={0.5} />
-    <rect x={-46} y={-124} width={10} height={124} fill="#3A2210" /><rect x={36} y={-124} width={10} height={124} fill="#3A2210" />
-    <rect x={38} y={-300} width={12} height={176} fill="#3A2210" stroke="#FFC870" strokeWidth={2} strokeOpacity={0.4} />
-    {[-270, -230, -190].map((y) => <rect key={y} x={30} y={y} width={22} height={8} fill="#4A2E18" />)}
-  </g>
-);
-
 export const RigTest: React.FC = () => {
   const f = useCurrentFrame(), t = f / 30;
   const a = A(t), b = B(t);
-  const cam = 1 + 0.06 * (t / 12), cx = 540 + 40 * Math.sin(t * 0.2);
-  const bookFly = t >= 8.7 && t < 9.6 ? t - 8.7 : -1;
+  const cam = 1 + 0.05 * (t / 13), cx = 540 + 40 * Math.sin(t * 0.2);
+  const W = world(t), E = world(12.99).ev;
+  const big = E.filter((e) => e.kind !== 'chairFront');
+  const jarH = 44 + random('jh05') * 34, jarW = 38 + random('jw05') * 8;
+  const jf = jarFall(t, 560, jarH), tLand = jarFall(20, 560, jarH).tLand as number;
+  const crash = [...big, { t: tLand, kind: 'jar', x: 0, y: 0, v: 900 }];
+  const q = quake(t, crash);
+  // footsteps shake the floor a little too (the scale pans feel them)
+  const steps = [...Array.from({ length: 6 }, (_, i) => 0.3 + 0.49 * i), 3.1, 5.15, 5.64].map((st) => ({ t: st, v: 900 * Math.exp(-Math.abs(A(st).x - 340) / 260) }));
+  const beam = 0.025 + 0.16 * quake(t, [...steps, ...crash.map((e) => ({ ...e, v: e.v * 1.6 }))], 1.3, 1.4);
+  const lean = t < 3 ? Math.exp(-(((a.x - 280) / 110) ** 2)) : 0;
+  const shake = 7 * q;
+  const jarSl = b && b.hold === 'jar' ? slosh(t, (tt) => { const s = B(tt); return s ? s.x : null; }, 8.05) * b.face : 0;
+  const bookE = E.find((e) => e.kind === 'book'), chairE = E.find((e) => e.kind === 'chair');
+  const jc = '#FFB84A';
   return (
     <AbsoluteFill style={{ background: '#000' }}>
       <svg viewBox="0 0 1080 1920" width="100%" height="100%">
-        <g transform={`translate(540 1050) scale(${cam}) translate(${-cx} -1050)`}>
-          <Room t={t} />
+        <g transform={`translate(${540 + shake * Math.sin(f * 2.3)} ${1050 + shake * Math.cos(f * 3.1)}) scale(${cam}) translate(${-cx} -1050)`}>
+          <Room t={t} W={W} q={q} />
+          <Table x={250} t={t} beam={beam} lean={lean} />
+          <Motes t={t} th={W.lamp} />
           {/* the book on the floor before he picks it up */}
-          {t < 3.9 ? <g transform={`translate(${488 + 92} ${FLOOR - 8})`}><Book /></g> : null}
-          {t >= 9.6 || bookFly >= 0 ? (() => { const k = Math.min(bookFly >= 0 ? bookFly : 0.9, 0.9); return <g transform={`translate(${560 - 260 * k} ${FLOOR - 230 - 520 * k + 820 * k * k * 0.9 + (t >= 9.6 ? 0 : 0)}) rotate(${-k * 540})`}><Book open={1} /></g>; })() : null}
-          <Chair />
-          {b ? <Rig t={t} x={b.x} floor={FLOOR} pose={b.pose} dir={b.face} face={b.f} hold={b.hold} look={b.look} hat="cap" rim="#7AE8C0" seed="b" /> : null}
+          {t < 3.9 ? <g transform={`translate(${488 + 92} ${FLOOR - 17})`}><Book2 /></g> : null}
+          {/* the knocked jar: tips, falls (liquid stays level), shatters */}
+          {jf.phase === 'tip' || jf.phase === 'fall' ? <g transform={`translate(${jf.x} ${jf.y}) rotate(${jf.a})`}><Jar2 id="fall" c={jc} t={t} w={jarW} h={jarH} slosh={(-jf.a * Math.PI) / 180 + 0.2 * Math.sin(t * 20)} /></g> : null}
+          {jf.phase === 'broken' ? (() => { const k = t - tLand;
+            return <g>
+              <ellipse cx={jf.x} cy={FLOOR + 6} rx={24 + 110 * (1 - Math.exp(-k * 4))} ry={6 + 12 * (1 - Math.exp(-k * 4))} fill={jc} opacity={0.75} />
+              <ellipse cx={jf.x} cy={FLOOR} rx={80 + 120 * (1 - Math.exp(-k * 4))} ry={50} fill={jc} opacity={0.22 * (0.7 + 0.3 * Math.sin(t * 4))} filter="url(#rtB20)" />
+              {Array.from({ length: 16 }, (_, i) => { const d = shard(k, (random(`dx${i}`) - 0.5) * 760, -(220 + random(`dy${i}`) * 640), 0, 0, 30);
+                return d.bounces === 0 && d.y < -1 ? <circle key={i} cx={jf.x + d.x} cy={FLOOR - 4 + d.y} r={3 + random(`dr${i}`) * 4} fill={jc} opacity={0.9} /> : null; })}
+              {Array.from({ length: 11 }, (_, i) => { const sz = 6 + random(`ss${i}`) * 12; const d = shard(k, (random(`sx${i}`) - 0.5) * 980, -(180 + random(`sy${i}`) * 560), (random(`sw${i}`) - 0.5) * 1600);
+                return <g key={i} transform={`translate(${jf.x + d.x} ${FLOOR - 3 + d.y}) rotate(${d.a})`}><path d={`M ${-sz} 0 L ${sz * 0.3} ${-sz * 0.8} L ${sz * 0.8} ${sz * 0.3} Z`} fill="#BFE8E0" opacity={0.55} stroke="#FFF" strokeOpacity={0.5 + 0.5 * Math.sin(t * 9 + i)} strokeWidth={1.5} /></g>; })}
+              {k < 0.5 ? <path d={`M ${jf.x - 30 - 80 * k} ${FLOOR} q ${20} ${-60 * (1 - 2 * k)} ${60 + 160 * k} 0`} stroke={jc} strokeWidth={6 * (1 - 2 * k)} fill="none" opacity={0.8} /> : null}
+            </g>; })() : null}
+          <g transform={`translate(${CHAIR0.x + CHAIR0.pivot + W.chairDx} ${FLOOR}) rotate(${(W.chair * 180) / Math.PI})`}><Chair2 /></g>
+          {chairE ? <Puff x={CHAIR0.x + 200} k={t - chairE.t} size={1.4} seed="pc" /> : null}
+          {b ? <Rig t={t} x={b.x} floor={FLOOR} pose={b.pose} dir={b.face} face={b.f} hold={b.hold === 'jar' ? <Jar2 id="held" c={jc} t={t} slosh={jarSl} /> : b.hold} look={b.look} hat="cap" rim="#7AE8C0" seed="b" /> : null}
           <Rig t={t} x={a.x} floor={FLOOR} pose={a.pose} dir={a.face} face={a.f} hold={a.hold} look={a.look} hat="bowler" seed="a" />
+          {/* the flung book: up into the lamp, down, bounce, slide */}
+          {W.book ? <g>
+            <ellipse cx={W.book.x} cy={FLOOR + 2} rx={40 * (1 - Math.min(0.7, (FLOOR - W.book.y) / 900))} ry={5} fill="#000" opacity={0.35 * (1 - Math.min(0.8, (FLOOR - W.book.y) / 800))} />
+            <g transform={`translate(${W.book.x} ${W.book.y}) rotate(${W.book.a})`}><Book2 open={1} flap={W.book.air ? 1.5 + 1.4 * Math.sin(t * 34) : undefined} /></g>
+          </g> : null}
+          {bookE ? <Puff x={bookE.x} k={t - bookE.t} size={0.7} seed="pb" /> : null}
+          {jf.phase === 'broken' ? <Puff x={jf.x} k={t - tLand} size={0.6} seed="pj" /> : null}
         </g>
         <rect width={1080} height={1920} fill="url(#rtVig)" />
       </svg>
