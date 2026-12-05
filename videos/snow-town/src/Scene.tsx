@@ -68,7 +68,7 @@ const along = (pts: XZ[], d: number): { x: number; z: number; yaw: number } => {
 };
 
 // ------------------------------------------------------------------ falling snow
-const Snowfall: React.FC<{ t: number; c: V3; box: V3; n?: number; zMax?: number }> = ({ t, c, box, n = 1400, zMax }) => {
+const Snowfall: React.FC<{ t: number; c: V3; box: V3; n?: number; zMax?: number; size?: number; op?: number; seed?: string }> = ({ t, c, box, n = 1400, zMax, size = 0.06, op = 1, seed = "" }) => {
   const geo = useMemo(() => new THREE.BufferGeometry(), []);
   const flake = useMemo(() => canvasTex("flake", 32, 32, (g) => {
     const r = g.createRadialGradient(16, 16, 0, 16, 16, 16); r.addColorStop(0, "rgba(255,255,255,1)"); r.addColorStop(0.5, "rgba(255,255,255,0.6)"); r.addColorStop(1, "rgba(255,255,255,0)");
@@ -76,22 +76,25 @@ const Snowfall: React.FC<{ t: number; c: V3; box: V3; n?: number; zMax?: number 
   }), []);
   const arr = new Float32Array(n * 3);
   for (let i = 0; i < n; i++) {
-    const sp = 0.6 + random(`fs${i}`) * 0.5;
-    const y = box[1] - ((random(`fy${i}`) * box[1] + t * sp) % box[1]);
-    arr[i * 3] = c[0] + (random(`fx${i}`) - 0.5) * box[0] + Math.sin(t * 0.8 + i) * 0.25;
+    const sp = 0.6 + random(`fs${seed}${i}`) * 0.5;
+    const y = box[1] - ((random(`fy${seed}${i}`) * box[1] + t * sp) % box[1]);
+    arr[i * 3] = c[0] + (random(`fx${seed}${i}`) - 0.5) * box[0] + Math.sin(t * 0.8 + i) * 0.25;
     arr[i * 3 + 1] = c[1] + y;
-    let z = c[2] + (random(`fz${i}`) - 0.5) * box[2];
+    let z = c[2] + (random(`fz${seed}${i}`) - 0.5) * box[2];
     if (zMax !== undefined && z > zMax) z = zMax - (z - zMax);
     arr[i * 3 + 2] = z;
   }
   geo.setAttribute("position", new THREE.BufferAttribute(arr, 3));
-  return <points geometry={geo}><pointsMaterial map={flake} size={0.06} transparent depthWrite={false} color="#FFFFFF" sizeAttenuation /></points>;
+  return <points geometry={geo}><pointsMaterial map={flake} size={size} transparent opacity={op} depthWrite={false} color="#FFFFFF" sizeAttenuation /></points>;
 };
 
 const eyeGlow = () => canvasTex("eyeglow", 64, 64, (g) => {
   const r = g.createRadialGradient(32, 32, 0, 32, 32, 32); r.addColorStop(0, "rgba(255,255,255,1)"); r.addColorStop(0.3, "rgba(255,255,255,0.35)"); r.addColorStop(1, "rgba(255,255,255,0)");
   g.fillStyle = r; g.fillRect(0, 0, 64, 64);
 });
+const Halo: React.FC<{ p: V3; s: number; c: string; o?: number }> = ({ p, s: sz, c, o = 0.55 }) => (
+  <sprite position={p} scale={[sz, sz, sz]}><spriteMaterial map={eyeGlow()} color={c} transparent opacity={o} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} /></sprite>
+);
 // ------------------------------------------------------------------ the thing: very tall, thin, dark, two pale eyes
 const INK = "#0B0D14";
 const Thing: React.FC<{ p: V3; ry?: number; s?: number; eyes?: number; stoop?: number; headRy?: number; armR?: number }> = ({ p, ry = 0, s = 1, eyes = 1, stoop = 0, headRy = 0, armR = 0 }) => (
@@ -149,6 +152,7 @@ const Flame: React.FC<{ p: V3; f: number; light?: number }> = ({ p, f, light = 1
       <Box p={[0, -0.09, 0]} s={[0.06, 0.16, 0.06]} c="#F4EEDC" shadow={false} />
       <mesh position={[0, 0.03, 0]} scale={[1, fl, 1]}><boxGeometry args={[0.035, 0.07, 0.035]} /><meshBasicMaterial color={new THREE.Color(4, 2.2, 0.7)} toneMapped={false} /></mesh>
       {light > 0 ? <pointLight position={[0, 0.12, 0]} intensity={light * fl} distance={5} decay={1.6} color="#FFB060" /> : null}
+      <Halo p={[0, 0.04, 0]} s={0.35 * fl} c="#FFB060" o={0.7} />
     </group>
   );
 };
@@ -181,7 +185,11 @@ const Lamp: React.FC<{ p: XZ; on?: boolean }> = ({ p, on = true }) => (
     <Box p={[0, 1.3, 0]} s={[0.1, 2.6, 0.1]} c="#22242C" />
     <Box p={[0, 2.72, 0]} s={[0.3, 0.32, 0.3]} c={on ? "#FFE28A" : "#5A5A60"} em={on ? "#FFC84A" : undefined} emI={2.4} />
     <Box p={[0, 2.92, 0]} s={[0.4, 0.08, 0.4]} c="#F2F6FC" />
-    {on ? <pointLight position={[0, 2.45, 0]} intensity={4} distance={7} decay={1.5} color="#FFC870" /> : null}
+    {on ? <>
+      <pointLight position={[0, 2.45, 0]} intensity={4} distance={7} decay={1.5} color="#FFC870" />
+      <Halo p={[0, 2.72, 0]} s={1.6} c="#FFC870" o={0.6} /><Halo p={[0, 2.72, 0]} s={0.6} c="#FFE8B0" o={0.8} />
+      <mesh position={[0, 1.35, 0]}><coneGeometry args={[1.1, 2.7, 24, 1, true]} /><meshBasicMaterial color="#FFC870" transparent opacity={0.05} blending={THREE.AdditiveBlending} depthWrite={false} side={THREE.DoubleSide} /></mesh>
+    </> : null}
   </group>
 );
 
@@ -198,6 +206,7 @@ const House: React.FC<{ p: V3; ry: number; L: Look; tex: THREE.Texture; t: numbe
         {lit ? [-1, 1].map((sx) => <Box key={sx} p={[sx * (0.37 - cl * 0.18), 0, 0.03]} s={[0.04 + cl * 0.36, 0.86, 0.02]} map={curtain ?? L.curtain} em="#FF8A50" emI={cl * 0.35} shadow={false} />) : null}
         <Box p={[0, 0, 0.05]} s={[0.04, 0.9, 0.02]} c="#EDE6D8" shadow={false} /><Box p={[0, 0, 0.05]} s={[0.78, 0.04, 0.02]} c="#EDE6D8" shadow={false} />
         <Box p={[0, -0.5, 0.06]} s={[0.92, 0.08, 0.16]} c="#F2F6FC" />
+        {lit ? <Halo p={[0, 0, 0.25]} s={1.5} c="#FFB060" o={cl > 0.5 ? 0.22 : 0.4} /> : null}
       </group>
     );
   };
@@ -208,10 +217,17 @@ const House: React.FC<{ p: V3; ry: number; L: Look; tex: THREE.Texture; t: numbe
       {[-1, 1].map((k) => <Box key={k} p={[k * w * 0.26, h + 0.55, 0]} s={[w * 0.58, 0.16, d + 0.4]} c="#F2F6FC" r={[0, 0, -k * 0.62]} />)}
       <Box p={[0, h + 0.4, 0]} s={[w * 0.7, 0.8, d - 0.1]} map={tex} />
       <Box p={[w * 0.25, h + 1.1, -0.4]} s={[0.36, 0.9, 0.36]} c="#6A4A3A" /><Box p={[w * 0.25, h + 1.58, -0.4]} s={[0.42, 0.08, 0.42]} c="#F2F6FC" />
+      {lit ? Array.from({ length: 6 }, (_, i) => { const a = ((t * 0.25 + i / 6 + random(`sm${p[2]}`)) % 1); return (
+        <mesh key={`sm${i}`} position={[w * 0.25 + Math.sin(a * 5 + i) * 0.15 + a * 0.6, h + 1.7 + a * 2.4, -0.4]} scale={0.18 + a * 0.45}>
+          <sphereGeometry args={[1, 10, 8]} /><meshStandardMaterial color="#8A90A4" transparent opacity={0.28 * (1 - a)} depthWrite={false} roughness={1} />
+        </mesh>); }) : null}
+      {Array.from({ length: Math.round(w / 0.22) }, (_, i) => { const len = 0.08 + random(`ic${p[2]}${i}`) * 0.28; return (
+        <mesh key={`ic${i}`} position={[-w / 2 + 0.11 + i * 0.22, h - len / 2, d / 2 + 0.04]} rotation={[PI, 0, 0]}><coneGeometry args={[0.03, len, 5]} /><meshStandardMaterial color="#DCEAFF" roughness={0.15} metalness={0.1} emissive="#3A5A8A" emissiveIntensity={0.3} /></mesh>); })}
       {/* door + porch light */}
       <Box p={[0, 1.0, d / 2 + 0.005]} s={[0.96, 2.06, 0.02]} c="#05060A" shadow={false} />
       <group position={[-0.45, 0, d / 2 + 0.02]} rotation={[0, door * 1.3, 0]}><Box p={[0.45, 1.0, 0]} s={[0.9, 2.0, 0.07]} c="#4A2E1E" /><Box p={[0.78, 1.0, 0.05]} s={[0.06, 0.06, 0.04]} c="#D8B040" /></group>
       <Box p={[0.75, 2.25, d / 2 + 0.05]} s={[0.14, 0.18, 0.1]} c={lit ? "#FFE8A8" : "#3A3A40"} em={lit ? "#FFC870" : undefined} emI={2} />
+      {lit ? <Halo p={[0.75, 2.25, d / 2 + 0.15]} s={0.7} c="#FFC870" o={0.6} /> : null}
       {porch ? <Box p={[0, 0.06, d / 2 + 0.4]} s={[1.4, 0.12, 0.8]} c="#E8EEF6" /> : null}
       {win(-w * 0.3, 1.5, 0)}{win(w * 0.3, 1.5, 1)}{win(-w * 0.3, 3.4, 2)}{win(w * 0.3, 3.4, 3)}
       {sign ? <Panel p={[0, 2.65, d / 2 + 0.06]} s={[1.7, 0.42]} map={sign} /> : null}
@@ -240,7 +256,7 @@ const Street: React.FC<{ t: number; f: number; L: Look; mood: Mood }> = ({ t, f,
   const run = ramp(t, T.harlow + 0.5, T.harlow + 2.6);
   return (
     <group>
-      <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0, -14]} receiveShadow><planeGeometry args={[80, 90]} /><meshStandardMaterial map={L.snow} roughness={1} /></mesh>
+      <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0, -14]} receiveShadow><planeGeometry args={[80, 90]} /><meshStandardMaterial map={L.snow} roughness={0.55} /></mesh>
       {LEFT_Z.map((z, i) => <House key={`l${i}`} p={[-4.5, 0, z]} ry={PI / 2} L={L} t={t} f={f} tex={[L.siding, L.sidingR, L.sidingW, L.sidingG][i % 4]}
         lit={!(dawn && z === HARLOW)} porch={z !== HARLOW} door={z === LOCK ? doorLock : dawn && z === HARLOW ? 1 : 0} curtain={i % 2 ? L.curtainG : L.curtain}
         closeAt={[0, 1, 2, 3].map((k) => closeStreet(i, k))} />)}
@@ -275,7 +291,8 @@ const Street: React.FC<{ t: number; f: number; L: Look; mood: Mood }> = ({ t, f,
         <mesh position={[0, 13.3, 2.6]} rotation={[0, PI / 4, 0]}><coneGeometry args={[1.9, 2.6, 4]} /><meshStandardMaterial color="#E8EEF6" /></mesh>
         <Box p={[0, 15.2, 2.6]} s={[0.12, 1.2, 0.12]} c="#2A2A30" /><Box p={[0, 15.4, 2.6]} s={[0.6, 0.12, 0.12]} c="#2A2A30" />
         <Box p={[0, 1.3, 3.02]} s={[1.4, 2.6, 0.05]} c="#3A2418" />
-        {[[-2, 2.3], [2, 2.3]].map(([x, y], i) => <Box key={i} p={[x, y, 3.02]} s={[0.7, 1.6, 0.04]} c="#FFD890" em="#FFA850" emI={1.6} shadow={false} />)}
+        {[[-2, 2.3], [2, 2.3]].map(([x, y], i) => <group key={i}><Box p={[x, y, 3.02]} s={[0.7, 1.6, 0.04]} c="#FFD890" em="#FFA850" emI={1.6} shadow={false} /><Halo p={[x, y, 3.3]} s={2.4} c="#FFA850" o={0.35} /></group>)}
+        <Halo p={[0, 9.2, 3.9]} s={3.2} c="#FFD8A0" o={0.3} />
         <pointLight position={[0, 9.4, 5]} intensity={3} distance={8} color="#FFD8A0" />
       </group>
       {/* trees at the edges */}
@@ -310,7 +327,7 @@ const Field: React.FC<{ t: number; f: number; L: Look; mood: Mood }> = ({ t, f, 
   const shut = ease(ramp(t, T.forty + 0.6, T.forty + 1.6));
   return (
     <group>
-      <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0, -10]} receiveShadow><planeGeometry args={[90, 90]} /><meshStandardMaterial map={L.snow} roughness={1} /></mesh>
+      <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0, -10]} receiveShadow><planeGeometry args={[90, 90]} /><meshStandardMaterial map={L.snow} roughness={0.55} /></mesh>
       {[[-3, -16], [-1.2, -17.5], [1.6, -16.4], [3.6, -18], [5.5, -15], [-5.4, -14.5], [0.4, -20], [-7, -19], [7.5, -19.5]].map(([x, z], i) => <Pine key={i} p={[x, 0, z]} L={L} s={1.4 + (i % 3) * 0.2} />)}
       {past ? <>
         <Person p={[0.95, 0, 0.1]} ry={PI - 0.1} shirt={L.lady} pants={L.lady} face="shock" hair="mom" hairC="#6A3A22" skirt headRy={0.1} />
@@ -399,7 +416,7 @@ const Yard: React.FC<{ t: number; f: number; L: Look; mood: Mood; shot: number }
   return (
     <group>
       {day ? <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0, 0]} receiveShadow><planeGeometry args={[80, 80]} /><meshStandardMaterial map={L.grass} roughness={1} /></mesh>
-        : <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0, 0]} receiveShadow><planeGeometry args={[80, 80]} /><meshStandardMaterial map={L.snow} roughness={1} /></mesh>}
+        : <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0, 0]} receiveShadow><planeGeometry args={[80, 80]} /><meshStandardMaterial map={L.snow} roughness={0.55} /></mesh>}
       <House2 t={t} f={f} L={L} mood={mood} kidIn={(t >= T.sat && t < T.bark) || hook} ajar={day && t >= T.window ? ease(ramp(t, T.window + 0.2, T.window + 1.2)) : 0} />
       <Fence L={L} day={day} />
       {[[-6, 13], [-3, 14.5], [-0.5, 13.5], [2.5, 14.2], [5, 13], [7.5, 15], [-8, 15.5], [1, 17], [-4.5, 17.5], [4, 18]].map(([x, z], i) => <Pine key={i} p={[x, 0, z]} L={L} s={1.5 + (i % 3) * 0.25} />)}
@@ -573,7 +590,7 @@ const Lights: React.FC<{ mood: Mood; set: Set }> = ({ mood, set }) => {
       <fog attach="fog" args={m.fog as [string, number, number]} />
       <hemisphereLight args={m.hemi as [string, string, number]} />
       {outdoor && mood !== "morning" ? <directionalLight position={[-6, 12, -10]} intensity={mood === "dawn" ? 0.8 : 0.9} color={mood === "past" ? "#D8C8B0" : "#AAC0F0"} castShadow
-        shadow-mapSize={[2048, 2048]} shadow-camera-left={-20} shadow-camera-right={20} shadow-camera-top={25} shadow-camera-bottom={-25} shadow-camera-far={70} shadow-bias={-0.0005} /> : null}
+        shadow-mapSize={[4096, 4096]} shadow-camera-left={-20} shadow-camera-right={20} shadow-camera-top={25} shadow-camera-bottom={-25} shadow-camera-far={70} shadow-bias={-0.0005} /> : null}
       {mood === "morning" ? <directionalLight position={[8, 10, 10]} intensity={2.4} color="#FFE0B0" castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-14} shadow-camera-right={14} shadow-camera-top={14} shadow-camera-bottom={-14} shadow-camera-far={60} shadow-bias={-0.0005} /> : null}
     </>
   );
@@ -612,6 +629,7 @@ export const Scene: React.FC = () => {
         {sh.set === "hall" ? <Hall t={t} f={f} L={L} mood={mood} /> : null}
         {sh.set === "mom" ? <MomRoom t={t} L={L} /> : null}
       </group>
+      {snowing && sh.set !== "room" ? <Snowfall t={t * 0.8} c={[pos[0] + (look[0] - pos[0]) * 0.25, pos[1] - 1.6, pos[2] + (look[2] - pos[2]) * 0.25]} box={[3.2, 3.2, 3.2]} n={70} size={0.16} op={0.55} seed="near" /> : null}
       {snowing ? <Snowfall t={t} c={sc} box={sh.set === "room" ? [8, 5, 6] : [14, 9, 18]} zMax={sh.set === "room" ? -2.7 : undefined} n={sh.set === "room" ? 600 : 1500} /> : null}
     </ThreeCanvas>
   );

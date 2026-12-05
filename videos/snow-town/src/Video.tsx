@@ -11,6 +11,8 @@ export const Video: React.FC<{ captions: boolean }> = ({ captions }) => {
     <AbsoluteFill style={{ background: "#07090c" }}>
       <Scene />
       {/* cinematic vignette */}
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(40,60,110,0.18) 0%, rgba(0,0,0,0) 35%, rgba(0,0,0,0) 70%, rgba(10,14,30,0.35) 100%)", mixBlendMode: "multiply" }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, rgba(255,214,170,0.06) 0%, rgba(0,0,0,0) 55%)", mixBlendMode: "screen" }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 40%, rgba(0,0,0,0.6) 100%)" }} />
       <Overlay />
       {VIDEO.music && (

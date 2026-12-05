@@ -1,6 +1,8 @@
 import React, { createContext, useContext, useLayoutEffect, useMemo } from "react";
 import * as THREE from "three";
 import { useThree } from "@react-three/fiber";
+import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
+const HEAD_GEO = new RoundedBoxGeometry(0.42, 0.42, 0.42, 4, 0.09);
 import { random, Easing } from "remotion";
 import type { V3 } from "./story";
 
@@ -17,7 +19,7 @@ export const pixelTex = (seed: string, palette: string[], n = 16, repeat: [numbe
   const data = new Uint8Array(n * n * 4);
   for (let i = 0; i < n * n; i++) {
     const x = i % n, y = Math.floor(i / n);
-    const c = hex(fn?.(x, y) ?? palette[Math.floor(random(`${seed}${i}`) * palette.length)]);
+    const c = hex(fn?.(x, y) ?? palette[0]);
     data.set([c[0], c[1], c[2], 255], i * 4);
   }
   const t = new THREE.DataTexture(data, n, n, THREE.RGBAFormat);
@@ -122,7 +124,7 @@ export const Box: React.FC<{ p: V3; s: V3; c?: string; map?: THREE.Texture | nul
   const cast = useContext(CastCtx);
   return <mesh position={p} rotation={r} castShadow={(shadow ?? true) && cast} receiveShadow={cast}>
     <boxGeometry args={s} />
-    <meshStandardMaterial color={c} map={map ?? null} roughness={0.85} emissive={em ?? "#000000"} emissiveIntensity={em ? emI : 0} emissiveMap={emMap ?? null} transparent={o < 1} opacity={o} />
+    <meshStandardMaterial color={c} map={map ?? null} roughness={0.5} metalness={0} emissive={em ?? "#000000"} emissiveIntensity={em ? emI : 0} emissiveMap={emMap ?? null} transparent={o < 1} opacity={o} />
   </mesh>;
 };
 export const Panel: React.FC<{ p: V3; s: [number, number]; map: THREE.Texture; r?: V3; glow?: number; transparent?: boolean }> = ({ p, s, map, r, glow = 1, transparent }) => (
@@ -132,7 +134,7 @@ export const Panel: React.FC<{ p: V3; s: [number, number]; map: THREE.Texture; r
 export type Face = "neutral" | "happy" | "shock" | "sad" | "smug" | "grin" | "talk" | "sleep" | "focus" | "shy";
 export type Hair = "spiky" | "mom" | "dad" | "sis" | "cap" | "gran" | "bald" | "short" | "none";
 export const Head: React.FC<{ face: Face; skin?: string; hair: Hair; hairC?: string; blink?: number; mouthOpen?: number }> = ({ face, skin = "#F2D2B4", hair, hairC = "#5A3A22", blink = 0, mouthOpen = 0 }) => {
-  const S = 0.5, u = S / 8, z = S / 2 + 0.004;
+  const S = 0.42, u = S / 8, z = S / 2 + 0.004;
   const shut = face === "grin" || face === "sleep" || face === "shy";
   const wide = face === "shock" ? 1.35 : 1;
   const old = hair === "gran" || hair === "bald";
@@ -156,7 +158,7 @@ export const Head: React.FC<{ face: Face; skin?: string; hair: Hair; hairC?: str
     : <Box p={[0, -2.3 * u, z]} s={[2 * u, 0.45 * u, 0.01]} c="#7A2A2A" shadow={false} />;
   return (
     <group>
-      <Box p={[0, 0, 0]} s={[S, S, S]} c={skin} />
+      <mesh geometry={HEAD_GEO} castShadow={false} receiveShadow={false}><meshStandardMaterial color={skin} roughness={0.45} /></mesh>
       {face === "shy" ? <><Box p={[-2.6 * u, -1.0 * u, z]} s={[1.4 * u, 0.8 * u, 0.01]} c="#FF8A9A" shadow={false} /><Box p={[2.6 * u, -1.0 * u, z]} s={[1.4 * u, 0.8 * u, 0.01]} c="#FF8A9A" shadow={false} /></> : null}
       {hair === "spiky" ? <>
         <Box p={[0, S * 0.4, -0.02]} s={[S * 1.08, S * 0.26, S * 1.08]} c={hairC} />
@@ -198,15 +200,15 @@ export const Person: React.FC<P> = ({ p, ry = 0, s = 1, shirt, pants, face, hair
   legSwing = 0, legR, blink = 0, held, heldL, lean = 0, skirt, sit, beard = 0, mouthOpen = 0, belt }) => (
   <CastCtx.Provider value={false}><group position={p} rotation={[0, ry, 0]} scale={s}>
     <group rotation={[lean, 0, 0]}>
-      <group position={[-0.13, 0.6, 0]} rotation={[sit ? -Math.PI / 2 : legSwing, 0, 0]}><Box p={[0, -0.3, 0]} s={[0.24, 0.6, 0.24]} map={pants} /></group>
-      <group position={[0.13, 0.6, 0]} rotation={[sit ? -Math.PI / 2 : legR ?? -legSwing, 0, 0]}><Box p={[0, -0.3, 0]} s={[0.24, 0.6, 0.24]} map={pants} /></group>
+      <group position={[-0.125, 0.6, 0]} rotation={[sit ? -Math.PI / 2 : legSwing, 0, 0]}><Box p={[0, -0.3, 0]} s={[0.25, 0.6, 0.28]} map={pants} /></group>
+      <group position={[0.125, 0.6, 0]} rotation={[sit ? -Math.PI / 2 : legR ?? -legSwing, 0, 0]}><Box p={[0, -0.3, 0]} s={[0.25, 0.6, 0.28]} map={pants} /></group>
       {skirt ? <Box p={[0, 0.5, sit ? 0.12 : 0]} s={[0.58, 0.24, sit ? 0.5 : 0.34]} map={pants} /> : null}
       <group position={[0, 0.6, 0]}>
         <Box p={[0, 0.3, 0]} s={[0.5, 0.6, 0.28]} map={shirt} />
         {belt ? <Box p={[0, 0.06, 0]} s={[0.52, 0.08, 0.3]} c={belt} /> : null}
-        <group position={[-0.36, 0.55, 0]} rotation={[-armL, 0, -armLz]}><Box p={[0, -0.25, 0]} s={[0.2, 0.6, 0.2]} map={shirt} /><Box p={[0, -0.6, 0]} s={[0.18, 0.14, 0.18]} c={skin} /><group position={[0, -0.68, 0]}>{heldL}</group></group>
-        <group position={[0.36, 0.55, 0]} rotation={[-armR, 0, armRz]}><Box p={[0, -0.25, 0]} s={[0.2, 0.6, 0.2]} map={shirt} /><Box p={[0, -0.6, 0]} s={[0.18, 0.14, 0.18]} c={skin} /><group position={[0, -0.68, 0]}>{held}</group></group>
-        <group position={[0, 0.86, 0]} rotation={[headRx, headRy, 0]}>
+        <group position={[-0.375, 0.55, 0]} rotation={[-armL, 0, -armLz]}><Box p={[0, -0.2, 0]} s={[0.25, 0.5, 0.28]} map={shirt} /><Box p={[0, -0.53, 0]} s={[0.25, 0.16, 0.28]} c={skin} /><group position={[0, -0.68, 0]}>{heldL}</group></group>
+        <group position={[0.375, 0.55, 0]} rotation={[-armR, 0, armRz]}><Box p={[0, -0.2, 0]} s={[0.25, 0.5, 0.28]} map={shirt} /><Box p={[0, -0.53, 0]} s={[0.25, 0.16, 0.28]} c={skin} /><group position={[0, -0.68, 0]}>{held}</group></group>
+        <group position={[0, 0.83, 0]} rotation={[headRx, headRy, 0]}>
           <Head face={face} hair={hair} hairC={hairC} skin={skin} blink={blink} mouthOpen={mouthOpen} />
           {beard > 0 ? <group position={[0, -0.12, 0.2]}>
             <Box p={[0, 0, 0]} s={[0.46, 0.2, 0.12]} c="#F4F4F0" />
