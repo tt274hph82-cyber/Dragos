@@ -138,6 +138,7 @@ For story Reels (strange-history storytime, 2-3 min), use the engine's story mod
   - Check stills of every shot at its most zoomed frame before rendering.
 
 ## Other notes
+- **English channel name: "Saltbeard's Stories"** (the user chose it, Dec 2026; handle `@saltbeardstories`). The pirate mascot is called Saltbeard. Tagline: "STRANGE HISTORY. ALL TRUE."
 - **ElevenLabs models, for every project (new and old, any style):**
   - Voice: `eleven_v4`, with `output_format=mp3_44100_128` (128 kbps).
   - **Default narrator voice for all projects: "Austin – Deep, Raspy and Authentic"** (`Bj9UqZbhQsanLzgalpEG`), from the ElevenLabs voice library (US Southern, gravelly).
