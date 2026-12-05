@@ -10,6 +10,7 @@ import { PauseThumb } from './PauseThumb';
 import { PetThumb } from './PetThumb';
 import { ToonSheet } from './ToonSheet';
 import { LiveCover } from './LiveCover';
+import { RigTest } from './episodes/rig-test/RigTest';
 import { ChannelLogo, ChannelBanner } from './Channel';
 
 // Every episode gets two compositions: <Id> (the film) and <Id>Board (one frame per shot, at its key frame, for the
@@ -36,6 +37,7 @@ export const Root: React.FC = () => {
       <Composition id="PetThumb" component={PetThumb} durationInFrames={1} {...common} />
       <Composition id="ToonSheet" component={ToonSheet} durationInFrames={1} {...common} defaultProps={{ page: 'scene' as const }} />
       <Composition id="LiveCover" component={LiveCover} durationInFrames={180} fps={30} width={1080} height={1920} />
+      <Composition id="RigTest" component={RigTest} durationInFrames={360} fps={30} width={1080} height={1920} />
       <Composition id="SetCheck" component={SetCheck} durationInFrames={1} {...common} defaultProps={{ kind: 'street' as const }} />
     </>
   );
