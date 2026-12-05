@@ -38,6 +38,7 @@ Rules:
 - Preview sheet: composition `ToonSheet` (props `page`: scene, faces, poses).
 
 ## 3D "Who invented" Short (Three.js, toon silhouettes)
+- **The user prefers the 2D style of `toilet-en` (Dec 2026): keep that as the default for English Shorts; use this 3D look only when asked.**
 - Model: `videos/ice-cream-3d/` ("Who invented ice cream?", 129 s, 61 shots, George yt). `src/kit.tsx` = 3D toon silhouettes (`Toon`: black body, rim outline, white eyes/brows/teeth mouth, hands with fingers, gear hats) and the pirate PNG as a plane (`Pirate`, free-eye blink; PNGs preloaded before `ThreeCanvas` with `usePngPreload`); `sets-a/b.tsx` = 21 sets; `story.ts` = shot table cued with `wt(word, n)` (case-sensitive); `Overlay.tsx` = pop words, karaoke captions, flashes. Stills: `node scripts/stills.mjs out/x <frames>` + `scripts/sheet.py`; sound: cues from the library (`public/cues.json`) + `scripts/audio.py`. Full render ~55 min at concurrency 3.
 
 ## Cartoon explainer style
