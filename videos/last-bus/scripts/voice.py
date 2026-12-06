@@ -1,0 +1,46 @@
+"""Narration for "In this town, the last bus has one extra stop": Austin in the first person. One take per line (eleven_v4, 128 kbps), joined with a small gap, sped up a little
+(pitch kept), then every word re-timed with speech-to-text. Needs ELEVENLABS_API_KEY.
+    python3 scripts/voice.py   ->  public/audio/voice.wav, public/words.json (each word has "who" and "line")"""
+import json, os, subprocess, urllib.request, hashlib, pathlib, array, wave
+key = os.environ['ELEVENLABS_API_KEY']
+A = pathlib.Path('public/audio'); L = A / 'lines'; L.mkdir(parents=True, exist_ok=True)
+V = {'narrator': 'dW6g30MVBcS6wU5etRMx'}  # George yt (the user's own voice)
+SET = {'narrator': (0.45, 0.5, 1.02)}
+SCRIPT = [
+    ('narrator', "In this town, the last bus of the night has eleven stops. But on foggy nights, it makes one more. At the old bridge, where no road goes anymore."),
+    ('narrator', "The doors open. Nobody gets on. But the bus gets heavier."),
+    ('narrator', "My mom has one rule. If you're ever on that bus when it stops at the bridge, don't turn around. No matter what you hear."),
+    ('narrator', "Last winter, I missed my ride home. So I took the last bus. Just me and the driver. An old man with a kind face."),
+    ('narrator', "After stop eleven, the fog rolled in. The bus slowed down. And stopped. At the bridge."),
+    ('narrator', "The doors hissed open. Cold air. Nobody got on."),
+    ('narrator', "Then, behind me, one by one, the seats creaked. Like people sitting down. Something breathed on my neck."),
+    ('narrator', "In the mirror, the driver looked right at me. And he whispered, eyes front, kid. I've got you."),
+    ('narrator', "Ten minutes later, he stopped right outside my house. That's not even on the route. I ran inside."),
+    ('narrator', "At breakfast, I told my mom. She went pale. The last bus went off that bridge thirty years ago. She was the only one who got out."),
+    ('narrator', "She showed me the old newspaper. The driver was on the front page. Same kind face. Driver saves girl, goes back for the others."),
+    ('narrator', "I guess he's still going back for them."),
+]
+SR, GAP, TEMPO = 44100, 0.14, 1.17
+out, spans = array.array('h'), []
+for i, (who, text) in enumerate(SCRIPT):
+    st, sty, sp = SET[who]
+    body = {'text': text, 'model_id': 'eleven_v4', 'language_code': 'en', 'voice_settings': {'stability': st, 'similarity_boost': 0.8, 'style': sty, 'use_speaker_boost': True, 'speed': sp}}
+    f = L / (hashlib.sha1(json.dumps([V[who], body]).encode()).hexdigest()[:12] + '.mp3')
+    if not f.exists():
+        req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{V[who]}?output_format=mp3_44100_128", data=json.dumps(body).encode(), headers={'xi-api-key': key, 'Content-Type': 'application/json'})
+        f.write_bytes(urllib.request.urlopen(req, timeout=180).read())
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-af', f'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo={TEMPO}', '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'], capture_output=True, check=True).stdout
+    if i: out.extend([0] * int((GAP + (0.25 if who != SCRIPT[i - 1][0] else 0)) * SR))
+    a = len(out) / SR; out.extend(array.array('h', raw)); spans.append((a, len(out) / SR, who))
+with wave.open(str(A / 'voice.wav'), 'wb') as w:
+    w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(out.tobytes())
+d = json.loads(subprocess.run(['curl', '-s', 'https://api.elevenlabs.io/v1/speech-to-text', '-H', f'xi-api-key: {key}', '-F', 'model_id=scribe_v1', '-F', f'file=@{A / "voice.wav"}'], capture_output=True, text=True).stdout)
+words = []
+for x in d['words']:
+    if x['type'] != 'word': continue
+    li = next((k for k, s in enumerate(spans) if s[0] - 0.08 <= x['start'] < s[1] + 0.08), 0)
+    words.append({'w': x['text'], 's': round(x['start'], 2), 'e': round(x['end'], 2), 'who': spans[li][2], 'line': li})
+json.dump(words, open('public/words.json', 'w'))
+print(f'{len(out) / SR:.2f} s')
+for k, s in enumerate(spans): print(f'{k:2d} {s[0]:6.2f}-{s[1]:6.2f} {s[2]}')
+print(' '.join(f"{w['w']}@{w['s']}" for w in words))
