@@ -2,7 +2,7 @@
 import subprocess, sys
 N, STEP = 2670, 700
 parts = [(f"out/part{i}.mp4", i * STEP, min(N, (i + 1) * STEP) - 1) for i in range((N + STEP - 1) // STEP)]
-fixes = []  # (file, first frame, last frame) of re-rendered fix segments
+fixes = [("out/fix_885.mp4", 885, 935), ("out/fix_1850.mp4", 1850, 1900), ("out/fix_2260.mp4", 2260, 2360)]  # (file, first frame, last frame) of re-rendered fix segments
 segs, f = [], 0
 while f < N:
     fx = next((x for x in fixes if x[1] <= f <= x[2]), None)
@@ -15,6 +15,6 @@ files = sorted({s[0] for s in segs}); idx = {fn: i for i, fn in enumerate(files)
 fc = "".join(f"[{idx[s[0]]}:v]trim=start_frame={s[1]}:end_frame={s[2]+1},setpts=PTS-STARTPTS[v{i}];" for i, s in enumerate(segs))
 fc += "".join(f"[v{i}]" for i in range(len(segs))) + f"concat=n={len(segs)}:v=1:a=0,scale=1080:1920:flags=lanczos[v]"
 cmd = ["ffmpeg", "-v", "error", "-y"] + sum([["-i", fn] for fn in files], []) + ["-i", "public/audio/mix.mp3", "-filter_complex", fc,
-       "-map", "[v]", "-map", f"{len(files)}:a", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "libx264", "-crf", "17", "-preset", "slow",
+       "-map", "[v]", "-map", f"{len(files)}:a", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,volume=2.3dB,alimiter=limit=0.84:level=false", "-c:v", "libx264", "-crf", "17", "-preset", "slow",
        "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-t", str(N / 30), "-movflags", "+faststart", sys.argv[1]]
 print(segs); subprocess.run(cmd, check=True)
