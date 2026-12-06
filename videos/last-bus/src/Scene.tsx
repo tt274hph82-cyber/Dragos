@@ -166,6 +166,7 @@ const busOut = (t: number, set: string): { z: number; door: number; sink: number
     if (t >= T.open && t < T.mom) return { ...def, z: 24, door: ease(ramp(t, T.open + 0.1, T.open + 0.6)), sink: t >= T.heavier ? 0.22 * ease(ramp(t, T.heavier + 0.6, T.heavier + 1.6)) : 0, ghosts: t >= T.heavier + 0.9, brake: true };
     if (t >= T.after && t < T.fog) return { ...def, z: -4 + 9 * (t - T.after) };
     if (t >= T.fog && t < T.slowed) return { ...def, z: 6 + 7 * (t - T.fog) };
+    if (t >= T.slowed && t < T.stopped) return { ...def, z: 14 + 4 * Math.sin(Math.PI / 2 * ramp(t, T.slowed, T.stopped)), brake: true };
     if (t >= T.stopped && t < T.hiss) return { ...def, z: 24 - 6 * Math.pow(1 - ease(ramp(t, T.stopped, T.stopped + 1.2)), 2), brake: true };
     if (t >= T.nobody2 && t < T.behind) return { ...def, z: 24, door: 1, brake: true };
     if (t >= T.still) return { ...def, z: 12 + 5 * (t - T.still), ghosts: true };

@@ -86,11 +86,11 @@ export const SHOTS: Shot[] = [
   // 18. the fog rolled in
   s(T.fog, "road", "night", [[2, 5, -6], [1.6, 4.5, -3]], [[0, 0.5, 14], [0, 0.5, 16]], 52),
   // 19. the bus slowed down: through the windshield, the bridge comes out of the fog
-  s(T.slowed, "bus", "night", [[0.15, 1.75, 2.6], [0.15, 1.72, 3.2]], [[0.1, 1.4, 12], [0.1, 1.4, 12]], 46),
+  s(T.slowed, "road", "night", [[4.5, 4, 3], [4.2, 3.7, 5]], [[0, 0.8, 22], [0, 0.8, 22]], 46),
   // 20. and stopped at the bridge: low, at the wheel
   s(T.stopped, "road", "night", [[1.8, 0.35, 28], [1.6, 0.35, 27.5]], [[0, 0.9, 20], [0, 0.9, 20]], 48),
   // 21. the doors hissed open
-  s(T.hiss, "bus", "night", [[-0.1, 1.35, 3.0], [-0.2, 1.3, 3.2]], [[-1.2, 1.1, 4.1], [-1.2, 1.1, 4.1]], 42),
+  s(T.hiss, "bus", "night", [[0.3, 1.4, 2.5], [0.2, 1.38, 2.7]], [[-1.2, 1.1, 4.3], [-1.2, 1.1, 4.3]], 56),
   // 22. cold air: fog crawls down the aisle
   s(T.cold, "bus", "night", [[0, 0.35, -0.5], [0, 0.38, -0.2]], [[-0.2, 0.3, 4], [-0.2, 0.3, 4]], 52),
   // 23. nobody got on: from the fog outside, the lit empty doorway
@@ -102,7 +102,7 @@ export const SHOTS: Shot[] = [
   // 26. like people sitting down: a cushion sinks
   s(T.like, "bus", "night", [[0.2, 1.75, 2.05], [0.25, 1.7, 1.95]], [[0.72, 0.6, 0.55], [0.72, 0.6, 0.55]], 50),
   // 27. something breathed on my neck
-  s(T.breath, "bus", "night", [[-0.15, 1.6, 0.55], [-0.2, 1.58, 0.65]], [[-0.5, 1.3, 1.6], [-0.5, 1.3, 1.6]], 50),
+  s(T.breath, "bus", "night", [[0.75, 1.45, 1.75], [0.7, 1.43, 1.6]], [[-0.5, 1.25, 1.2], [-0.5, 1.25, 1.2]], 46),
   // 28. in the mirror, the driver looked right at me
   s(T.mirror, "bus", "night", [[-0.05, 1.95, 4.4], [-0.02, 1.96, 4.6]], [[0, 2.0, 5.25], [0, 2.0, 5.25]], 36),
   // 29. and he whispered
@@ -110,7 +110,7 @@ export const SHOTS: Shot[] = [
   // 30. eyes front, kid: the kid stares straight ahead
   s(T.eyes, "bus", "night", [[-0.4, 1.42, 2.6], [-0.42, 1.42, 2.5]], [[-0.5, 1.3, 1.6], [-0.5, 1.3, 1.6]], 46),
   // 31. I've got you: the driver's hands on the wheel, the door folds shut
-  s(T.gotyou, "bus", "night", [[0.25, 1.75, 3.55], [0.3, 1.72, 3.7]], [[0.7, 1.0, 4.95], [0.7, 1.0, 4.95]], 50),
+  s(T.gotyou, "bus", "night", [[-0.3, 1.7, 3.1], [-0.25, 1.68, 3.3]], [[0.7, 1.15, 4.6], [0.7, 1.15, 4.6]], 50),
   // 32. ten minutes later, he stopped right outside my house
   s(T.ten, "town", "night", [[3.5, 6, 20], [3, 5.5, 18]], [[-4, 0.5, 12], [-4, 0.5, 12]], 48),
   // 33. that's not even on the route
@@ -126,7 +126,7 @@ export const SHOTS: Shot[] = [
   // 38. thirty years ago: the river under the bridge
   s(T.thirty, "road", "past", [[9, -1.5, 29], [9.5, -1.3, 30.5]], [[0, -1.5, 47], [0, -1.2, 47]], 52),
   // 39. she was the only one who got out: a little girl on the bank
-  s(T.girl, "road", "past", [[-3.2, 1.2, 29.5], [-3.3, 1.15, 29.1]], [[-4.5, 0.6, 26.5], [-4.5, 0.6, 26.5]], 42),
+  s(T.girl, "road", "past", [[-6.2, 0.75, 30.2], [-6.0, 0.77, 29.8]], [[-4.5, 0.95, 26.5], [-4.5, 0.95, 26.5]], 40),
   // 40. she showed me the old newspaper
   s(T.paper, "kitchen", "morning", [[0.1, 2.0, 0.5], [0.1, 1.8, 0.4]], [[0, 0.8, 0], [0, 0.8, 0]], 44),
   // 41. the driver was on the front page

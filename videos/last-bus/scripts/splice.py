@@ -2,7 +2,7 @@
 import subprocess, sys
 N, STEP = 2707, 700
 parts = [(f"out/part{i}.mp4", i * STEP, min(N, (i + 1) * STEP) - 1) for i in range((N + STEP - 1) // STEP)]
-fixes = []  # (file, first frame, last frame) of re-rendered fix segments
+fixes = [("out/fix_1095.mp4",1095,1148),("out/fix_1214.mp4",1214,1277),("out/fix_1568.mp4",1568,1624),("out/fix_1804.mp4",1804,1832),("out/fix_2236.mp4",2236,2296)]  # (file, first frame, last frame) of re-rendered fix segments
 segs, f = [], 0
 while f < N:
     fx = next((x for x in fixes if x[1] <= f <= x[2]), None)
