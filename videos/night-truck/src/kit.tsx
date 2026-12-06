@@ -198,7 +198,6 @@ export const Head: React.FC<{ face: Face; skin?: string; hair: Hair; hairC?: str
       {hair === "paper" ? <>
         <Box p={[0, S * 0.66, 0]} s={[S * 1.04, S * 0.36, S * 0.5]} c="#F4F2F6" />
         <Box p={[0, S * 0.56, 0]} s={[S * 1.06, S * 0.08, S * 0.52]} c="#E040C0" em="#C020A0" emI={0.6} />
-        <Box p={[0, S * 0.1, -S * 0.36]} s={[S * 1.04, S * 0.5, S * 0.34]} c={hairC} />
       </> : null}
       {hair === "bald" ? <Box p={[0, S * 0.02, -S * 0.36]} s={[S * 1.04, S * 0.3, S * 0.36]} c="#E8E8EC" /> : null}
       {eye(-1)}{eye(1)}

@@ -229,7 +229,7 @@ const HeroHouse: React.FC<{ t: number; L: Look; night: boolean; morning: boolean
       <Box p={[-10.6, 3.32, -1.4]} s={[0.5, 0.14, 0.8]} c="#F4F0FA" />
       <Box p={[-10.95, 3.6, -1.4]} s={[0.1, 0.9, 1.25]} c="#3A2440" />
       <Box p={[-9.6, 3.3, -1.4]} s={[1.4, 0.12, 1.24]} map={L.blanket} />
-      {t >= T.last && t < T.peek ? <group position={[-10.55, 3.42, -1.4]} rotation={[-PI / 2, 0, -PI / 2]} scale={0.85}><Head face="neutral" hair="spiky" hairC="#3A2A1E" /></group> : null}
+      {t >= T.last && t < T.peek ? <group position={[-10.45, 3.42, -1.4]} rotation={[-PI / 2, 0, PI / 2]} scale={0.85}><Head face="neutral" hair="spiky" hairC="#3A2A1E" /></group> : null}
       <Box p={[-10.6, 2.85, -0.35]} s={[0.5, 0.5, 0.45]} c="#5A3A6A" />
       <group position={[-10.62, 3.18, -0.38]} rotation={[0, 0.94, 0]}>
         <Box p={[0, 0, 0]} s={[0.34, 0.16, 0.1]} c="#14101A" />
@@ -256,7 +256,7 @@ const HeroHouse: React.FC<{ t: number; L: Look; night: boolean; morning: boolean
 // ------------------------------------------------------------------ the truck (front toward +z) and its driver
 const Driver: React.FC<{ L: Look; t: number; p: V3; cone: boolean; smile: number; headRy?: number }> = ({ L, t, p, cone, smile, headRy = 0 }) => (
   <group>
-    <Person p={p} ry={-PI / 2} s={1.0} shirt={L.unif} pants={L.unifP} skin="#ECE4EE" hair="paper" hairC="#1E1626" face="creep" mouthOpen={smile} headRy={headRy}
+    <Person p={p} ry={-PI / 2} s={1.0} shirt={L.unif} pants={L.unifP} skin="#ECE4EE" hair="paper" hairC="#D8C8E8" face="creep" mouthOpen={smile} headRy={headRy}
       armR={cone ? 1.45 : 0.15} armL={0.1} held={cone ? <group rotation={[1.45, 0, 0]} position={[0, -0.02, 0.06]}><Cone L={L} s={1.0} /></group> : null} />
     <group position={p} rotation={[0, -PI / 2 + headRy, 0]}>
       {[-1, 1].map((k) => <Halo key={k} p={[k * 0.089, 1.445, 0.24]} s={0.16} c={NEON.pink} o={0.4 + 0.1 * Math.sin(t * 7)} />)}
