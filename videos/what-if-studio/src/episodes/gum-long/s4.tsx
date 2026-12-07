@@ -81,7 +81,7 @@ export const G137: S = ({ t }) => (   // "Speeches": a man gives a speech from a
   <g>
     <Plaza t={t} id="g137" />
     <rect x={760} y={620} width={400} height={240} fill="#6A3A2A" stroke={INK} strokeWidth={5} />
-    {[700, 1220].map((x) => <g key={x}><line x1={x} y1={300} x2={x} y2={860} stroke="#4A3A2A" strokeWidth={8} /><g transform={`translate(${x} 300) skewY(${Math.sin(t * 0.15) * 4})`}><rect x={0} y={0} width={60} height={100} fill="#2A8A4A" /><rect x={60} y={0} width={60} height={100} fill="#FFF" /><rect x={120} y={0} width={60} height={100} fill="#C83A3A" /></g></g>)}
+    {[700, 1220].map((x) => <g key={x}><line x1={x} y1={300} x2={x} y2={860} stroke="#4A3A2A" strokeWidth={8} /><g transform={`translate(${x} 300) skewY(${Math.sin(t * 0.15) * 4})`}><rect x={0} y={0} width={60} height={100} fill="#2A8A4A" /><rect x={60} y={0} width={60} height={100} fill="#FFF" /><circle cx={90} cy={50} r={15} fill="#9A6A2A" /><path d="M 78 58 Q 90 70 102 58" stroke="#2A8A4A" strokeWidth={4} fill="none" /><rect x={120} y={0} width={60} height={100} fill="#C83A3A" /></g></g>)}
     <Man who="official" x={960} floor={700} t={t} s={1.05} pose={pTalk(s(t))} face="talk" />
     {[300, 480, 1440, 1620].map((x, i) => <Man key={x} who="soldierMx" x={x} floor={920} t={t} s={1.1} dir={x < 960 ? 1 : -1} pose={pStand(s(t), `sp${i}`)} face="sad" />)}
   </g>
@@ -149,9 +149,9 @@ export const G145: S = ({ t }) => (   // "1847": a camp at Cerro Gordo
   <g>
     <Camp t={t} id="g145" />
     {[300, 640, 1300, 1640].map((x, i) => <Tent key={x} x={x} base={820 + (i % 2) * 30} s={1.1} />)}
-    <line x1={960} y1={340} x2={960} y2={800} stroke="#4A3A2A" strokeWidth={8} /><g transform={`translate(960 340) skewY(${Math.sin(t * 0.15) * 4})`}><rect width={60} height={100} fill="#2A8A4A" /><rect x={60} width={60} height={100} fill="#FFF" /><rect x={120} width={60} height={100} fill="#C83A3A" /></g>
+    <line x1={960} y1={340} x2={960} y2={800} stroke="#4A3A2A" strokeWidth={8} /><g transform={`translate(960 340) skewY(${Math.sin(t * 0.15) * 4})`}><rect width={60} height={100} fill="#2A8A4A" /><rect x={60} width={60} height={100} fill="#FFF" /><circle cx={90} cy={50} r={15} fill="#9A6A2A" /><path d="M 78 58 Q 90 70 102 58" stroke="#2A8A4A" strokeWidth={4} fill="none" /><rect x={120} width={60} height={100} fill="#C83A3A" /></g>
     <Year t={t} y="1847" x={480} yy={240} s={110} />
-    <Label t={t - 6} x={480} y={330} text="CERRO GORDO" s={44} />
+    <Label t={t - 6} x={480} y={430} text="CERRO GORDO" s={44} />
   </g>
 );
 export const G146: S = ({ t }) => (   // "roast chicken": Santa Anna eats at a table, his fake leg beside him

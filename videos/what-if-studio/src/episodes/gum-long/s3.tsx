@@ -535,7 +535,7 @@ export const G130: S = ({ t }) => (   // "In 1838": Veracruz harbor, French wars
     {[700, 1300].map((x, i) => <g key={x}><Ship x={x} base={680 + i * 60} s={0.9 + i * 0.2} t={t} />{(t + i * 15) % 30 < 6 ? <circle cx={x - 220} cy={640 + i * 60} r={40 + ((t + i * 15) % 30) * 10} fill="#E8E0D0" opacity={0.6} filter="url(#gsB6)" /> : null}<path d={`M ${x - 200} 20 l 30 -10 l 0 60 Z`} fill="none" /></g>)}
     {[1300].map((x) => <g key={x}><rect x={x + 10} y={260} width={90} height={60} fill="#3A5AA8" /><rect x={x + 40} y={260} width={30} height={60} fill="#FFF" /><rect x={x + 70} y={260} width={30} height={60} fill="#C83A3A" /></g>)}
     <Year t={t} y="1838" x={400} yy={240} s={110} />
-    <Label t={t - 6} x={400} y={340} text="VERACRUZ" s={44} />
+    <Label t={t - 6} x={400} y={430} text="VERACRUZ" s={44} />
   </g>
 );
 export const G131: S = ({ t }) => (   // "Pastry War": a wrecked French bakery, a crying baker
