@@ -242,7 +242,7 @@ export const Helix: React.FC<{ x: number; y: number; t: number; h?: number; k?: 
 );
 export const Kettle: React.FC<{ x: number; y: number; s?: number; t: number; goo?: string; fire?: boolean }> = ({ x, y, s = 1, t, goo = SAP, fire = true }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
-    {fire ? <Flame x={0} y={70} t={t} s={1.2} /> : null}
+    {fire ? <g><rect x={-120} y={150} width={240} height={26} rx={12} fill="#4A2E1C" transform="rotate(8)" /><rect x={-120} y={150} width={240} height={26} rx={12} fill="#5A3A22" transform="rotate(-8)" /><Flame x={0} y={160} t={t} s={0.75} /></g> : null}
     <path d="M -150 -60 Q -160 60 -100 80 L 100 80 Q 160 60 150 -60 Z" fill="#2A2A30" stroke={INK} strokeWidth={6} />
     <ellipse cx={0} cy={-60} rx={150} ry={30} fill={goo} stroke={INK} strokeWidth={6} />
     {[0, 1, 2, 3].map((i) => { const k = ((t + i * 9) % 36) / 36; return <circle key={i} cx={-70 + i * 46} cy={-62 - k * 26} r={8 + k * 10} fill="none" stroke="#FFF" strokeWidth={3} opacity={(1 - k) * 0.6} />; })}
