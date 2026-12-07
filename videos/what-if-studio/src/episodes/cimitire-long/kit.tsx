@@ -81,12 +81,12 @@ export const Label: React.FC<{ t: number; x: number; y: number; text: string; c?
   return <g transform={`translate(${x} ${y}) scale(${k})`}><rect x={-w / 2} y={-s * 0.95} width={w} height={s * 1.45} rx={8} fill={bg} opacity={0.88} stroke={P.ochre} strokeWidth={3} /><text y={0} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={s} fill={c} letterSpacing={2}>{text}</text></g>;
 };
 /** A big number that counts up with a punch on landing. */
-export const Count: React.FC<{ t: number; to: number; dur?: number; x?: number; y?: number; s?: number; c?: string; pre?: string; post?: string; sub?: string }> = ({ t, to, dur = 24, x = 960, y = 420, s = 190, c = GOLD, pre = '', post = '', sub }) => {
+export const Count: React.FC<{ t: number; to: number; dur?: number; x?: number; y?: number; s?: number; c?: string; pre?: string; post?: string; sub?: string; loc?: string }> = ({ t, to, dur = 24, x = 960, y = 420, s = 190, c = GOLD, pre = '', post = '', sub, loc = 'ro-RO' }) => {
   if (t < 0) return null;
   const v = Math.round(to * easeOut(clamp(t / dur))), land = t - dur, k = land >= 0 && land < 8 ? 1 + 0.12 * Math.sin((land / 8) * Math.PI) : 1;
   return (
     <g transform={`translate(${x} ${y}) scale(${k * popIn(t, 6)})`}>
-      <text textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={s} fill={c} stroke="#0B0B12" strokeWidth={s * 0.12} paintOrder="stroke">{pre}{v.toLocaleString('ro-RO')}{post}</text>
+      <text textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={s} fill={c} stroke="#0B0B12" strokeWidth={s * 0.12} paintOrder="stroke">{pre}{v.toLocaleString(loc)}{post}</text>
       {sub ? <text y={s * 0.55} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={s * 0.3} fill={BONE} stroke="#0B0B12" strokeWidth={8} paintOrder="stroke" letterSpacing={4}>{sub}</text> : null}
     </g>
   );

@@ -1,7 +1,7 @@
 import React from 'react';
 import { random } from 'remotion';
 import { FONT } from '../../engine';
-import { LW, LH, T, Head, scr, P, GOLD, RED, BONE, BLUE, GREEN, Fill, Back, Hills, Skyline, Fog, Label, Count, Slab, CalPage, PinMap, Candle, Bubble as Speech, XOut, popIn, clamp, lerp, easeOut, INK, LGrade } from '../cimitire-long/kit';
+import { LW, LH, T, Head, scr, P, GOLD, RED, BONE, BLUE, GREEN, Fill, Back, Hills, Skyline, Fog, Label, Count as CountRo, Slab, CalPage, PinMap, Candle, Bubble as Speech, XOut, popIn, clamp, lerp, easeOut, INK, LGrade } from '../cimitire-long/kit';
 import { Coin, Flame, Pot, Jar, Germ, Lantern, Bush, Rock } from '../toilet-long/kit';
 import { Toon, ToonRow } from '../sil-kit';
 import { Rig, Pose, Look, stand, walk, run, sneak, bend, sitPose, mix, ease, eout, settle, backOut, STAND_H } from './rig';
@@ -11,7 +11,7 @@ import words from './words.json';
 // y ~930, key content between y 110 and 840), rigged silhouettes (rig.tsx) that walk, bend, sit and gesture with
 // planted feet, colour only on gear and on the gum (pink). Shots get `t` in frames; the rig wants seconds (t / 30).
 
-export { LW, LH, T, Head, scr, P, GOLD, RED, BONE, BLUE, GREEN, Fill, Back, Hills, Skyline, Fog, Label, Count, Slab, CalPage, PinMap, Candle, Speech, XOut, popIn, clamp, lerp, easeOut, INK, LGrade };
+export { LW, LH, T, Head, scr, P, GOLD, RED, BONE, BLUE, GREEN, Fill, Back, Hills, Skyline, Fog, Label, Slab, CalPage, PinMap, Candle, Speech, XOut, popIn, clamp, lerp, easeOut, INK, LGrade };
 export { Coin, Flame, Pot, Jar, Germ, Lantern, Bush, Rock, Toon, ToonRow, Rig, stand, walk, run, sneak, bend, sitPose, mix, ease, eout, settle, backOut, STAND_H };
 export type { Pose, Look };
 
@@ -172,6 +172,7 @@ export const Check: React.FC<{ t: number; x: number; y: number; s?: number; c?: 
 export const Cross: React.FC<{ t: number; x: number; y: number; s?: number }> = ({ t, x, y, s = 1 }) => (t < 0 ? null :
   <g transform={`translate(${x} ${y}) scale(${s * popIn(t, 6)})`}><circle r={54} fill="#1A0E0E" stroke={RED} strokeWidth={8} /><path d="M -24 -24 L 24 24 M 24 -24 L -24 24" stroke={RED} strokeWidth={14} strokeLinecap="round" /></g>);
 export const Year: React.FC<{ t: number; y: string; x?: number; yy?: number; c?: string; s?: number }> = ({ t, y, x = 960, yy = 250, c = GOLD, s = 150 }) => <T x={x} y={yy} s={s} c={c} k={popIn(t, 7)}>{y}</T>;
+export const Count: React.FC<React.ComponentProps<typeof CountRo>> = (p) => <CountRo loc="en-US" {...p} />;
 export const Ticker: React.FC<{ t: number; to: number; dur?: number; x?: number; y?: number; s?: number; c?: string; pre?: string; post?: string; sub?: string }> = (p) => <Count {...p} />;
 export const Ripple: React.FC<{ t: number; y: number; c?: string; o?: number; w?: number }> = ({ t, y, c = '#8AB8C8', o = 0.45, w = 4 }) => <g opacity={o}>{Array.from({ length: 9 }, (_, i) => <path key={i} d={`M ${((i * 260 + t * 3) % 2400) - 300} ${y + (i % 3) * 26} q 50 -10 100 0 t 100 0`} stroke={c} strokeWidth={w} fill="none" />)}</g>;
 export const Reeds: React.FC<{ x: number; base: number; n?: number; s?: number; t: number; c?: string }> = ({ x, base, n = 9, s = 1, t, c = '#1E2A1E' }) => (
