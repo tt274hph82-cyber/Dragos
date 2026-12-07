@@ -313,7 +313,7 @@ export const G352: S = ({ t }) => (   // Singapore skyline at night
 export const G353: S = ({ t }) => (   // a stern official slams a desk: ENOUGH
   <g>
     <Bg id="g353" a="#2A2A3A" b="#0A0A12" />
-    <rect x={260} y={140} width={300} height={200} fill="#C83A3A" /><rect x={260} y={240} width={300} height={100} fill="#FFF" />
+    <rect x={260} y={140} width={300} height={200} fill="#C83A3A" /><rect x={260} y={240} width={300} height={100} fill="#FFF" /><circle cx={318} cy={190} r={32} fill="#FFF" /><circle cx={332} cy={190} r={30} fill="#C83A3A" />{[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={362 + Math.cos(-1.57 + i * 1.2566) * 20} cy={190 + Math.sin(-1.57 + i * 1.2566) * 20} r={6} fill="#FFF" />)}
     <Desk x={960} y={760} w={900} />
     <Man who="official" x={960} floor={980} t={t} s={1.7} pose={(() => { const k = Math.abs(Math.sin(clamp(t / 12) * Math.PI)); const p = pStand(s(t)); p.ar = [lerp(2.2, 1.0, 1 - k), 0.3]; p.lean = 0.2; return p; })()} face="angry" />
     {t > 10 && t < 22 ? <T x={1400} y={600} s={70} c={GOLD}>BAM!</T> : null}
