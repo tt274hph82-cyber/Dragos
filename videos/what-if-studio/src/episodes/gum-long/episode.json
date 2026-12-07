@@ -1,0 +1,5496 @@
+{
+ "id": "GumLong",
+ "slug": "gum-long",
+ "topic": "Who invented chewing gum? English 16:9 long documentary (~14 min) in the gum-en / toilet-en style, George yt [angry] street talk, no mascot, rigged toon silhouettes that move naturally",
+ "title": [
+  "WHO INVENTED",
+  "CHEWING GUM?"
+ ],
+ "accent": "CHEWING GUM?",
+ "lead": 1.0,
+ "tail": 2.0,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "en",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true
+  }
+ },
+ "voice_tempo": 1.12,
+ "voice_note": "voiced in two takes (gum-long-p1, gum-long-p2, joined with 0.35 s), atempo 1.12 applied to voice.wav and words.json",
+ "script": [
+  {
+   "beat": "hook",
+   "text": "[angry] Denmark. Five thousand seven hundred years ago. A girl sits by the water, chewin' on a black lump of birch tar. She's done with it. She spits it out in the mud."
+  },
+  {
+   "beat": "hook",
+   "text": "[angry] Thousands of years later, scientists pull that same lump out of the ground. And in 2019, from that one little piece of gum, they read her whole DNA. Every gene."
+  },
+  {
+   "beat": "hook",
+   "text": "[angry] Blue eyes. Dark skin. Dark hair. They even know her last meal: duck and hazelnuts. They gave her a name. Lola."
+  },
+  {
+   "beat": "hook",
+   "text": "[angry] No grave. No bones. Nobody ever wrote her name down. Just a piece of gum. That's for real!"
+  },
+  {
+   "beat": "title",
+   "text": "[angry] So who invented chewing gum? Buddy, buckle up. 'Cause this story's got a Stone Age girl, a sultan's palace, a general who threw a funeral for his own leg, a guy who almost dumped the whole thing in a river, a soap salesman, and an accountant who blew the first bubble."
+  },
+  {
+   "beat": "title",
+   "text": "[angry] Let's go."
+  },
+  {
+   "beat": "stone",
+   "text": "[angry] First thing you gotta know: the oldest gum ain't candy. It's glue."
+  },
+  {
+   "beat": "stone",
+   "text": "[angry] Way back, people needed to stick a stone blade onto a wooden handle. So they took birch bark, heated it up, and out comes this black, sticky tar. The super glue of the Stone Age."
+  },
+  {
+   "beat": "stone",
+   "text": "[angry] And get this: even the Neanderthals knew the trick. Scientists found birch tar on their tools that's about two hundred thousand years old."
+  },
+  {
+   "beat": "stone",
+   "text": "[angry] Problem is, when the tar cools down, it goes hard as a rock. So how do you soften it up again? You chew it."
+  },
+  {
+   "beat": "stone",
+   "text": "[angry] And while you're chewin', hey, it kinda feels good. Some experts think it even helped with a toothache, 'cause birch tar fights germs."
+  },
+  {
+   "beat": "stone",
+   "text": "[angry] In Finland, in 2007, a student digs up a lump of birch tar, about five thousand years old. And right there in the tar, a set of tooth marks. Somebody chewed it, and left their bite behind."
+  },
+  {
+   "beat": "stone",
+   "text": "[angry] And on the west coast of Sweden, there's lumps even older. About ten thousand years. Scientists pulled DNA out of those too. Three different people. And from the size of the bite marks? Most likely, kids. Teenagers."
+  },
+  {
+   "beat": "stone",
+   "text": "[angry] So the first gum chewers in history? Bored teenagers. Some things never change."
+  },
+  {
+   "beat": "greek",
+   "text": "[angry] Now jump to ancient Greece."
+  },
+  {
+   "beat": "greek",
+   "text": "[angry] On the island of Chios, there's a little tree called the mastic tree. You cut the bark, and it cries these clear tears of resin. They dry in the sun like little crystals."
+  },
+  {
+   "beat": "greek",
+   "text": "[angry] The Greeks chewed that resin to clean their teeth and sweeten their breath. A famous Greek doctor even wrote it down as medicine."
+  },
+  {
+   "beat": "greek",
+   "text": "[angry] And here's a fun one. That resin, and the old Greek word for gnashin' your teeth, come from the same root. That's why today, chewin' your food is called masticating. Yeah. You learned somethin'."
+  },
+  {
+   "beat": "greek",
+   "text": "[angry] Centuries later, the Ottoman sultans loved mastic so much, the story goes, it was worth its weight in gold. And stealin' it from the trees? That could cost you a lot more than a fine."
+  },
+  {
+   "beat": "maya",
+   "text": "[angry] Meanwhile, on the other side of the world, in the jungles of Mexico and Central America, the Maya are cuttin' zigzags into a tree called the sapodilla. Out runs a milky white sap. They boil it down, and they chew it. That's chicle."
+  },
+  {
+   "beat": "maya",
+   "text": "[angry] The Aztecs chewed it too. But with rules. According to historians, kids and young single women could chew in public. Married women? Only at home. And a grown man chewin' in public? People thought that was real rude."
+  },
+  {
+   "beat": "maya",
+   "text": "[angry] Picture that. You walk through the market, jaw goin', and the whole street's lookin' at you like you just burped at a funeral."
+  },
+  {
+   "beat": "maya",
+   "text": "[angry] Up north, the native peoples of New England chewed the resin of spruce trees. And when the Europeans showed up, they picked up the habit."
+  },
+  {
+   "beat": "spruce",
+   "text": "[angry] Now, America. 1848. A young guy in Maine named John Curtis has an idea."
+  },
+  {
+   "beat": "spruce",
+   "text": "[angry] He and his dad scrape spruce sap off the trees, boil it in a big kettle on the stove, cut it into little sticks, wrap 'em in paper, and sell 'em. State of Maine Pure Spruce Gum."
+  },
+  {
+   "beat": "spruce",
+   "text": "[angry] It's often called the first gum ever sold in a store. And people bought it. Within a few years, the Curtis family had a whole factory, with around two hundred workers."
+  },
+  {
+   "beat": "spruce",
+   "text": "[angry] Problem? Spruce gum tasted like, well, a tree. Bitter. Piney. Like chewin' on a Christmas tree. So they started makin' gum out of paraffin wax, with sugar and flavor."
+  },
+  {
+   "beat": "spruce",
+   "text": "[angry] Better. But still not great. Wax gum crumbled in your mouth. America needed somethin' better. And it was about to come from the strangest guy you could imagine."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] Meet Antonio L\u00f3pez de Santa Anna. Mexican general. President of Mexico. Not once. Not twice. Around eleven times."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] Yeah. That guy. The guy from the Alamo. In 1836, his army stormed the old mission in Texas."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] Now, Santa Anna had a thing about his leg. In 1838 he's fightin' the French, in what folks call the Pastry War. A war that started partly over a French baker's wrecked shop. Real thing."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] A cannonball smashes his leg, and the doctors cut it off."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] And what does Santa Anna do? He gives his leg a state funeral. A parade. Speeches. Cannons. A fancy monument in Mexico City. For a leg."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] A couple years later, the people get fed up with him. An angry mob digs up the leg, and drags it through the streets."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] And it gets better. He gets a fake leg, made of cork and wood. In 1847, at the battle of Cerro Gordo, he's sittin' down to lunch, roast chicken, when American soldiers from Illinois charge his camp. He jumps on a horse and runs. And he leaves the leg behind."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] The soldiers took it home. It's still sittin' in a museum in Illinois today. People in Mexico have asked for it back. Illinois said nope."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] You can't make this stuff up."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] So by the 1860s, Santa Anna's lost the wars, lost Texas, lost the leg, twice, and he's been kicked out of Mexico. And where does he end up? Staten Island, New York."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] Old. Broke. And plannin' a comeback. He wants to raise money, build an army, and take Mexico back."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] And what did he bring with him from home? The story goes, a big load of chicle. The Maya tree sap."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] His idea? America's got carriages, railroads, factories. Everybody needs rubber. Real rubber is expensive. Chicle is cheap. Turn chicle into rubber, sell it, get rich, buy an army."
+  },
+  {
+   "beat": "santa",
+   "text": "[angry] So he needs an inventor. And the guy he finds is a photographer and tinkerer from Staten Island, named Thomas Adams."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] Adams buys the chicle. About a ton of it, the story goes. And he gets to work."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] He mixes it with real rubber. He boils it, he bakes it, he stretches it. He tries makin' carriage tires. Toys. Masks. Rain boots."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] And every single thing fails. The chicle won't hold. It's too soft, it cracks, it stinks. A whole year. Nothin'."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] Santa Anna? He gives up, packs his bags, and heads back south. And Adams is stuck with a warehouse full of jungle goo."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] The story goes, he was ready to dump the whole pile in the river."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] And then one day, he walks into a drugstore. And at the counter, there's a little girl buyin' a penny's worth of chewing gum. The wax kind."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] And Adams remembers somethin'. That old general? He was always chewin' this stuff. The Maya chewed it for a thousand years."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] And it hits him like a brick. Don't drive on it. Chew it!"
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] So he and his son roll the chicle into little balls in the kitchen. No flavor. No sugar. They wrap 'em in colored paper, and call it Adams New York Number One. A penny a piece."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] And the drugstore sells out."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] In 1871, Adams patents a machine to make gum. Then he adds licorice flavor and calls it Black Jack. You can still find Black Jack gum today. More than a hundred years later."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] Then he does somethin' nobody had done. He puts gum in machines on the train platforms of New York. Drop a coin, get a Tutti-Frutti. Some of the very first vending machines in the country."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] Adams gets rich. Like, real rich. His company becomes part of a giant called American Chicle."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] And Santa Anna? Back in Mexico. Old, half blind, and broke. He dies in 1876. He never made a single cent from chewing gum."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] The man who lost a war, a country and a leg, also lost the gum."
+  },
+  {
+   "beat": "adams",
+   "text": "[angry] Oh, and fun fact. The first American patent for chewing gum didn't go to Adams. It went to a dentist in Ohio, named William Semple, in 1869. A dentist. Think about that next time yours tells you to floss."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] So now gum is here. But it ain't king yet. For that, you need a salesman. And not just any salesman."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] Chicago. 1891. A twenty-nine-year-old guy named William Wrigley Junior shows up with thirty-two dollars in his pocket. And he sells soap."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] Scouring soap. Not exactly excitin'. So to get the stores to buy it, he throws in a free gift: baking powder."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] And guess what? The store owners don't care about the soap. They want the baking powder."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] So Wrigley says, fine. I'll sell baking powder. And as the free gift, he throws in two packs of chewing gum."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] And guess what happens again? Nobody cares about the baking powder. They want the gum."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] So Wrigley says, fine. I'll sell gum."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] In 1893 he puts out two flavors. Juicy Fruit, and Spearmint. Yeah. Those. They're still in the stores today."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] But Wrigley's real genius was advertising. He spent money like crazy. Posters, newspapers, billboards. Even a giant electric sign in Times Square."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] And then the big one. In 1915, he takes the phone books of America, and mails free gum to every single address. Over a million and a half homes. Four sticks each."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] A few years later, he does it again. Seven million this time."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] He even sent free gum to kids on their second birthday. Get 'em early, right?"
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] And it worked. Wrigley got so rich, he bought a baseball team, the Chicago Cubs. And a whole island off California. And their ballpark? Still called Wrigley Field."
+  },
+  {
+   "beat": "wrigley",
+   "text": "[angry] From thirty-two dollars and a box of soap, to your own island. Respect."
+  },
+  {
+   "beat": "bubble",
+   "text": "[angry] But there's one thing gum still can't do. Blow a bubble."
+  },
+  {
+   "beat": "bubble",
+   "text": "[angry] In 1906, a candy man named Frank Fleer tries. He calls it Blibber-Blubber. And it's a disaster. The bubbles pop all over your face, and it sticks like glue."
+  },
+  {
+   "beat": "bubble",
+   "text": "[angry] Then, in 1928, a twenty-three-year-old accountant at the Fleer company, named Walter Diemer, starts messin' around with gum recipes. On his lunch break. For fun."
+  },
+  {
+   "beat": "bubble",
+   "text": "[angry] An accountant, buddy. Not a chemist. A numbers guy."
+  },
+  {
+   "beat": "bubble",
+   "text": "[angry] One day, he gets a batch that stretches. And stretches. And doesn't stick. He blows a bubble. And it holds."
+  },
+  {
+   "beat": "bubble",
+   "text": "[angry] Now, why is bubble gum pink? 'Cause pink was the only food color he had on the shelf. That's it. That's the whole reason. Bubble gum is pink because of one accountant's shelf."
+  },
+  {
+   "beat": "bubble",
+   "text": "[angry] They called it Dubble Bubble. Diemer even taught the salesmen how to blow bubbles, so they could show the shop owners. The first batch sold out in a day, and it went on to make millions."
+  },
+  {
+   "beat": "bubble",
+   "text": "[angry] And Diemer? He never got a cent in royalties. He just said he was proud he made somethin' that made people happy."
+  },
+  {
+   "beat": "chicle",
+   "text": "[angry] But all this gum needed chicle. Tons and tons of it. And somebody had to go and get it."
+  },
+  {
+   "beat": "chicle",
+   "text": "[angry] They were called chicleros. Men who went deep into the jungles of Mexico, Guatemala and Belize, for months, in the rainy season."
+  },
+  {
+   "beat": "chicle",
+   "text": "[angry] They climbed the sapodilla trees with ropes and machetes, cut zigzags in the bark, and caught the sap in bags at the bottom. Then they boiled it over a fire into big heavy blocks."
+  },
+  {
+   "beat": "chicle",
+   "text": "[angry] Dangerous job. Falls from the trees. Snakes. Fever. And a nasty bug bite that could eat away part of your ear. Folks called it the chiclero's ulcer."
+  },
+  {
+   "beat": "chicle",
+   "text": "[angry] So every stick of gum back then? Some guy hangin' off a tree in the jungle, with a machete in his teeth, got it for you."
+  },
+  {
+   "beat": "war",
+   "text": "[angry] Then came the wars. In World War One, and again in World War Two, American soldiers got gum in their rations."
+  },
+  {
+   "beat": "war",
+   "text": "[angry] Why? Gum kept 'em calm. Kept 'em awake. Kept their mouths from goin' dry. And in a foxhole with no toothbrush, it helped clean their teeth."
+  },
+  {
+   "beat": "war",
+   "text": "[angry] Wrigley sent his famous brands to the troops. For the folks back home, he ran ads with nothin' but an empty wrapper. Remember this wrapper."
+  },
+  {
+   "beat": "war",
+   "text": "[angry] And all over Europe, kids ran after the American trucks yellin', Got any gum, chum? And the soldiers tossed it to 'em. For a lot of those kids, that was their first taste of America."
+  },
+  {
+   "beat": "plastic",
+   "text": "[angry] Now here's the twist. After the war, there just wasn't enough chicle for the whole world. So the companies did what companies do. They made it in a lab."
+  },
+  {
+   "beat": "plastic",
+   "text": "[angry] Today, most chewing gum is made from a gum base of synthetic rubbers and plastics. Kinda like the stuff in white glue and inner tubes."
+  },
+  {
+   "beat": "plastic",
+   "text": "[angry] Yeah. You heard that. Santa Anna wanted to turn chewing gum into tires. And a hundred years later, they turned tire stuff into chewing gum."
+  },
+  {
+   "beat": "plastic",
+   "text": "[angry] And no, if you swallow it, it doesn't stay in your belly for seven years. That's a myth. It goes right through you in a few days, like everything else. Just don't swallow a whole pack every day. Doctors have actually seen kids get blocked up that way."
+  },
+  {
+   "beat": "mess",
+   "text": "[angry] And then there's the mess."
+  },
+  {
+   "beat": "mess",
+   "text": "[angry] Gum doesn't rot. It sticks. On sidewalks. Under desks. Under seats. Cities spend a fortune scrapin' it off."
+  },
+  {
+   "beat": "mess",
+   "text": "[angry] In Seattle, there's a whole wall covered in gum, next to a market. Millions of pieces. In 2015, they cleaned it for the first time in about twenty years. They scraped off over a ton of gum. And folks started stickin' it back on right away."
+  },
+  {
+   "beat": "mess",
+   "text": "[angry] And Singapore? Singapore said, enough."
+  },
+  {
+   "beat": "mess",
+   "text": "[angry] Vandals were stickin' gum on the doors of the brand new subway trains. Gum on the sensors, the doors jam, the trains stop."
+  },
+  {
+   "beat": "mess",
+   "text": "[angry] So in 1992, Singapore banned it. You can't sell it. You can't import it. Even today, you can only get special gum, like nicotine gum, from a pharmacist."
+  },
+  {
+   "beat": "mess",
+   "text": "[angry] A whole country. No gum. That's for real."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] So who invented chewing gum? Nobody. And everybody."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] A Stone Age girl chewin' birch tar by the water. Greek doctors. The Maya. A guy in Maine boilin' spruce sap. A broke general with a fake leg. An inventor ready to give up. A soap salesman. And an accountant on his lunch break."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] And it all started with somebody chewin' somethin' they weren't supposed to eat."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] So next time you're done with your gum, put it in the bin. 'Cause who knows? Five thousand years from now, some scientist might dig it up, and read your whole life story from it."
+  },
+  {
+   "beat": "end",
+   "text": "[angry] Follow for more crazy stories from history. Peace!"
+  }
+ ],
+ "shots": [
+  {
+   "id": "G1",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "HOOK: a Stone Age girl at dusk by the water holds up a black tar lump, a glowing DNA helix rises from it; headline \"SHE SPAT OUT HER DNA\""
+  },
+  {
+   "id": "G2",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a misty Danish lagoon 5,700 years ago, reeds, a dugout canoe, a fire on the bank; year label"
+  },
+  {
+   "id": "G3",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: the girl on a log, jaw chewing, eyes on the water"
+  },
+  {
+   "id": "G4",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "macro: the black birch-tar lump in her fingers, tooth marks shining"
+  },
+  {
+   "id": "G5",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "she stands, spits; the lump arcs out"
+  },
+  {
+   "id": "G6",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the lump plops into the mud, ripples; mud closes over it"
+  },
+  {
+   "id": "G7",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "time-lapse cross-section: layers of mud stacking up over the lump, years counter racing"
+  },
+  {
+   "id": "G8",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "modern dig on a grey morning: grid strings, two scientists kneel, one lifts the lump with tweezers"
+  },
+  {
+   "id": "G9",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a lab: the lump in a glass dish under a lamp, a pipette over it, 2019 calendar"
+  },
+  {
+   "id": "G10",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "monitor close: DNA letters A C G T scrolling fast"
+  },
+  {
+   "id": "G11",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a glowing double helix spins up out of the lump in the dark"
+  },
+  {
+   "id": "G12",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the helix unspools into a wall of letters, EVERY GENE stamp"
+  },
+  {
+   "id": "G13",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a portrait builds: the girl's silhouette fills in, BLUE EYES tag with blue irises"
+  },
+  {
+   "id": "G14",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "DARK SKIN / DARK HAIR tags pin onto the portrait, a lab printer prints it"
+  },
+  {
+   "id": "G15",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a still life: a roast duck leg and cracked hazelnuts on a leaf, LAST MEAL tag"
+  },
+  {
+   "id": "G16",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a museum card slides in under a glass case: LOLA"
+  },
+  {
+   "id": "G17",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "an empty grassy hillside at dawn: no grave, no stone"
+  },
+  {
+   "id": "G18",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a blank scroll unrolls, a quill hovers, nothing written"
+  },
+  {
+   "id": "G19",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the lump alone on black velvet under a spotlight"
+  },
+  {
+   "id": "G20",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "THAT'S FOR REAL stamp slams on a file photo of the lump"
+  },
+  {
+   "id": "G21",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "TITLE: a giant pink bubble swells under a spotlight, WHO INVENTED CHEWING GUM?"
+  },
+  {
+   "id": "G22",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a red theatre curtain parts on a dark stage"
+  },
+  {
+   "id": "G23",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "lineup card 1: the Stone Age girl in a spotlight"
+  },
+  {
+   "id": "G24",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "lineup card 2: an Ottoman palace dome at night with lanterns"
+  },
+  {
+   "id": "G25",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "lineup card 3: a general with a peg leg salutes a coffin with a leg in it"
+  },
+  {
+   "id": "G26",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "lineup card 4: a man at a riverbank tipping a wheelbarrow"
+  },
+  {
+   "id": "G27",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "lineup card 5: a salesman opens a case of soap bars"
+  },
+  {
+   "id": "G28",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "lineup card 6: an accountant blows a huge pink bubble"
+  },
+  {
+   "id": "G29",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a wooden road sign \"START\" in a pine forest; the camera rushes past it"
+  },
+  {
+   "id": "G30",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "chapter card: THE STONE AGE, carved into a rock face"
+  },
+  {
+   "id": "G31",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a candy jar with a red X; next to it a pot of black glue gets a tick"
+  },
+  {
+   "id": "G32",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "GLUE: a stone blade dipped in black tar, a drip falls"
+  },
+  {
+   "id": "G33",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a Stone Age camp at noon, huts, a man knapping flint"
+  },
+  {
+   "id": "G34",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: hands press a flint blade into a split wooden handle, it slides off"
+  },
+  {
+   "id": "G35",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a woman peels curling birch bark off a white birch trunk"
+  },
+  {
+   "id": "G36",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "birch bark rolls in a clay pot buried in embers, smoke"
+  },
+  {
+   "id": "G37",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "black tar oozes out of the pot's bottom hole into a bowl"
+  },
+  {
+   "id": "G38",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the blade is glued on, he swings the finished axe and chops a log; SUPER GLUE tag"
+  },
+  {
+   "id": "G39",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a Neanderthal by a cave mouth, heavy brow, holding up a tool with black tar on it"
+  },
+  {
+   "id": "G40",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a museum drawer: flint tools with tar stains, a magnifier slides over"
+  },
+  {
+   "id": "G41",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "counter: 200,000 YEARS ticks up over a cave wall"
+  },
+  {
+   "id": "G42",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the tar on a stone cools: a hammer bangs it, CLANK, sparks"
+  },
+  {
+   "id": "G43",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a man puzzles at the hard tar lump, scratches his head"
+  },
+  {
+   "id": "G44",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "he pops it in his mouth and chews, eyes go wide; CHEW IT stamp"
+  },
+  {
+   "id": "G45",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "by a fire at night, a man leans back chewing, eyes half closed, content"
+  },
+  {
+   "id": "G46",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a man holding his swollen cheek, a throbbing tooth glow; chewing makes the glow fade"
+  },
+  {
+   "id": "G47",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "macro: cartoon germs flee from a black tar blob"
+  },
+  {
+   "id": "G48",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "map of Finland, a pin drops on Kierikki; 2007 label"
+  },
+  {
+   "id": "G49",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a young student in a trench with a trowel, rain jacket, finds something"
+  },
+  {
+   "id": "G50",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the lump in a gloved hand, 5,000 YEARS tag"
+  },
+  {
+   "id": "G51",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "macro: tooth marks in the tar, a white outline of a bite traces them"
+  },
+  {
+   "id": "G52",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a stone-age mouth bites (silhouette profile) and the same bite mark matches"
+  },
+  {
+   "id": "G53",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the west coast of Sweden: grey rocks, sea, gulls; HUSEBY KLEV label"
+  },
+  {
+   "id": "G54",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "three lumps on a lab tray, 10,000 YEARS counter"
+  },
+  {
+   "id": "G55",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a lab with a sequencing machine, a scientist inserts a sample"
+  },
+  {
+   "id": "G56",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "three DNA helix icons light up one by one with silhouettes beneath"
+  },
+  {
+   "id": "G57",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a ruler measures small bite marks"
+  },
+  {
+   "id": "G58",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "three Stone Age teenagers on a rock, chewing, slouched"
+  },
+  {
+   "id": "G59",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: one teenager blows... no, rolls her eyes and spits like a modern teen"
+  },
+  {
+   "id": "G60",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "split: Stone Age teen chewing next to a modern teen chewing on a phone, same pose"
+  },
+  {
+   "id": "G61",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "both teens shrug at the same time"
+  },
+  {
+   "id": "G62",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "chapter card: ANCIENT GREECE on a marble slab"
+  },
+  {
+   "id": "G63",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the island of Chios from a boat: white village, hills, sea"
+  },
+  {
+   "id": "G64",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a mastic tree in a grove, gnarled trunk, sun"
+  },
+  {
+   "id": "G65",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a farmer cuts the bark with a small blade, a clear drop forms"
+  },
+  {
+   "id": "G66",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "macro: clear resin tears run down the bark"
+  },
+  {
+   "id": "G67",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the tears dry on white dirt in the sun, sparkling crystals"
+  },
+  {
+   "id": "G68",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a Greek man in a toga chews and smiles, white teeth flash"
+  },
+  {
+   "id": "G69",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "his friend sniffs his breath, approving nod"
+  },
+  {
+   "id": "G70",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a Greek doctor writes on a scroll by lamplight: MASTIC = MEDICINE"
+  },
+  {
+   "id": "G71",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "word card: MASTIC with Greek letters"
+  },
+  {
+   "id": "G72",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a man gnashing his teeth angrily"
+  },
+  {
+   "id": "G73",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "word card: MASTICATE, an arrow from MASTIC"
+  },
+  {
+   "id": "G74",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a classroom chalkboard: MASTICATING underlined, a gold star"
+  },
+  {
+   "id": "G75",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "an Ottoman palace at night, domes, minarets, lanterns"
+  },
+  {
+   "id": "G76",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a sultan in a turban on cushions chews, servants fanning"
+  },
+  {
+   "id": "G77",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a balance scale: a pile of mastic tears balances a pile of gold coins"
+  },
+  {
+   "id": "G78",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a thief at night reaches toward a mastic tree, a guard's lantern swings into view"
+  },
+  {
+   "id": "G79",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the thief freezes, guard's shadow huge on the wall; UH-OH"
+  },
+  {
+   "id": "G80",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a globe spins from Greece to Mexico"
+  },
+  {
+   "id": "G81",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a dense rainforest with a Maya pyramid peeking out of the mist"
+  },
+  {
+   "id": "G82",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a Maya man with a feather headband cuts zigzags into a sapodilla tree with a blade"
+  },
+  {
+   "id": "G83",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "white sap runs down the zigzag into a pot"
+  },
+  {
+   "id": "G84",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the sap boils in a pot over a fire, steam"
+  },
+  {
+   "id": "G85",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a Maya woman chews, blows nothing, just smiles; CHICLE tag"
+  },
+  {
+   "id": "G86",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "an Aztec city on a lake, temples, canoes; AZTECS label"
+  },
+  {
+   "id": "G87",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a carved stone with RULES glyphs"
+  },
+  {
+   "id": "G88",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "kids running through a market chewing, a check mark"
+  },
+  {
+   "id": "G89",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "two young women chew and laugh at a stall; check mark"
+  },
+  {
+   "id": "G90",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a married woman chewing in a doorway at home, curtain drawn"
+  },
+  {
+   "id": "G91",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a grown man in the market chewing loudly"
+  },
+  {
+   "id": "G92",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the crowd turns and glares at him, RUDE stamp"
+  },
+  {
+   "id": "G93",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the market from above, the chewer walks a path through staring people"
+  },
+  {
+   "id": "G94",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: rows of glaring faces"
+  },
+  {
+   "id": "G95",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a funeral procession; everyone turns to stare at one man; BURP bubble"
+  },
+  {
+   "id": "G96",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "snowy New England woods, tall spruce"
+  },
+  {
+   "id": "G97",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a Native woman scrapes amber resin off a spruce with a bone tool"
+  },
+  {
+   "id": "G98",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "macro: amber resin bead on spruce bark"
+  },
+  {
+   "id": "G99",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a tall ship anchored offshore, a rowboat landing"
+  },
+  {
+   "id": "G100",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a settler in a tricorn tries the resin, makes a face, keeps chewing"
+  },
+  {
+   "id": "G101",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "chapter card: AMERICA 1848 on a wooden plank"
+  },
+  {
+   "id": "G102",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Bangor, Maine: a riverside town with sawmills, John Curtis walks out of a house"
+  },
+  {
+   "id": "G103",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: a light bulb? no: he stops and snaps his fingers, idea spark"
+  },
+  {
+   "id": "G104",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "father and son scrape sap off spruce trunks in the snow"
+  },
+  {
+   "id": "G105",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a big kettle on an iron stove, amber goo bubbling, steam"
+  },
+  {
+   "id": "G106",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a knife slices the cooled slab into little sticks"
+  },
+  {
+   "id": "G107",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "hands wrap a stick in paper"
+  },
+  {
+   "id": "G108",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Curtis sells from a pushcart on a street, a customer pays"
+  },
+  {
+   "id": "G109",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the label: STATE OF MAINE PURE SPRUCE GUM"
+  },
+  {
+   "id": "G110",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a general store counter with a jar of SPRUCE GUM, 'FIRST' tag"
+  },
+  {
+   "id": "G111",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a queue of customers at the counter"
+  },
+  {
+   "id": "G112",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a big brick factory with chimneys and a sign CURTIS & SON"
+  },
+  {
+   "id": "G113",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "inside the factory: rows of workers at tables wrapping gum; 200 WORKERS counter"
+  },
+  {
+   "id": "G114",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a man bites a spruce stick and grimaces"
+  },
+  {
+   "id": "G115",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: his tongue out in disgust, pine needles floating around"
+  },
+  {
+   "id": "G116",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a man chewing on a decorated Christmas tree branch"
+  },
+  {
+   "id": "G117",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a slab of white paraffin wax drops into a pot with sugar"
+  },
+  {
+   "id": "G118",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "bottles of flavor are poured in: PEPPERMINT, VANILLA"
+  },
+  {
+   "id": "G119",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a kid chews wax gum, thumbs up"
+  },
+  {
+   "id": "G120",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the wax gum crumbles out of his mouth in pieces"
+  },
+  {
+   "id": "G121",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Uncle-style map of America with a question mark"
+  },
+  {
+   "id": "G122",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a dark doorway, a silhouette in a bicorne steps into the light"
+  },
+  {
+   "id": "G123",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "portrait: Santa Anna, bicorne, epaulettes, medals, sash; name card ANTONIO L\u00d3PEZ DE SANTA ANNA"
+  },
+  {
+   "id": "G124",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "he reviews a line of soldiers on horseback"
+  },
+  {
+   "id": "G125",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the presidential palace balcony, he waves to a crowd"
+  },
+  {
+   "id": "G126",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "counter: PRESIDENT x1, x2 ... x11 flipping fast"
+  },
+  {
+   "id": "G127",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the Alamo mission front at dawn, smoke"
+  },
+  {
+   "id": "G128",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "1836: his soldiers storm the walls with ladders, cannon fire"
+  },
+  {
+   "id": "G129",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Santa Anna leaning on a desk, tapping his leg"
+  },
+  {
+   "id": "G130",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "1838 Veracruz harbor, French warships firing"
+  },
+  {
+   "id": "G131",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a French bakery wrecked: smashed window, flour everywhere, a crying baker"
+  },
+  {
+   "id": "G132",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "PASTRY WAR stamp over a croissant"
+  },
+  {
+   "id": "G133",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a cannonball flies in slow motion toward the camera"
+  },
+  {
+   "id": "G134",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a field hospital tent at night, lantern, a saw on the table"
+  },
+  {
+   "id": "G135",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Santa Anna on crutches, one leg, staring at a small coffin"
+  },
+  {
+   "id": "G136",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a grand funeral: a procession carries a tiny coffin, drums"
+  },
+  {
+   "id": "G137",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a man gives a speech from a stand with flags"
+  },
+  {
+   "id": "G138",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a cannon salute fires"
+  },
+  {
+   "id": "G139",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a monument column in Mexico City with an urn on top"
+  },
+  {
+   "id": "G140",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: the urn has a carved leg; FOR A LEG"
+  },
+  {
+   "id": "G141",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "an angry crowd with torches in a plaza at night"
+  },
+  {
+   "id": "G142",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "they pry open the monument"
+  },
+  {
+   "id": "G143",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a boy drags the leg on a rope through the street, crowd cheering"
+  },
+  {
+   "id": "G144",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a workshop: a cork-and-wood leg on a stand, CORK & WOOD tags"
+  },
+  {
+   "id": "G145",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a camp at Cerro Gordo: tents, hills"
+  },
+  {
+   "id": "G146",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Santa Anna sits at a table eating a roast chicken, fake leg off beside him"
+  },
+  {
+   "id": "G147",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Illinois soldiers charge over the hill"
+  },
+  {
+   "id": "G148",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "he hops onto a horse and gallops off, chicken leg in hand"
+  },
+  {
+   "id": "G149",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the fake leg left alone on the chair, dust settling"
+  },
+  {
+   "id": "G150",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "soldiers cheer and hold the leg up like a trophy"
+  },
+  {
+   "id": "G151",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a museum glass case with the leg: ILLINOIS label"
+  },
+  {
+   "id": "G152",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a letter: PLEASE RETURN THE LEG"
+  },
+  {
+   "id": "G153",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a stamp NOPE"
+  },
+  {
+   "id": "G154",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "THIS IS REAL stamp over the leg photo"
+  },
+  {
+   "id": "G155",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a scoreboard of losses: WARS, TEXAS, LEG x2 crossed out"
+  },
+  {
+   "id": "G155b",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "two leg icons side by side, both crossed out in red: LEG x2"
+  },
+  {
+   "id": "G156",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Santa Anna walking up a ship gangplank in the rain, exile"
+  },
+  {
+   "id": "G157",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the ship arrives at New York harbor, 1860s"
+  },
+  {
+   "id": "G158",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a wooden house on Staten Island, his silhouette in the window"
+  },
+  {
+   "id": "G159",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Santa Anna counting a few coins on a table by candlelight"
+  },
+  {
+   "id": "G160",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a war map on the wall, pins, MEXICO circled"
+  },
+  {
+   "id": "G161",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "he lectures two businessmen who look bored"
+  },
+  {
+   "id": "G162",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "crates being unloaded from a ship"
+  },
+  {
+   "id": "G162b",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a horse cart creaks along a dock, piled high with tarp-covered lumps"
+  },
+  {
+   "id": "G163",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a crate pried open: grey blocks of chicle"
+  },
+  {
+   "id": "G164",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a busy 1860s New York street: carriages, a horse tram"
+  },
+  {
+   "id": "G165",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: a carriage wheel with a rubber tire rolling"
+  },
+  {
+   "id": "G166",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a price tag on rubber: $$$ ; on chicle: \u00a2"
+  },
+  {
+   "id": "G167",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a flow chart: CHICLE \u2192 RUBBER \u2192 $$$ \u2192 ARMY, drawn by his finger"
+  },
+  {
+   "id": "G168",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a newspaper ad: WANTED: INVENTOR"
+  },
+  {
+   "id": "G169",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Thomas Adams in his photo studio under a camera cloth"
+  },
+  {
+   "id": "G170",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Adams's cluttered workbench, gears and bottles; name card THOMAS ADAMS"
+  },
+  {
+   "id": "G171",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Santa Anna and Adams shake hands over a chicle block"
+  },
+  {
+   "id": "G172",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a mountain of chicle blocks in a warehouse, 1 TON tag"
+  },
+  {
+   "id": "G173",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Adams rolls up his sleeves and lights a burner"
+  },
+  {
+   "id": "G174",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "he mixes chicle into rubber in a big vat"
+  },
+  {
+   "id": "G175",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "boiling pot, bakes in an oven, stretches on a rack (three-panel)"
+  },
+  {
+   "id": "G176",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a test carriage with grey tires"
+  },
+  {
+   "id": "G177",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a toy ball on the bench"
+  },
+  {
+   "id": "G178",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a rubber mask on a stand"
+  },
+  {
+   "id": "G179",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a pair of rain boots"
+  },
+  {
+   "id": "G180",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the carriage tire melts and sags"
+  },
+  {
+   "id": "G181",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the ball doesn't bounce, splats"
+  },
+  {
+   "id": "G182",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the mask cracks in half"
+  },
+  {
+   "id": "G183",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the boots stink, flies buzz"
+  },
+  {
+   "id": "G184",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a calendar flips 12 months over the messy bench"
+  },
+  {
+   "id": "G185",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Adams slumps over the bench, head in hands"
+  },
+  {
+   "id": "G186",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Santa Anna packs a trunk and leaves the house"
+  },
+  {
+   "id": "G187",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a ship sails away south at sunset"
+  },
+  {
+   "id": "G188",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Adams alone in a warehouse full of grey chicle, dim"
+  },
+  {
+   "id": "G189",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "night riverbank: Adams pushes a wheelbarrow of chicle to the edge"
+  },
+  {
+   "id": "G190",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the wheelbarrow tips, a block hangs over the black water"
+  },
+  {
+   "id": "G191",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "daytime street: a drugstore with a striped awning and big window"
+  },
+  {
+   "id": "G192",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Adams pushes open the door, the bell rings"
+  },
+  {
+   "id": "G193",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a little girl on tiptoe at the counter, a coin on the glass"
+  },
+  {
+   "id": "G194",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the druggist hands her a piece of wax gum"
+  },
+  {
+   "id": "G195",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: the wax gum in her small hand"
+  },
+  {
+   "id": "G196",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Adams's eyes go wide"
+  },
+  {
+   "id": "G197",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "memory (sepia): Santa Anna sits on a porch chewing"
+  },
+  {
+   "id": "G198",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "memory: the Maya man chewing in the jungle"
+  },
+  {
+   "id": "G199",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a brick falls on Adams's head, stars, a light bulb"
+  },
+  {
+   "id": "G200",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a carriage wheel with a red X"
+  },
+  {
+   "id": "G201",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Adams holds a chicle ball up, CHEW IT!"
+  },
+  {
+   "id": "G202",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "his kitchen at night: Adams and his son roll chicle balls on the table"
+  },
+  {
+   "id": "G203",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: plain grey balls, NO FLAVOR NO SUGAR tags"
+  },
+  {
+   "id": "G204",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "they wrap them in colored paper, red, blue, yellow"
+  },
+  {
+   "id": "G205",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a box label: ADAMS NEW YORK No. 1"
+  },
+  {
+   "id": "G206",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a coin and a gum ball on a scale: 1\u00a2"
+  },
+  {
+   "id": "G207",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the drugstore shelf is empty, SOLD OUT sign"
+  },
+  {
+   "id": "G208",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a patent paper with a gum machine drawing, 1871 stamp"
+  },
+  {
+   "id": "G209",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the machine works: rollers flatten a gum ribbon, a knife chops sticks"
+  },
+  {
+   "id": "G210",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "black licorice roots and a black gum stick"
+  },
+  {
+   "id": "G211",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a vintage pack: BLACK JACK"
+  },
+  {
+   "id": "G212",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a modern store shelf with the same pack"
+  },
+  {
+   "id": "G213",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "an elevated train platform in 1880s New York, steam train arriving"
+  },
+  {
+   "id": "G214",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a cast-iron gum vending machine on the platform"
+  },
+  {
+   "id": "G215",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a coin drops into the slot, a stick slides out: TUTTI-FRUTTI"
+  },
+  {
+   "id": "G216",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "commuters line up at the machine"
+  },
+  {
+   "id": "G217",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Adams in a fine suit and top hat steps out of a carriage"
+  },
+  {
+   "id": "G218",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "stacks of money on his desk"
+  },
+  {
+   "id": "G219",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a huge factory sign AMERICAN CHICLE CO."
+  },
+  {
+   "id": "G220",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Mexico: an old adobe house, dusk"
+  },
+  {
+   "id": "G221",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Santa Anna, old, white-bearded, in a chair with a cane, squinting"
+  },
+  {
+   "id": "G222",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "his empty purse on the table"
+  },
+  {
+   "id": "G223",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a candle goes out; 1876"
+  },
+  {
+   "id": "G224",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a gum stick with his face crossed out: $0"
+  },
+  {
+   "id": "G225",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "three things fade away: a crown (country), a leg, a gum stick"
+  },
+  {
+   "id": "G226",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "FUN FACT card"
+  },
+  {
+   "id": "G227",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a patent document: W. F. SEMPLE, 1869"
+  },
+  {
+   "id": "G228",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a 1860s dentist's office in Ohio, the dentist with pliers smiling"
+  },
+  {
+   "id": "G228b",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a brass door plaque: W. F. SEMPLE, DENTIST, a finger taps it"
+  },
+  {
+   "id": "G229",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a modern dentist holds floss and wags a finger"
+  },
+  {
+   "id": "G230",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "chapter card: THE SALESMAN, on a shop sign"
+  },
+  {
+   "id": "G231",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a crown hovers over an empty throne made of gum packs"
+  },
+  {
+   "id": "G232",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Chicago 1891 skyline from the lake, smoke, trains"
+  },
+  {
+   "id": "G233",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "William Wrigley Jr. steps off a train with a suitcase; name card"
+  },
+  {
+   "id": "G234",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "his open wallet: $32"
+  },
+  {
+   "id": "G235",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "he opens his suitcase: bars of soap"
+  },
+  {
+   "id": "G236",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a woman scrubbing a pot with the soap; NOT EXCITING"
+  },
+  {
+   "id": "G237",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Wrigley at a store counter pitches to a bored store owner"
+  },
+  {
+   "id": "G238",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a FREE baking powder can pops onto the counter"
+  },
+  {
+   "id": "G239",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the store owner grabs the can and ignores the soap"
+  },
+  {
+   "id": "G240",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a shelf with soap gathering dust and baking powder sold out"
+  },
+  {
+   "id": "G241",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Wrigley shrugs: FINE"
+  },
+  {
+   "id": "G242",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "his new wagon: WRIGLEY BAKING POWDER"
+  },
+  {
+   "id": "G243",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "two packs of gum pop on top of a can: FREE"
+  },
+  {
+   "id": "G244",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "store owners rip the gum off the cans, toss the cans aside"
+  },
+  {
+   "id": "G245",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a pile of discarded baking powder cans"
+  },
+  {
+   "id": "G246",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Wrigley tears down the BAKING POWDER sign, puts up GUM"
+  },
+  {
+   "id": "G247",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "1893: two packs spin in: JUICY FRUIT (yellow), SPEARMINT (green)"
+  },
+  {
+   "id": "G247b",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: a yellow pack and a green pack bounce on a counter, sticks slide out"
+  },
+  {
+   "id": "G248",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a modern checkout with the same flavors"
+  },
+  {
+   "id": "G249",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a wall covered in posters"
+  },
+  {
+   "id": "G250",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a newspaper ad page, a billboard on a barn"
+  },
+  {
+   "id": "G250b",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a wall of posters slapped up one by one, a newsboy waves a paper, a barn billboard"
+  },
+  {
+   "id": "G251",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Times Square at night, a giant electric sign blinks SPEARMINT with dancing elves (abstract figures)"
+  },
+  {
+   "id": "G252",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a stack of telephone books slams on a desk"
+  },
+  {
+   "id": "G253",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Wrigley flips through a phone book, finger on names"
+  },
+  {
+   "id": "G254",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a mail room: clerks stuff envelopes, mailbags pile up"
+  },
+  {
+   "id": "G255",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a mailman walks a street dropping envelopes at every door"
+  },
+  {
+   "id": "G256",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "counter: 1,500,000 HOMES"
+  },
+  {
+   "id": "G257",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "an open envelope: four sticks of gum"
+  },
+  {
+   "id": "G258",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a train of mail cars"
+  },
+  {
+   "id": "G259",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "counter: 7,000,000"
+  },
+  {
+   "id": "G260",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a birthday party: a toddler with a cake and two candles gets a gum envelope"
+  },
+  {
+   "id": "G261",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Wrigley winks"
+  },
+  {
+   "id": "G262",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "piles of money in a bank vault"
+  },
+  {
+   "id": "G263",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a baseball game, a batter hits"
+  },
+  {
+   "id": "G264",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "an island off California at sunset with a casino building"
+  },
+  {
+   "id": "G265",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a ballpark entrance sign: WRIGLEY FIELD"
+  },
+  {
+   "id": "G266",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a path: soap bar \u2192 can \u2192 gum \u2192 island, Wrigley walks along it"
+  },
+  {
+   "id": "G267",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Wrigley tips his bowler"
+  },
+  {
+   "id": "G268",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "chapter card: THE BUBBLE"
+  },
+  {
+   "id": "G269",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a kid tries to blow a bubble with stick gum, nothing"
+  },
+  {
+   "id": "G270",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "1906: Frank Fleer in his candy shop in Philadelphia"
+  },
+  {
+   "id": "G271",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a box: BLIBBER-BLUBBER"
+  },
+  {
+   "id": "G272",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a bubble pops all over a kid's face"
+  },
+  {
+   "id": "G273",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a mom tries to peel it off his face, hair stuck"
+  },
+  {
+   "id": "G274",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "1928: the Fleer company office, rows of desks"
+  },
+  {
+   "id": "G275",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Walter Diemer at a desk with a ledger, glasses, sleeve garters; name card"
+  },
+  {
+   "id": "G276",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "in a little lab room he stirs a pot of gum"
+  },
+  {
+   "id": "G277",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a clock shows 12:00, his sandwich sits uneaten"
+  },
+  {
+   "id": "G278",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "ledger and calculator; ACCOUNTANT, not CHEMIST"
+  },
+  {
+   "id": "G279",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "numbers float around his head"
+  },
+  {
+   "id": "G280",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "he pulls a batch: it stretches and stretches"
+  },
+  {
+   "id": "G281",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "he pokes it: it doesn't stick"
+  },
+  {
+   "id": "G282",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "he blows a bubble, it grows"
+  },
+  {
+   "id": "G283",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the bubble holds, he grins behind it"
+  },
+  {
+   "id": "G284",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "WHY PINK? card"
+  },
+  {
+   "id": "G285",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a shelf with one bottle: PINK food color"
+  },
+  {
+   "id": "G286",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "he shrugs and pours pink"
+  },
+  {
+   "id": "G287",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "pink gum everywhere, a pink world"
+  },
+  {
+   "id": "G288",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the wrapper: DUBBLE BUBBLE"
+  },
+  {
+   "id": "G289",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Diemer teaches salesmen to blow bubbles in a meeting room"
+  },
+  {
+   "id": "G290",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a salesman blows a bubble for a shop owner, who gapes"
+  },
+  {
+   "id": "G291",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a candy store window with SOLD OUT"
+  },
+  {
+   "id": "G292",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "money counter racing to millions"
+  },
+  {
+   "id": "G293",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "old Diemer on a porch smiling, kids around him blowing bubbles"
+  },
+  {
+   "id": "G294",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "he blows a bubble with the kids"
+  },
+  {
+   "id": "G295",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "chapter card: THE JUNGLE"
+  },
+  {
+   "id": "G296",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a ship loading tons of chicle blocks"
+  },
+  {
+   "id": "G297",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a jungle path disappearing into green darkness"
+  },
+  {
+   "id": "G298",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a chiclero walks into the jungle with a machete, straw hat, rope"
+  },
+  {
+   "id": "G299",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "map: Mexico, Guatemala, Belize highlighted"
+  },
+  {
+   "id": "G299b",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a hammock in a jungle hut, a calendar on a post, its months torn off by the wind"
+  },
+  {
+   "id": "G300",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "rain pours on the jungle camp, palm-leaf huts"
+  },
+  {
+   "id": "G301",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a chiclero climbs a sapodilla with a rope, machete in teeth"
+  },
+  {
+   "id": "G302",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: machete cuts zigzags down the trunk"
+  },
+  {
+   "id": "G303",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the sap runs down into a canvas bag at the bottom"
+  },
+  {
+   "id": "G304",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a big pot over a fire, men stirring sap, steam"
+  },
+  {
+   "id": "G305",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "blocks of chicle stamped and stacked"
+  },
+  {
+   "id": "G306",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "DANGER card"
+  },
+  {
+   "id": "G307",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a rope snaps, a man slips (catches a branch)"
+  },
+  {
+   "id": "G308",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a snake on a branch near his hand"
+  },
+  {
+   "id": "G309",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a man shivering in a hammock"
+  },
+  {
+   "id": "G310",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a sandfly lands near an ear, red warning ring"
+  },
+  {
+   "id": "G311",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "CHICLERO'S ULCER label"
+  },
+  {
+   "id": "G312",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a gum stick, then it pans to the chiclero on the tree far away"
+  },
+  {
+   "id": "G313",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the chiclero waves from the tree, machete in his teeth"
+  },
+  {
+   "id": "G314",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "chapter card: THE WARS"
+  },
+  {
+   "id": "G315",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "WWI trench, soldiers with helmets"
+  },
+  {
+   "id": "G316",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "WWII: a convoy, soldiers in helmets"
+  },
+  {
+   "id": "G317",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a ration box opens: cans, crackers, GUM"
+  },
+  {
+   "id": "G318",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a soldier chews calmly while shells flash in the distance"
+  },
+  {
+   "id": "G319",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a night watch soldier chews, eyes open"
+  },
+  {
+   "id": "G320",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a canteen with a few drops"
+  },
+  {
+   "id": "G321",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a soldier in a foxhole chews instead of brushing, a toothbrush crossed out"
+  },
+  {
+   "id": "G322",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Wrigley factory trucks marked U.S. ARMY"
+  },
+  {
+   "id": "G323",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a magazine ad: an empty wrapper: REMEMBER THIS WRAPPER"
+  },
+  {
+   "id": "G323b",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: an empty gum wrapper on a kitchen table, a mother looks at it"
+  },
+  {
+   "id": "G324",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a village street in Europe 1944, kids run behind a truck"
+  },
+  {
+   "id": "G325",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a kid shouts GOT ANY GUM, CHUM?"
+  },
+  {
+   "id": "G326",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a soldier tosses gum from the truck, kids catch it"
+  },
+  {
+   "id": "G327",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a kid unwraps and chews with a huge grin"
+  },
+  {
+   "id": "G328",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "chapter card: THE TWIST"
+  },
+  {
+   "id": "G329",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "an empty chicle warehouse"
+  },
+  {
+   "id": "G330",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a 1950s lab, scientists with flasks"
+  },
+  {
+   "id": "G331",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a beaker of grey goo bubbling, GUM BASE label"
+  },
+  {
+   "id": "G332",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a cutaway of a gum stick: GUM BASE = SYNTHETIC RUBBER + PLASTIC"
+  },
+  {
+   "id": "G332b",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "factory pipes pour grey polymer into a vat, a gauge needle swings"
+  },
+  {
+   "id": "G333",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a bottle of white glue and a bike inner tube next to gum"
+  },
+  {
+   "id": "G334",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Santa Anna's ghost looks at a tire, shrugs"
+  },
+  {
+   "id": "G335",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a tire morphs into a gum stick"
+  },
+  {
+   "id": "G336",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "MYTH card: 7 YEARS?"
+  },
+  {
+   "id": "G337",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a kid gulps his gum, worried face"
+  },
+  {
+   "id": "G338",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a belly x-ray diagram, the gum passes through the gut path"
+  },
+  {
+   "id": "G339",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a calendar: DAY 1, DAY 2, DAY 3, gone"
+  },
+  {
+   "id": "G340",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a whole pack with a NO sign"
+  },
+  {
+   "id": "G341",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a doctor points at an x-ray, kid looks sheepish"
+  },
+  {
+   "id": "G342",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "chapter card: THE MESS"
+  },
+  {
+   "id": "G343",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a sidewalk covered in black gum spots"
+  },
+  {
+   "id": "G344",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "under a school desk: crusty gum blobs"
+  },
+  {
+   "id": "G345",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "under a theater seat: more blobs, a hand recoils"
+  },
+  {
+   "id": "G346",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a city worker steam-cleans gum off a sidewalk at night"
+  },
+  {
+   "id": "G347",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Seattle: a brick alley by a market, a wall covered in colorful gum"
+  },
+  {
+   "id": "G348",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: millions of colorful pieces"
+  },
+  {
+   "id": "G349",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "workers with steam cleaners blast the wall"
+  },
+  {
+   "id": "G349b",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a calendar on the alley wall flips from 1995 to 2015, gum piles thicker"
+  },
+  {
+   "id": "G350",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a dumpster of gum on a scale: OVER A TON"
+  },
+  {
+   "id": "G351",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the next day: a tourist sticks a new piece on the clean wall"
+  },
+  {
+   "id": "G352",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Singapore skyline at night"
+  },
+  {
+   "id": "G353",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a stern official slams a desk: ENOUGH"
+  },
+  {
+   "id": "G354",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a subway train at a station, a hooded vandal sticks gum on the door edge"
+  },
+  {
+   "id": "G355",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: the door sensor blocked by gum, warning light"
+  },
+  {
+   "id": "G356",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the train stuck, passengers annoyed"
+  },
+  {
+   "id": "G357",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "BANNED stamp on a gum pack, 1992"
+  },
+  {
+   "id": "G358",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a shop shelf without gum, a sign NO GUM"
+  },
+  {
+   "id": "G359",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a pharmacist hands over nicotine gum, PHARMACY sign"
+  },
+  {
+   "id": "G359b",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "close: a box NICOTINE GUM on the pharmacy counter, a receipt prints"
+  },
+  {
+   "id": "G360",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "Singapore map with a crossed-out gum icon"
+  },
+  {
+   "id": "G361",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "THAT'S FOR REAL stamp"
+  },
+  {
+   "id": "G362",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "ENDING: the pink bubble returns under a spotlight"
+  },
+  {
+   "id": "G363",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a crowd of silhouettes from all eras walks in"
+  },
+  {
+   "id": "G364",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "gallery: the girl by the water chewing"
+  },
+  {
+   "id": "G365",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "gallery: the Greek doctor"
+  },
+  {
+   "id": "G366",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "gallery: the Maya man at his tree"
+  },
+  {
+   "id": "G367",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "gallery: Curtis at his kettle"
+  },
+  {
+   "id": "G368",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "gallery: Santa Anna with his peg leg"
+  },
+  {
+   "id": "G369",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "gallery: Adams at the river"
+  },
+  {
+   "id": "G370",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "gallery: Wrigley with soap"
+  },
+  {
+   "id": "G371",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "gallery: Diemer with his bubble"
+  },
+  {
+   "id": "G372",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a long line of people chewing through the ages, side by side"
+  },
+  {
+   "id": "G373",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a man about to bite a tree; FOOD? X"
+  },
+  {
+   "id": "G374",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a modern street: a kid spits gum into a bin, it lands"
+  },
+  {
+   "id": "G375",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "the bin's contents layer into the ground: time-lapse again"
+  },
+  {
+   "id": "G376",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a future scientist (in 7000 AD) lifts the gum with tweezers"
+  },
+  {
+   "id": "G377",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "a hologram of the kid's life story rises from the gum"
+  },
+  {
+   "id": "G378",
+   "size": "story",
+   "set": "story",
+   "key": 30,
+   "note": "end card: a pink bubble pops into the FOLLOW button; the girl from the hook waves"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "G1",
+   "at": "f:0",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G2",
+   "at": "Five",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G3",
+   "at": "A",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G4",
+   "at": "black",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G5",
+   "at": "She's",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G6",
+   "at": "in",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G7",
+   "at": "Thousands",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "G8",
+   "at": "scientists",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G9",
+   "at": "And",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G10",
+   "at": "from",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G11",
+   "at": "read",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G12",
+   "at": "Every",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G13",
+   "at": "Blue",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G14",
+   "at": "Dark",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G15",
+   "at": "They",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G16",
+   "at": "They",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "G17",
+   "at": "No",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G18",
+   "at": "Nobody",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G19",
+   "at": "Just",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G20",
+   "at": "That's",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G21",
+   "at": "So",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G22",
+   "at": "Buddy",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G23",
+   "at": "Stone",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G24",
+   "at": "sultan's",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G25",
+   "at": "general",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G26",
+   "at": "guy",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G27",
+   "at": "soap",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G28",
+   "at": "accountant",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G29",
+   "at": "Let's",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G30",
+   "at": "First",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G31",
+   "at": "oldest",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G32",
+   "at": "It's",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G33",
+   "at": "Way",
+   "cam": "panR",
+   "tr": "ghost"
+  },
+  {
+   "shot": "G34",
+   "at": "stick",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G35",
+   "at": "So",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G36",
+   "at": "heated",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G37",
+   "at": "out",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G38",
+   "at": "super",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G39",
+   "at": "Neanderthals",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G40",
+   "at": "Scientists",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G41",
+   "at": "two",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G42",
+   "at": "Problem",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G43",
+   "at": "So",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G44",
+   "at": "chew",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G45",
+   "at": "And",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G46",
+   "at": "Some",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G47",
+   "at": "fights",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G48",
+   "at": "In",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G49",
+   "at": "student",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G50",
+   "at": "five",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G51",
+   "at": "right",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G52",
+   "at": "Somebody",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G53",
+   "at": "And",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "G54",
+   "at": "lumps",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G55",
+   "at": "Scientists",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G56",
+   "at": "Three",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G57",
+   "at": "from",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G58",
+   "at": "Most",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G59",
+   "at": "So",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G60",
+   "at": "Bored",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G61",
+   "at": "Some",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G62",
+   "at": "Now",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G63",
+   "at": "On",
+   "cam": "panR",
+   "tr": "ghost"
+  },
+  {
+   "shot": "G64",
+   "at": "little",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G65",
+   "at": "You",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G66",
+   "at": "cries",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G67",
+   "at": "dry",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G68",
+   "at": "Greeks",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G69",
+   "at": "sweeten",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G70",
+   "at": "famous",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G71",
+   "at": "And",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G72",
+   "at": "old",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G73",
+   "at": "That's",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G74",
+   "at": "Yeah",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G75",
+   "at": "Centuries",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "G76",
+   "at": "loved",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G77",
+   "at": "worth",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G78",
+   "at": "stealin'",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G79",
+   "at": "cost",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G80",
+   "at": "Meanwhile",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "G81",
+   "at": "jungles",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "G82",
+   "at": "Maya",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G83",
+   "at": "Out",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G84",
+   "at": "They",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G85",
+   "at": "chew",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G86",
+   "at": "The",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G87",
+   "at": "with",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G88",
+   "at": "kids",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G89",
+   "at": "young",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G90",
+   "at": "Married",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G91",
+   "at": "grown",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G92",
+   "at": "People",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G93",
+   "at": "Picture",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G94",
+   "at": "whole",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G95",
+   "at": "burped",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G96",
+   "at": "Up",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "G97",
+   "at": "native",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G98",
+   "at": "resin",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G99",
+   "at": "Europeans",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G100",
+   "at": "picked",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G101",
+   "at": "Now",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G102",
+   "at": "young",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G103",
+   "at": "has",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G104",
+   "at": "He",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G105",
+   "at": "boil",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G106",
+   "at": "cut",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G107",
+   "at": "wrap",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G108",
+   "at": "sell",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G109",
+   "at": "State",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G110",
+   "at": "It's",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G111",
+   "at": "people",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G112",
+   "at": "Within",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "G113",
+   "at": "around",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G114",
+   "at": "Problem",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G115",
+   "at": "Bitter",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G116",
+   "at": "Like",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G117",
+   "at": "So",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G118",
+   "at": "sugar",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G119",
+   "at": "Better",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G120",
+   "at": "Wax",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G121",
+   "at": "America",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G122",
+   "at": "strangest",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G123",
+   "at": "Meet",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G124",
+   "at": "Mexican",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G125",
+   "at": "President",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G126",
+   "at": "once",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G127",
+   "at": "Yeah",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G128",
+   "at": "In",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G129",
+   "at": "Now",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G130",
+   "at": "In",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "G131",
+   "at": "Pastry",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G132",
+   "at": "Real",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G133",
+   "at": "cannonball",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G134",
+   "at": "doctors",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G135",
+   "at": "And",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G136",
+   "at": "state",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G137",
+   "at": "Speeches",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G138",
+   "at": "Cannons",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G139",
+   "at": "fancy",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "G140",
+   "at": "For",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G141",
+   "at": "couple",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G142",
+   "at": "angry",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G143",
+   "at": "drags",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G144",
+   "at": "And",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G145",
+   "at": "1847",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G146",
+   "at": "roast",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G147",
+   "at": "American",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G148",
+   "at": "He",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G149",
+   "at": "leaves",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G150",
+   "at": "soldiers",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G151",
+   "at": "still",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G152",
+   "at": "People",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G153",
+   "at": "Illinois",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G154",
+   "at": "You",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G155",
+   "at": "So",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G155b",
+   "at": "twice",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G156",
+   "at": "kicked",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G157",
+   "at": "where",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G158",
+   "at": "Staten",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G159",
+   "at": "Old",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G160",
+   "at": "plannin'",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G161",
+   "at": "wants",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G162",
+   "at": "And",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G162b",
+   "at": "story",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G163",
+   "at": "chicle",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G164",
+   "at": "His",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G165",
+   "at": "Everybody",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G166",
+   "at": "Real",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G167",
+   "at": "Turn",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G168",
+   "at": "So",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G169",
+   "at": "photographer",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G170",
+   "at": "tinkerer",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G171",
+   "at": "Adams",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G172",
+   "at": "ton",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "G173",
+   "at": "gets",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G174",
+   "at": "He",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G175",
+   "at": "boils",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G176",
+   "at": "carriage",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G177",
+   "at": "Toys",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G178",
+   "at": "Masks",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G179",
+   "at": "Rain",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G180",
+   "at": "every",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G181",
+   "at": "won't",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G182",
+   "at": "cracks",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G183",
+   "at": "stinks",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G184",
+   "at": "whole",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G185",
+   "at": "Nothin'",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G186",
+   "at": "Santa",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "G187",
+   "at": "heads",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G188",
+   "at": "stuck",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G189",
+   "at": "The",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G190",
+   "at": "dump",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G191",
+   "at": "And",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G192",
+   "at": "walks",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G193",
+   "at": "counter",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G194",
+   "at": "penny's",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G195",
+   "at": "wax",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G196",
+   "at": "Adams",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G197",
+   "at": "That",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "G198",
+   "at": "Maya",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G199",
+   "at": "hits",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G200",
+   "at": "Don't",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G201",
+   "at": "Chew",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G202",
+   "at": "So",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G203",
+   "at": "No",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G204",
+   "at": "wrap",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G205",
+   "at": "Adams",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G206",
+   "at": "penny",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G207",
+   "at": "And",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G208",
+   "at": "In",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G209",
+   "at": "patents",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G210",
+   "at": "licorice",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G211",
+   "at": "Black",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G212",
+   "at": "still",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G213",
+   "at": "Then",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "G214",
+   "at": "machines",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G215",
+   "at": "Drop",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G216",
+   "at": "first",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G217",
+   "at": "Adams",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G218",
+   "at": "real",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G219",
+   "at": "American",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "G220",
+   "at": "And",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "G221",
+   "at": "Old",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G222",
+   "at": "broke",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G223",
+   "at": "dies",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G224",
+   "at": "never",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G225",
+   "at": "The",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G226",
+   "at": "Oh",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G227",
+   "at": "patent",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G228",
+   "at": "dentist",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G228b",
+   "at": "William",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G229",
+   "at": "Think",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G230",
+   "at": "So",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G231",
+   "at": "For",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G232",
+   "at": "Chicago",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "G233",
+   "at": "twenty",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G234",
+   "at": "thirty",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G235",
+   "at": "soap",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G236",
+   "at": "Scouring",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G237",
+   "at": "So",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G238",
+   "at": "free",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G239",
+   "at": "And",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G240",
+   "at": "They",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G241",
+   "at": "So",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G242",
+   "at": "baking",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G243",
+   "at": "two",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G244",
+   "at": "And",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G245",
+   "at": "Nobody",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G246",
+   "at": "So",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G247",
+   "at": "In",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G247b",
+   "at": "Juicy",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G248",
+   "at": "Yeah",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G249",
+   "at": "But",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G250",
+   "at": "He",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G250b",
+   "at": "Posters",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G251",
+   "at": "giant",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "G252",
+   "at": "And",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G253",
+   "at": "1915",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G254",
+   "at": "mails",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G255",
+   "at": "every",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G256",
+   "at": "Over",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G257",
+   "at": "Four",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G258",
+   "at": "few",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G259",
+   "at": "Seven",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G260",
+   "at": "kids",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G261",
+   "at": "Get",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G262",
+   "at": "And",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G263",
+   "at": "baseball",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "G264",
+   "at": "island",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G265",
+   "at": "ballpark",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G266",
+   "at": "From",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G267",
+   "at": "Respect",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G268",
+   "at": "But",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G269",
+   "at": "Blow",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G270",
+   "at": "In",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G271",
+   "at": "calls",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G272",
+   "at": "disaster",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G273",
+   "at": "sticks",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G274",
+   "at": "Then",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G275",
+   "at": "twenty",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G276",
+   "at": "starts",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G277",
+   "at": "lunch",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G278",
+   "at": "An",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G279",
+   "at": "numbers",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G280",
+   "at": "One",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G281",
+   "at": "doesn't",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G282",
+   "at": "He",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G283",
+   "at": "holds",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G284",
+   "at": "Now",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G285",
+   "at": "only",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G286",
+   "at": "That's",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G287",
+   "at": "Bubble",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G288",
+   "at": "Dubble",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G289",
+   "at": "taught",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G290",
+   "at": "show",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G291",
+   "at": "first",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G292",
+   "at": "millions",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "G293",
+   "at": "Diemer",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G294",
+   "at": "proud",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G295",
+   "at": "But",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G296",
+   "at": "Tons",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G297",
+   "at": "somebody",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G298",
+   "at": "chicleros",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "G299",
+   "at": "deep",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G299b",
+   "at": "months",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G300",
+   "at": "rainy",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G301",
+   "at": "climbed",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "G302",
+   "at": "cut",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G303",
+   "at": "caught",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G304",
+   "at": "boiled",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G305",
+   "at": "blocks",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G306",
+   "at": "Dangerous",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G307",
+   "at": "Falls",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "G308",
+   "at": "Snakes",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G309",
+   "at": "Fever",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G310",
+   "at": "ear",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G311",
+   "at": "chiclero's",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G312",
+   "at": "every",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G313",
+   "at": "machete",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G314",
+   "at": "Then",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G315",
+   "at": "World",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G316",
+   "at": "again",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "G317",
+   "at": "rations",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G318",
+   "at": "calm",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G319",
+   "at": "awake",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G320",
+   "at": "dry",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G321",
+   "at": "foxhole",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G322",
+   "at": "Wrigley",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "G323",
+   "at": "folks",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G323b",
+   "at": "Remember",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G324",
+   "at": "And",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G325",
+   "at": "Got",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G326",
+   "at": "tossed",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G327",
+   "at": "first",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G328",
+   "at": "Now",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G329",
+   "at": "wasn't",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G330",
+   "at": "did",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G331",
+   "at": "lab",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G332",
+   "at": "Today",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G332b",
+   "at": "synthetic",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G333",
+   "at": "Kinda",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G334",
+   "at": "Yeah",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G335",
+   "at": "hundred",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G336",
+   "at": "And",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G337",
+   "at": "swallow",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G338",
+   "at": "myth",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G339",
+   "at": "few",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G340",
+   "at": "Just",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G341",
+   "at": "Doctors",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G342",
+   "at": "And",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G343",
+   "at": "Gum",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G344",
+   "at": "Under",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G345",
+   "at": "seats",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G346",
+   "at": "Cities",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G347",
+   "at": "Seattle",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G348",
+   "at": "Millions",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G349",
+   "at": "2015",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G349b",
+   "at": "twenty",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G350",
+   "at": "ton",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G351",
+   "at": "folks",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G352",
+   "at": "And",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G353",
+   "at": "enough",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G354",
+   "at": "Vandals",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G355",
+   "at": "doors",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G356",
+   "at": "trains",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G357",
+   "at": "1992",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "G358",
+   "at": "can't",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G359",
+   "at": "Even",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G359b",
+   "at": "nicotine",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G360",
+   "at": "whole",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "G361",
+   "at": "That's",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G362",
+   "at": "So",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G363",
+   "at": "Nobody",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G364",
+   "at": "Stone",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G365",
+   "at": "Greek",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G366",
+   "at": "Maya",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G367",
+   "at": "guy",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G368",
+   "at": "broke",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G369",
+   "at": "inventor",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G370",
+   "at": "soap",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "G371",
+   "at": "accountant",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G372",
+   "at": "And",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "G373",
+   "at": "weren't",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "G374",
+   "at": "So",
+   "cam": "static",
+   "tr": "flash"
+  },
+  {
+   "shot": "G375",
+   "at": "who",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "G376",
+   "at": "Five",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "G377",
+   "at": "read",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "G378",
+   "at": "Follow",
+   "cam": "static",
+   "tr": "flash"
+  }
+ ]
+}

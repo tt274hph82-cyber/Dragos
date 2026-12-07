@@ -1,0 +1,389 @@
+# ID|cue|cam|tr|what the shot shows (one new place, angle or object each)
+G1|f:0|push|cut|HOOK: a Stone Age girl at dusk by the water holds up a black tar lump, a glowing DNA helix rises from it; headline "SHE SPAT OUT HER DNA"
+G2|Five|panR|cut|a misty Danish lagoon 5,700 years ago, reeds, a dugout canoe, a fire on the bank; year label
+G3|A|push|cut|close: the girl on a log, jaw chewing, eyes on the water
+G4|black|static|cut|macro: the black birch-tar lump in her fingers, tooth marks shining
+G5|She's|pull|cut|she stands, spits; the lump arcs out
+G6|in|dive|cut|the lump plops into the mud, ripples; mud closes over it
+G7|Thousands|rise|ghost|time-lapse cross-section: layers of mud stacking up over the lump, years counter racing
+G8|scientists|push|cut|modern dig on a grey morning: grid strings, two scientists kneel, one lifts the lump with tweezers
+G9|And|pull|zoom|a lab: the lump in a glass dish under a lamp, a pipette over it, 2019 calendar
+G10|from|push|cut|monitor close: DNA letters A C G T scrolling fast
+G11|read|dive|zoom|a glowing double helix spins up out of the lump in the dark
+G12|Every|static|cut|the helix unspools into a wall of letters, EVERY GENE stamp
+G13|Blue|push|flash|a portrait builds: the girl's silhouette fills in, BLUE EYES tag with blue irises
+G14|Dark|panL|cut|DARK SKIN / DARK HAIR tags pin onto the portrait, a lab printer prints it
+G15|They|push|cut|a still life: a roast duck leg and cracked hazelnuts on a leaf, LAST MEAL tag
+G16|They|rise|cut|a museum card slides in under a glass case: LOLA
+G17|No|pull|cut|an empty grassy hillside at dawn: no grave, no stone
+G18|Nobody|panR|cut|a blank scroll unrolls, a quill hovers, nothing written
+G19|Just|push|cut|the lump alone on black velvet under a spotlight
+G20|That's|static|cut|THAT'S FOR REAL stamp slams on a file photo of the lump
+G21|So|push|flash|TITLE: a giant pink bubble swells under a spotlight, WHO INVENTED CHEWING GUM?
+G22|Buddy|panL|cut|a red theatre curtain parts on a dark stage
+G23|Stone|push|cut|lineup card 1: the Stone Age girl in a spotlight
+G24|sultan's|panR|cut|lineup card 2: an Ottoman palace dome at night with lanterns
+G25|general|push|cut|lineup card 3: a general with a peg leg salutes a coffin with a leg in it
+G26|guy|pull|cut|lineup card 4: a man at a riverbank tipping a wheelbarrow
+G27|soap|push|cut|lineup card 5: a salesman opens a case of soap bars
+G28|accountant|dive|cut|lineup card 6: an accountant blows a huge pink bubble
+G29|Let's|push|zoom|a wooden road sign "START" in a pine forest; the camera rushes past it
+G30|First|static|flash|chapter card: THE STONE AGE, carved into a rock face
+G31|oldest|push|cut|a candy jar with a red X; next to it a pot of black glue gets a tick
+G32|It's|dive|cut|GLUE: a stone blade dipped in black tar, a drip falls
+G33|Way|panR|ghost|a Stone Age camp at noon, huts, a man knapping flint
+G34|stick|push|cut|close: hands press a flint blade into a split wooden handle, it slides off
+G35|So|pull|cut|a woman peels curling birch bark off a white birch trunk
+G36|heated|push|cut|birch bark rolls in a clay pot buried in embers, smoke
+G37|out|dive|cut|black tar oozes out of the pot's bottom hole into a bowl
+G38|super|push|cut|the blade is glued on, he swings the finished axe and chops a log; SUPER GLUE tag
+G39|Neanderthals|panL|cut|a Neanderthal by a cave mouth, heavy brow, holding up a tool with black tar on it
+G40|Scientists|push|cut|a museum drawer: flint tools with tar stains, a magnifier slides over
+G41|two|static|cut|counter: 200,000 YEARS ticks up over a cave wall
+G42|Problem|push|cut|the tar on a stone cools: a hammer bangs it, CLANK, sparks
+G43|So|pull|cut|a man puzzles at the hard tar lump, scratches his head
+G44|chew|dive|zoom|he pops it in his mouth and chews, eyes go wide; CHEW IT stamp
+G45|And|push|cut|by a fire at night, a man leans back chewing, eyes half closed, content
+G46|Some|panR|cut|a man holding his swollen cheek, a throbbing tooth glow; chewing makes the glow fade
+G47|fights|static|cut|macro: cartoon germs flee from a black tar blob
+G48|In|push|flash|map of Finland, a pin drops on Kierikki; 2007 label
+G49|student|pull|cut|a young student in a trench with a trowel, rain jacket, finds something
+G50|five|push|cut|the lump in a gloved hand, 5,000 YEARS tag
+G51|right|dive|zoom|macro: tooth marks in the tar, a white outline of a bite traces them
+G52|Somebody|static|cut|a stone-age mouth bites (silhouette profile) and the same bite mark matches
+G53|And|panL|ghost|the west coast of Sweden: grey rocks, sea, gulls; HUSEBY KLEV label
+G54|lumps|push|cut|three lumps on a lab tray, 10,000 YEARS counter
+G55|Scientists|pull|cut|a lab with a sequencing machine, a scientist inserts a sample
+G56|Three|push|cut|three DNA helix icons light up one by one with silhouettes beneath
+G57|from|static|cut|a ruler measures small bite marks
+G58|Most|push|cut|three Stone Age teenagers on a rock, chewing, slouched
+G59|So|panR|cut|close: one teenager blows... no, rolls her eyes and spits like a modern teen
+G60|Bored|push|cut|split: Stone Age teen chewing next to a modern teen chewing on a phone, same pose
+G61|Some|pull|cut|both teens shrug at the same time
+G62|Now|static|flash|chapter card: ANCIENT GREECE on a marble slab
+G63|On|panR|ghost|the island of Chios from a boat: white village, hills, sea
+G64|little|push|cut|a mastic tree in a grove, gnarled trunk, sun
+G65|You|dive|cut|a farmer cuts the bark with a small blade, a clear drop forms
+G66|cries|push|cut|macro: clear resin tears run down the bark
+G67|dry|static|cut|the tears dry on white dirt in the sun, sparkling crystals
+G68|Greeks|pull|cut|a Greek man in a toga chews and smiles, white teeth flash
+G69|sweeten|push|cut|his friend sniffs his breath, approving nod
+G70|famous|panL|cut|a Greek doctor writes on a scroll by lamplight: MASTIC = MEDICINE
+G71|And|push|cut|word card: MASTIC with Greek letters
+G72|old|pull|cut|a man gnashing his teeth angrily
+G73|That's|push|cut|word card: MASTICATE, an arrow from MASTIC
+G74|Yeah|static|cut|a classroom chalkboard: MASTICATING underlined, a gold star
+G75|Centuries|panR|flash|an Ottoman palace at night, domes, minarets, lanterns
+G76|loved|push|cut|a sultan in a turban on cushions chews, servants fanning
+G77|worth|dive|cut|a balance scale: a pile of mastic tears balances a pile of gold coins
+G78|stealin'|push|cut|a thief at night reaches toward a mastic tree, a guard's lantern swings into view
+G79|cost|static|cut|the thief freezes, guard's shadow huge on the wall; UH-OH
+G80|Meanwhile|panL|flash|a globe spins from Greece to Mexico
+G81|jungles|push|ghost|a dense rainforest with a Maya pyramid peeking out of the mist
+G82|Maya|pull|cut|a Maya man with a feather headband cuts zigzags into a sapodilla tree with a blade
+G83|Out|push|cut|white sap runs down the zigzag into a pot
+G84|They|panR|cut|the sap boils in a pot over a fire, steam
+G85|chew|push|cut|a Maya woman chews, blows nothing, just smiles; CHICLE tag
+G86|The|static|flash|an Aztec city on a lake, temples, canoes; AZTECS label
+G87|with|push|cut|a carved stone with RULES glyphs
+G88|kids|panL|cut|kids running through a market chewing, a check mark
+G89|young|push|cut|two young women chew and laugh at a stall; check mark
+G90|Married|pull|cut|a married woman chewing in a doorway at home, curtain drawn
+G91|grown|dive|zoom|a grown man in the market chewing loudly
+G92|People|push|cut|the crowd turns and glares at him, RUDE stamp
+G93|Picture|panR|cut|the market from above, the chewer walks a path through staring people
+G94|whole|push|cut|close: rows of glaring faces
+G95|burped|static|cut|a funeral procession; everyone turns to stare at one man; BURP bubble
+G96|Up|pull|flash|snowy New England woods, tall spruce
+G97|native|push|cut|a Native woman scrapes amber resin off a spruce with a bone tool
+G98|resin|static|cut|macro: amber resin bead on spruce bark
+G99|Europeans|panL|cut|a tall ship anchored offshore, a rowboat landing
+G100|picked|push|cut|a settler in a tricorn tries the resin, makes a face, keeps chewing
+G101|Now|static|flash|chapter card: AMERICA 1848 on a wooden plank
+G102|young|push|cut|Bangor, Maine: a riverside town with sawmills, John Curtis walks out of a house
+G103|has|pull|cut|close: a light bulb? no: he stops and snaps his fingers, idea spark
+G104|He|panR|cut|father and son scrape sap off spruce trunks in the snow
+G105|boil|push|cut|a big kettle on an iron stove, amber goo bubbling, steam
+G106|cut|static|cut|a knife slices the cooled slab into little sticks
+G107|wrap|push|cut|hands wrap a stick in paper
+G108|sell|pull|cut|Curtis sells from a pushcart on a street, a customer pays
+G109|State|push|cut|the label: STATE OF MAINE PURE SPRUCE GUM
+G110|It's|panL|cut|a general store counter with a jar of SPRUCE GUM, 'FIRST' tag
+G111|people|push|cut|a queue of customers at the counter
+G112|Within|rise|cut|a big brick factory with chimneys and a sign CURTIS & SON
+G113|around|push|cut|inside the factory: rows of workers at tables wrapping gum; 200 WORKERS counter
+G114|Problem|static|cut|a man bites a spruce stick and grimaces
+G115|Bitter|push|cut|close: his tongue out in disgust, pine needles floating around
+G116|Like|pull|cut|a man chewing on a decorated Christmas tree branch
+G117|So|push|cut|a slab of white paraffin wax drops into a pot with sugar
+G118|sugar|static|cut|bottles of flavor are poured in: PEPPERMINT, VANILLA
+G119|Better|push|cut|a kid chews wax gum, thumbs up
+G120|Wax|dive|cut|the wax gum crumbles out of his mouth in pieces
+G121|America|pull|cut|Uncle-style map of America with a question mark
+G122|strangest|push|zoom|a dark doorway, a silhouette in a bicorne steps into the light
+G123|Meet|static|flash|portrait: Santa Anna, bicorne, epaulettes, medals, sash; name card ANTONIO LÓPEZ DE SANTA ANNA
+G124|Mexican|panR|cut|he reviews a line of soldiers on horseback
+G125|President|push|cut|the presidential palace balcony, he waves to a crowd
+G126|once|static|cut|counter: PRESIDENT x1, x2 ... x11 flipping fast
+G127|Yeah|push|flash|the Alamo mission front at dawn, smoke
+G128|In|panL|cut|1836: his soldiers storm the walls with ladders, cannon fire
+G129|Now|push|cut|Santa Anna leaning on a desk, tapping his leg
+G130|In|pull|flash|1838 Veracruz harbor, French warships firing
+G131|Pastry|push|cut|a French bakery wrecked: smashed window, flour everywhere, a crying baker
+G132|Real|static|cut|PASTRY WAR stamp over a croissant
+G133|cannonball|dive|zoom|a cannonball flies in slow motion toward the camera
+G134|doctors|push|cut|a field hospital tent at night, lantern, a saw on the table
+G135|And|pull|cut|Santa Anna on crutches, one leg, staring at a small coffin
+G136|state|push|flash|a grand funeral: a procession carries a tiny coffin, drums
+G137|Speeches|panR|cut|a man gives a speech from a stand with flags
+G138|Cannons|push|cut|a cannon salute fires
+G139|fancy|rise|cut|a monument column in Mexico City with an urn on top
+G140|For|static|cut|close: the urn has a carved leg; FOR A LEG
+G141|couple|pull|cut|an angry crowd with torches in a plaza at night
+G142|angry|push|cut|they pry open the monument
+G143|drags|panR|cut|a boy drags the leg on a rope through the street, crowd cheering
+G144|And|push|flash|a workshop: a cork-and-wood leg on a stand, CORK & WOOD tags
+G145|1847|panL|cut|a camp at Cerro Gordo: tents, hills
+G146|roast|push|cut|Santa Anna sits at a table eating a roast chicken, fake leg off beside him
+G147|American|dive|zoom|Illinois soldiers charge over the hill
+G148|He|panR|cut|he hops onto a horse and gallops off, chicken leg in hand
+G149|leaves|push|cut|the fake leg left alone on the chair, dust settling
+G150|soldiers|pull|cut|soldiers cheer and hold the leg up like a trophy
+G151|still|push|cut|a museum glass case with the leg: ILLINOIS label
+G152|People|static|cut|a letter: PLEASE RETURN THE LEG
+G153|Illinois|push|cut|a stamp NOPE
+G154|You|static|flash|THIS IS REAL stamp over the leg photo
+G155|So|panL|cut|a scoreboard of losses: WARS, TEXAS, LEG x2 crossed out
+G155b|twice|push|cut|two leg icons side by side, both crossed out in red: LEG x2
+G156|kicked|push|cut|Santa Anna walking up a ship gangplank in the rain, exile
+G157|where|pull|cut|the ship arrives at New York harbor, 1860s
+G158|Staten|push|cut|a wooden house on Staten Island, his silhouette in the window
+G159|Old|static|cut|Santa Anna counting a few coins on a table by candlelight
+G160|plannin'|push|cut|a war map on the wall, pins, MEXICO circled
+G161|wants|panR|cut|he lectures two businessmen who look bored
+G162|And|push|flash|crates being unloaded from a ship
+G162b|story|pull|cut|a horse cart creaks along a dock, piled high with tarp-covered lumps
+G163|chicle|dive|zoom|a crate pried open: grey blocks of chicle
+G164|His|pull|cut|a busy 1860s New York street: carriages, a horse tram
+G165|Everybody|push|cut|close: a carriage wheel with a rubber tire rolling
+G166|Real|panL|cut|a price tag on rubber: $$$ ; on chicle: ¢
+G167|Turn|push|cut|a flow chart: CHICLE → RUBBER → $$$ → ARMY, drawn by his finger
+G168|So|static|cut|a newspaper ad: WANTED: INVENTOR
+G169|photographer|push|cut|Thomas Adams in his photo studio under a camera cloth
+G170|tinkerer|pull|cut|Adams's cluttered workbench, gears and bottles; name card THOMAS ADAMS
+G171|Adams|static|flash|Santa Anna and Adams shake hands over a chicle block
+G172|ton|rise|cut|a mountain of chicle blocks in a warehouse, 1 TON tag
+G173|gets|push|cut|Adams rolls up his sleeves and lights a burner
+G174|He|panR|cut|he mixes chicle into rubber in a big vat
+G175|boils|push|cut|boiling pot, bakes in an oven, stretches on a rack (three-panel)
+G176|carriage|static|cut|a test carriage with grey tires
+G177|Toys|push|cut|a toy ball on the bench
+G178|Masks|pull|cut|a rubber mask on a stand
+G179|Rain|push|cut|a pair of rain boots
+G180|every|dive|cut|the carriage tire melts and sags
+G181|won't|push|cut|the ball doesn't bounce, splats
+G182|cracks|static|cut|the mask cracks in half
+G183|stinks|push|cut|the boots stink, flies buzz
+G184|whole|pull|cut|a calendar flips 12 months over the messy bench
+G185|Nothin'|push|cut|Adams slumps over the bench, head in hands
+G186|Santa|panL|flash|Santa Anna packs a trunk and leaves the house
+G187|heads|push|cut|a ship sails away south at sunset
+G188|stuck|pull|cut|Adams alone in a warehouse full of grey chicle, dim
+G189|The|push|cut|night riverbank: Adams pushes a wheelbarrow of chicle to the edge
+G190|dump|dive|cut|the wheelbarrow tips, a block hangs over the black water
+G191|And|static|flash|daytime street: a drugstore with a striped awning and big window
+G192|walks|push|cut|Adams pushes open the door, the bell rings
+G193|counter|pull|cut|a little girl on tiptoe at the counter, a coin on the glass
+G194|penny's|push|cut|the druggist hands her a piece of wax gum
+G195|wax|static|cut|close: the wax gum in her small hand
+G196|Adams|push|cut|Adams's eyes go wide
+G197|That|ghost|ghost|memory (sepia): Santa Anna sits on a porch chewing
+G198|Maya|push|cut|memory: the Maya man chewing in the jungle
+G199|hits|dive|zoom|a brick falls on Adams's head, stars, a light bulb
+G200|Don't|static|cut|a carriage wheel with a red X
+G201|Chew|push|flash|Adams holds a chicle ball up, CHEW IT!
+G202|So|panR|cut|his kitchen at night: Adams and his son roll chicle balls on the table
+G203|No|push|cut|close: plain grey balls, NO FLAVOR NO SUGAR tags
+G204|wrap|static|cut|they wrap them in colored paper, red, blue, yellow
+G205|Adams|push|cut|a box label: ADAMS NEW YORK No. 1
+G206|penny|pull|cut|a coin and a gum ball on a scale: 1¢
+G207|And|push|cut|the drugstore shelf is empty, SOLD OUT sign
+G208|In|static|flash|a patent paper with a gum machine drawing, 1871 stamp
+G209|patents|push|cut|the machine works: rollers flatten a gum ribbon, a knife chops sticks
+G210|licorice|pull|cut|black licorice roots and a black gum stick
+G211|Black|push|cut|a vintage pack: BLACK JACK
+G212|still|static|cut|a modern store shelf with the same pack
+G213|Then|panL|flash|an elevated train platform in 1880s New York, steam train arriving
+G214|machines|push|cut|a cast-iron gum vending machine on the platform
+G215|Drop|dive|cut|a coin drops into the slot, a stick slides out: TUTTI-FRUTTI
+G216|first|pull|cut|commuters line up at the machine
+G217|Adams|push|cut|Adams in a fine suit and top hat steps out of a carriage
+G218|real|static|cut|stacks of money on his desk
+G219|American|rise|cut|a huge factory sign AMERICAN CHICLE CO.
+G220|And|pull|flash|Mexico: an old adobe house, dusk
+G221|Old|push|cut|Santa Anna, old, white-bearded, in a chair with a cane, squinting
+G222|broke|static|cut|his empty purse on the table
+G223|dies|push|cut|a candle goes out; 1876
+G224|never|pull|cut|a gum stick with his face crossed out: $0
+G225|The|push|cut|three things fade away: a crown (country), a leg, a gum stick
+G226|Oh|static|flash|FUN FACT card
+G227|patent|push|cut|a patent document: W. F. SEMPLE, 1869
+G228|dentist|pull|cut|a 1860s dentist's office in Ohio, the dentist with pliers smiling
+G228b|William|push|cut|a brass door plaque: W. F. SEMPLE, DENTIST, a finger taps it
+G229|Think|push|cut|a modern dentist holds floss and wags a finger
+G230|So|static|flash|chapter card: THE SALESMAN, on a shop sign
+G231|For|push|cut|a crown hovers over an empty throne made of gum packs
+G232|Chicago|rise|ghost|Chicago 1891 skyline from the lake, smoke, trains
+G233|twenty|push|cut|William Wrigley Jr. steps off a train with a suitcase; name card
+G234|thirty|static|cut|his open wallet: $32
+G235|soap|push|cut|he opens his suitcase: bars of soap
+G236|Scouring|pull|cut|a woman scrubbing a pot with the soap; NOT EXCITING
+G237|So|push|cut|Wrigley at a store counter pitches to a bored store owner
+G238|free|static|cut|a FREE baking powder can pops onto the counter
+G239|And|push|cut|the store owner grabs the can and ignores the soap
+G240|They|pull|cut|a shelf with soap gathering dust and baking powder sold out
+G241|So|panR|cut|Wrigley shrugs: FINE
+G242|baking|push|cut|his new wagon: WRIGLEY BAKING POWDER
+G243|two|dive|cut|two packs of gum pop on top of a can: FREE
+G244|And|push|cut|store owners rip the gum off the cans, toss the cans aside
+G245|Nobody|static|cut|a pile of discarded baking powder cans
+G246|So|push|cut|Wrigley tears down the BAKING POWDER sign, puts up GUM
+G247|In|flash|flash|1893: two packs spin in: JUICY FRUIT (yellow), SPEARMINT (green)
+G247b|Juicy|dive|cut|close: a yellow pack and a green pack bounce on a counter, sticks slide out
+G248|Yeah|push|cut|a modern checkout with the same flavors
+G249|But|pull|cut|a wall covered in posters
+G250|He|push|cut|a newspaper ad page, a billboard on a barn
+G250b|Posters|panR|cut|a wall of posters slapped up one by one, a newsboy waves a paper, a barn billboard
+G251|giant|rise|flash|Times Square at night, a giant electric sign blinks SPEARMINT with dancing elves (abstract figures)
+G252|And|static|cut|a stack of telephone books slams on a desk
+G253|1915|push|cut|Wrigley flips through a phone book, finger on names
+G254|mails|panR|cut|a mail room: clerks stuff envelopes, mailbags pile up
+G255|every|pull|cut|a mailman walks a street dropping envelopes at every door
+G256|Over|static|cut|counter: 1,500,000 HOMES
+G257|Four|push|cut|an open envelope: four sticks of gum
+G258|few|panL|cut|a train of mail cars
+G259|Seven|push|cut|counter: 7,000,000
+G260|kids|pull|cut|a birthday party: a toddler with a cake and two candles gets a gum envelope
+G261|Get|static|cut|Wrigley winks
+G262|And|push|cut|piles of money in a bank vault
+G263|baseball|rise|cut|a baseball game, a batter hits
+G264|island|pull|cut|an island off California at sunset with a casino building
+G265|ballpark|push|cut|a ballpark entrance sign: WRIGLEY FIELD
+G266|From|panR|cut|a path: soap bar → can → gum → island, Wrigley walks along it
+G267|Respect|static|cut|Wrigley tips his bowler
+G268|But|static|flash|chapter card: THE BUBBLE
+G269|Blow|push|cut|a kid tries to blow a bubble with stick gum, nothing
+G270|In|panL|cut|1906: Frank Fleer in his candy shop in Philadelphia
+G271|calls|push|cut|a box: BLIBBER-BLUBBER
+G272|disaster|dive|cut|a bubble pops all over a kid's face
+G273|sticks|push|cut|a mom tries to peel it off his face, hair stuck
+G274|Then|flash|flash|1928: the Fleer company office, rows of desks
+G275|twenty|push|cut|Walter Diemer at a desk with a ledger, glasses, sleeve garters; name card
+G276|starts|pull|cut|in a little lab room he stirs a pot of gum
+G277|lunch|static|cut|a clock shows 12:00, his sandwich sits uneaten
+G278|An|push|cut|ledger and calculator; ACCOUNTANT, not CHEMIST
+G279|numbers|static|cut|numbers float around his head
+G280|One|push|cut|he pulls a batch: it stretches and stretches
+G281|doesn't|pull|cut|he pokes it: it doesn't stick
+G282|He|dive|zoom|he blows a bubble, it grows
+G283|holds|push|cut|the bubble holds, he grins behind it
+G284|Now|static|flash|WHY PINK? card
+G285|only|push|cut|a shelf with one bottle: PINK food color
+G286|That's|pull|cut|he shrugs and pours pink
+G287|Bubble|push|cut|pink gum everywhere, a pink world
+G288|Dubble|static|cut|the wrapper: DUBBLE BUBBLE
+G289|taught|push|cut|Diemer teaches salesmen to blow bubbles in a meeting room
+G290|show|panR|cut|a salesman blows a bubble for a shop owner, who gapes
+G291|first|push|cut|a candy store window with SOLD OUT
+G292|millions|rise|cut|money counter racing to millions
+G293|Diemer|pull|cut|old Diemer on a porch smiling, kids around him blowing bubbles
+G294|proud|push|cut|he blows a bubble with the kids
+G295|But|static|flash|chapter card: THE JUNGLE
+G296|Tons|push|cut|a ship loading tons of chicle blocks
+G297|somebody|pull|cut|a jungle path disappearing into green darkness
+G298|chicleros|push|ghost|a chiclero walks into the jungle with a machete, straw hat, rope
+G299|deep|panR|cut|map: Mexico, Guatemala, Belize highlighted
+G299b|months|push|cut|a hammock in a jungle hut, a calendar on a post, its months torn off by the wind
+G300|rainy|push|cut|rain pours on the jungle camp, palm-leaf huts
+G301|climbed|rise|cut|a chiclero climbs a sapodilla with a rope, machete in teeth
+G302|cut|push|cut|close: machete cuts zigzags down the trunk
+G303|caught|pull|cut|the sap runs down into a canvas bag at the bottom
+G304|boiled|push|cut|a big pot over a fire, men stirring sap, steam
+G305|blocks|static|cut|blocks of chicle stamped and stacked
+G306|Dangerous|push|flash|DANGER card
+G307|Falls|dive|cut|a rope snaps, a man slips (catches a branch)
+G308|Snakes|push|cut|a snake on a branch near his hand
+G309|Fever|pull|cut|a man shivering in a hammock
+G310|ear|push|cut|a sandfly lands near an ear, red warning ring
+G311|chiclero's|static|cut|CHICLERO'S ULCER label
+G312|every|push|cut|a gum stick, then it pans to the chiclero on the tree far away
+G313|machete|pull|cut|the chiclero waves from the tree, machete in his teeth
+G314|Then|flash|flash|chapter card: THE WARS
+G315|World|push|cut|WWI trench, soldiers with helmets
+G316|again|panL|cut|WWII: a convoy, soldiers in helmets
+G317|rations|push|cut|a ration box opens: cans, crackers, GUM
+G318|calm|pull|cut|a soldier chews calmly while shells flash in the distance
+G319|awake|push|cut|a night watch soldier chews, eyes open
+G320|dry|static|cut|a canteen with a few drops
+G321|foxhole|push|cut|a soldier in a foxhole chews instead of brushing, a toothbrush crossed out
+G322|Wrigley|pull|flash|Wrigley factory trucks marked U.S. ARMY
+G323|folks|push|cut|a magazine ad: an empty wrapper: REMEMBER THIS WRAPPER
+G323b|Remember|push|cut|close: an empty gum wrapper on a kitchen table, a mother looks at it
+G324|And|panR|cut|a village street in Europe 1944, kids run behind a truck
+G325|Got|push|zoom|a kid shouts GOT ANY GUM, CHUM?
+G326|tossed|pull|cut|a soldier tosses gum from the truck, kids catch it
+G327|first|push|cut|a kid unwraps and chews with a huge grin
+G328|Now|static|flash|chapter card: THE TWIST
+G329|wasn't|push|cut|an empty chicle warehouse
+G330|did|pull|cut|a 1950s lab, scientists with flasks
+G331|lab|push|cut|a beaker of grey goo bubbling, GUM BASE label
+G332|Today|static|cut|a cutaway of a gum stick: GUM BASE = SYNTHETIC RUBBER + PLASTIC
+G332b|synthetic|pull|cut|factory pipes pour grey polymer into a vat, a gauge needle swings
+G333|Kinda|push|cut|a bottle of white glue and a bike inner tube next to gum
+G334|Yeah|pull|cut|Santa Anna's ghost looks at a tire, shrugs
+G335|hundred|push|cut|a tire morphs into a gum stick
+G336|And|static|flash|MYTH card: 7 YEARS?
+G337|swallow|push|cut|a kid gulps his gum, worried face
+G338|myth|pull|cut|a belly x-ray diagram, the gum passes through the gut path
+G339|few|push|cut|a calendar: DAY 1, DAY 2, DAY 3, gone
+G340|Just|static|cut|a whole pack with a NO sign
+G341|Doctors|push|cut|a doctor points at an x-ray, kid looks sheepish
+G342|And|static|flash|chapter card: THE MESS
+G343|Gum|push|cut|a sidewalk covered in black gum spots
+G344|Under|pull|cut|under a school desk: crusty gum blobs
+G345|seats|push|cut|under a theater seat: more blobs, a hand recoils
+G346|Cities|panR|cut|a city worker steam-cleans gum off a sidewalk at night
+G347|Seattle|flash|flash|Seattle: a brick alley by a market, a wall covered in colorful gum
+G348|Millions|push|cut|close: millions of colorful pieces
+G349|2015|pull|cut|workers with steam cleaners blast the wall
+G349b|twenty|static|cut|a calendar on the alley wall flips from 1995 to 2015, gum piles thicker
+G350|ton|static|cut|a dumpster of gum on a scale: OVER A TON
+G351|folks|push|cut|the next day: a tourist sticks a new piece on the clean wall
+G352|And|static|flash|Singapore skyline at night
+G353|enough|push|cut|a stern official slams a desk: ENOUGH
+G354|Vandals|pull|cut|a subway train at a station, a hooded vandal sticks gum on the door edge
+G355|doors|push|cut|close: the door sensor blocked by gum, warning light
+G356|trains|static|cut|the train stuck, passengers annoyed
+G357|1992|push|flash|BANNED stamp on a gum pack, 1992
+G358|can't|pull|cut|a shop shelf without gum, a sign NO GUM
+G359|Even|push|cut|a pharmacist hands over nicotine gum, PHARMACY sign
+G359b|nicotine|push|cut|close: a box NICOTINE GUM on the pharmacy counter, a receipt prints
+G360|whole|static|cut|Singapore map with a crossed-out gum icon
+G361|That's|push|cut|THAT'S FOR REAL stamp
+G362|So|static|flash|ENDING: the pink bubble returns under a spotlight
+G363|Nobody|push|cut|a crowd of silhouettes from all eras walks in
+G364|Stone|panR|cut|gallery: the girl by the water chewing
+G365|Greek|push|cut|gallery: the Greek doctor
+G366|Maya|panR|cut|gallery: the Maya man at his tree
+G367|guy|push|cut|gallery: Curtis at his kettle
+G368|broke|panR|cut|gallery: Santa Anna with his peg leg
+G369|inventor|push|cut|gallery: Adams at the river
+G370|soap|panR|cut|gallery: Wrigley with soap
+G371|accountant|push|cut|gallery: Diemer with his bubble
+G372|And|pull|ghost|a long line of people chewing through the ages, side by side
+G373|weren't|push|cut|a man about to bite a tree; FOOD? X
+G374|So|static|flash|a modern street: a kid spits gum into a bin, it lands
+G375|who|push|ghost|the bin's contents layer into the ground: time-lapse again
+G376|Five|pull|cut|a future scientist (in 7000 AD) lifts the gum with tweezers
+G377|read|dive|zoom|a hologram of the kid's life story rises from the gum
+G378|Follow|static|flash|end card: a pink bubble pops into the FOLLOW button; the girl from the hook waves
