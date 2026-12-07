@@ -268,13 +268,60 @@ export const Carriage: React.FC<{ x: number; base: number; s?: number; spin?: nu
 );
 export const Horse: React.FC<{ x: number; base: number; s?: number; t?: number; run?: boolean; rim?: string }> = ({ x, base, s = 1, t = 0, run: r, rim = '#FFC870' }) => {
   const ph = t * (r ? 0.5 : 0.25), l = (o: number) => Math.sin(ph + o) * (r ? 0.6 : 0.25);
-  const leg = (lx: number, o: number) => <path d={`M ${lx} -150 l ${Math.sin(l(o)) * 70} 75 l ${Math.sin(l(o) + 0.4) * 40} 70`} stroke={INK} strokeWidth={18} fill="none" strokeLinecap="round" />;
+  const bob = Math.sin(ph * 2) * (r ? 4 : 1.5), nod = Math.sin(ph * 2 + 0.6) * (r ? 5 : 2), sw = Math.sin(ph * 0.7) * (r ? 10 : 5);
+  // two-bone leg: thigh, cannon bone, hoof; front legs bend forward at the knee, hind legs backward at the hock
+  const leg = (lx: number, o: number, hind: boolean) => {
+    const a1 = l(o), a2 = a1 + (hind ? -0.35 : 0.35) * (r ? 1.4 : 0.6) + (hind ? 0.15 : 0);
+    const kx = lx + Math.sin(a1) * 72, ky = -150 + Math.cos(a1) * 72, fx = kx + Math.sin(a2) * 66, fy = ky + Math.cos(a2) * 66;
+    return { d: `M ${lx} -175 L ${lx} -150 L ${kx} ${ky} L ${fx} ${fy}`, fx, fy, a2 };
+  };
+  const legs = [leg(-110, 0, true), leg(90, 2, false), leg(-80, 3, true), leg(120, 1, false)];
+  const body = 'M -190 -232 Q -205 -160 -130 -142 Q -10 -128 100 -140 Q 165 -150 170 -205 Q 172 -262 110 -274 Q 0 -262 -120 -278 Q -182 -272 -190 -232 Z';
+  const neck = 'M 92 -262 Q 128 -318 168 -372 Q 196 -400 228 -388 Q 232 -340 206 -300 Q 186 -258 170 -208 Z';
+  const head = 'M 172 -380 Q 192 -412 226 -404 Q 252 -392 300 -338 Q 318 -316 304 -300 Q 286 -288 262 -300 Q 236 -312 208 -334 Q 180 -352 172 -380 Z';
+  const ear = 'M 194 -396 L 198 -436 L 218 -400 Z';
+  const tail = `M -186 -246 Q ${-236 + sw * 0.3} -240 ${-250 + sw} -170 Q ${-258 + sw} -120 ${-236 + sw} -96 Q ${-226 + sw * 0.6} -150 -204 -196 Z`;
+  const draw = (fill: string, stroke?: string) => (
+    <g fill={fill} stroke={stroke ?? 'none'} strokeWidth={stroke ? 9 : 0} strokeLinejoin="round">
+      <path d={tail} />
+      {legs.map((g, i) => <path key={i} d={g.d} fill="none" stroke={stroke ?? fill} strokeWidth={(stroke ? 9 : 0) + (i % 2 ? 19 : 22)} strokeLinecap="round" strokeLinejoin="round" />)}
+      {legs.map((g, i) => <path key={`h${i}`} transform={`translate(${g.fx} ${g.fy}) rotate(${-g.a2 * 20})`} d="M -14 -6 L 14 -6 L 17 10 L -15 10 Z" />)}
+      <path d={body} />
+      <g transform={`rotate(${nod} 120 -250)`}><path d={neck} /><path d={head} /><path d={ear} /></g>
+    </g>
+  );
   return (
     <g transform={`translate(${x} ${base}) scale(${s})`}>
-      {leg(-110, 0)}{leg(90, 2)}
-      <path d="M -150 -240 Q -160 -140 -100 -140 L 110 -140 Q 160 -160 150 -230 L 210 -330 L 250 -310 Q 220 -250 180 -220 Q 160 -280 120 -270 L -120 -270 Q -190 -260 -200 -220 Q -230 -160 -250 -140 Q -220 -200 -150 -240 Z" fill={INK} stroke={rim} strokeWidth={4} />
-      <circle cx={232} cy={-312} r={4} fill="#FFF" />
-      {leg(-80, 3)}{leg(120, 1)}
+      <ellipse cx={-10} cy={4} rx={230} ry={16} fill="#000" opacity={0.35} filter="url(#gsB6)" />
+      <g transform={`translate(0 ${-Math.abs(bob)})`}>
+        {draw(INK, rim)}{draw(INK)}
+        {/* tail strands */}
+        {[0, 1, 2].map((i) => <path key={i} d={`M -196 -230 Q ${-232 + sw * 0.4 - i * 6} -200 ${-244 + sw - i * 4} ${-118 + i * 10}`} stroke="#3A3A44" strokeWidth={3} fill="none" />)}
+        {/* belly/shoulder/hip fold lines */}
+        <path d="M 70 -250 Q 96 -200 80 -150" stroke="#3A3A44" strokeWidth={4} fill="none" strokeLinecap="round" />
+        <path d="M -120 -262 Q -86 -214 -112 -156" stroke="#3A3A44" strokeWidth={4} fill="none" strokeLinecap="round" />
+        {/* saddle blanket + saddle */}
+        <path d="M -60 -272 Q -10 -266 40 -270 L 46 -196 Q -8 -186 -64 -198 Z" fill="#8A2A22" stroke="#C8A050" strokeWidth={3} />
+        <path d="M -48 -286 Q -8 -262 34 -284 L 30 -262 Q -8 -250 -44 -262 Z" fill="#4A2A18" />
+        <line x1={-6} y1={-196} x2={-6} y2={-142} stroke="#4A2A18" strokeWidth={5} />
+        <g transform={`rotate(${nod} 120 -250)`}>
+          {/* mane */}
+          {Array.from({ length: 8 }, (_, i) => { const k = i / 7, mx = 190 - k * 92, my = -392 + k * 126; return <path key={i} d={`M ${mx} ${my} q ${-26 - sw * 0.2} ${4} ${-34 - sw * 0.3} ${22}`} stroke={INK} strokeWidth={11} strokeLinecap="round" fill="none" />; })}
+          {Array.from({ length: 8 }, (_, i) => { const k = i / 7, mx = 190 - k * 92, my = -392 + k * 126; return <path key={`m${i}`} d={`M ${mx} ${my} q ${-22 - sw * 0.2} ${4} ${-28 - sw * 0.3} ${18}`} stroke="#3A3A44" strokeWidth={2.5} fill="none" />; })}
+          {/* jaw line, nostril, mouth */}
+          <path d="M 214 -344 Q 238 -312 268 -304" stroke="#3A3A44" strokeWidth={4} fill="none" strokeLinecap="round" />
+          <ellipse cx={296} cy={-320} rx={6} ry={4} fill="#55555F" transform="rotate(40 296 -320)" />
+          <path d="M 288 -301 Q 296 -298 304 -303" stroke="#55555F" strokeWidth={3} fill="none" />
+          {/* bridle */}
+          <path d="M 200 -398 L 214 -340 M 214 -340 L 282 -318 M 206 -372 L 260 -352" stroke="#9A5A2A" strokeWidth={5} fill="none" strokeLinecap="round" />
+          <circle cx={214} cy={-340} r={5} fill="#C8A050" />
+          <path d={`M 282 -318 Q 200 -260 ${30} -268`} stroke="#9A5A2A" strokeWidth={3} fill="none" opacity={0.9} />
+          {/* eye + brow */}
+          <ellipse cx={226} cy={-372} rx={11} ry={9} fill="#FFF" />
+          <circle cx={230} cy={-371} r={5} fill="#000" />
+          <path d="M 212 -388 Q 226 -394 240 -384" stroke="#FFF" strokeWidth={4} fill="none" strokeLinecap="round" />
+        </g>
+      </g>
     </g>
   );
 };
