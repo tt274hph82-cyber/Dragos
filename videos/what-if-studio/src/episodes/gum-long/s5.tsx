@@ -93,7 +93,7 @@ export const G206: S = ({ t }) => {   // a coin and a gum ball on a scale: 1 cen
       <g transform={`translate(960 340) rotate(${tilt})`}><rect x={-420} y={-12} width={840} height={24} rx={10} fill="#D8A83A" stroke={INK} strokeWidth={5} />
         {[-380, 380].map((x, i) => <g key={x}><line x1={x} y1={0} x2={x - 100} y2={200} stroke="#B8862A" strokeWidth={4} /><line x1={x} y1={0} x2={x + 100} y2={200} stroke="#B8862A" strokeWidth={4} /><path d={`M ${x - 140} 200 Q ${x} 270 ${x + 140} 200 Z`} fill="#D8A83A" stroke={INK} strokeWidth={5} />{i ? <Coin x={x} y={180} s={0.9} /> : <Ball x={x} y={170} r={40} c="#C83A3A" />}</g>)}
       </g>
-      <T x={960} y={220} s={120} c={GOLD} k={popIn(t - 10, 6)}>1¢</T>
+      <T x={430} y={480} s={120} c={GOLD} k={popIn(t - 10, 6)}>1¢</T>
     </g>
   );
 };
@@ -173,7 +173,7 @@ export const G215: S = ({ t }) => (   // a coin drops into the slot, a stick sli
     <Bg id="g215" a="#5A3A30" b="#1A0E0A" />
     <Vending x={960} base={1200} s={2.4} t={t} out={clamp((t - 24) / 10)} />
     {t < 24 ? <Coin x={960} y={lerp(100, 700, (t / 24) ** 2)} s={0.7} /> : null}
-    {t > 34 ? <T x={1500} y={400} s={70} c={PINK} k={popIn(t - 34, 6)}>TUTTI-FRUTTI!</T> : null}
+    {t > 34 ? <T x={1380} y={400} s={62} c={PINK} k={popIn(t - 34, 6)}>TUTTI-FRUTTI!</T> : null}
   </g>
 );
 export const G216: S = ({ t }) => (   // commuters line up at the machine
@@ -189,7 +189,7 @@ export const G217: S = ({ t }) => (   // Adams in a fine suit and top hat steps 
     <Brownstones base={760} t={t} c="#6A4A44" seed="g217" />
     <Cobbles y={760} c="#7A7268" />
     <Horse x={1400} base={940} s={1.0} t={t} /><Carriage x={1060} base={940} s={1.1} c="#1A1A22" />
-    <Man who="adams" hat="top" wear="coat" x={lerp(1000, 720, ease(clamp(t / 40)))} floor={940} t={t} s={1.45} dir={-1} pose={t < 40 ? walkX(s(t), 0, 80, 0, 99).pose : pWave(s(t))} face="grin" />
+    <Man who="adams" hat="top" wear="coat" x={lerp(1000, 720, ease(clamp(t / 40)))} floor={960} t={t} s={1.3} dir={-1} pose={t < 40 ? walkX(s(t), 0, 80, 0, 99).pose : pWave(s(t))} face="grin" />
   </g>
 );
 export const G218: S = ({ t }) => (   // stacks of money on his desk
@@ -222,7 +222,7 @@ export const G221: S = ({ t }) => (   // Santa Anna, old, in a chair with a cane
     <Bg id="g221" a="#3A2A20" b="#100A06" />
     <Glow x={1300} y={400} r={420} c="#FFB060" o={0.3} />
     <rect x={720} y={520} width={30} height={400} fill="#5A3A20" />
-    <Man who="santaOld" x={900} floor={1080} t={t} s={2.0} peg pose={(() => { const p = pSit(s(t), 1, 200); p.lean = 0.12; p.head = 0.15; p.ar = [0.8, 0.3]; return p; })()} face="worried" look={[1, 0.1]} hold={<line x1={0} y1={0} x2={0} y2={300} stroke="#6A4428" strokeWidth={12} />} />
+    <Man who="santaOld" x={900} floor={1150} t={t} s={1.85} peg pose={(() => { const p = pSit(s(t), 1, 200); p.lean = 0.12; p.head = 0.15; p.ar = [0.8, 0.3]; return p; })()} face="worried" look={[1, 0.1]} hold={<line x1={0} y1={0} x2={0} y2={300} stroke="#6A4428" strokeWidth={12} />} />
   </g>
 );
 export const G222: S = ({ t }) => (   // his empty purse on the table
@@ -298,8 +298,8 @@ export const G228b: S = ({ t }) => (   // a brass door plaque: W. F. SEMPLE, DEN
 export const G229: S = ({ t }) => (   // a modern dentist holds floss and wags a finger
   <g>
     <Bg id="g229" a="#D8EEF4" b="#9AC0D0" />
-    <Man who="doctor" wear="lab" hat="none" glasses x={960} floor={1120} t={t} s={2.0} pose={(() => { const p = pStand(s(t)); p.ar = [2.3 + 0.3 * Math.sin(t * 0.6), 0.2]; return p; })()} face="sly" hold={<path d="M 0 0 Q 40 60 80 0" stroke="#FFF" strokeWidth={4} fill="none" />} />
-    <Tag t={t - 6} x={1500} y={300} text="DENTISTS LOVED IT" c="#2A6A8A" s={44} />
+    <Man who="doctor" wear="lab" hat="none" glasses x={960} floor={1200} t={t} s={2.0} pose={(() => { const p = pStand(s(t)); p.ar = [2.3 + 0.3 * Math.sin(t * 0.6), 0.2]; return p; })()} face="sly" hold={<path d="M 0 0 Q 40 60 80 0" stroke="#FFF" strokeWidth={4} fill="none" />} />
+    <Tag t={t - 6} x={1400} y={300} text="DENTISTS LOVED IT" c={BONE} s={44} />
   </g>
 );
 export const G230: S = ({ t }) => (   // chapter card: THE SALESMAN on a shop sign
@@ -328,7 +328,7 @@ export const G232: S = ({ t }) => (   // Chicago 1891 skyline from the lake, smo
     <rect x={-400} y={720} width={2800} height={600} fill="#3A5A7A" /><Ripple t={t} y={760} c="#9AB0C8" o={0.4} />
     <Train x={(t * 6) % 2600 - 200} base={720} s={0.5} t={t} cars={4} />
     <Year t={t} y="1891" x={480} yy={220} s={110} />
-    <Label t={t - 6} x={480} y={310} text="CHICAGO" s={44} />
+    <Label t={t - 6} x={480} y={430} text="CHICAGO" s={44} />
   </g>
 );
 export const G233: S = ({ t }) => (   // William Wrigley Jr. steps off a train with a suitcase; name card
@@ -408,7 +408,7 @@ export const G240: S = ({ t }) => (   // a shelf: soap gathering dust, baking po
 export const G241: S = ({ t }) => (   // Wrigley shrugs: FINE
   <g>
     <Bg id="g241" a="#3A4A5A" b="#101820" />
-    <Man who="wrigley" x={960} floor={1120} t={t} s={2.1} pose={pShrug(s(t), clamp((t - 4) / 8))} face="sly" />
+    <Man who="wrigley" x={960} floor={1200} t={t} s={2.1} pose={pShrug(s(t), clamp((t - 4) / 8))} face="sly" />
     <T x={1460} y={360} s={110} c={GOLD} k={popIn(t - 10, 6)}>FINE.</T>
   </g>
 );
@@ -479,7 +479,7 @@ export const G248: S = ({ t }) => (   // a modern checkout with the same flavors
     <rect x={200} y={700} width={1520} height={400} fill="#5A5A66" />
     {Array.from({ length: 4 }, (_, r) => Array.from({ length: 6 }, (_, i) => <Pack key={`${r}${i}`} x={500 + i * 180} y={280 + r * 100} s={0.6} c={[LEMON, MINT][(i + r) % 2]} label={(i + r) % 2 ? 'SPEARMINT' : 'JUICY FRUIT'} />))}
     <rect x={1500} y={420} width={160} height={220} rx={10} fill="#1A1A22" /><rect x={1520} y={440} width={120} height={80} fill="#5AB0FF" />
-    <Tag t={t - 6} x={960} y={160} text="STILL SOLD TODAY" c="#2A3A4A" s={42} />
+    <Tag t={t - 6} x={960} y={760} text="STILL SOLD TODAY" c={BONE} s={42} />
   </g>
 );
 export const G249: S = ({ t }) => (   // "But": a wall covered in posters
@@ -503,7 +503,7 @@ export const G250b: S = ({ t }) => (   // posters slapped up one by one, a newsb
     <Bg id="g250b" a="#6A5A4A" b="#2A2018" />
     <Bricks2 />
     {Array.from({ length: 6 }, (_, i) => <g key={i} transform={`translate(${300 + (i % 3) * 360} ${300 + Math.floor(i / 3) * 360}) scale(${popIn(t - i * 7, 5)}) rotate(${-5 + i * 2})`}><rect x={-140} y={-160} width={280} height={320} fill="#F4E8C4" stroke="#3A2A1A" strokeWidth={4} /><text y={-80} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={40} fill="#8A2A2A">WRIGLEY'S</text><rect x={-80} y={-40} width={160} height={90} fill={[LEMON, MINT][i % 2]} /></g>)}
-    <Man who="kid" hat="cap" x={1560} floor={980} t={t} s={1.5} dir={-1} pose={pRaise(s(t), 0.7 + 0.3 * Math.sin(t * 0.4))} face="talk" hold={<rect x={-50} y={-70} width={100} height={70} fill="#E8E8D8" stroke={INK} strokeWidth={3} />} />
+    <Man who="kid" hat="cap" x={1560} floor={1040} t={t} s={1.4} dir={-1} pose={pRaise(s(t), 0.7 + 0.3 * Math.sin(t * 0.4))} face="talk" hold={<rect x={-50} y={-70} width={100} height={70} fill="#E8E8D8" stroke={INK} strokeWidth={3} />} />
   </g>
 );
 export const G251: S = ({ t }) => (   // Times Square at night, a giant electric sign blinks SPEARMINT
@@ -566,7 +566,7 @@ export const G257: S = ({ t }) => (   // an open envelope: four sticks of gum
   <g>
     <Bg id="g257" a="#3A2A3A" b="#100A10" />
     <Envelope x={960} y={560} s={2.4} open={clamp(t / 16)} sticks={t > 14 ? 4 : 0} />
-    <T x={960} y={170} s={110} c={GOLD} k={popIn(t - 20, 6)}>4 FREE STICKS</T>
+    <T x={960} y={720} s={90} c={GOLD} k={popIn(t - 20, 6)}>4 FREE STICKS</T>
   </g>
 );
 export const G258: S = ({ t }) => (   // a train of mail cars
@@ -598,7 +598,7 @@ export const G260: S = ({ t }) => (   // a toddler's birthday, cake with two can
 export const G261: S = ({ t }) => (   // Wrigley winks
   <g>
     <Bg id="g261" a="#4A2A3A" b="#140A10" />
-    <Man who="wrigley" x={960} floor={1240} t={t} s={2.6} pose={pStand(s(t))} face={t > 10 && t < 24 ? 'sly' : 'grin'} blinkT={10} />
+    <Man who="wrigley" x={960} floor={1330} t={t} s={2.6} pose={pStand(s(t))} face={t > 10 && t < 24 ? 'sly' : 'grin'} blinkT={10} />
     {t > 10 && t < 24 ? <g transform="translate(1180 260)">{[0, 1, 2].map((i) => <line key={i} x1={0} y1={0} x2={40 + i * 10} y2={-40 + i * 30} stroke={GOLD} strokeWidth={8} strokeLinecap="round" />)}</g> : null}
   </g>
 );

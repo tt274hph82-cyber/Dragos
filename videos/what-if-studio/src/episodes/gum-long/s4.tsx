@@ -82,7 +82,7 @@ export const G137: S = ({ t }) => (   // "Speeches": a man gives a speech from a
     <Plaza t={t} id="g137" />
     <rect x={760} y={620} width={400} height={240} fill="#6A3A2A" stroke={INK} strokeWidth={5} />
     {[700, 1220].map((x) => <g key={x}><line x1={x} y1={300} x2={x} y2={860} stroke="#4A3A2A" strokeWidth={8} /><g transform={`translate(${x} 300) skewY(${Math.sin(t * 0.15) * 4})`}><rect x={0} y={0} width={60} height={100} fill="#2A8A4A" /><rect x={60} y={0} width={60} height={100} fill="#FFF" /><rect x={120} y={0} width={60} height={100} fill="#C83A3A" /></g></g>)}
-    <Man who="official" x={960} floor={640} t={t} s={1.2} pose={pTalk(s(t))} face="talk" />
+    <Man who="official" x={960} floor={700} t={t} s={1.05} pose={pTalk(s(t))} face="talk" />
     {[300, 480, 1440, 1620].map((x, i) => <Man key={x} who="soldierMx" x={x} floor={920} t={t} s={1.1} dir={x < 960 ? 1 : -1} pose={pStand(s(t), `sp${i}`)} face="sad" />)}
   </g>
 );
@@ -196,7 +196,7 @@ export const G150: S = ({ t }) => (   // "soldiers": they cheer and hold up the 
   <g>
     <Camp t={t} id="g150" />
     {[560, 800, 1120, 1360].map((x, i) => <Man key={x} who="soldierUs" x={x} floor={900} t={t + i * 6} s={1.3} pose={i === 1 ? pRaise(s(t), 1) : pCheer(s(t + i * 6))} face="grin" hold={i === 1 ? <g transform="translate(0 -70) scale(0.4)"><Leg x={0} y={0} s={1} rot={-90} /></g> : undefined} />)}
-    <T x={960} y={220} s={90} c={GOLD} k={popIn(t - 8, 6)}>TROPHY!</T>
+    <T x={960} y={300} s={90} c={GOLD} k={popIn(t - 8, 6)}>TROPHY!</T>
   </g>
 );
 export const G151: S = ({ t }) => (   // "still there": a museum glass case with the leg, ILLINOIS label
@@ -249,7 +249,7 @@ export const G155b: S = ({ t }) => (   // "twice": two leg icons side by side, b
   <g>
     <Bg id="g155b" a="#2A1A1A" b="#0A0606" />
     {[660, 1260].map((x, i) => <g key={x}><Leg x={x} y={500} s={1.1} rot={-90} /><Cross t={t - 8 - i * 8} x={x} y={500} s={1.6} /></g>)}
-    <T x={960} y={800} s={100} c={RED} k={popIn(t - 20, 6)}>LEG ×2</T>
+    <T x={960} y={800} s={110} c="#FF5A4A" k={popIn(t - 20, 6)}>LEG ×2</T>
   </g>
 );
 export const G156: S = ({ t }) => {   // "kicked out": walking up a ship gangplank in the rain
@@ -370,8 +370,8 @@ export const G166: S = ({ t }) => (   // "Real money": price tags, rubber $$$ vs
 export const G167: S = ({ t }) => (   // "Turn chicle into rubber": a flow chart CHICLE → RUBBER → $$$ → ARMY
   <g>
     <Bg id="g167" a="#E8D8B0" b="#A89870" />
-    {['CHICLE', 'RUBBER', '$$$', 'ARMY'].map((l, i) => <g key={l} opacity={clamp((t - i * 10) / 6)}><rect x={160 + i * 440} y={420} width={320} height={140} rx={20} fill="#F4EEDC" stroke="#3A2A1A" strokeWidth={6} /><text x={320 + i * 440} y={510} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={60} fill={i === 3 ? RED : '#3A2A1A'}>{l}</text>{i < 3 ? <Arrow x1={490 + i * 440} y1={490} x2={590 + i * 440} y2={490} t={t - i * 10 - 6} c="#3A2A1A" w={10} /> : null}</g>)}
-    <g transform={`translate(${320 + Math.min(3, t / 10) * 440} ${640})`}><path d="M 0 0 L -20 120 L 30 140 Z" fill={INK} stroke="#FFC870" strokeWidth={4} /></g>
+    <g transform="translate(144 74) scale(0.85)">{['CHICLE', 'RUBBER', '$$$', 'ARMY'].map((l, i) => <g key={l} opacity={clamp((t - i * 10) / 6)}><rect x={160 + i * 440} y={420} width={320} height={140} rx={20} fill="#F4EEDC" stroke="#3A2A1A" strokeWidth={6} /><text x={320 + i * 440} y={510} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={60} fill={i === 3 ? RED : '#3A2A1A'}>{l}</text>{i < 3 ? <Arrow x1={490 + i * 440} y1={490} x2={590 + i * 440} y2={490} t={t - i * 10 - 6} c="#3A2A1A" w={10} /> : null}</g>)}
+    <g transform={`translate(${320 + Math.min(3, t / 10) * 440} ${640})`}><path d="M 0 0 L -20 120 L 30 140 Z" fill={INK} stroke="#FFC870" strokeWidth={4} /></g></g>
   </g>
 );
 export const G168: S = ({ t }) => (   // "So he looks for": a newspaper ad WANTED: INVENTOR
@@ -592,7 +592,7 @@ export const G190: S = ({ t }) => (   // "dump it in the river": the barrow tips
     <path d="M -400 760 L 1000 760 L 1000 1300 L -400 1300 Z" fill="#2A2420" />
     <g transform={`translate(980 740) rotate(${-25 * clamp(t / 20)})`}><path d="M -200 -80 L 0 -80 L -20 -10 L -180 -10 Z" fill="#5A3A20" stroke={INK} strokeWidth={4} /></g>
     <rect x={1000} y={630 + 4 * Math.sin(t * 0.3)} width={80} height={60} rx={8} fill="#5A5650" stroke="#2A2826" strokeWidth={3} transform={`rotate(${20 + 3 * Math.sin(t * 0.2)} 1040 660)`} />
-    <Man who="adams" x={700} floor={760} t={t} s={1.35} pose={pBend(s(t), 0.3)} face="sad" rim="#9AB0FF" />
+    <Man who="adams" x={700} floor={800} t={t} s={1.2} pose={pBend(s(t), 0.3)} face="sad" rim="#9AB0FF" />
   </g>
 );
 export const G191: S = ({ t }) => (   // "And then": daytime street, a drugstore with striped awning
@@ -641,7 +641,7 @@ export const G195: S = ({ t }) => (   // "wax": close on the wax gum in her smal
 export const G196: S = ({ t }) => (   // "Adams' eyes go wide"
   <g>
     <Drugstore t={t} id="g196" />
-    <Man who="adams" x={960} floor={1240} t={t} s={2.4} pose={pStand(s(t))} face={t < 10 ? 'neutral' : 'shock'} look={[-0.6, 0.3]} />
+    <Man who="adams" x={960} floor={1310} t={t} s={2.4} pose={pStand(s(t))} face={t < 10 ? 'neutral' : 'shock'} look={[-0.6, 0.3]} />
     {t > 10 ? Array.from({ length: 10 }, (_, i) => <line key={i} x1={960 + Math.cos(i * 0.63) * 420} y1={360 + Math.sin(i * 0.63) * 300} x2={960 + Math.cos(i * 0.63) * 520} y2={360 + Math.sin(i * 0.63) * 370} stroke={GOLD} strokeWidth={8} opacity={clamp((t - 10) / 6)} />) : null}
   </g>
 );
@@ -663,7 +663,7 @@ export const G198: S = ({ t }) => (   // memory: the Maya man chewing in the jun
     <Bg id="g198" a="#5A8A6A" b="#2A4A34" />
     {Array.from({ length: 7 }, (_, i) => <Tree key={i} x={i * 300} base={760} kind="jungle" s={1.2} c="#2A5A34" />)}
     <rect x={-400} y={760} width={2800} height={500} fill="#2A4A2A" />
-    <Man who="maya" x={960} floor={1080} t={t} s={2.0} pose={pStand(s(t))} face="chew" />
+    <Man who="maya" x={960} floor={1130} t={t} s={1.8} pose={pStand(s(t))} face="chew" />
   </Sepia>
 );
 export const G199: S = ({ t }) => {   // "hits him": a brick falls on his head, stars, a light bulb
@@ -671,7 +671,7 @@ export const G199: S = ({ t }) => {   // "hits him": a brick falls on his head, 
   return (
     <g>
       <Drugstore t={t} id="g199" />
-      <Man who="adams" x={960} floor={1100} t={t} s={1.9} pose={pStand(s(t))} face={t < 10 ? 'neutral' : 'shock'} />
+      <Man who="adams" x={960} floor={1170} t={t} s={1.9} pose={pStand(s(t))} face={t < 10 ? 'neutral' : 'shock'} />
       <g transform={`translate(${960 + (t > 10 ? (t - 10) * 8 : 0)} ${k < 1 ? lerp(-100, 240, k * k) : 240 + (t - 10) * (t - 10) * 0.8}) rotate(${t > 10 ? (t - 10) * 6 : 0})`}><rect x={-70} y={-34} width={140} height={68} fill="#A8462A" stroke={INK} strokeWidth={5} /></g>
       {t > 10 ? Array.from({ length: 5 }, (_, i) => { const a = i * 1.26 + t * 0.15; return <path key={i} transform={`translate(${960 + Math.cos(a) * 150} ${220 + Math.sin(a) * 40}) scale(0.4)`} d="M 0 -40 L 10 -12 L 40 -12 L 16 6 L 26 36 L 0 18 L -26 36 L -16 6 L -40 -12 L -10 -12 Z" fill={GOLD} />; }) : null}
       {t > 24 ? <g transform={`translate(1300 200) scale(${popIn(t - 24, 6)})`}><circle r={70} fill="#FFF4A0" stroke={INK} strokeWidth={5} /><rect x={-30} y={60} width={60} height={50} fill="#8A8A96" stroke={INK} strokeWidth={4} /><Glow x={0} y={0} r={160} c="#FFF4A0" o={0.5} /></g> : null}
@@ -690,7 +690,7 @@ export const G201: S = ({ t }) => (   // "Chew it!": Adams holds up a chicle bal
   <g>
     <Lab t={t} id="g201" />
     <Glow x={960} y={300} r={400} c={GOLD} o={0.25} />
-    <Man who="adams" x={900} floor={1000} t={t} s={1.8} pose={pRaise(s(t), clamp(t / 10))} face="grin" hold={<circle r={30} fill="#A8A498" stroke={INK} strokeWidth={4} />} />
+    <Man who="adams" x={900} floor={1040} t={t} s={1.55} pose={pRaise(s(t), clamp(t / 10))} face="grin" hold={<circle r={30} fill="#A8A498" stroke={INK} strokeWidth={4} />} />
     <Stamp t={t - 10} x={1440} y={360} text="CHEW IT!" c={PINK} s={110} />
   </g>
 );

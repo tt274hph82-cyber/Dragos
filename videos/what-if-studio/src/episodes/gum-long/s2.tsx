@@ -290,13 +290,13 @@ export const G56: S = ({ t }) => (   // "Three different people": three helixes 
   <g>
     <Bg id="g56" a="#0E1A2A" b="#04080E" />
     {[560, 960, 1360].map((x, i) => <g key={x} opacity={clamp((t - i * 10) / 8)}><Helix x={x} y={560} t={t} h={360} k={1} w={60} /><Man who="teen" x={x} floor={860} t={t} s={0.7} pose={pStand(s(t), `p${i}`)} face="neutral" hair={(['wild', 'long', 'braids'] as const)[i]} /></g>)}
-    <T x={960} y={170} s={90} c={GOLD} k={popIn(t - 24, 6)}>3 PEOPLE</T>
+    <T x={960} y={250} s={90} c={GOLD} k={popIn(t - 24, 6)}>3 PEOPLE</T>
   </g>
 );
 export const G57: S = ({ t }) => (   // "from the size of the bite marks": a ruler measures the small marks
   <g>
     <Bg id="g57" a="#2A2420" b="#0E0A08" />
-    <Lump x={900} y={560} s={3.4} />
+    <Lump x={900} y={560} s={3.4} glow="#FFB060" />
     <g transform={`translate(${lerp(1500, 960, easeOut(clamp(t / 20)))} 420) rotate(-8)`}><rect x={-500} y={-40} width={1000} height={80} fill="#E8D070" stroke={INK} strokeWidth={5} />{Array.from({ length: 41 }, (_, i) => <line key={i} x1={-480 + i * 24} y1={-40} x2={-480 + i * 24} y2={i % 5 ? -20 : 0} stroke={INK} strokeWidth={3} />)}</g>
     <Tag t={t - 24} x={960} y={820} text="SMALL BITE" c={BONE} s={46} />
   </g>
@@ -312,7 +312,7 @@ export const G58: S = ({ t }) => (   // "Most likely, kids. Teenagers.": three t
 export const G59: S = ({ t }) => (   // "So the first gum chewers in history?": close, one teen rolls her eyes and keeps chewing
   <g>
     <Camp t={t} id="g59" noon={false} hz={560} />
-    <Man who="teen" x={960} floor={1180} t={t} s={2.3} hair="long" pose={pStand(s(t))} face="chew" look={[Math.sin(t * 0.12) * 0.6, -0.9]} />
+    <Man who="teen" x={960} floor={1270} t={t} s={2.3} hair="long" pose={pStand(s(t))} face="chew" look={[Math.sin(t * 0.12) * 0.6, -0.9]} />
   </g>
 );
 export const G60: S = ({ t }) => (   // "Bored teenagers": split screen, a Stone Age teen and a modern teen on a phone, same slouch
@@ -384,9 +384,9 @@ export const G66: S = ({ t }) => (   // "it cries these clear tears of resin": m
 );
 export const G67: S = ({ t }) => (   // "They dry in the sun like little crystals": tears on white dirt, sparkling
   <g>
-    <Bg id="g67" a="#C8A878" b="#6A5434" />
+    <Bg id="g67" a="#A88858" b="#3A2C18" />
     <Glow x={1500} y={160} r={400} c="#FFF8E0" o={0.6} />
-    {Array.from({ length: 34 }, (_, i) => { const x = 200 + random(`cx${i}`) * 1520, y = 560 + random(`cy${i}`) * 360; return <g key={i}><path d={`M ${x - 18} ${y} L ${x} ${y - 26} L ${x + 18} ${y} L ${x} ${y + 14} Z`} fill="#FFF6D0" stroke="#8A7440" strokeWidth={4} />{(t + i * 7) % 30 < 4 ? <path d={`M ${x} ${y - 46} L ${x} ${y - 30} M ${x - 8} ${y - 38} L ${x + 8} ${y - 38}`} stroke="#FFF" strokeWidth={4} /> : null}</g>; })}
+    {Array.from({ length: 22 }, (_, i) => { const x = 200 + random(`cx${i}`) * 1520, y = 560 + random(`cy${i}`) * 360; return <g key={i}><path d={`M ${x - 36} ${y} L ${x} ${y - 52} L ${x + 36} ${y} L ${x} ${y + 28} Z`} fill="#FFF6D0" stroke="#5A4420" strokeWidth={6} />{(t + i * 7) % 30 < 4 ? <path d={`M ${x} ${y - 46} L ${x} ${y - 30} M ${x - 8} ${y - 38} L ${x + 8} ${y - 38}`} stroke="#FFF" strokeWidth={4} /> : null}</g>; })}
   </g>
 );
 export const G68: S = ({ t }) => (   // "The Greeks chewed that resin to clean their teeth": a man in a toga chews, smiles, teeth flash
@@ -430,9 +430,9 @@ export const G71: S = ({ t }) => (   // "That resin": word card MASTIC with Gree
 export const G72: S = ({ t }) => (   // "the old Greek word for gnashin' your teeth": a man gnashing his teeth angrily
   <g>
     <Bg id="g72" a="#5A2A2A" b="#1A0A0A" />
-    <Man who="greek" x={960} floor={1180} t={t} s={2.4} hat="none" pose={(() => { const p = pStand(s(t)); p.ar = [0.4, 1.9]; p.al = [0.35, 2.0]; p.head = 0.05 * Math.sin(t * 1.4); return p; })()} face="angry" />
+    <Man who="greek" x={960} floor={1280} t={t} s={2.4} hat="none" pose={(() => { const p = pStand(s(t)); p.ar = [0.4, 1.9]; p.al = [0.35, 2.0]; p.head = 0.05 * Math.sin(t * 1.4); return p; })()} face="angry" />
     {t % 8 < 4 ? <T x={1400} y={420} s={70} c={GOLD}>GRRR</T> : null}
-    <T x={1440} y={760} s={64} c={BONE} k={popIn(t - 10, 6)}>= GNASH</T>
+    <T x={1440} y={760} s={88} c={BONE} k={popIn(t - 10, 6)}>= GNASH</T>
   </g>
 );
 export const G73: S = ({ t }) => (   // "That's why today, chewin' your food is called masticating": MASTIC -> MASTICATE
@@ -441,7 +441,7 @@ export const G73: S = ({ t }) => (   // "That's why today, chewin' your food is 
     <T x={560} y={500} s={110} c="#2A4A8A" k={popIn(t, 6)}>MASTIC</T>
     <Arrow x1={900} y1={470} x2={1080} y2={470} t={t - 8} c={RED} />
     <T x={1440} y={500} s={110} c={RED} k={popIn(t - 14, 6)}>MASTICATE</T>
-    <T x={1440} y={620} s={44} c="#5A4A3A" k={popIn(t - 20, 6)}>= TO CHEW</T>
+    <T x={1440} y={620} s={66} c="#3A2A1A" k={popIn(t - 20, 6)}>= TO CHEW</T>
   </g>
 );
 export const G74: S = ({ t }) => (   // "Yeah. You learned somethin'.": a chalkboard, MASTICATING underlined, a gold star
@@ -514,6 +514,6 @@ export const G79: S = ({ t }) => (   // "That could cost you a lot more than a f
     <Glow x={1700} y={600} r={500} c="#FFC870" o={0.45} />
     <g opacity={0.85} transform={`translate(${lerp(1500, 900, easeOut(clamp(t / 20)))} 0)`}><path d="M -120 820 L -140 400 Q -150 180 0 170 Q 160 180 140 400 L 120 820 Z" fill="#0A0808" /><path d="M -100 200 Q -100 40 0 30 Q 100 40 100 200 Z" fill="#0A0808" /><path d="M 120 300 L 420 140" stroke="#0A0808" strokeWidth={50} strokeLinecap="round" /><path d="M 400 160 L 520 -100" stroke="#0A0808" strokeWidth={16} /></g>
     <Man who="farmer" hat="hood" x={560} floor={880} t={t} s={1.3} pose={pCower(s(t))} face="shock" look={[1, -0.5]} rim="#FFC870" />
-    <T x={560} y={260} s={80} c={RED} k={popIn(t - 10, 6)}>UH-OH.</T>
+    <T x={560} y={320} s={90} c={RED} k={popIn(t - 10, 6)}>UH-OH.</T>
   </g>
 );

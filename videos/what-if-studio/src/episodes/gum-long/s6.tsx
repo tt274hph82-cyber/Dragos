@@ -69,7 +69,7 @@ export const G267: S = ({ t }) => (   // Wrigley tips his bowler
   <g>
     <Bg id="g267" a="#2A4A3A" b="#0A140E" />
     <Spot x={960} base={1000} w={600} o={0.2} />
-    <Man who="wrigley" x={960} floor={1100} t={t} s={2.1} pose={(() => { const k = Math.sin(clamp(t / 30) * Math.PI); const p = pStand(s(t)); p.ar = [lerp(0.1, 2.7, k), lerp(0.2, 1.2, k)]; p.head = 0.15 * k; p.lean = 0.08 * k; return p; })()} face="grin" hat={t > 6 && t < 26 ? 'none' : 'bowler'} />
+    <Man who="wrigley" x={960} floor={1170} t={t} s={2.0} pose={(() => { const k = Math.sin(clamp(t / 30) * Math.PI); const p = pStand(s(t)); p.ar = [lerp(0.1, 2.7, k), lerp(0.2, 1.2, k)]; p.head = 0.15 * k; p.lean = 0.08 * k; return p; })()} face="grin" hat={t > 6 && t < 26 ? 'none' : 'bowler'} />
   </g>
 );
 export const G268: S = ({ t }) => <Chapter t={t} n="PART 5" title="THE BUBBLE" c={PINK} bg="#2A0E1C" sub="POP!" />;
@@ -78,7 +78,7 @@ export const G269: S = ({ t }) => (   // a kid tries to blow a bubble with stick
     <Back id="g269" t={t} top="#7AA0C8" mid="#F0E8D8" hz={720} lx={1500} ly={180} lc="#FFF" sun />
     <Brownstones base={720} t={t} c="#7A4A3A" seed="g269" />
     <Cobbles y={720} c="#9A9288" />
-    <Man who="kid" hat="cap" x={960} floor={1120} t={t} s={2.1} pose={pBlow(s(t))} face="talk" />
+    <Man who="kid" hat="cap" x={960} floor={1200} t={t} s={2.1} pose={pBlow(s(t))} face="talk" />
     <circle cx={1010} cy={410} r={8 + 4 * Math.abs(Math.sin(t * 0.3))} fill={CHICLE} />
     <T x={1440} y={360} s={70} c={BONE} k={popIn(t - 24, 6)}>...nothing.</T>
   </g>
@@ -87,8 +87,8 @@ export const G270: S = ({ t }) => (   // 1906: Frank Fleer in his candy shop in 
   <g>
     <Shop t={t} id="g270" />
     <rect x={500} y={760} width={920} height={40} fill="#6A4428" stroke={INK} strokeWidth={4} />
-    <Man who="fleer" x={960} floor={900} t={t} s={1.45} pose={pTalk(s(t))} face="happy" />
-    <Year t={t} y="1906" x={300} yy={330} s={90} />
+    <Man who="fleer" x={960} floor={940} t={t} s={1.35} pose={pTalk(s(t))} face="happy" />
+    <Year t={t} y="1906" x={360} yy={330} s={90} />
     <Label t={t - 6} x={1600} y={860} text="PHILADELPHIA" s={40} />
   </g>
 );
@@ -108,7 +108,7 @@ export const G272: S = ({ t }) => {   // a bubble pops all over a kid's face
   return (
     <g>
       <Bg id="g272" a="#5A8AC0" b="#2A4A6A" />
-      <Man who="kid" hat="cap" x={960} floor={1180} t={t} s={2.2} pose={pBlow(s(t))} face={pop >= 0 ? 'shock' : 'talk'} />
+      <Man who="kid" hat="cap" x={960} floor={1260} t={t} s={2.2} pose={pBlow(s(t))} face={pop >= 0 ? 'shock' : 'talk'} />
       <PBubble x={1050} y={420} r={pop >= 0 ? 0 : 20 + t * 6} pop={pop} c="#C8B8C0" />
       {pop >= 0 ? <g opacity={1}>{Array.from({ length: 10 }, (_, i) => <path key={i} d={`M ${930 + (i % 5) * 40} ${300 + Math.floor(i / 5) * 140} q 10 30 0 ${40 + i * 4}`} stroke="#C8B8C0" strokeWidth={18} strokeLinecap="round" fill="none" />)}</g> : null}
       {pop >= 0 && pop < 10 ? <T x={1460} y={300} s={90} c={PINK}>SPLAT!</T> : null}
@@ -193,14 +193,14 @@ export const G281: S = ({ t }) => (   // he pokes it: it doesn't stick
 export const G282: S = ({ t }) => (   // he blows a bubble, it grows
   <g>
     <LabRoom t={t} id="g282" />
-    <Man who="diemer" x={860} floor={1100} t={t} s={2.0} pose={pBlow(s(t))} face="talk" />
+    <Man who="diemer" x={860} floor={1170} t={t} s={2.0} pose={pBlow(s(t))} face="talk" />
     <PBubble x={1020} y={400} r={20 + clamp(t / 40) * 170} c="#D8C8C8" />
   </g>
 );
 export const G283: S = ({ t }) => (   // the bubble holds, he grins behind it
   <g>
     <LabRoom t={t} id="g283" />
-    <Man who="diemer" x={960} floor={1200} t={t} s={2.4} pose={pStand(s(t))} face="grin" />
+    <Man who="diemer" x={960} floor={1290} t={t} s={2.4} pose={pStand(s(t))} face="grin" />
     <PBubble x={1040} y={440} r={200 + 6 * Math.sin(t * 0.2)} c="#D8C8C8" />
     <Glow x={1040} y={440} r={300} c={GOLD} o={0.2} />
   </g>
@@ -259,7 +259,7 @@ export const G290: S = ({ t }) => (   // a salesman blows a bubble for a shop ow
   <g>
     <Shop t={t} id="g290" sign="CANDY SHOP" />
     <rect x={1000} y={760} width={800} height={40} fill="#6A4428" stroke={INK} strokeWidth={4} />
-    <Man who="salesman" x={700} floor={980} t={t} s={1.6} pose={pBlow(s(t))} face="talk" />
+    <Man who="salesman" x={700} floor={1020} t={t} s={1.5} pose={pBlow(s(t))} face="talk" />
     <PBubble x={770} y={540} r={20 + clamp(t / 40) * 120} c={PINK} />
     <Man who="owner" x={1360} floor={760} t={t} s={1.3} dir={-1} pose={pStand(s(t))} face={t > 20 ? 'shock' : 'neutral'} />
   </g>
@@ -433,7 +433,7 @@ export const G309: S = ({ t }) => (   // a man shivering in a hammock
     <Bg id="g309" a="#2A3A2A" b="#0A100A" />
     <rect x={-400} y={-200} width={2800} height={1000} fill="#3A3A22" />{Array.from({ length: 20 }, (_, i) => <line key={i} x1={i * 100} y1={0} x2={i * 100} y2={800} stroke="#2A2012" strokeWidth={6} />)}
     <g transform={`translate(${Math.sin(t * 1.8) * 4} 0)`}><path d="M 400 400 Q 960 760 1520 400" stroke="#C8B080" strokeWidth={30} fill="none" />
-      <Man who="chiclero" hat="none" x={960} floor={620} t={t} s={1.3} pose={(() => { const p = pStand(s(t)); p.ar = [0.8, 2.2]; p.al = [0.8, 2.2]; return p; })()} face="worried" /></g>
+      <Man who="chiclero" hat="none" x={960} floor={700} t={t} s={1.1} pose={(() => { const p = pStand(s(t)); p.ar = [0.8, 2.2]; p.al = [0.8, 2.2]; return p; })()} face="worried" /></g>
     {[0, 1].map((i) => <ellipse key={i} cx={1020 + i * 30} cy={320 + ((t * 2 + i * 15) % 40)} rx={6} ry={10} fill="#9AD0FF" />)}
     <Tag t={t - 6} x={1500} y={200} text="FEVER" c={RED} s={50} />
   </g>
@@ -505,14 +505,14 @@ export const G318: S = ({ t }) => (   // a soldier chews calmly while shells fla
   <g>
     <Trench t={t} id="g318" />
     <Flash t={t} x={500} y={420} every={26} /><Flash t={t} x={1500} y={380} every={34} off={12} />
-    <Man who="gi" hat="helmet" x={960} floor={1120} t={t} s={2.0} pose={pStand(s(t))} face="chew" look={[0.4, -0.3]} />
+    <Man who="gi" hat="helmet" x={960} floor={1190} t={t} s={2.0} pose={pStand(s(t))} face="chew" look={[0.4, -0.3]} />
     <Tag t={t - 6} x={1500} y={700} text="CALMS THE NERVES" c={GOLD} s={40} />
   </g>
 );
 export const G319: S = ({ t }) => (   // a night-watch soldier chews, eyes open
   <g>
     <Trench t={t} id="g319" night />
-    <Man who="gi" hat="helmet" x={900} floor={1080} t={t} s={1.9} pose={(() => { const p = pStand(s(t)); p.ar = [1.4, 1.2]; return p; })()} face="chew" look={[Math.sin(t * 0.05), -0.2]} rim="#9AB0FF" />
+    <Man who="gi" hat="helmet" x={900} floor={1150} t={t} s={1.9} pose={(() => { const p = pStand(s(t)); p.ar = [1.4, 1.2]; return p; })()} face="chew" look={[Math.sin(t * 0.05), -0.2]} rim="#9AB0FF" />
     <Tag t={t - 6} x={1440} y={300} text="STAYS AWAKE" c="#9AB0FF" s={44} />
   </g>
 );
@@ -539,7 +539,7 @@ export const G322: S = ({ t }) => (   // Wrigley factory trucks marked U.S. ARMY
     <rect x={300} y={320} width={1320} height={440} fill="#6A4A3A" stroke={INK} strokeWidth={6} /><rect x={560} y={260} width={800} height={80} fill="#F4E8C4" stroke={INK} strokeWidth={5} /><text x={960} y={316} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={50} fill="#8A2A2A">WRIGLEY</text>
     <rect x={-400} y={760} width={2800} height={500} fill="#7A7268" />
     {[0, 1].map((i) => <Truck key={i} x={lerp(700 + i * 600, 1400 + i * 600, clamp(t / 80))} base={940} s={1.1} t={t} />)}
-    <Tag t={t - 6} x={960} y={180} text="ALL GUM TO THE ARMY" c={GOLD} s={46} />
+    <Tag t={t - 6} x={960} y={440} text="ALL GUM TO THE ARMY" c={GOLD} s={46} />
   </g>
 );
 export const G323: S = ({ t }) => (   // a magazine ad: an empty wrapper: REMEMBER THIS WRAPPER

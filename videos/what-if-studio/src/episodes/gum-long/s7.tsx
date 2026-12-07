@@ -79,7 +79,7 @@ const Gallery: React.FC<{ t: number; id: string; children: React.ReactNode; name
 export const G325: S = ({ t }) => (   // a kid shouts GOT ANY GUM, CHUM?
   <g>
     <Village t={t} id="g325" />
-    <Man who="kid" hat="cap" x={860} floor={1080} t={t} s={1.8} pose={pRaise(s(t), 0.8 + 0.2 * Math.sin(t * 0.4))} face="talk" />
+    <Man who="kid" hat="cap" x={860} floor={1150} t={t} s={1.7} pose={pRaise(s(t), 0.8 + 0.2 * Math.sin(t * 0.4))} face="talk" />
     <Speech t={t - 4} x={1340} y={330} text="GOT ANY GUM, CHUM?" s={72} />
   </g>
 );
@@ -95,7 +95,7 @@ export const G326: S = ({ t }) => (   // a soldier tosses gum from the truck, ki
 export const G327: S = ({ t }) => (   // a kid unwraps and chews with a huge grin
   <g>
     <Village t={t} id="g327" />
-    <Man who="kid" hat="cap" x={960} floor={1200} t={t} s={2.3} pose={t < 20 ? (() => { const p = pStand(s(t)); p.ar = [1.4, 1.2]; p.al = [1.4, 1.2]; return p; })() : pStand(s(t))} face={t < 20 ? 'happy' : t % 30 < 18 ? 'chew' : 'grin'} />
+    <Man who="kid" hat="cap" x={960} floor={1290} t={t} s={2.3} pose={t < 20 ? (() => { const p = pStand(s(t)); p.ar = [1.4, 1.2]; p.al = [1.4, 1.2]; return p; })() : pStand(s(t))} face={t < 20 ? 'happy' : t % 30 < 18 ? 'chew' : 'grin'} />
     {t < 20 ? <Wrapper x={960} y={560} s={0.8} label="GUM" c="#E8E0D0" /> : null}
   </g>
 );
@@ -178,7 +178,7 @@ export const G336: S = ({ t }) => (   // MYTH card: 7 YEARS?
 export const G337: S = ({ t }) => (   // a kid gulps his gum, worried face
   <g>
     <Bg id="g337" a="#5A8AC0" b="#2A4A6A" />
-    <Man who="kid" hat="cap" x={960} floor={1200} t={t} s={2.3} pose={t < 14 ? pStand(s(t)) : pHandsMouth(s(t))} face={t < 14 ? 'chew' : 'shock'} />
+    <Man who="kid" hat="cap" x={960} floor={1290} t={t} s={2.3} pose={t < 14 ? pStand(s(t)) : pHandsMouth(s(t))} face={t < 14 ? 'chew' : 'shock'} />
     {t > 10 && t < 22 ? <T x={1440} y={360} s={80} c={BONE}>GULP!</T> : null}
     {t >= 22 ? <T x={1440} y={360} s={110} c={GOLD} k={popIn(t - 22, 6)}>?!</T> : null}
   </g>
@@ -324,7 +324,7 @@ export const G354: S = ({ t }) => (   // a hooded vandal sticks gum on the train
   <g>
     <Metro t={t} id="g354" />
     <rect x={820} y={300} width={280} height={520} fill="#C8CCD4" stroke="#5A6A7A" strokeWidth={6} /><line x1={960} y1={300} x2={960} y2={820} stroke="#5A6A7A" strokeWidth={6} />
-    <Man who="vandal" x={700} floor={960} t={t} s={1.5} pose={pPoint(s(t), clamp(t / 16), 0)} face="sly" />
+    <Man who="vandal" x={700} floor={1000} t={t} s={1.4} pose={pPoint(s(t), clamp(t / 16), 0)} face="sly" />
     {t > 18 ? <circle cx={960} cy={560} r={16} fill={PINK} stroke={INK} strokeWidth={3} /> : null}
   </g>
 );
@@ -367,7 +367,7 @@ export const G359: S = ({ t }) => (   // a pharmacist hands over nicotine gum, P
     <Bg id="g359" a="#D8EEE8" b="#9AC0B8" />
     <rect x={560} y={100} width={800} height={90} rx={10} fill="#2A8A5A" /><text x={960} y={164} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={56} fill="#FFF">PHARMACY</text>
     <rect x={-400} y={740} width={2800} height={600} fill="#E8E8E0" stroke="#8A8A80" strokeWidth={6} />
-    <Man who="doctor" wear="lab" hat="none" x={1260} floor={740} t={t} s={1.35} dir={-1} pose={pOffer(s(t), clamp(t / 12))} face="neutral" hold={<rect x={-30} y={-20} width={60} height={40} fill="#FFF" stroke="#2A8A5A" strokeWidth={3} />} />
+    <Man who="doctor" wear="lab" hat="none" x={1260} floor={810} t={t} s={1.25} dir={-1} pose={pOffer(s(t), clamp(t / 12))} face="neutral" hold={<rect x={-30} y={-20} width={60} height={40} fill="#FFF" stroke="#2A8A5A" strokeWidth={3} />} />
     <Man who="modern" x={660} floor={1000} t={t} s={1.45} pose={pHoldOut(s(t), clamp((t - 8) / 10))} face="neutral" />
   </g>
 );
@@ -446,7 +446,7 @@ export const G369: S = ({ t }) => (   // gallery: Adams at the river
   <Gallery t={t} id="g369" name="THOMAS ADAMS" c="#1A1A3A">
     <Bg id="g369i" a="#0A1020" b="#2A2A4A" />
     <rect x={620} y={560} width={680} height={140} fill="#1A2030" />
-    <Man who="adams" x={900} floor={620} t={t} s={1.1} pose={pRaise(s(t), 1)} face="grin" hold={<circle r={20} fill="#A8A498" stroke={INK} strokeWidth={3} />} rim="#9AB0FF" />
+    <Man who="adams" x={900} floor={670} t={t} s={0.92} pose={pRaise(s(t), 1)} face="grin" hold={<circle r={20} fill="#A8A498" stroke={INK} strokeWidth={3} />} rim="#9AB0FF" />
   </Gallery>
 );
 export const G370: S = ({ t }) => (   // gallery: Wrigley with soap
@@ -487,7 +487,7 @@ export const G374: S = ({ t }) => {   // a modern street: a kid spits gum into a
     <g>
       <Street t={t} id="g374" />
       <g transform="translate(1300 960)"><path d="M -80 -220 L 80 -220 L 70 0 L -70 0 Z" fill="#3A6A4A" stroke={INK} strokeWidth={6} /><rect x={-90} y={-240} width={180} height={30} rx={8} fill="#2A4A3A" stroke={INK} strokeWidth={5} /></g>
-      <Man who="kid" hat="cap" x={760} floor={1000} t={t} s={1.6} pose={pSpit(s(t), clamp((t - 6) / 6))} face={k >= 1 ? 'grin' : 'talk'} />
+      <Man who="kid" hat="cap" x={760} floor={1070} t={t} s={1.6} pose={pSpit(s(t), clamp((t - 6) / 6))} face={k >= 1 ? 'grin' : 'talk'} />
       {t > 10 ? <circle cx={lerp(860, 1300, k)} cy={lerp(520, 740, k) - Math.sin(k * Math.PI) * 220} r={14} fill={PINK} stroke={INK} strokeWidth={3} /> : null}
       {k >= 1 ? <Check t={t - 26} x={1300} y={500} s={1.1} /> : null}
     </g>
@@ -522,8 +522,8 @@ export const G377: S = ({ t }) => (   // a hologram of the kid's life story rise
     <path d={`M 960 860 L ${960 - 320 * clamp(t / 16)} 200 L ${960 + 320 * clamp(t / 16)} 200 Z`} fill="#5AB0FF" opacity={0.12} />
     <g opacity={clamp((t - 10) / 10) * (0.7 + 0.15 * Math.sin(t * 0.8))}>
       <Helix x={760} y={480} t={t} h={300} k={1} w={50} />
-      <Man who="kid" hat="cap" x={1040} floor={640} t={t} s={1.1} pose={pWave(s(t))} face="happy" rim="#5AB0FF" />
-      <T x={960} y={170} s={44} c="#9AD0FF">SUBJECT: KID · AGE 11 · LIKED PINK</T>
+      <Man who="kid" hat="cap" x={1040} floor={760} t={t} s={1.1} pose={pWave(s(t))} face="happy" rim="#5AB0FF" />
+      <T x={960} y={770} s={44} c="#9AD0FF">SUBJECT: KID · AGE 11 · LIKED PINK</T>
     </g>
   </g>
 );

@@ -34,8 +34,8 @@ export const G1: S = ({ t }) => {   // HOOK: the girl holds up the lump, a DNA h
       <Flame x={1240} y={880} t={t} s={1.1} />
       <Glow x={1240} y={820} r={260} c="#FF9A4A" o={0.35} />
       <Man who="lola" x={820} floor={880} t={t} s={1.2} pose={pRaise(s(t), 1)} face="happy" look={[0.6, -0.8]} hold={<Lump x={0} y={-6} s={0.45} glow={t > 10 ? '#5AE0FF' : '#FFB060'} />} />
-      <Helix x={950} y={430} t={t} h={240} k={k} w={80} />
-      <Head t={t - 4} text="SHE SPAT OUT HER DNA" c={PINK} y={230} s={86} kicker="5,700 YEARS AGO" />
+      <Helix x={950} y={480} t={t} h={190} k={k} w={80} />
+      <Head t={t - 4} text="SHE SPAT OUT HER DNA" c={PINK} y={215} s={86} />
       <Motes t={t} seed="g1" c="#FFD0A0" />
     </g>
   );
@@ -46,8 +46,8 @@ export const G2: S = ({ t }) => (   // "Five thousand seven hundred years ago": 
     <Flame x={1500} y={850} t={t} s={0.8} />
     <g transform="translate(1340 840)"><path d="M -90 0 L 0 -150 L 90 0 Z" fill="#1A1218" stroke="#FFB070" strokeWidth={2} /><path d="M -12 0 L 0 -40 L 12 0 Z" fill="#FF9A4A" opacity={0.6} /></g>
     {[0, 1, 2].map((i) => <path key={i} d={`M ${300 + i * 60} ${250 + i * 20} q 20 -14 40 0 q 20 -14 40 0`} stroke="#2A2030" strokeWidth={4} fill="none" transform={`translate(${t * 1.5} 0)`} />)}
-    <Year t={t - 4} y="3700 BC" yy={240} c="#FFD0A0" s={110} />
-    <Label t={t - 14} x={960} y={330} text="DENMARK" s={46} />
+    <Year t={t - 4} y="3700 BC" yy={310} c="#FFD0A0" s={110} />
+    <Label t={t - 14} x={960} y={440} text="DENMARK" s={46} />
   </g>
 );
 export const G3: S = ({ t }) => (   // "A girl sits by the water, chewin'": close on her on a log, jaw working
@@ -256,8 +256,8 @@ export const G21: S = ({ t }) => (   // "So who invented chewing gum?": a giant 
     <Spot x={960} base={860} w={700} />
     <rect x={740} y={820} width={440} height={50} rx={10} fill="#3A2A30" stroke={INK} strokeWidth={6} />
     <Pack x={960} y={770} s={1.1} />
-    <PBubble x={960} y={520 - 40 * easeOut(clamp(t / 40))} r={60 + 210 * easeOut(clamp(t / 40))} />
-    <Head t={t - 6} text="WHO INVENTED CHEWING GUM?" c={PINK} y={140} s={90} />
+    <PBubble x={960} y={520 - 40 * easeOut(clamp(t / 40))} r={60 + 150 * easeOut(clamp(t / 40))} />
+    <Head t={t - 6} text="WHO INVENTED CHEWING GUM?" c={PINK} y={215} s={84} />
   </g>
 );
 export const G22: S = ({ t }) => {   // "Buddy, buckle up": red curtains part on a dark stage
@@ -282,8 +282,8 @@ const Lineup: React.FC<{ t: number; n: number; title: string; c?: string; childr
     <Bg id={id} a="#1E1424" b="#08060A" />
     <Spot x={960} base={820} w={900} o={0.16} />
     {children}
-    <g transform={`translate(300 260) scale(${popIn(t, 6)})`}><circle r={90} fill={c} stroke={INK} strokeWidth={8} /><text y={34} textAnchor="middle" fontFamily={FONT.title} fontWeight={900} fontSize={100} fill="#FFF">{n}</text></g>
-    <T x={960} y={250} s={70} c={BONE} k={popIn(t - 3, 6)}>{title}</T>
+    <g transform={`translate(330 330) scale(${popIn(t, 6)})`}><circle r={90} fill={c} stroke={INK} strokeWidth={8} /><text y={34} textAnchor="middle" fontFamily={FONT.title} fontWeight={900} fontSize={100} fill="#FFF">{n}</text></g>
+    <T x={960} y={290} s={70} c={BONE} k={popIn(t - 3, 6)}>{title}</T>
   </g>
 );
 export const G23: S = ({ t }) => (   // "a Stone Age girl"

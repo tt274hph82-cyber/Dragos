@@ -97,7 +97,7 @@ export const G84: S = ({ t }) => (   // "They boil it": sap in a pot over a fire
 export const G85: S = ({ t }) => (   // "chew": a Maya woman chews and smiles; CHICLE tag
   <g>
     <Jungle t={t} id="g85" hz={600} mist={false} />
-    <Man who="mayaW" x={860} floor={1120} t={t} s={2.2} pose={pStand(s(t))} face={t % 50 < 36 ? 'chew' : 'happy'} look={[0.6, -0.2]} />
+    <Man who="mayaW" x={860} floor={1200} t={t} s={2.2} pose={pStand(s(t))} face={t % 50 < 36 ? 'chew' : 'happy'} look={[0.6, -0.2]} />
     <Stamp t={t - 12} x={1440} y={380} text="CHICLE" c={GOLD} s={90} rot={-6} />
   </g>
 );
@@ -273,8 +273,8 @@ export const G103: S = ({ t }) => (   // "has an idea": he stops and snaps his f
   <g>
     <Back id="g103" t={t} top="#8AA0B8" mid="#E8EEF4" hz={680} lx={1600} ly={200} lc="#FFF" />
     <rect x={-400} y={680} width={2800} height={700} fill="#E8ECEF" />
-    <Man who="curtis" x={960} floor={1100} t={t} s={2.0} pose={t < 14 ? pScratch(s(t)) : pPoint(s(t), clamp((t - 14) / 6), 1)} face={t < 14 ? 'neutral' : 'grin'} />
-    {t > 14 ? <g transform={`translate(1240 300) scale(${popIn(t - 14, 6)})`}>{Array.from({ length: 8 }, (_, i) => <line key={i} x1={0} y1={0} x2={Math.cos(i * 0.785) * 90} y2={Math.sin(i * 0.785) * 90} stroke={GOLD} strokeWidth={10} strokeLinecap="round" />)}</g> : null}
+    <Man who="curtis" x={960} floor={1180} t={t} s={2.0} pose={t < 14 ? pScratch(s(t)) : pPoint(s(t), clamp((t - 14) / 6), 1)} face={t < 14 ? 'neutral' : 'grin'} />
+    {t > 14 ? <g transform={`translate(1240 380) scale(${popIn(t - 14, 6)})`}>{Array.from({ length: 8 }, (_, i) => <line key={i} x1={0} y1={0} x2={Math.cos(i * 0.785) * 90} y2={Math.sin(i * 0.785) * 90} stroke={GOLD} strokeWidth={10} strokeLinecap="round" />)}</g> : null}
     <Snow t={t} n={30} />
   </g>
 );
@@ -283,8 +283,8 @@ export const G104: S = ({ t }) => (   // "He and his father": scraping sap off s
     <Back id="g104" t={t} top="#8AA0B8" mid="#E8EEF4" hz={600} lx={300} ly={200} lc="#FFF" />
     <rect x={-400} y={600} width={2800} height={700} fill="#F4F6F8" />
     <Tree x={700} base={960} kind="spruce" s={2.4} c="#2A4A3A" /><Tree x={1500} base={960} kind="spruce" s={2.6} c="#24443A" />
-    <Man who="curtis" x={480} floor={960} t={t} s={1.35} pose={pScrape(s(t), 5)} face="neutral" look={[1, -0.4]} />
-    <Man who="curtisDad" x={1260} floor={960} t={t + 9} s={1.4} pose={pScrape(s(t + 9), 4.5)} face="neutral" look={[1, -0.4]} />
+    <Man who="curtis" x={480} floor={980} t={t} s={1.2} pose={pScrape(s(t), 5)} face="neutral" look={[1, -0.4]} />
+    <Man who="curtisDad" x={1260} floor={980} t={t + 9} s={1.25} pose={pScrape(s(t + 9), 4.5)} face="neutral" look={[1, -0.4]} />
     <rect x={900} y={900} width={120} height={60} rx={8} fill="#7A5232" stroke={INK} strokeWidth={4} /><ellipse cx={960} cy={904} rx={56} ry={10} fill={SAP} />
     <Snow t={t} n={40} />
   </g>
@@ -341,7 +341,7 @@ export const G109: S = ({ t }) => (   // the label: STATE OF MAINE PURE SPRUCE G
       <rect x={-560} y={-260} width={1120} height={520} rx={20} fill="#F0E4C4" stroke="#3A2A1A" strokeWidth={10} />
       <rect x={-520} y={-220} width={1040} height={440} rx={10} fill="none" stroke="#8A3A2A" strokeWidth={5} />
       <text y={-110} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={64} fill="#8A3A2A" letterSpacing={4}>STATE OF MAINE</text>
-      <text y={20} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={110} fill="#2A4A2A">PURE SPRUCE GUM</text>
+      <text y={20} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={88} fill="#2A4A2A">PURE SPRUCE GUM</text>
       <Tree x={-420} base={190} kind="spruce" s={0.5} c="#2A4A2A" /><Tree x={420} base={190} kind="spruce" s={0.5} c="#2A4A2A" />
       <text y={150} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={40} fill="#3A2A1A">CURTIS &amp; SON · BANGOR</text>
     </g>
@@ -385,7 +385,7 @@ export const G113: S = ({ t }) => (   // "around two hundred workers": rows of w
 export const G114: S = ({ t }) => (   // "Problem": a man bites a spruce stick and grimaces
   <g>
     <Bg id="g114" a="#3A4A3A" b="#0E140E" />
-    <Man who="settler" hat="bowler" x={1180} floor={1140} t={t} s={2.2} pose={(() => { const p = pStand(s(t)); p.ar = [1.4, 2.4]; return p; })()} face={t < 20 ? 'chew' : 'disgust'} hold={<Stick x={0} y={0} s={0.5} c={SAP} />} />
+    <Man who="settler" hat="bowler" x={1180} floor={1230} t={t} s={2.2} pose={(() => { const p = pStand(s(t)); p.ar = [1.4, 2.4]; return p; })()} face={t < 20 ? 'chew' : 'disgust'} hold={<Stick x={0} y={0} s={0.5} c={SAP} />} />
     <T x={600} y={420} s={100} c={RED} k={popIn(t - 20, 6)}>PROBLEM.</T>
   </g>
 );
@@ -426,14 +426,14 @@ export const G119: S = ({ t }) => (   // "Better": a kid chews wax gum, thumbs u
     <Back id="g119" t={t} top="#8AA0B8" mid="#E8E4D8" hz={760} lx={300} ly={200} lc="#FFF" />
     <Storefront x={960} base={760} w={1100} sign="CANDY" awn="#C83A5A" />
     <Cobbles y={760} c="#6A6260" />
-    <Man who="kid" x={960} floor={1060} t={t} s={1.8} pose={pRaise(s(t), clamp(t / 10))} face="chew" />
+    <Man who="kid" x={960} floor={1110} t={t} s={1.6} pose={pRaise(s(t), clamp(t / 10))} face="chew" />
     <Check t={t - 14} x={1440} y={300} s={1.2} />
   </g>
 );
 export const G120: S = ({ t }) => (   // "Wax crumbles": pieces fall out of his mouth
   <g>
     <Bg id="g120" a="#3A3A4A" b="#10101A" />
-    <Man who="kid" x={960} floor={1180} t={t} s={2.0} pose={pStand(s(t))} face={t < 12 ? 'chew' : 'shock'} />
+    <Man who="kid" x={960} floor={1260} t={t} s={2.0} pose={pStand(s(t))} face={t < 12 ? 'chew' : 'shock'} />
     {t > 12 ? Array.from({ length: 10 }, (_, i) => { const k = (t - 12) / 30; return <rect key={i} x={980 + (i - 5) * 20 + Math.sin(i) * 60 * k} y={480 + k * k * 600 + i * 6} width={22} height={18} fill={WAX} stroke="#8A8A80" strokeWidth={2} transform={`rotate(${i * 30 + t * 4} ${990 + (i - 5) * 20} ${490 + k * k * 600})`} />; }) : null}
     <T x={1440} y={300} s={80} c={RED} k={popIn(t - 20, 6)}>CRUMBLE.</T>
   </g>
@@ -450,7 +450,7 @@ export const G122: S = ({ t }) => (   // "strangest": a dark doorway, a silhouet
     <Fill c="#06060A" />
     <path d={`M 760 140 L 1160 140 L 1160 920 L 760 920 Z`} fill="#1A1410" />
     <Spot x={960} base={920} w={600} o={0.25 * clamp(t / 20)} />
-    <Man who="santa" x={960} floor={920} t={t} s={1.6} pose={t < 40 ? walkX(s(t), 0, 20, 0, 1.3).pose : pStand(s(t))} face="sly" rim={t > 20 ? '#FFC870' : '#3A2A1A'} />
+    <Man who="santa" x={960} floor={940} t={t} s={1.45} pose={t < 40 ? walkX(s(t), 0, 20, 0, 1.3).pose : pStand(s(t))} face="sly" rim={t > 20 ? '#FFC870' : '#3A2A1A'} />
   </g>
 );
 export const G123: S = ({ t }) => (   // "Meet": portrait of Santa Anna with name card
