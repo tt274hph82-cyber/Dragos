@@ -33,9 +33,9 @@ export const G1: S = ({ t }) => {   // HOOK: the girl holds up the lump, a DNA h
       <Lagoon t={t} id="g1" />
       <Flame x={1240} y={880} t={t} s={1.1} />
       <Glow x={1240} y={820} r={260} c="#FF9A4A" o={0.35} />
-      <Man who="lola" x={820} floor={880} t={t} s={1.55} pose={pRaise(s(t), 1)} face="happy" look={[0.6, -0.8]} hold={<Lump x={0} y={-6} s={0.45} glow={t > 10 ? '#5AE0FF' : '#FFB060'} />} />
-      <Helix x={950} y={300} t={t} h={300} k={k} w={80} />
-      <Head t={t - 4} text="SHE SPAT OUT HER DNA" c={PINK} y={150} s={86} kicker="5,700 YEARS AGO" />
+      <Man who="lola" x={820} floor={880} t={t} s={1.2} pose={pRaise(s(t), 1)} face="happy" look={[0.6, -0.8]} hold={<Lump x={0} y={-6} s={0.45} glow={t > 10 ? '#5AE0FF' : '#FFB060'} />} />
+      <Helix x={950} y={430} t={t} h={240} k={k} w={80} />
+      <Head t={t - 4} text="SHE SPAT OUT HER DNA" c={PINK} y={230} s={86} kicker="5,700 YEARS AGO" />
       <Motes t={t} seed="g1" c="#FFD0A0" />
     </g>
   );
@@ -267,6 +267,9 @@ export const G22: S = ({ t }) => {   // "Buddy, buckle up": red curtains part on
       <Fill c="#0A0608" />
       <Spot x={960} base={860} w={800} o={0.15} />
       <rect x={-100} y={840} width={2120} height={300} fill="#2A1A14" />
+      <rect x={760} y={800} width={400} height={44} rx={10} fill="#3A2A30" stroke={INK} strokeWidth={6} />
+      <PBubble x={960} y={620} r={70 + 90 * easeOut(clamp((t - 14) / 30))} />
+      <text x={960} y={650} textAnchor="middle" fontFamily={FONT.title} fontWeight={900} fontSize={130} fill="#FFF" stroke={INK} strokeWidth={8} paintOrder="stroke" opacity={clamp((t - 24) / 8)}>?</text>
       {[-1, 1].map((d) => <g key={d} transform={`translate(${960 + d * 1000 * k} 0)`}>{Array.from({ length: 8 }, (_, i) => <rect key={i} x={d < 0 ? -1000 + i * 125 : i * 125} y={-20} width={125} height={880} fill={i % 2 ? '#8A1A22' : '#A82A30'} />)}</g>)}
       <rect x={-100} y={-20} width={2120} height={110} fill="#6A1018" />
       {Array.from({ length: 16 }, (_, i) => <path key={i} d={`M ${i * 128} 90 q 64 50 128 0`} fill="#6A1018" />)}
@@ -280,7 +283,7 @@ const Lineup: React.FC<{ t: number; n: number; title: string; c?: string; childr
     <Spot x={960} base={820} w={900} o={0.16} />
     {children}
     <g transform={`translate(300 260) scale(${popIn(t, 6)})`}><circle r={90} fill={c} stroke={INK} strokeWidth={8} /><text y={34} textAnchor="middle" fontFamily={FONT.title} fontWeight={900} fontSize={100} fill="#FFF">{n}</text></g>
-    <T x={960} y={190} s={70} c={BONE} k={popIn(t - 3, 6)}>{title}</T>
+    <T x={960} y={250} s={70} c={BONE} k={popIn(t - 3, 6)}>{title}</T>
   </g>
 );
 export const G23: S = ({ t }) => (   // "a Stone Age girl"

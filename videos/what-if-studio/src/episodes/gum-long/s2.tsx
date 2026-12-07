@@ -115,7 +115,7 @@ export const G38: S = ({ t }) => (   // "The super glue of the Stone Age": he sw
     <rect x={1000} y={790} width={300} height={70} rx={30} fill="#7A5232" stroke={INK} strokeWidth={5} />
     <Man who="hunter" x={860} floor={870} t={t} s={1.35} pose={pChop(s(t), 5)} face="grin" hold={<Blade x={0} y={-10} s={0.45} rot={100} tar />} />
     {Math.sin(s(t) * 5) > 0.9 ? <g>{Array.from({ length: 6 }, (_, i) => <rect key={i} x={1150 + i * 20} y={760 - i * 14} width={18} height={8} fill="#C8A070" />)}</g> : null}
-    <Head t={t - 6} text="STONE AGE SUPER GLUE" c={GOLD} y={160} s={80} />
+    <Head t={t - 6} text="STONE AGE SUPER GLUE" c={GOLD} y={215} s={76} />
   </g>
 );
 export const G39: S = ({ t }) => (   // "even the Neanderthals knew the trick": at a cave mouth, holding up a tarred tool
@@ -157,7 +157,7 @@ export const G42: S = ({ t }) => {   // "when the tar cools down, it goes hard a
       <g transform={`translate(1060 ${lerp(300, 560, hit < 0.3 ? hit / 0.3 : 1 - (hit - 0.3) / 0.7)}) rotate(-30)`}><rect x={-20} y={0} width={40} height={300} rx={10} fill="#7A5232" stroke={INK} strokeWidth={4} /><rect x={-80} y={-60} width={160} height={70} rx={8} fill="#8A8A96" stroke={INK} strokeWidth={5} /></g>
       {hit > 0.28 && hit < 0.45 ? Array.from({ length: 8 }, (_, i) => <line key={i} x1={960} y1={600} x2={960 + Math.cos(i) * 140} y2={600 + Math.sin(i) * 80 - 60} stroke="#FFE08A" strokeWidth={5} />) : null}
       {hit > 0.28 && hit < 0.6 ? <T x={1360} y={420} s={80} c={GOLD}>CLANK!</T> : null}
-      <Tag t={t - 30} x={500} y={300} text="HARD AS A ROCK" c={BONE} s={46} />
+      <Tag t={t - 30} x={560} y={330} text="HARD AS A ROCK" c={BONE} s={64} />
     </g>
   );
 };
@@ -265,7 +265,7 @@ export const G53: S = ({ t }) => (   // "And on the west coast of Sweden": grey 
     <Ripple t={t} y={600} c="#9AAAB8" />
     {[[200, 900, 2.2], [700, 940, 1.6], [1500, 920, 2.6], [1150, 980, 1.2]].map(([x, b, sc], i) => <Rock key={i} x={x} base={b} s={sc} c={i % 2 ? '#5A5A62' : '#6A6A72'} />)}
     {[0, 1, 2].map((i) => { const x = (300 + i * 400 + t * 3) % 2200 - 100; return <path key={i} d={`M ${x} ${220 + i * 40} q 20 -16 40 0 q 20 -16 40 0`} stroke="#F4F4F0" strokeWidth={5} fill="none" />; })}
-    <Label t={t - 6} x={960} y={200} text="WEST COAST OF SWEDEN" s={50} />
+    <Label t={t - 6} x={960} y={290} text="WEST COAST OF SWEDEN" s={60} />
   </g>
 );
 export const G54: S = ({ t }) => (   // "there's lumps even older. About ten thousand years": three lumps on a lab tray, counter
