@@ -217,7 +217,7 @@ export const Stick: React.FC<{ x: number; y: number; s?: number; rot?: number; c
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     <rect x={-80} y={-20} width={160} height={40} rx={6} fill={wrap} stroke={INK} strokeWidth={4} />
     <rect x={-80} y={-20} width={56} height={40} rx={6} fill={c} stroke={INK} strokeWidth={4} />
-    {label ? <text x={22} y={9} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={22} fill={INK}>{label}</text> : null}
+    {label ? <text x={22} y={9} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={Math.min(22, 98 / (label.length * 0.66))} fill={INK}>{label}</text> : null}
   </g>
 );
 export const Pack: React.FC<{ x: number; y: number; s?: number; rot?: number; c?: string; label?: string; c2?: string }> = ({ x, y, s = 1, rot = 0, c = PINK, label = 'GUM', c2 = '#FFF' }) => (

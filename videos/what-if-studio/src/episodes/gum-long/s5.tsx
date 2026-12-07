@@ -150,7 +150,7 @@ export const G212: S = ({ t }) => (   // a modern store shelf with the same pack
     {[260, 520].map((y) => <rect key={y} x={160} y={y} width={1600} height={20} fill="#B8C0C8" stroke="#6A7A8A" strokeWidth={3} />)}
     {Array.from({ length: 16 }, (_, i) => <Pack key={i} x={260 + (i % 8) * 200} y={200 + Math.floor(i / 8) * 260} s={0.7} c={['#3AA8E8', '#E83A6A', '#5AD870', '#F4D03A'][i % 4]} label="GUM" />)}
     <Pack x={960} y={720} s={1.3} c="#1A1A1A" label="BLACK JACK" c2="#E8D8B0" />
-    <Tag t={t - 6} x={1440} y={760} text="STILL SOLD TODAY" c={GOLD} s={42} />
+    <Tag t={t - 6} x={1420} y={640} text="STILL SOLD TODAY" c={GOLD} s={46} />
   </g>
 );
 export const G213: S = ({ t }) => (   // an elevated train platform in 1880s New York, steam train arriving
@@ -257,9 +257,10 @@ export const G224: S = ({ t }) => (   // a gum stick with his face crossed out: 
 export const G225: S = ({ t, len }) => (   // three things fade away: a crown (country), a leg, a gum stick
   <g>
     <Bg id="g225" a="#1A1A2A" b="#06060E" />
-    {[0, 1, 2].map((i) => { const k = clamp((t - len * 0.5 - i * 8) / 14); return <g key={i} opacity={1 - k} transform={`translate(${520 + i * 440} ${520 - k * 80})`}>
+    {[0, 1, 2].map((i) => { const k = i === 2 ? 0 : clamp((t - len * 0.45 - i * 10) / 14); return <g key={i} opacity={1 - k} transform={`translate(${440 + i * 520} ${500 - k * 80}) scale(1.4)`}>
       {i === 0 ? <path d="M -140 60 L -140 -40 L -70 20 L 0 -80 L 70 20 L 140 -40 L 140 60 Z" fill={GOLD} stroke={INK} strokeWidth={6} /> : i === 1 ? <Leg x={0} y={0} s={0.9} rot={-90} /> : <Stick x={0} y={0} s={2} c={CHICLE} />}
       <text y={180} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={44} fill={BONE}>{['COUNTRY', 'LEG', 'GUM'][i]}</text></g>; })}
+    <XOut t={t - len * 0.75} x={1480} y={520} r={190} />
   </g>
 );
 export const G226: S = ({ t }) => (   // FUN FACT card
