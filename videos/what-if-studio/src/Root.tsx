@@ -8,6 +8,7 @@ import { HeroOptions } from './HeroOptions';
 import { SetCheck } from './SetCheck';
 import { PauseThumb } from './PauseThumb';
 import { PetThumb } from './PetThumb';
+import { GumLongThumb } from './episodes/gum-long/thumb';
 import { ToonSheet } from './ToonSheet';
 import { LiveCover } from './LiveCover';
 import { RigTest } from './episodes/rig-test/RigTest';
@@ -36,6 +37,7 @@ export const Root: React.FC = () => {
       <Composition id="ChannelLogo" component={ChannelLogo} durationInFrames={1} fps={STUDIO.fps} width={800} height={800} />
       <Composition id="ChannelBanner" component={ChannelBanner} durationInFrames={1} fps={STUDIO.fps} width={2560} height={1440} />
       <Composition id="PetThumb" component={PetThumb} durationInFrames={1} {...common} />
+      <Composition id="GumLongThumb" component={GumLongThumb} durationInFrames={1} {...common} />
       <Composition id="ToonSheet" component={ToonSheet} durationInFrames={1} {...common} defaultProps={{ page: 'scene' as const }} />
       <Composition id="LiveCover" component={LiveCover} durationInFrames={180} fps={30} width={1080} height={1920} />
       <Composition id="SaltBanner" component={SaltBanner} durationInFrames={1} fps={30} width={2560} height={1440} defaultProps={{ guides: false }} />

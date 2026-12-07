@@ -12,7 +12,7 @@ type S = React.FC<ShotProps>;
 const s = (t: number) => t / 30;
 
 /** The Danish lagoon at dusk, 5,700 years ago (shared look for the hook). */
-const Lagoon: React.FC<{ t: number; id: string; hz?: number; boat?: boolean }> = ({ t, id, hz = 600, boat = true }) => (
+export const Lagoon: React.FC<{ t: number; id: string; hz?: number; boat?: boolean }> = ({ t, id, hz = 600, boat = true }) => (
   <g>
     <Back id={id} t={t} top="#2A2A4A" mid="#E89A6A" hz={hz} lx={1450} ly={hz - 60} lc="#FFB070" sun far={<Hills base={hz} c="#3A3050" seed={id} amp={70} />} />
     <rect x={-400} y={hz} width={2800} height={260} fill="#4A4A6A" />
