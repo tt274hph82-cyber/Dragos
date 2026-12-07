@@ -251,8 +251,8 @@ export const G289: S = ({ t }) => (   // Diemer teaches salesmen to blow bubbles
   <g>
     <Office28 t={t} id="g289" />
     <Man who="diemer" x={400} floor={920} t={t} s={1.45} pose={pBlow(s(t))} face="talk" />
-    <PBubble x={450} y={560} r={60} c={PINK} />
-    {[860, 1120, 1380, 1640].map((x, i) => <g key={x}><Man who="salesman" x={x} floor={920} t={t + i * 11} s={1.35} dir={-1} pose={pBlow(s(t + i * 11))} face="talk" /><PBubble x={x - 46} y={560 + (i % 2) * 20} r={Math.max(4, 50 * Math.sin(clamp((t - i * 10) / 50) * Math.PI))} pop={i === 2 && t > 40 ? t - 40 : -1} c={PINK} /></g>)}
+    <PBubble x={490} y={384} r={50} c={PINK} />
+    {[860, 1120, 1380, 1640].map((x, i) => <g key={x}><Man who="salesman" x={x} floor={920} t={t + i * 11} s={1.35} dir={-1} pose={pBlow(s(t + i * 11))} face="talk" /><PBubble x={x - 66 - Math.max(4, 44 * Math.sin(clamp((t - i * 10) / 50) * Math.PI))} y={404} r={Math.max(4, 44 * Math.sin(clamp((t - i * 10) / 50) * Math.PI))} pop={i === 2 && t > 40 ? t - 40 : -1} c={PINK} /></g>)}
   </g>
 );
 export const G290: S = ({ t }) => (   // a salesman blows a bubble for a shop owner, who gapes
