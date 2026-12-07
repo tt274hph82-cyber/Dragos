@@ -7381,6 +7381,11 @@
  ],
  "fx": [],
  "audio": {
-  "voice": "gum-long/voice.wav"
+  "voice": "gum-long/voice.wav",
+  "sfx": "gum-long/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.2938,
+  "music": "gum-long/music.wav",
+  "musicVol": 0.1019
  }
 }
