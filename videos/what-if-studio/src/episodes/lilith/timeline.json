@@ -1,0 +1,1033 @@
+{
+ "slug": "lilith",
+ "title": "LILITH",
+ "fps": 30,
+ "total": 3490,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 45.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "Before Eve,",
+   "cam": "dive"
+  },
+  {
+   "shot": "S2",
+   "a": 45.0,
+   "b": 98.0,
+   "t0": 0,
+   "t1": 53.0,
+   "line": "there was another woman.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S3",
+   "a": 98.0,
+   "b": 170.0,
+   "t0": 0,
+   "t1": 72.0,
+   "line": "And she said no.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S4",
+   "a": 170.0,
+   "b": 215.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "This is Lilith.",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "S5",
+   "a": 215.0,
+   "b": 266.0,
+   "t0": 0,
+   "t1": 51.0,
+   "line": "The first rebel.",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S6",
+   "a": 266.0,
+   "b": 362.0,
+   "t0": 0,
+   "t1": 96.0,
+   "line": "Her story starts in ancient Mesopotamia,",
+   "tr": "flash"
+  },
+  {
+   "shot": "S7",
+   "a": 362.0,
+   "b": 424.0,
+   "t0": 0,
+   "t1": 62.0,
+   "line": "thousands of years ago, with",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S8",
+   "a": 424.0,
+   "b": 491.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "demons called lilitu.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S9",
+   "a": 491.0,
+   "b": 574.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "Spirits of the wind and the night.",
+   "tr": "whip"
+  },
+  {
+   "shot": "S10",
+   "a": 574.0,
+   "b": 619.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "In the Bible, her name",
+   "tr": "cut"
+  },
+  {
+   "shot": "S11",
+   "a": 619.0,
+   "b": 678.0,
+   "t0": 0,
+   "t1": 59.0,
+   "line": "shows up only once.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S12",
+   "a": 678.0,
+   "b": 730.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "One line in Isaiah,",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S13",
+   "a": 730.0,
+   "b": 791.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "about a creature of the night.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "a": 791.0,
+   "b": 840.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "But in the Middle Ages, a",
+   "tr": "flash"
+  },
+  {
+   "shot": "S15",
+   "a": 840.0,
+   "b": 936.0,
+   "t0": 0,
+   "t1": 96.0,
+   "line": "strange book called the Alphabet of Ben Sira",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S16",
+   "a": 936.0,
+   "b": 1000.0,
+   "t0": 0,
+   "t1": 64.0,
+   "line": "gave her a whole story.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "a": 1000.0,
+   "b": 1066.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "God made Adam from the earth.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S18",
+   "a": 1066.0,
+   "b": 1158.0,
+   "t0": 0,
+   "t1": 92.0,
+   "line": "Then he made Lilith, from the same earth.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S19",
+   "a": 1158.0,
+   "b": 1231.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "So she said, we're equal.",
+   "tr": "whip"
+  },
+  {
+   "shot": "S20",
+   "a": 1231.0,
+   "b": 1282.0,
+   "t0": 0,
+   "t1": 51.0,
+   "line": "I won't lie beneath you.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S21",
+   "a": 1282.0,
+   "b": 1330.0,
+   "t0": 0,
+   "t1": 48.0,
+   "line": "Adam refused.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S22",
+   "a": 1330.0,
+   "b": 1422.0,
+   "t0": 0,
+   "t1": 92.0,
+   "line": "So Lilith spoke the secret name of God,",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S23",
+   "a": 1422.0,
+   "b": 1464.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "grew wings, and",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "a": 1464.0,
+   "b": 1505.0,
+   "t0": 0,
+   "t1": 41.0,
+   "line": "flew away, to the",
+   "tr": "whip"
+  },
+  {
+   "shot": "S25",
+   "a": 1505.0,
+   "b": 1542.0,
+   "t0": 0,
+   "t1": 37.0,
+   "line": "Red Sea.",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S26",
+   "a": 1542.0,
+   "b": 1618.0,
+   "t0": 0,
+   "t1": 76.0,
+   "line": "God sent three angels after her.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S27",
+   "a": 1618.0,
+   "b": 1647.0,
+   "t0": 0,
+   "t1": 29.0,
+   "line": "Senoy,",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S28",
+   "a": 1647.0,
+   "b": 1686.0,
+   "t0": 0,
+   "t1": 39.0,
+   "line": "Sansenoy and",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S29",
+   "a": 1686.0,
+   "b": 1720.0,
+   "t0": 0,
+   "t1": 34.0,
+   "line": "Semangelof.",
+   "tr": "whip"
+  },
+  {
+   "shot": "S30",
+   "a": 1720.0,
+   "b": 1771.0,
+   "t0": 0,
+   "t1": 51.0,
+   "line": "Come back, they said,",
+   "tr": "cut"
+  },
+  {
+   "shot": "S31",
+   "a": 1771.0,
+   "b": 1881.0,
+   "t0": 0,
+   "t1": 110.0,
+   "line": "or a hundred of your children will die every day.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S32",
+   "a": 1881.0,
+   "b": 1924.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "And you know what she said?",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S33",
+   "a": 1924.0,
+   "b": 1952.0,
+   "t0": 0,
+   "t1": 28.0,
+   "line": "No.",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "S34",
+   "a": 1952.0,
+   "b": 2027.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "Instead, she made a deal. She would",
+   "tr": "flash"
+  },
+  {
+   "shot": "S35",
+   "a": 2027.0,
+   "b": 2134.0,
+   "t0": 0,
+   "t1": 107.0,
+   "line": "haunt newborn babies at night. But any child with an",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S36",
+   "a": 2134.0,
+   "b": 2227.0,
+   "t0": 0,
+   "t1": 93.0,
+   "line": "amulet bearing the three angels' names, she would",
+   "tr": "cut"
+  },
+  {
+   "shot": "S37",
+   "a": 2227.0,
+   "b": 2263.0,
+   "t0": 0,
+   "t1": 36.0,
+   "line": "leave alone.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S38",
+   "a": 2263.0,
+   "b": 2350.0,
+   "t0": 0,
+   "t1": 87.0,
+   "line": "And people believed it. For centuries,",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S39",
+   "a": 2350.0,
+   "b": 2438.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "parents hung those amulets over cradles.",
+   "tr": "whip"
+  },
+  {
+   "shot": "S40",
+   "a": 2438.0,
+   "b": 2473.0,
+   "t0": 0,
+   "t1": 35.0,
+   "line": "In Babylonia,",
+   "tr": "cut"
+  },
+  {
+   "shot": "S41",
+   "a": 2473.0,
+   "b": 2551.0,
+   "t0": 0,
+   "t1": 78.0,
+   "line": "about fifteen hundred years ago, they even",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S42",
+   "a": 2551.0,
+   "b": 2668.0,
+   "t0": 0,
+   "t1": 117.0,
+   "line": "buried clay bowls upside down under their houses, with",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S43",
+   "a": 2668.0,
+   "b": 2721.0,
+   "t0": 0,
+   "t1": 53.0,
+   "line": "spells written inside,",
+   "tr": "cut"
+  },
+  {
+   "shot": "S44",
+   "a": 2721.0,
+   "b": 2752.0,
+   "t0": 0,
+   "t1": 31.0,
+   "line": "to trap her.",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "S45",
+   "a": 2752.0,
+   "b": 2854.0,
+   "t0": 0,
+   "t1": 102.0,
+   "line": "Archaeologists have found more than two thousand of them.",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S46",
+   "a": 2854.0,
+   "b": 2911.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "So is Lilith a demon?",
+   "tr": "flash"
+  },
+  {
+   "shot": "S47",
+   "a": 2911.0,
+   "b": 3009.0,
+   "t0": 0,
+   "t1": 98.0,
+   "line": "Or the first woman who refused to obey?",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S48",
+   "a": 3009.0,
+   "b": 3068.0,
+   "t0": 0,
+   "t1": 59.0,
+   "line": "Some call her a monster.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S49",
+   "a": 3068.0,
+   "b": 3147.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "Others call her a symbol of freedom.",
+   "tr": "whip"
+  },
+  {
+   "shot": "S50",
+   "a": 3147.0,
+   "b": 3245.0,
+   "t0": 0,
+   "t1": 98.0,
+   "line": "So next time you see a little charm hanging over a baby's",
+   "tr": "cut"
+  },
+  {
+   "shot": "S51",
+   "a": 3245.0,
+   "b": 3351.0,
+   "t0": 0,
+   "t1": 106.0,
+   "line": "crib, now you know who it was meant to stop.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S52",
+   "a": 3351.0,
+   "b": 3406.0,
+   "t0": 0,
+   "t1": 55.0,
+   "line": "Follow for part three.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S53",
+   "a": 3406.0,
+   "b": 3490,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "Sleep tight.",
+   "cam": "push",
+   "tr": "cut"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 0,
+   "line": "Before Eve,",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 53.0,
+   "first": 45.0,
+   "line": "there was another woman.",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 72.0,
+   "first": 98.0,
+   "line": "And she said no.",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 170.0,
+   "line": "This is Lilith.",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 51.0,
+   "first": 215.0,
+   "line": "The first rebel.",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 96.0,
+   "first": 266.0,
+   "line": "Her story starts in ancient Mesopotamia,",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 62.0,
+   "first": 362.0,
+   "line": "thousands of years ago, with",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 424.0,
+   "line": "demons called lilitu.",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 491.0,
+   "line": "Spirits of the wind and the night.",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 574.0,
+   "line": "In the Bible, her name",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 59.0,
+   "first": 619.0,
+   "line": "shows up only once.",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 678.0,
+   "line": "One line in Isaiah,",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 730.0,
+   "line": "about a creature of the night.",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 791.0,
+   "line": "But in the Middle Ages, a",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 96.0,
+   "first": 840.0,
+   "line": "strange book called the Alphabet of Ben Sira",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 64.0,
+   "first": 936.0,
+   "line": "gave her a whole story.",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 1000.0,
+   "line": "God made Adam from the earth.",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 92.0,
+   "first": 1066.0,
+   "line": "Then he made Lilith, from the same earth.",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 1158.0,
+   "line": "So she said, we're equal.",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 51.0,
+   "first": 1231.0,
+   "line": "I won't lie beneath you.",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 48.0,
+   "first": 1282.0,
+   "line": "Adam refused.",
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 92.0,
+   "first": 1330.0,
+   "line": "So Lilith spoke the secret name of God,",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 1422.0,
+   "line": "grew wings, and",
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 41.0,
+   "first": 1464.0,
+   "line": "flew away, to the",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 37.0,
+   "first": 1505.0,
+   "line": "Red Sea.",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 76.0,
+   "first": 1542.0,
+   "line": "God sent three angels after her.",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 29.0,
+   "first": 1618.0,
+   "line": "Senoy,",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 39.0,
+   "first": 1647.0,
+   "line": "Sansenoy and",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 34.0,
+   "first": 1686.0,
+   "line": "Semangelof.",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 51.0,
+   "first": 1720.0,
+   "line": "Come back, they said,",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 110.0,
+   "first": 1771.0,
+   "line": "or a hundred of your children will die every day.",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 1881.0,
+   "line": "And you know what she said?",
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 28.0,
+   "first": 1924.0,
+   "line": "No.",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 1952.0,
+   "line": "Instead, she made a deal. She would",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 107.0,
+   "first": 2027.0,
+   "line": "haunt newborn babies at night. But any child with an",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 93.0,
+   "first": 2134.0,
+   "line": "amulet bearing the three angels' names, she would",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 36.0,
+   "first": 2227.0,
+   "line": "leave alone.",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 87.0,
+   "first": 2263.0,
+   "line": "And people believed it. For centuries,",
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 2350.0,
+   "line": "parents hung those amulets over cradles.",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 35.0,
+   "first": 2438.0,
+   "line": "In Babylonia,",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 78.0,
+   "first": 2473.0,
+   "line": "about fifteen hundred years ago, they even",
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "key": 30,
+   "len": 117.0,
+   "first": 2551.0,
+   "line": "buried clay bowls upside down under their houses, with",
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "key": 30,
+   "len": 53.0,
+   "first": 2668.0,
+   "line": "spells written inside,",
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "key": 30,
+   "len": 31.0,
+   "first": 2721.0,
+   "line": "to trap her.",
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "key": 30,
+   "len": 102.0,
+   "first": 2752.0,
+   "line": "Archaeologists have found more than two thousand of them.",
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 2854.0,
+   "line": "So is Lilith a demon?",
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "key": 30,
+   "len": 98.0,
+   "first": 2911.0,
+   "line": "Or the first woman who refused to obey?",
+   "note": "S47"
+  },
+  {
+   "id": "S48",
+   "size": "story",
+   "key": 30,
+   "len": 59.0,
+   "first": 3009.0,
+   "line": "Some call her a monster.",
+   "note": "S48"
+  },
+  {
+   "id": "S49",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 3068.0,
+   "line": "Others call her a symbol of freedom.",
+   "note": "S49"
+  },
+  {
+   "id": "S50",
+   "size": "story",
+   "key": 30,
+   "len": 98.0,
+   "first": 3147.0,
+   "line": "So next time you see a little charm hanging over a baby's",
+   "note": "S50"
+  },
+  {
+   "id": "S51",
+   "size": "story",
+   "key": 30,
+   "len": 106.0,
+   "first": 3245.0,
+   "line": "crib, now you know who it was meant to stop.",
+   "note": "S51"
+  },
+  {
+   "id": "S52",
+   "size": "story",
+   "key": 30,
+   "len": 55.0,
+   "first": 3351.0,
+   "line": "Follow for part three.",
+   "note": "S52"
+  },
+  {
+   "id": "S53",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 3406.0,
+   "line": "Sleep tight.",
+   "note": "S53"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#FFD0D8",
+   "o": 0.8,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 7,
+   "f": 1
+  },
+  {
+   "kind": "punch",
+   "f": 138.0
+  },
+  {
+   "kind": "bloom",
+   "f": 1424.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 8,
+   "f": 1424.0
+  },
+  {
+   "kind": "shake",
+   "len": 12,
+   "amp": 10,
+   "f": 1925.0
+  },
+  {
+   "kind": "flash",
+   "color": "#FFFFFF",
+   "o": 0.6,
+   "f": 1925.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 9,
+   "f": 2727.0
+  },
+  {
+   "kind": "punch",
+   "f": 2762.0
+  },
+  {
+   "kind": "punch",
+   "f": 1791.0
+  }
+ ],
+ "audio": {
+  "voice": "lilith/voice.wav",
+  "sfx": "lilith/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1941,
+  "music": "lilith/music.wav",
+  "musicVol": 0.0898
+ }
+}

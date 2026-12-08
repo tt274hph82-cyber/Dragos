@@ -1,0 +1,1780 @@
+{
+ "id": "Lilith",
+ "slug": "lilith",
+ "topic": "Lilith, the first rebel: part 2 of the Grimfolk dark-legend series, toon silhouettes, every shot on its word",
+ "title": [
+  "LILITH"
+ ],
+ "accent": "LILITH",
+ "lead": 1.0,
+ "tail": 2.0,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "en",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true,
+   "speed": 1.18
+  }
+ },
+ "script": [
+  {
+   "beat": "hook",
+   "text": "Before Eve, there was another woman. And she said no."
+  },
+  {
+   "beat": "who",
+   "text": "This is Lilith. The first rebel."
+  },
+  {
+   "beat": "roots",
+   "text": "Her story starts in ancient Mesopotamia, thousands of years ago, with demons called lilitu. Spirits of the wind and the night."
+  },
+  {
+   "beat": "roots",
+   "text": "In the Bible, her name shows up only once. One line in Isaiah, about a creature of the night."
+  },
+  {
+   "beat": "roots",
+   "text": "But in the Middle Ages, a strange book called the Alphabet of Ben Sira gave her a whole story."
+  },
+  {
+   "beat": "eden",
+   "text": "God made Adam from the earth. Then he made Lilith, from the same earth."
+  },
+  {
+   "beat": "eden",
+   "text": "So she said, we're equal. I won't lie beneath you."
+  },
+  {
+   "beat": "eden",
+   "text": "Adam refused. So Lilith spoke the secret name of God, grew wings, and flew away, to the Red Sea."
+  },
+  {
+   "beat": "angels",
+   "text": "God sent three angels after her. Senoy, Sansenoy and Semangelof."
+  },
+  {
+   "beat": "angels",
+   "text": "Come back, they said, or a hundred of your children will die every day."
+  },
+  {
+   "beat": "angels",
+   "text": "And you know what she said? No."
+  },
+  {
+   "beat": "deal",
+   "text": "Instead, she made a deal. She would haunt newborn babies at night. But any child with an amulet bearing the three angels' names, she would leave alone."
+  },
+  {
+   "beat": "proof",
+   "text": "And people believed it. For centuries, parents hung those amulets over cradles."
+  },
+  {
+   "beat": "proof",
+   "text": "In Babylonia, about fifteen hundred years ago, they even buried clay bowls upside down under their houses, with spells written inside, to trap her."
+  },
+  {
+   "beat": "proof",
+   "text": "Archaeologists have found more than two thousand of them."
+  },
+  {
+   "beat": "end",
+   "text": "So is Lilith a demon? Or the first woman who refused to obey?"
+  },
+  {
+   "beat": "end",
+   "text": "Some call her a monster. Others call her a symbol of freedom."
+  },
+  {
+   "beat": "end",
+   "text": "So next time you see a little charm hanging over a baby's crib, now you know who it was meant to stop."
+  },
+  {
+   "beat": "end",
+   "text": "Follow for part three. Sleep tight."
+  }
+ ],
+ "science": [
+  {
+   "claim": "Mesopotamian lilitu/lilû: wind and night demons in Akkadian sources. Isaiah 34:14 has the Bible's single mention of 'lilit' (a night creature). The Alphabet of Ben Sira (medieval, c. 700-1000 CE) makes Lilith Adam's first wife, made from the same earth; she refuses to lie beneath him, says the ineffable Name and flies off to the Red Sea; God sends the angels Senoy, Sansenoy and Semangelof; they threaten that 100 of her children will die daily; she refuses, but agrees to spare infants protected by an amulet bearing the angels' names. Childbirth amulets with these names were hung in Jewish homes for centuries. Aramaic incantation bowls from Sasanian Babylonia (c. 5th-8th c. CE), often buried upside down, name Lilith; about 2,000 are known.",
+   "working": "",
+   "source": "Alphabet of Ben Sira; Isaiah 34:14; Wikipedia: Lilith, Incantation bowl; Patai, The Hebrew Goddess"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S47"
+  },
+  {
+   "id": "S48",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S48"
+  },
+  {
+   "id": "S49",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S49"
+  },
+  {
+   "id": "S50",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S50"
+  },
+  {
+   "id": "S51",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S51"
+  },
+  {
+   "id": "S52",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S52"
+  },
+  {
+   "id": "S53",
+   "size": "story",
+   "set": "lilith",
+   "key": 30,
+   "note": "S53"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0",
+   "cam": "dive"
+  },
+  {
+   "shot": "S2",
+   "at": "there",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S3",
+   "at": "And",
+   "tr": "cut"
+  },
+  {
+   "shot": "S4",
+   "at": "This",
+   "tr": "whip",
+   "cam": "rise"
+  },
+  {
+   "shot": "S5",
+   "at": "The",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S6",
+   "at": "Her",
+   "tr": "flash"
+  },
+  {
+   "shot": "S7",
+   "at": "thousands",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S8",
+   "at": "demons",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S9",
+   "at": "Spirits",
+   "tr": "whip"
+  },
+  {
+   "shot": "S10",
+   "at": "In",
+   "tr": "cut"
+  },
+  {
+   "shot": "S11",
+   "at": "shows",
+   "tr": "ghost",
+   "cam": "push"
+  },
+  {
+   "shot": "S12",
+   "at": "One",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S13",
+   "at": "about",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "at": "But",
+   "tr": "flash"
+  },
+  {
+   "shot": "S15",
+   "at": "strange",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S16",
+   "at": "gave",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "at": "God",
+   "tr": "flash"
+  },
+  {
+   "shot": "S18",
+   "at": "Then",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S19",
+   "at": "So",
+   "tr": "whip"
+  },
+  {
+   "shot": "S20",
+   "at": "I",
+   "tr": "cut"
+  },
+  {
+   "shot": "S21",
+   "at": "Adam",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S22",
+   "at": "So",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S23",
+   "at": "grew",
+   "tr": "cut",
+   "cam": "dive"
+  },
+  {
+   "shot": "S24",
+   "at": "flew",
+   "tr": "whip"
+  },
+  {
+   "shot": "S25",
+   "at": "Red",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S26",
+   "at": "God",
+   "tr": "flash"
+  },
+  {
+   "shot": "S27",
+   "at": "Senoy",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S28",
+   "at": "Sansenoy",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S29",
+   "at": "Semangelof",
+   "tr": "whip"
+  },
+  {
+   "shot": "S30",
+   "at": "Come",
+   "tr": "cut"
+  },
+  {
+   "shot": "S31",
+   "at": "or",
+   "tr": "ghost",
+   "cam": "push"
+  },
+  {
+   "shot": "S32",
+   "at": "And",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S33",
+   "at": "No",
+   "tr": "cut",
+   "cam": "dive"
+  },
+  {
+   "shot": "S34",
+   "at": "Instead",
+   "tr": "flash"
+  },
+  {
+   "shot": "S35",
+   "at": "haunt",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S36",
+   "at": "amulet",
+   "tr": "cut"
+  },
+  {
+   "shot": "S37",
+   "at": "leave",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S38",
+   "at": "And",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S39",
+   "at": "parents",
+   "tr": "whip"
+  },
+  {
+   "shot": "S40",
+   "at": "In",
+   "tr": "cut"
+  },
+  {
+   "shot": "S41",
+   "at": "about",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S42",
+   "at": "buried",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S43",
+   "at": "spells",
+   "tr": "cut"
+  },
+  {
+   "shot": "S44",
+   "at": "to",
+   "tr": "whip",
+   "cam": "static"
+  },
+  {
+   "shot": "S45",
+   "at": "Archaeologists",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S46",
+   "at": "So",
+   "tr": "flash"
+  },
+  {
+   "shot": "S47",
+   "at": "Or",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S48",
+   "at": "Some",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S49",
+   "at": "Others",
+   "tr": "whip"
+  },
+  {
+   "shot": "S50",
+   "at": "So",
+   "tr": "cut"
+  },
+  {
+   "shot": "S51",
+   "at": "crib",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S52",
+   "at": "Follow",
+   "tr": "flash"
+  },
+  {
+   "shot": "S53",
+   "at": "Sleep",
+   "tr": "cut",
+   "cam": "push"
+  }
+ ],
+ "fx": [
+  {
+   "at": "S1+1",
+   "kind": "flash",
+   "color": "#FFD0D8",
+   "o": 0.8
+  },
+  {
+   "at": "S1+1",
+   "kind": "shake",
+   "len": 10,
+   "amp": 7
+  },
+  {
+   "at": "S3+40",
+   "kind": "punch"
+  },
+  {
+   "at": "S23+2",
+   "kind": "bloom"
+  },
+  {
+   "at": "S23+2",
+   "kind": "shake",
+   "len": 10,
+   "amp": 8
+  },
+  {
+   "at": "S33+1",
+   "kind": "shake",
+   "len": 12,
+   "amp": 10
+  },
+  {
+   "at": "S33+1",
+   "kind": "flash",
+   "color": "#FFFFFF",
+   "o": 0.6
+  },
+  {
+   "at": "S44+6",
+   "kind": "shake",
+   "len": 10,
+   "amp": 9
+  },
+  {
+   "at": "S45+10",
+   "kind": "punch"
+  },
+  {
+   "at": "S31+20",
+   "kind": "punch"
+  }
+ ],
+ "sound": {
+  "clips": {
+   "night": [
+    "a dark desert night ambience, warm wind over sand, distant howling wind, faint eerie hum, no music",
+    10.0
+   ],
+   "wings": [
+    "huge leathery wings unfolding and flapping once, a heavy whoosh of air",
+    1.5
+   ],
+   "flap": [
+    "large wings flapping rapidly, flying away into the sky, whooshing",
+    2.0
+   ],
+   "thunder2": [
+    "a sharp thunder crack, close",
+    2.0
+   ],
+   "whisper": [
+    "a dark female demonic whisper swell, airy, no words, eerie",
+    2.5
+   ],
+   "choir": [
+    "an ethereal angelic choir swell, heavenly voices, short, reverent",
+    3.0
+   ],
+   "magic": [
+    "a soft magical twinkle shimmer, gentle chimes, short",
+    1.5
+   ],
+   "rumble": [
+    "a deep low rumble with a burst of glowing magical energy, divine power",
+    2.0
+   ],
+   "clay": [
+    "wet clay and earth shifting and forming, soft crumbling soil, mud squelch",
+    2.0
+   ],
+   "chisel": [
+    "small wedge stylus tapping into wet clay tablet, quick taps",
+    1.5
+   ],
+   "page": [
+    "an old book page turning, paper rustle",
+    1.0
+   ],
+   "scroll": [
+    "an old parchment scroll unrolling, dry paper crackle",
+    1.2
+   ],
+   "owl": [
+    "a single owl hoot at night, distant, eerie",
+    1.5
+   ],
+   "waves": [
+    "dark sea waves crashing on rocks at dusk, wind",
+    3.0
+   ],
+   "seal": [
+    "a heavy wax seal stamp pressed onto parchment, a dull thump",
+    0.8
+   ],
+   "chime": [
+    "a single small metal amulet chime, glowing protective shimmer",
+    1.5
+   ],
+   "creak": [
+    "an old wooden cradle rocking and creaking softly",
+    2.0
+   ],
+   "thud": [
+    "a heavy clay bowl slamming down onto dirt, deep thud, dust",
+    1.0
+   ],
+   "brush": [
+    "a soft brush sweeping dust and dirt off pottery, archaeology",
+    1.5
+   ],
+   "heart": [
+    "a slow deep heartbeat, two beats",
+    1.5
+   ],
+   "gasp": [
+    "a man gasping in shock, short",
+    0.8
+   ],
+   "score": [
+    "dark ancient Middle Eastern folk-horror score, duduk, oud, frame drum, low drones, female wordless vocal, ominous and mysterious, slowly building, no lyrics",
+    118,
+    "music"
+   ],
+   "tr_whoosh": [
+    "a fast airy cinematic whoosh, a short swoosh transition",
+    0.8
+   ],
+   "tr_zoom": [
+    "a fast zoom-in whoosh rising in pitch, a cinematic swoosh transition, short",
+    1.0
+   ],
+   "tr_flash": [
+    "a bright camera flash pop with a shimmering reverse whoosh, a cinematic transition hit, short",
+    1.2
+   ],
+   "tr_whip": [
+    "a very quick whip pan swish, short",
+    0.5
+   ],
+   "tr_ghost": [
+    "a soft breathy reverse whoosh, gentle and airy, short",
+    1.0
+   ],
+   "tr_riser": [
+    "a short tense whoosh riser swelling up, cinematic, short",
+    1.4
+   ],
+   "tr_impact": [
+    "a deep punchy cinematic boom impact hit for a title, short",
+    1.2
+   ],
+   "tr_tick": [
+    "a fast mechanical counter ticking up, short",
+    1.2
+   ],
+   "tr_cut": [
+    "a very short punchy swish pop for a hard cut, cartoon, crisp",
+    0.6
+   ],
+   "tr_hit": [
+    "a short punchy cartoon impact thump with a tiny whoosh, crisp, for a key word",
+    0.6
+   ],
+   "tr_push": [
+    "a soft low cinematic air swell, a slow camera push-in whoosh, gentle, short",
+    1.2
+   ],
+   "tr_pan": [
+    "a soft quick sideways air swish, a camera pan, short",
+    0.7
+   ],
+   "tr_thunder": [
+    "a huge close thunder crack with a long rolling thunder rumble, cinematic storm",
+    6.0
+   ]
+  },
+  "music": [
+   {
+    "clip": "score",
+    "from": "f:0",
+    "fade_in": 0.5,
+    "fade_out": 2.0
+   }
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -16.5
+  },
+  "events": [
+   [
+    "S1",
+    "tr_thunder",
+    0.55
+   ],
+   [
+    "S1+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S2",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S2+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S3",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S3+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S4",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S4+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S5",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S5+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S6",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S6+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S7",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S7+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S8",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S8+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S9",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S9+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S10",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S10+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S11",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S11+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S12",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S12+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S13",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S13+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S14",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S14+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S15",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S15+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S16",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S16+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S17",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S17+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S18",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S18+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S19",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S19+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S20",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S20+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S21",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S21+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S22",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S22+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S23",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S23+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S24",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S24+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S25",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S25+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S26",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S26+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S27",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S27+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S28",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S28+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S29",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S29+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S30",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S30+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S31",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S31+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S32",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S32+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S33",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S33+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S34",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S34+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S35",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S35+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S36",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S36+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S37",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S37+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S38",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S38+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S39",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S39+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S40",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S40+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S41",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S41+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S42",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S42+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S43",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S43+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S44",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S45",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S45+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S46",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S46+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S47",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S47+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S48",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S48+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S49",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S49+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S50",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S50+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S51",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S51+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S52",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S52+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S53",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S53+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S3+40",
+    "tr_impact",
+    0.36,
+    "onset"
+   ],
+   [
+    "S23+2",
+    "tr_impact",
+    0.36,
+    "onset"
+   ],
+   [
+    "S45+10",
+    "tr_impact",
+    0.36,
+    "onset"
+   ],
+   [
+    "S31+20",
+    "tr_impact",
+    0.36,
+    "onset"
+   ],
+   [
+    "S1",
+    "night",
+    0.3
+   ],
+   [
+    "S1+2",
+    "wings",
+    0.45
+   ],
+   [
+    "S1+6",
+    "whisper",
+    0.3
+   ],
+   [
+    "S3+40",
+    "heart",
+    0.4
+   ],
+   [
+    "S5+2",
+    "wings",
+    0.35
+   ],
+   [
+    "S7+4",
+    "chisel",
+    0.35
+   ],
+   [
+    "S8+4",
+    "whisper",
+    0.35
+   ],
+   [
+    "S9+2",
+    "night",
+    0.25
+   ],
+   [
+    "S10+2",
+    "page",
+    0.4
+   ],
+   [
+    "S11+10",
+    "magic",
+    0.3
+   ],
+   [
+    "S12+2",
+    "scroll",
+    0.4
+   ],
+   [
+    "S13+6",
+    "owl",
+    0.35
+   ],
+   [
+    "S15+4",
+    "whisper",
+    0.25
+   ],
+   [
+    "S16+4",
+    "magic",
+    0.3
+   ],
+   [
+    "S17+2",
+    "clay",
+    0.4
+   ],
+   [
+    "S18+2",
+    "clay",
+    0.35
+   ],
+   [
+    "S18+20",
+    "gasp",
+    0.3
+   ],
+   [
+    "S22+2",
+    "rumble",
+    0.35
+   ],
+   [
+    "S23+1",
+    "wings",
+    0.5
+   ],
+   [
+    "S24+2",
+    "flap",
+    0.45
+   ],
+   [
+    "S25+2",
+    "waves",
+    0.35
+   ],
+   [
+    "S26+2",
+    "choir",
+    0.35
+   ],
+   [
+    "S27+2",
+    "chime",
+    0.22
+   ],
+   [
+    "S28+2",
+    "chime",
+    0.22
+   ],
+   [
+    "S29+2",
+    "chime",
+    0.22
+   ],
+   [
+    "S33+1",
+    "wings",
+    0.45
+   ],
+   [
+    "S33+2",
+    "whisper",
+    0.3
+   ],
+   [
+    "S34+16",
+    "seal",
+    0.4
+   ],
+   [
+    "S35+4",
+    "creak",
+    0.3
+   ],
+   [
+    "S35+10",
+    "whisper",
+    0.25
+   ],
+   [
+    "S36+4",
+    "chime",
+    0.35
+   ],
+   [
+    "S37+4",
+    "magic",
+    0.3
+   ],
+   [
+    "S39+6",
+    "creak",
+    0.25
+   ],
+   [
+    "S42+4",
+    "clay",
+    0.3
+   ],
+   [
+    "S43+4",
+    "magic",
+    0.25
+   ],
+   [
+    "S44+6",
+    "thud",
+    0.36
+   ],
+   [
+    "S45+2",
+    "brush",
+    0.35
+   ],
+   [
+    "S46+2",
+    "whisper",
+    0.3
+   ],
+   [
+    "S49+4",
+    "flap",
+    0.3
+   ],
+   [
+    "S51+2",
+    "flap",
+    0.25
+   ],
+   [
+    "S51+10",
+    "chime",
+    0.25
+   ],
+   [
+    "S53+4",
+    "whisper",
+    0.3
+   ]
+  ]
+ }
+}
