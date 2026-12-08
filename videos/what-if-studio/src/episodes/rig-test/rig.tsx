@@ -88,13 +88,13 @@ const leg = (hip: V, foot: V, a: number, b: number): V => {   // two-bone IK, kn
 const dir = (theta: number): V => ({ x: Math.sin(theta), y: Math.cos(theta) });  // 0 = straight down, + = forward
 const add = (p: V, d: V, l: number): V => ({ x: p.x + d.x * l, y: p.y + d.y * l });
 
-type Look = { face?: 'neutral' | 'happy' | 'shock' | 'worried' | 'sly' | 'read' | 'sad' | 'angry' | 'scared'; look?: [number, number]; hat?: 'none' | 'cap' | 'bowler' | 'top' | 'brim' | 'hood'; rim?: string; seed?: string; hold?: React.ReactNode; holdL?: React.ReactNode; blinkT?: number;
+type Look = { face?: 'neutral' | 'happy' | 'shock' | 'worried' | 'sly' | 'read' | 'sad' | 'angry' | 'scared'; look?: [number, number]; hat?: 'none' | 'cap' | 'bowler' | 'top' | 'brim' | 'hood' | 'horns' | 'mitre'; rim?: string; seed?: string; hold?: React.ReactNode; holdL?: React.ReactNode; blinkT?: number;
   /** Muscles: tapered limbs with thigh, calf, biceps and forearm bulges that swell as the joints bend and the foot takes weight. */
   muscle?: boolean;
   /** Clothes that move with the skeleton: a skirt whose hem follows the knees, coat tails, a short tunic. */
-  kind?: 'none' | 'dress' | 'coat' | 'tunic';
+  kind?: 'none' | 'dress' | 'coat' | 'tunic' | 'fur';
   /** Hair that hangs by gravity and lags the head. */
-  hair?: 'none' | 'long' | 'short' | 'bun';
+  hair?: 'none' | 'long' | 'short' | 'bun' | 'beard';
   /** Detail colours: trim (sash, embroidery), iris. `veil` (with hat 'hood') trails a long veil behind. */
   accent?: string; iris?: string; veil?: boolean };
 
@@ -205,6 +205,18 @@ export const Rig: React.FC<{ x: number; floor: number; pose: Pose; s?: number; d
         <path d={`M ${waist.x - 18} ${waist.y + 2} q -16 30 -8 52 M ${waist.x - 18} ${waist.y + 2} q -4 34 8 48`} stroke={acc} strokeWidth={6} fill="none" strokeLinecap="round" />
       </g>;
     }
+    if (o.kind === 'fur') {
+      // a shaggy pelt from the shoulders to mid-shin: jagged sides and hem that swing with the knees
+      const hy = -70, hx = kx * 0.5 + P.x * 0.3 - sway * 5, hw = 54 + spread * 0.4;
+      const top = add(P, up, L.torso + 4);
+      const side = (sg: number) => Array.from({ length: 7 }, (_, i) => { const k = i / 6, c = { x: lerp(top.x, hx, k), y: lerp(top.y, hy, k) }, w = lerp(36, hw, k) + (i % 2 ? 14 : 0); return `${(c.x + nrm.x * w * sg).toFixed(1)} ${(c.y + nrm.y * w * sg).toFixed(1)}`; });
+      const hem = Array.from({ length: 9 }, (_, i) => `${(hx - hw + (i / 8) * hw * 2).toFixed(1)} ${(hy + (i % 2 ? 24 : 0) + Math.sin(t * 3 + i) * 3).toFixed(1)}`);
+      const d = `M ${side(-1).join(' L ')} L ${hem.join(' L ')} L ${side(1).reverse().join(' L ')} Z`;
+      return <g>
+        <path d={d} fill={INK} stroke={rim} strokeWidth={4} strokeLinejoin="round" />
+        {Array.from({ length: 14 }, (_, i) => { const k = 0.1 + (i / 14) * 0.85, c = { x: lerp(top.x, hx, k) + (random(`${o.seed}f${i}`) - 0.5) * 60, y: lerp(top.y, hy, k) }; return <path key={i} d={`M ${c.x} ${c.y} q ${-6 - sway * 3} 16 ${-2} 30`} stroke={FOLD2} strokeWidth={3} fill="none" />; })}
+      </g>;
+    }
     if (o.kind === 'coat') {
       const tail = { x: P.x - 44 - sway * 6 - spread * 0.2, y: P.y + 96 };
       return <g>
@@ -267,6 +279,15 @@ export const Rig: React.FC<{ x: number; floor: number; pose: Pose; s?: number; d
         {o.face === 'sad' ? <path d="M 16 26 Q 26 18 36 25" stroke="#FFF" strokeWidth={4} fill="none" strokeLinecap="round" /> : o.face === 'angry' ? <path d="M 14 24 L 36 20 L 34 28 L 16 30 Z" fill="#FFF" /> : o.face === 'scared' ? <ellipse cx={26} cy={24} rx={5} ry={7} fill="#FFF" /> : o.face === 'shock' ? <ellipse cx={26} cy={24} rx={7} ry={9} fill="#FFF" /> : o.face === 'happy' ? <path d="M 14 20 Q 26 32 38 18" stroke="#FFF" strokeWidth={4} fill="none" strokeLinecap="round" /> : o.face === 'sly' ? <path d="M 16 24 Q 28 28 38 18" stroke="#FFF" strokeWidth={4} fill="none" strokeLinecap="round" /> : <path d="M 18 24 L 34 22" stroke="#FFF" strokeWidth={3.5} strokeLinecap="round" />}
         {o.hat === 'cap' ? <g><path d="M -40 -14 Q -36 -52 4 -50 Q 36 -46 40 -18 Z" fill="#26262E" stroke={rim} strokeWidth={3} /><path d="M 30 -20 L 66 -16 L 64 -10 L 28 -12 Z" fill="#26262E" /></g> : null}
         {o.hat === 'brim' ? <g><ellipse cx={4} cy={-28} rx={66} ry={9} fill="#14141A" stroke={rim} strokeWidth={3} /><path d="M -30 -30 Q -30 -78 2 -78 Q 34 -78 34 -30 Z" fill="#14141A" stroke={rim} strokeWidth={3} /><rect x={-30} y={-42} width={64} height={9} fill="#3A2A1A" /></g> : null}
+        {o.hair === 'beard' ? <path d={`M -14 10 Q -12 70 ${18 + Math.sin(t * 2) * 3} 84 Q 46 60 42 18 Q 26 34 4 28 Z`} fill="#E8E4DC" stroke="#8A8478" strokeWidth={3} /> : null}
+        {o.hat === 'mitre' ? <g><path d="M -38 -30 L -32 -100 Q 0 -150 30 -100 L 38 -30 Z" fill="#F0E8D8" stroke="#7A5A12" strokeWidth={3} /><path d="M -38 -42 L 38 -42" stroke="#C9A23A" strokeWidth={9} /><path d="M 0 -56 L 0 -118 M -16 -96 L 16 -96" stroke="#C8283A" strokeWidth={7} /></g> : null}
+        {o.hat === 'horns' ? <g>
+          <path d="M -20 -36 Q -70 -70 -96 -150 Q -60 -96 -6 -40 Z" fill="#3A322C" stroke="#14100C" strokeWidth={3} />
+          <path d="M 4 -40 Q -30 -96 -48 -176 Q -10 -110 22 -40 Z" fill="#4A4038" stroke="#14100C" strokeWidth={3} />
+          {[0, 1, 2, 3].map((k) => <path key={k} d={`M ${-6 - k * 10} ${-60 - k * 26} l -16 4`} stroke="#2A221C" strokeWidth={3} />)}
+          <path d={`M 24 22 Q ${36 + Math.sin(t * 5) * 6} 70 ${30 + Math.sin(t * 5) * 10} 110 Q 20 70 16 24 Z`} fill="#D0283A" stroke="#6A0E18" strokeWidth={2} />
+          <path d="M 44 6 L 62 18 L 44 22 Z" fill={INK} stroke={rim} strokeWidth={2} />
+        </g> : null}
         {o.hat === 'hood' ? <g><path d="M 40 -34 Q 4 -72 -44 -36 Q -64 10 -52 62 L -8 66 Q -26 22 -12 -12 Q 10 -34 40 -34 Z" fill={INK} stroke={rim} strokeWidth={4} strokeLinejoin="round" /><path d="M 36 -36 Q 2 -60 -32 -36 Q -48 0 -40 50" stroke={acc} strokeWidth={3} strokeDasharray="3 8" fill="none" /></g> : null}
         {o.hat === 'bowler' ? <g><ellipse cx={0} cy={-26} rx={56} ry={9} fill="#14141A" stroke={rim} strokeWidth={3} /><path d="M -32 -28 Q -32 -74 0 -74 Q 32 -74 32 -28 Z" fill="#14141A" stroke={rim} strokeWidth={3} /><rect x={-32} y={-38} width={64} height={8} fill="#5A1E22" /></g> : null}
       </g>

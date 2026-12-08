@@ -1,0 +1,1544 @@
+{
+ "id": "Krampus",
+ "slug": "krampus",
+ "topic": "Krampus: part 5 of the Grimfolk dark-legend series, detailed toons and the muscle rig, every shot on its word",
+ "title": [
+  "KRAMPUS"
+ ],
+ "accent": "KRAMPUS",
+ "lead": 1.0,
+ "tail": 2.0,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "en",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true,
+   "speed": 1.18
+  }
+ },
+ "script": [
+  {
+   "beat": "hook",
+   "text": "On the night of December fifth, a monster walks the streets of the Alps, hunting for bad children."
+  },
+  {
+   "beat": "story",
+   "text": "This is Krampus. Half goat, half demon."
+  },
+  {
+   "beat": "story",
+   "text": "His name may come from the old German word krampen. Claw."
+  },
+  {
+   "beat": "story",
+   "text": "Some think he's older than Christmas, a pagan winter spirit from the mountains."
+  },
+  {
+   "beat": "story",
+   "text": "But the church gave him a new job. He became the dark partner of Saint Nicholas."
+  },
+  {
+   "beat": "story",
+   "text": "On Krampusnacht, they visit homes together."
+  },
+  {
+   "beat": "story",
+   "text": "Good children get oranges, nuts and sweets."
+  },
+  {
+   "beat": "story",
+   "text": "Bad children get Krampus. Horns, a long red tongue, black fur, rusty chains and bells."
+  },
+  {
+   "beat": "story",
+   "text": "He carries a bundle of birch sticks, to swat the naughty ones."
+  },
+  {
+   "beat": "story",
+   "text": "And the worst kids? He stuffs them in a basket on his back, and carries them away. Some say to his lair. Some say straight to hell."
+  },
+  {
+   "beat": "story",
+   "text": "In the nineteen thirties, Austria's government tried to ban him. They called him the work of the devil."
+  },
+  {
+   "beat": "story",
+   "text": "It didn't work."
+  },
+  {
+   "beat": "story",
+   "text": "Today, thousands of people dress up as Krampus in Austria, Bavaria and northern Italy, and run through the snow in the Krampus run."
+  },
+  {
+   "beat": "story",
+   "text": "Their masks are carved from wood by hand. And the bells? You hear them before you see him."
+  },
+  {
+   "beat": "story",
+   "text": "Back in the eighteen hundreds, people even sent Krampus Christmas cards. Greetings from Krampus."
+  },
+  {
+   "beat": "ending",
+   "text": "So is he a demon? Or just the oldest trick to make kids behave?"
+  },
+  {
+   "beat": "ending",
+   "text": "So this December, if you hear chains and bells outside your door, you'd better hope you've been good."
+  },
+  {
+   "beat": "cta",
+   "text": "Follow for part six. Sleep tight."
+  }
+ ],
+ "science": [
+  {
+   "claim": "Krampus: horned, goat-like companion of St Nicholas in Alpine folklore (Austria, Bavaria, South Tyrol/northern Italy, Slovenia...). Krampusnacht is the night of 5 December, before St Nicholas Day. Name often derived from Old High German krampen, 'claw'. Possibly pre-Christian roots (disputed). Depicted with horns, long red tongue, black/brown fur, chains and bells, a bundle of birch sticks (Ruten), and a basket or sack to carry off naughty children. Good children receive fruit, nuts and sweets. After 1932 the Dollfuss regime (Fatherland's Front, Christian Social Party) prohibited the tradition in Austria. Krampuskarten (greeting cards, 'Gruß vom Krampus') have been exchanged since the 1800s. Today's Krampuslauf parades draw many participants in hand-carved wooden masks.",
+   "working": "",
+   "source": "Wikipedia: Krampus; Ridenour, Krampus and the Old, Dark Christmas (2016)"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "set": "krampus",
+   "key": 30,
+   "note": "S44"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0",
+   "cam": "dive"
+  },
+  {
+   "shot": "S2",
+   "at": "walks",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S3",
+   "at": "hunting",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S4",
+   "at": "This",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "S5",
+   "at": "Half",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S6",
+   "at": "His",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S7",
+   "at": "Claw",
+   "cam": "panL",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S8",
+   "at": "Some",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S9",
+   "at": "spirit",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S10",
+   "at": "But",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S11",
+   "at": "He",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S12",
+   "at": "On",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "S13",
+   "at": "they",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "at": "Good",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S15",
+   "at": "Bad",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S16",
+   "at": "Horns",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "at": "long",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S18",
+   "at": "rusty",
+   "cam": "panL",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S19",
+   "at": "He",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S20",
+   "at": "swat",
+   "cam": "static",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S21",
+   "at": "And",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S22",
+   "at": "He",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "S23",
+   "at": "and",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "at": "Some",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S25",
+   "at": "Some",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S26",
+   "at": "In",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S27",
+   "at": "They",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S28",
+   "at": "It",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S29",
+   "at": "Today",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S30",
+   "at": "Austria",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S31",
+   "at": "run",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S32",
+   "at": "Their",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S33",
+   "at": "bells",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S34",
+   "at": "You",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "S35",
+   "at": "Back",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S36",
+   "at": "Christmas",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S37",
+   "at": "Greetings",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S38",
+   "at": "So",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S39",
+   "at": "Or",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S40",
+   "at": "So",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S41",
+   "at": "chains",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S42",
+   "at": "you'd",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "S43",
+   "at": "Follow",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S44",
+   "at": "Sleep",
+   "cam": "push",
+   "tr": "ghost"
+  }
+ ],
+ "fx": [
+  {
+   "at": "S1+1",
+   "kind": "flash",
+   "color": "#E8F0FF",
+   "o": 0.8
+  },
+  {
+   "at": "S1+1",
+   "kind": "shake",
+   "len": 10,
+   "amp": 7
+  },
+  {
+   "at": "S7+3",
+   "kind": "shake",
+   "len": 8,
+   "amp": 6
+  },
+  {
+   "at": "S15+4",
+   "kind": "shake",
+   "len": 8,
+   "amp": 5
+  },
+  {
+   "at": "S20+18",
+   "kind": "shake",
+   "len": 6,
+   "amp": 5
+  },
+  {
+   "at": "S25+2",
+   "kind": "bloom"
+  },
+  {
+   "at": "S27+5",
+   "kind": "shake",
+   "len": 8,
+   "amp": 6
+  },
+  {
+   "at": "S28+2",
+   "kind": "shake",
+   "len": 8,
+   "amp": 6
+  },
+  {
+   "at": "S38+2",
+   "kind": "bloom"
+  },
+  {
+   "at": "S44+2",
+   "kind": "flash",
+   "color": "#F2C25A",
+   "o": 0.4
+  }
+ ],
+ "sound": {
+  "clips": {
+   "page": [
+    "an old book page turning, paper rustle",
+    1.0
+   ],
+   "gasp": [
+    "a man gasping in shock, short",
+    0.8
+   ],
+   "heart": [
+    "a slow deep heartbeat, two beats",
+    1.5
+   ],
+   "knock": [
+    "three slow knocks on a heavy wooden door",
+    1.5
+   ],
+   "fire": [
+    "a small peat fire crackling in a stone hearth, calm",
+    3.0
+   ],
+   "steps": [
+    "slow footsteps on wet grass and gravel at night",
+    2.5
+   ],
+   "bells": [
+    "heavy cowbells clanging and ringing rhythmically, several large bells, outdoors in snow",
+    3.0
+   ],
+   "chains": [
+    "rusty heavy iron chains rattling and dragging",
+    2.0
+   ],
+   "growl": [
+    "a deep monstrous goat demon growl, low and guttural",
+    2.0
+   ],
+   "wind": [
+    "cold alpine mountain wind at night, snow blowing, a quiet village, no music",
+    10.0
+   ],
+   "swish": [
+    "a bundle of thin birch sticks swishing through the air fast",
+    0.8
+   ],
+   "door": [
+    "a heavy wooden door bursting open in a winter storm, wind rushing in",
+    1.5
+   ],
+   "giggle": [
+    "children giggling happily, short",
+    1.2
+   ],
+   "carve": [
+    "a wood chisel carving and scraping wood",
+    2.0
+   ],
+   "stamp": [
+    "a heavy rubber stamp slamming on paper",
+    0.6
+   ],
+   "tear": [
+    "thick paper poster being torn apart",
+    1.0
+   ],
+   "fire2": [
+    "a crack opening in the ground with roaring hellfire, deep rumble",
+    2.5
+   ],
+   "crowd": [
+    "a crowd at a night winter parade, cowbells, torches crackling, distant shouts",
+    4.0
+   ],
+   "scratch": [
+    "sharp claws scraping slowly down frosted glass",
+    1.5
+   ],
+   "score": [
+    "dark alpine Christmas horror score: a twisted music-box carol melody, low cowbell tolls, deep brass drones, sleigh bells slowed down, eerie choir, ominous and folkloric, steady tension",
+    112,
+    "music"
+   ],
+   "tr_whoosh": [
+    "a fast airy cinematic whoosh, a short swoosh transition",
+    0.8
+   ],
+   "tr_zoom": [
+    "a fast zoom-in whoosh rising in pitch, a cinematic swoosh transition, short",
+    1.0
+   ],
+   "tr_flash": [
+    "a bright camera flash pop with a shimmering reverse whoosh, a cinematic transition hit, short",
+    1.2
+   ],
+   "tr_whip": [
+    "a very quick whip pan swish, short",
+    0.5
+   ],
+   "tr_ghost": [
+    "a soft breathy reverse whoosh, gentle and airy, short",
+    1.0
+   ],
+   "tr_riser": [
+    "a short tense whoosh riser swelling up, cinematic, short",
+    1.4
+   ],
+   "tr_impact": [
+    "a deep punchy cinematic boom impact hit for a title, short",
+    1.2
+   ],
+   "tr_tick": [
+    "a fast mechanical counter ticking up, short",
+    1.2
+   ],
+   "tr_cut": [
+    "a very short punchy swish pop for a hard cut, cartoon, crisp",
+    0.6
+   ],
+   "tr_hit": [
+    "a short punchy cartoon impact thump with a tiny whoosh, crisp, for a key word",
+    0.6
+   ],
+   "tr_push": [
+    "a soft low cinematic air swell, a slow camera push-in whoosh, gentle, short",
+    1.2
+   ],
+   "tr_pan": [
+    "a soft quick sideways air swish, a camera pan, short",
+    0.7
+   ],
+   "tr_thunder": [
+    "a huge close thunder crack with a long rolling thunder rumble, cinematic storm",
+    6.0
+   ]
+  },
+  "music": [
+   {
+    "clip": "score",
+    "from": "f:0",
+    "fade_in": 0.5,
+    "fade_out": 2.0
+   }
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -16.5
+  },
+  "events": [
+   [
+    "S1",
+    "tr_thunder",
+    0.55
+   ],
+   [
+    "S1+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S2",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S2+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S3",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S3+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S4",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S4+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S5",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S5+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S6",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S6+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S7",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S7+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S8",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S8+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S9",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S9+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S10",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S10+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S11",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S11+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S12",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S12+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S13",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S14",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S14+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S15",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S15+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S16",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S16+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S17",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S17+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S18",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S18+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S19",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S19+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S20",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S21",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S21+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S22",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S22+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S23",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S23+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S24",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S24+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S25",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S25+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S26",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S26+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S27",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S27+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S28",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S28+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S29",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S29+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S30",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S30+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S31",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S31+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S32",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S32+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S33",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S33+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S34",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S34+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S35",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S35+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S36",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S36+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S37",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S37+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S38",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S38+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S39",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S39+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S40",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S40+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S41",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S41+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S42",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S42+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S43",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S43+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S44",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S44+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S25+2",
+    "tr_impact",
+    0.36,
+    "onset"
+   ],
+   [
+    "S38+2",
+    "tr_impact",
+    0.36,
+    "onset"
+   ],
+   [
+    "S1",
+    "growl",
+    0.3
+   ],
+   [
+    "S2",
+    "bells",
+    0.22
+   ],
+   [
+    "S2",
+    "wind",
+    0.25
+   ],
+   [
+    "S3",
+    "heart",
+    0.3
+   ],
+   [
+    "S5",
+    "growl",
+    0.25
+   ],
+   [
+    "S6",
+    "page",
+    0.3
+   ],
+   [
+    "S7",
+    "scratch",
+    0.3
+   ],
+   [
+    "S8",
+    "fire",
+    0.25
+   ],
+   [
+    "S9",
+    "wind",
+    0.3
+   ],
+   [
+    "S13",
+    "steps",
+    0.22
+   ],
+   [
+    "S14",
+    "giggle",
+    0.22
+   ],
+   [
+    "S15",
+    "door",
+    0.3
+   ],
+   [
+    "S17",
+    "growl",
+    0.22
+   ],
+   [
+    "S18",
+    "chains",
+    0.28
+   ],
+   [
+    "S18+6",
+    "bells",
+    0.2
+   ],
+   [
+    "S20+14",
+    "swish",
+    0.3
+   ],
+   [
+    "S22",
+    "steps",
+    0.22
+   ],
+   [
+    "S24",
+    "growl",
+    0.22
+   ],
+   [
+    "S25",
+    "fire2",
+    0.3
+   ],
+   [
+    "S26",
+    "page",
+    0.25
+   ],
+   [
+    "S27+5",
+    "stamp",
+    0.32
+   ],
+   [
+    "S28+1",
+    "tear",
+    0.3
+   ],
+   [
+    "S29",
+    "crowd",
+    0.25
+   ],
+   [
+    "S31",
+    "bells",
+    0.25
+   ],
+   [
+    "S32",
+    "carve",
+    0.25
+   ],
+   [
+    "S33",
+    "bells",
+    0.3
+   ],
+   [
+    "S34+4",
+    "bells",
+    0.22
+   ],
+   [
+    "S35",
+    "page",
+    0.22
+   ],
+   [
+    "S38",
+    "growl",
+    0.25
+   ],
+   [
+    "S40",
+    "wind",
+    0.2
+   ],
+   [
+    "S41",
+    "chains",
+    0.25
+   ],
+   [
+    "S41+8",
+    "bells",
+    0.2
+   ],
+   [
+    "S42",
+    "scratch",
+    0.25
+   ],
+   [
+    "S44",
+    "growl",
+    0.28
+   ]
+  ]
+ }
+}

@@ -1,0 +1,911 @@
+{
+ "slug": "krampus",
+ "title": "KRAMPUS",
+ "fps": 30,
+ "total": 3253,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 91.0,
+   "t0": 0,
+   "t1": 91.0,
+   "line": "On the night of December fifth, a monster",
+   "cam": "dive"
+  },
+  {
+   "shot": "S2",
+   "a": 91.0,
+   "b": 157.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "walks the streets of the Alps,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S3",
+   "a": 157.0,
+   "b": 232.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "hunting for bad children.",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S4",
+   "a": 232.0,
+   "b": 297.0,
+   "t0": 0,
+   "t1": 65.0,
+   "line": "This is Krampus.",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "S5",
+   "a": 297.0,
+   "b": 366.0,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "Half goat, half demon.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S6",
+   "a": 366.0,
+   "b": 481.0,
+   "t0": 0,
+   "t1": 115.0,
+   "line": "His name may come from the old German word krampen.",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S7",
+   "a": 481.0,
+   "b": 511.0,
+   "t0": 0,
+   "t1": 30.0,
+   "line": "Claw.",
+   "cam": "panL",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S8",
+   "a": 511.0,
+   "b": 623.0,
+   "t0": 0,
+   "t1": 112.0,
+   "line": "Some think he's older than Christmas, a pagan winter",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S9",
+   "a": 623.0,
+   "b": 680.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "spirit from the mountains.",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S10",
+   "a": 680.0,
+   "b": 760.0,
+   "t0": 0,
+   "t1": 80.0,
+   "line": "But the church gave him a new job.",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S11",
+   "a": 760.0,
+   "b": 861.0,
+   "t0": 0,
+   "t1": 101.0,
+   "line": "He became the dark partner of Saint Nicholas.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S12",
+   "a": 861.0,
+   "b": 903.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "On Krampusnacht,",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "S13",
+   "a": 903.0,
+   "b": 960.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "they visit homes together.",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "a": 960.0,
+   "b": 1074.0,
+   "t0": 0,
+   "t1": 114.0,
+   "line": "Good children get oranges, nuts and sweets.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S15",
+   "a": 1074.0,
+   "b": 1152.0,
+   "t0": 0,
+   "t1": 78.0,
+   "line": "Bad children get Krampus.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S16",
+   "a": 1152.0,
+   "b": 1188.0,
+   "t0": 0,
+   "t1": 36.0,
+   "line": "Horns, a",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "a": 1188.0,
+   "b": 1276.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "long red tongue, black fur,",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S18",
+   "a": 1276.0,
+   "b": 1346.0,
+   "t0": 0,
+   "t1": 70.0,
+   "line": "rusty chains and bells.",
+   "cam": "panL",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S19",
+   "a": 1346.0,
+   "b": 1425.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "He carries a bundle of birch sticks, to",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S20",
+   "a": 1425.0,
+   "b": 1481.0,
+   "t0": 0,
+   "t1": 56.0,
+   "line": "swat the naughty ones.",
+   "cam": "static",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S21",
+   "a": 1481.0,
+   "b": 1531.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "And the worst kids?",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S22",
+   "a": 1531.0,
+   "b": 1603.0,
+   "t0": 0,
+   "t1": 72.0,
+   "line": "He stuffs them in a basket on his back,",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "S23",
+   "a": 1603.0,
+   "b": 1657.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "and carries them away.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "a": 1657.0,
+   "b": 1718.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "Some say to his lair.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S25",
+   "a": 1718.0,
+   "b": 1793.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "Some say straight to hell.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S26",
+   "a": 1793.0,
+   "b": 1918.0,
+   "t0": 0,
+   "t1": 125.0,
+   "line": "In the nineteen thirties, Austria's government tried to ban him.",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S27",
+   "a": 1918.0,
+   "b": 2004.0,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "They called him the work of the devil.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S28",
+   "a": 2004.0,
+   "b": 2047.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "It didn't work.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S29",
+   "a": 2047.0,
+   "b": 2150.0,
+   "t0": 0,
+   "t1": 103.0,
+   "line": "Today, thousands of people dress up as Krampus in",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S30",
+   "a": 2150.0,
+   "b": 2248.0,
+   "t0": 0,
+   "t1": 98.0,
+   "line": "Austria, Bavaria and northern Italy, and",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S31",
+   "a": 2248.0,
+   "b": 2326.0,
+   "t0": 0,
+   "t1": 78.0,
+   "line": "run through the snow in the Krampus run.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S32",
+   "a": 2326.0,
+   "b": 2436.0,
+   "t0": 0,
+   "t1": 110.0,
+   "line": "Their masks are carved from wood by hand. And the",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S33",
+   "a": 2436.0,
+   "b": 2472.0,
+   "t0": 0,
+   "t1": 36.0,
+   "line": "bells?",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S34",
+   "a": 2472.0,
+   "b": 2540.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "You hear them before you see him.",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "S35",
+   "a": 2540.0,
+   "b": 2638.0,
+   "t0": 0,
+   "t1": 98.0,
+   "line": "Back in the eighteen hundreds, people even sent Krampus",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S36",
+   "a": 2638.0,
+   "b": 2682.0,
+   "t0": 0,
+   "t1": 44.0,
+   "line": "Christmas cards.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S37",
+   "a": 2682.0,
+   "b": 2745.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "Greetings from Krampus.",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S38",
+   "a": 2745.0,
+   "b": 2803.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "So is he a demon?",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S39",
+   "a": 2803.0,
+   "b": 2904.0,
+   "t0": 0,
+   "t1": 101.0,
+   "line": "Or just the oldest trick to make kids behave?",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S40",
+   "a": 2904.0,
+   "b": 2965.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "So this December, if you hear",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S41",
+   "a": 2965.0,
+   "b": 3042.0,
+   "t0": 0,
+   "t1": 77.0,
+   "line": "chains and bells outside your door,",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S42",
+   "a": 3042.0,
+   "b": 3110.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "you'd better hope you've been good.",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "S43",
+   "a": 3110.0,
+   "b": 3168.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "Follow for part six.",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S44",
+   "a": 3168.0,
+   "b": 3253,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "Sleep tight.",
+   "cam": "push",
+   "tr": "ghost"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 91.0,
+   "first": 0,
+   "line": "On the night of December fifth, a monster",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 91.0,
+   "line": "walks the streets of the Alps,",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 157.0,
+   "line": "hunting for bad children.",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 65.0,
+   "first": 232.0,
+   "line": "This is Krampus.",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 297.0,
+   "line": "Half goat, half demon.",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 115.0,
+   "first": 366.0,
+   "line": "His name may come from the old German word krampen.",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 30.0,
+   "first": 481.0,
+   "line": "Claw.",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 112.0,
+   "first": 511.0,
+   "line": "Some think he's older than Christmas, a pagan winter",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 623.0,
+   "line": "spirit from the mountains.",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 80.0,
+   "first": 680.0,
+   "line": "But the church gave him a new job.",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 101.0,
+   "first": 760.0,
+   "line": "He became the dark partner of Saint Nicholas.",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 861.0,
+   "line": "On Krampusnacht,",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 903.0,
+   "line": "they visit homes together.",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 114.0,
+   "first": 960.0,
+   "line": "Good children get oranges, nuts and sweets.",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 78.0,
+   "first": 1074.0,
+   "line": "Bad children get Krampus.",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 36.0,
+   "first": 1152.0,
+   "line": "Horns, a",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 1188.0,
+   "line": "long red tongue, black fur,",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 70.0,
+   "first": 1276.0,
+   "line": "rusty chains and bells.",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 1346.0,
+   "line": "He carries a bundle of birch sticks, to",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 56.0,
+   "first": 1425.0,
+   "line": "swat the naughty ones.",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 1481.0,
+   "line": "And the worst kids?",
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 72.0,
+   "first": 1531.0,
+   "line": "He stuffs them in a basket on his back,",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 1603.0,
+   "line": "and carries them away.",
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 1657.0,
+   "line": "Some say to his lair.",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 1718.0,
+   "line": "Some say straight to hell.",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 125.0,
+   "first": 1793.0,
+   "line": "In the nineteen thirties, Austria's government tried to ban him.",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 1918.0,
+   "line": "They called him the work of the devil.",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 2004.0,
+   "line": "It didn't work.",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 103.0,
+   "first": 2047.0,
+   "line": "Today, thousands of people dress up as Krampus in",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 98.0,
+   "first": 2150.0,
+   "line": "Austria, Bavaria and northern Italy, and",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 78.0,
+   "first": 2248.0,
+   "line": "run through the snow in the Krampus run.",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 110.0,
+   "first": 2326.0,
+   "line": "Their masks are carved from wood by hand. And the",
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 36.0,
+   "first": 2436.0,
+   "line": "bells?",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 2472.0,
+   "line": "You hear them before you see him.",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 98.0,
+   "first": 2540.0,
+   "line": "Back in the eighteen hundreds, people even sent Krampus",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 44.0,
+   "first": 2638.0,
+   "line": "Christmas cards.",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 2682.0,
+   "line": "Greetings from Krampus.",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 2745.0,
+   "line": "So is he a demon?",
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 101.0,
+   "first": 2803.0,
+   "line": "Or just the oldest trick to make kids behave?",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 2904.0,
+   "line": "So this December, if you hear",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 77.0,
+   "first": 2965.0,
+   "line": "chains and bells outside your door,",
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 3042.0,
+   "line": "you'd better hope you've been good.",
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 3110.0,
+   "line": "Follow for part six.",
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 3168.0,
+   "line": "Sleep tight.",
+   "note": "S44"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#E8F0FF",
+   "o": 0.8,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 7,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 8,
+   "amp": 6,
+   "f": 484.0
+  },
+  {
+   "kind": "shake",
+   "len": 8,
+   "amp": 5,
+   "f": 1078.0
+  },
+  {
+   "kind": "shake",
+   "len": 6,
+   "amp": 5,
+   "f": 1443.0
+  },
+  {
+   "kind": "bloom",
+   "f": 1720.0
+  },
+  {
+   "kind": "shake",
+   "len": 8,
+   "amp": 6,
+   "f": 1923.0
+  },
+  {
+   "kind": "shake",
+   "len": 8,
+   "amp": 6,
+   "f": 2006.0
+  },
+  {
+   "kind": "bloom",
+   "f": 2747.0
+  },
+  {
+   "kind": "flash",
+   "color": "#F2C25A",
+   "o": 0.4,
+   "f": 3170.0
+  }
+ ],
+ "audio": {
+  "voice": "krampus/voice.wav",
+  "sfx": "krampus/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1854,
+  "music": "krampus/music.wav",
+  "musicVol": 0.0819
+ }
+}

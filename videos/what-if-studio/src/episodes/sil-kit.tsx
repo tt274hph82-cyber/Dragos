@@ -15,12 +15,13 @@ const WH = '#FFFFFF';
 
 export type ToonPose = 'stand' | 'talk' | 'raise' | 'point' | 'shock' | 'shrug' | 'cover' | 'wave' | 'cross' | 'lap' | 'hold';
 export type ToonFace = 'neutral' | 'happy' | 'laugh' | 'grin' | 'worried' | 'shock' | 'scared' | 'sad' | 'angry' | 'disgust' | 'talk' | 'smug' | 'sleep';
-export type ToonKind = 'toga' | 'tunic' | 'robe' | 'dress' | 'coat' | 'modern' | 'worker';
+export type ToonKind = 'toga' | 'tunic' | 'robe' | 'dress' | 'coat' | 'modern' | 'worker' | 'fur';
 export type ToonHair = 'bald' | 'short' | 'curly' | 'bun' | 'long' | 'spiky' | 'beard';
-export type ToonHat = 'none' | 'helmet' | 'tricorn' | 'top' | 'cap' | 'hood' | 'wreath' | 'brim' | 'crown';
+export type ToonHat = 'none' | 'helmet' | 'tricorn' | 'top' | 'cap' | 'hood' | 'wreath' | 'brim' | 'crown' | 'horns' | 'mitre';
 
 type P = { x: number; y: number };
 const pt = (x: number, y: number): P => ({ x, y });
+const lerpN = (a: number, b: number, k: number) => a + (b - a) * k;
 
 /** An open hand (palm + four fingers + thumb) or a fist, pointing along angle a (degrees, 0 = right). */
 const Hand: React.FC<{ at: P; a: number; open?: boolean; fill: string; mirror?: boolean }> = ({ at, a, open = true, fill, mirror }) => (
@@ -83,8 +84,8 @@ export const Toon: React.FC<{
     }
   })();
   const [hL, aL, oL, hR, aR, oR, bend] = hands;
-  const long = kind === 'toga' || kind === 'robe' || kind === 'dress';
-  const hem = H + (kind === 'dress' || kind === 'robe' ? 140 : kind === 'toga' ? (sit ? 30 : 100) : kind === 'coat' ? 70 : 30);
+  const long = kind === 'toga' || kind === 'robe' || kind === 'dress' || kind === 'fur';
+  const hem = H + (kind === 'fur' ? 110 : kind === 'dress' || kind === 'robe' ? 140 : kind === 'toga' ? (sit ? 30 : 100) : kind === 'coat' ? 70 : 30);
 
   const body = (fill: string, extra = 0) => (
     <g fill={fill} stroke={fill} strokeLinejoin="round" strokeLinecap="round">
@@ -100,6 +101,13 @@ export const Toon: React.FC<{
         : <g stroke="none"><ellipse cx={-32} cy={-9} rx={30 + extra / 2} ry={13 + extra / 2} /><ellipse cx={32} cy={-9} rx={30 + extra / 2} ry={13 + extra / 2} /></g>}
       {/* torso */}
       <path strokeWidth={4 + extra} d={`M ${SL.x - 8} ${sh + 22} Q ${SL.x - 8} ${sh - 8} ${SL.x + 22} ${sh - 8} L ${SR.x - 22} ${sh - 8} Q ${SR.x + 8} ${sh - 8} ${SR.x + 8} ${sh + 22} C ${bw + 10} ${H - 70} ${bw * (long ? 1.1 : 0.98) + 4} ${(sit ? H + 20 : hem) - 40} ${bw * (long ? 1.1 : 0.96)} ${sit ? H + 24 : hem} Q 0 ${(sit ? H + 24 : hem) + 12} ${-bw * (long ? 1.1 : 0.96)} ${sit ? H + 24 : hem} C ${-bw * (long ? 1.1 : 0.98) - 4} ${(sit ? H + 20 : hem) - 40} ${-bw - 10} ${H - 70} ${SL.x - 8} ${sh + 22} Z`} />
+      {kind === 'fur' && !sit ? <path strokeWidth={4 + extra} d={(() => {
+        const pts: string[] = []; const n = 9;
+        for (let i = 0; i <= n; i++) { const k = i / n, y = sh + 4 + k * (hem - sh), w = lerpN(bw + 14, bw * 1.25, k); pts.push(`${-w - (i % 2 ? 16 : 0)} ${y}`); }
+        for (let i = 0; i <= 10; i++) { const x = -bw * 1.25 + (i / 10) * bw * 2.5; pts.push(`${x} ${hem + (i % 2 ? 26 : 0) + Math.sin(t * 0.2 + i) * 3}`); }
+        for (let i = n; i >= 0; i--) { const k = i / n, y = sh + 4 + k * (hem - sh), w = lerpN(bw + 14, bw * 1.25, k); pts.push(`${w + (i % 2 ? 16 : 0)} ${y}`); }
+        return `M ${pts.join(' L ')} Z`;
+      })()} /> : null}
       {sit ? <path strokeWidth={4 + extra} d={`M ${-bw * 0.9} ${H - 14} L 120 ${H - 16} Q 146 ${H - 14} 146 ${H + 14} L ${long ? 150 : 138} ${long ? Math.min(-40, hem + 40) : H + 34} L ${long ? 70 : -bw * 0.9} ${long ? Math.min(-40, hem + 40) : H + 34} Z`} /> : null}
       {/* neck + head + ears */}
       <rect x={-15 + lean * 0.5} y={hc.y + 30} width={30} height={sh - hc.y - 26} stroke="none" />
@@ -135,6 +143,7 @@ export const Toon: React.FC<{
       {kind === 'tunic' ? <g><path d={`M ${-bw * 0.85} ${H - 6} Q 0 ${H + 4} ${bw * 0.85} ${H - 6}`} strokeWidth={7} /><path d={`M -14 ${sh + 4} L 0 ${sh + 30} L 14 ${sh + 4}`} /><path d={`M -24 ${H + 10} L -28 ${hem - 4}`} /><path d={`M 22 ${H + 10} L 26 ${hem - 4}`} /></g> : null}
       {kind === 'robe' || kind === 'dress' ? <g><path d={`M -14 ${sh + 4} Q 0 ${sh + 22} 14 ${sh + 4}`} /><path d={`M -30 ${H} L -42 ${hem - 6}`} /><path d={`M 0 ${H + 10} L 0 ${hem - 6}`} /><path d={`M 30 ${H} L 42 ${hem - 6}`} /></g> : null}
       {kind === 'coat' || kind === 'modern' || kind === 'worker' ? <g><path d={`M -20 ${sh + 2} L 0 ${sh + 44} L 20 ${sh + 2}`} /><path d={`M 0 ${sh + 44} L 0 ${hem - 4}`} />{[0, 1, 2].map((k) => <circle key={k} cx={8} cy={sh + 70 + k * 34} r={3} fill={FOLD} />)}</g> : null}
+      {kind === 'fur' ? Array.from({ length: 16 }, (_, i) => { const xx = (random(`${seed}fx${i}`) - 0.5) * bw * 2, yy = sh + 30 + random(`${seed}fy${i}`) * (hem - sh - 50); return <path key={i} d={`M ${xx} ${yy} q 6 18 -2 34 M ${xx + 10} ${yy + 4} q 6 16 0 30`} stroke={FOLD2} strokeWidth={3} />; }) : null}
       {kind === 'worker' ? <path d={`M ${-bw * 0.8} ${sh + 30} L ${bw * 0.8} ${H - 10}`} strokeWidth={8} /> : null}
     </g>
   );
@@ -196,6 +205,18 @@ export const Toon: React.FC<{
         </g>
       ) : null}
       {hat === 'wreath' ? [-48, -34, -20, 20, 34, 48].map((k) => <ellipse key={k} cx={hc.x + k} cy={hc.y - 50 + Math.abs(k) * 0.3} rx={12} ry={6} transform={`rotate(${k} ${hc.x + k} ${hc.y - 50})`} fill="#C9A23A" />) : null}
+      {hat === 'horns' ? <g>
+        {[-1, 1].map((d) => <g key={d}>
+          <path d={`M ${hc.x + d * 26} ${hc.y - 46} Q ${hc.x + d * 110} ${hc.y - 90} ${hc.x + d * 96} ${hc.y - 190} Q ${hc.x + d * 84} ${hc.y - 130} ${hc.x + d * 44} ${hc.y - 30} Z`} fill="#4A4038" stroke="#1A1410" strokeWidth={4} />
+          {[0, 1, 2, 3, 4].map((k) => <path key={k} d={`M ${hc.x + d * (40 + k * 12)} ${hc.y - 52 - k * 22} l ${d * 22} ${-6 + k * 2}`} stroke="#2A221C" strokeWidth={4} />)}
+        </g>)}
+        <path d={`M ${hc.x - 10} ${hc.y + 38} Q ${hc.x - 16 + Math.sin(t * 0.15) * 8} ${hc.y + 110} ${hc.x + 4 + Math.sin(t * 0.15) * 14} ${hc.y + 160} Q ${hc.x + 16} ${hc.y + 110} ${hc.x + 12} ${hc.y + 38} Z`} fill="#D0283A" stroke="#6A0E18" strokeWidth={3} />
+      </g> : null}
+      {hat === 'mitre' ? <g>
+        <path d={`M ${hc.x - 50} ${hc.y - 46} L ${hc.x - 44} ${hc.y - 150} Q ${hc.x} ${hc.y - 210} ${hc.x + 44} ${hc.y - 150} L ${hc.x + 50} ${hc.y - 46} Z`} fill="#F0E8D8" stroke="#7A5A12" strokeWidth={4} />
+        <path d={`M ${hc.x - 50} ${hc.y - 60} L ${hc.x + 50} ${hc.y - 60}`} stroke="#C9A23A" strokeWidth={12} />
+        <path d={`M ${hc.x} ${hc.y - 80} L ${hc.x} ${hc.y - 170} M ${hc.x - 24} ${hc.y - 140} L ${hc.x + 24} ${hc.y - 140}`} stroke="#C8283A" strokeWidth={10} />
+      </g> : null}
       {hat === 'crown' ? <path d={`M ${hc.x - 44} ${hc.y - 50} L ${hc.x - 48} ${hc.y - 100} L ${hc.x - 22} ${hc.y - 72} L ${hc.x} ${hc.y - 108} L ${hc.x + 22} ${hc.y - 72} L ${hc.x + 48} ${hc.y - 100} L ${hc.x + 44} ${hc.y - 50} Z`} fill="#E8B83A" stroke="#7A5A12" strokeWidth={3} /> : null}
     </g>
   );
