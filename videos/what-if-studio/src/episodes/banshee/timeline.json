@@ -1,0 +1,916 @@
+{
+ "slug": "banshee",
+ "title": "THE BANSHEE",
+ "fps": 30,
+ "total": 3512,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 121.0,
+   "t0": 0,
+   "t1": 121.0,
+   "line": "If you hear a woman screaming outside your window at night,",
+   "cam": "dive"
+  },
+  {
+   "shot": "S2",
+   "a": 121.0,
+   "b": 235.0,
+   "t0": 0,
+   "t1": 114.0,
+   "line": "someone in your family is about to die.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S3",
+   "a": 235.0,
+   "b": 303.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "This is the Banshee.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S4",
+   "a": 303.0,
+   "b": 369.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "And she's not a monster.",
+   "tr": "whip"
+  },
+  {
+   "shot": "S5",
+   "a": 369.0,
+   "b": 432.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "In Irish, ban-",
+   "tr": "flash"
+  },
+  {
+   "shot": "S6",
+   "a": 432.0,
+   "b": 509.0,
+   "t0": 0,
+   "t1": 77.0,
+   "line": "shee means woman of the fairy mound.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S7",
+   "a": 509.0,
+   "b": 595.0,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "For centuries, Irish families told the",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S8",
+   "a": 595.0,
+   "b": 636.0,
+   "t0": 0,
+   "t1": 41.0,
+   "line": "same story.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S9",
+   "a": 636.0,
+   "b": 685.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "Before a death, a woman",
+   "tr": "whip"
+  },
+  {
+   "shot": "S10",
+   "a": 685.0,
+   "b": 756.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "would cry outside the house.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S11",
+   "a": 756.0,
+   "b": 835.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "Some saw a pale young girl.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S12",
+   "a": 835.0,
+   "b": 951.0,
+   "t0": 0,
+   "t1": 116.0,
+   "line": "Others, an old woman in a grey cloak, with long",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S13",
+   "a": 951.0,
+   "b": 994.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "silver hair and",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "a": 994.0,
+   "b": 1065.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "eyes red from crying.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S15",
+   "a": 1065.0,
+   "b": 1144.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "And she didn't come for everyone. She",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S16",
+   "a": 1144.0,
+   "b": 1231.0,
+   "t0": 0,
+   "t1": 87.0,
+   "line": "followed only the old families. The",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "a": 1231.0,
+   "b": 1307.0,
+   "t0": 0,
+   "t1": 76.0,
+   "line": "O'Neills, the O'Briens, the",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S18",
+   "a": 1307.0,
+   "b": 1386.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "O'Connors, the O'Gradys.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S19",
+   "a": 1386.0,
+   "b": 1458.0,
+   "t0": 0,
+   "t1": 72.0,
+   "line": "In the sixteen fifties, an English",
+   "tr": "flash"
+  },
+  {
+   "shot": "S20",
+   "a": 1458.0,
+   "b": 1541.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "noblewoman named Lady Ann Fanshawe",
+   "tr": "cut"
+  },
+  {
+   "shot": "S21",
+   "a": 1541.0,
+   "b": 1609.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "stayed at an Irish castle. At",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S22",
+   "a": 1609.0,
+   "b": 1676.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "midnight, she woke up. At the",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S23",
+   "a": 1676.0,
+   "b": 1774.0,
+   "t0": 0,
+   "t1": 98.0,
+   "line": "window was a woman in white, with red hair,",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "a": 1774.0,
+   "b": 1854.0,
+   "t0": 0,
+   "t1": 80.0,
+   "line": "pale as death, wailing.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "S25",
+   "a": 1854.0,
+   "b": 1929.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "In the morning, her host told her: a",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S26",
+   "a": 1929.0,
+   "b": 2015.0,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "man of the family had died in the night.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "a": 2015.0,
+   "b": 2108.0,
+   "t0": 0,
+   "t1": 93.0,
+   "line": "And that woman shows up every time.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S28",
+   "a": 2108.0,
+   "b": 2196.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "The legend may come from something real.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S29",
+   "a": 2196.0,
+   "b": 2275.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "In old Ireland, women sang and",
+   "tr": "whip"
+  },
+  {
+   "shot": "S30",
+   "a": 2275.0,
+   "b": 2349.0,
+   "t0": 0,
+   "t1": 74.0,
+   "line": "wailed over the dead at funerals.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S31",
+   "a": 2349.0,
+   "b": 2411.0,
+   "t0": 0,
+   "t1": 62.0,
+   "line": "It was called keening.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S32",
+   "a": 2411.0,
+   "b": 2490.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "In Scotland, she has a sister.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S33",
+   "a": 2490.0,
+   "b": 2550.0,
+   "t0": 0,
+   "t1": 60.0,
+   "line": "The washer at the ford.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S34",
+   "a": 2550.0,
+   "b": 2609.0,
+   "t0": 0,
+   "t1": 59.0,
+   "line": "She kneels by a stream,",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "S35",
+   "a": 2609.0,
+   "b": 2699.0,
+   "t0": 0,
+   "t1": 90.0,
+   "line": "washing the clothes of those about to die.",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S36",
+   "a": 2699.0,
+   "b": 2768.0,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "And if you ever find a silver comb",
+   "tr": "cut"
+  },
+  {
+   "shot": "S37",
+   "a": 2768.0,
+   "b": 2848.0,
+   "t0": 0,
+   "t1": 80.0,
+   "line": "lying on the road, don't pick it up.",
+   "cam": "static",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S38",
+   "a": 2848.0,
+   "b": 2898.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "It's the Banshee's.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S39",
+   "a": 2898.0,
+   "b": 2953.0,
+   "t0": 0,
+   "t1": 55.0,
+   "line": "And she'll come back for it.",
+   "tr": "whip"
+  },
+  {
+   "shot": "S40",
+   "a": 2953.0,
+   "b": 3014.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "So is she a curse?",
+   "tr": "flash"
+  },
+  {
+   "shot": "S41",
+   "a": 3014.0,
+   "b": 3079.0,
+   "t0": 0,
+   "t1": 65.0,
+   "line": "Or the last friend of the family,",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S42",
+   "a": 3079.0,
+   "b": 3164.0,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "crying before anyone else knows?",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S43",
+   "a": 3164.0,
+   "b": 3258.0,
+   "t0": 0,
+   "t1": 94.0,
+   "line": "So next time the wind howls at night,",
+   "tr": "cut"
+  },
+  {
+   "shot": "S44",
+   "a": 3258.0,
+   "b": 3304.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "listen closely.",
+   "tr": "whip"
+  },
+  {
+   "shot": "S45",
+   "a": 3304.0,
+   "b": 3364.0,
+   "t0": 0,
+   "t1": 60.0,
+   "line": "And count the voices.",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S46",
+   "a": 3364.0,
+   "b": 3426.0,
+   "t0": 0,
+   "t1": 62.0,
+   "line": "Follow for part five.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S47",
+   "a": 3426.0,
+   "b": 3512,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "Sleep tight.",
+   "tr": "zoom"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 121.0,
+   "first": 0,
+   "line": "If you hear a woman screaming outside your window at night,",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 114.0,
+   "first": 121.0,
+   "line": "someone in your family is about to die.",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 235.0,
+   "line": "This is the Banshee.",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 303.0,
+   "line": "And she's not a monster.",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 369.0,
+   "line": "In Irish, ban-",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 77.0,
+   "first": 432.0,
+   "line": "shee means woman of the fairy mound.",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 509.0,
+   "line": "For centuries, Irish families told the",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 41.0,
+   "first": 595.0,
+   "line": "same story.",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 636.0,
+   "line": "Before a death, a woman",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 685.0,
+   "line": "would cry outside the house.",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 756.0,
+   "line": "Some saw a pale young girl.",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 116.0,
+   "first": 835.0,
+   "line": "Others, an old woman in a grey cloak, with long",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 951.0,
+   "line": "silver hair and",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 994.0,
+   "line": "eyes red from crying.",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 1065.0,
+   "line": "And she didn't come for everyone. She",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 87.0,
+   "first": 1144.0,
+   "line": "followed only the old families. The",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 76.0,
+   "first": 1231.0,
+   "line": "O'Neills, the O'Briens, the",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 1307.0,
+   "line": "O'Connors, the O'Gradys.",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 72.0,
+   "first": 1386.0,
+   "line": "In the sixteen fifties, an English",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 1458.0,
+   "line": "noblewoman named Lady Ann Fanshawe",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 1541.0,
+   "line": "stayed at an Irish castle. At",
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 1609.0,
+   "line": "midnight, she woke up. At the",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 98.0,
+   "first": 1676.0,
+   "line": "window was a woman in white, with red hair,",
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 80.0,
+   "first": 1774.0,
+   "line": "pale as death, wailing.",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 1854.0,
+   "line": "In the morning, her host told her: a",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 1929.0,
+   "line": "man of the family had died in the night.",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 93.0,
+   "first": 2015.0,
+   "line": "And that woman shows up every time.",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 2108.0,
+   "line": "The legend may come from something real.",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 2196.0,
+   "line": "In old Ireland, women sang and",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 74.0,
+   "first": 2275.0,
+   "line": "wailed over the dead at funerals.",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 62.0,
+   "first": 2349.0,
+   "line": "It was called keening.",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 2411.0,
+   "line": "In Scotland, she has a sister.",
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 60.0,
+   "first": 2490.0,
+   "line": "The washer at the ford.",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 59.0,
+   "first": 2550.0,
+   "line": "She kneels by a stream,",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 90.0,
+   "first": 2609.0,
+   "line": "washing the clothes of those about to die.",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 2699.0,
+   "line": "And if you ever find a silver comb",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 80.0,
+   "first": 2768.0,
+   "line": "lying on the road, don't pick it up.",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 2848.0,
+   "line": "It's the Banshee's.",
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 55.0,
+   "first": 2898.0,
+   "line": "And she'll come back for it.",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 2953.0,
+   "line": "So is she a curse?",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 65.0,
+   "first": 3014.0,
+   "line": "Or the last friend of the family,",
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 3079.0,
+   "line": "crying before anyone else knows?",
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "key": 30,
+   "len": 94.0,
+   "first": 3164.0,
+   "line": "So next time the wind howls at night,",
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 3258.0,
+   "line": "listen closely.",
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "key": 30,
+   "len": 60.0,
+   "first": 3304.0,
+   "line": "And count the voices.",
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "key": 30,
+   "len": 62.0,
+   "first": 3364.0,
+   "line": "Follow for part five.",
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 3426.0,
+   "line": "Sleep tight.",
+   "note": "S47"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#D8FFE8",
+   "o": 0.8,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 7,
+   "f": 1
+  },
+  {
+   "kind": "punch",
+   "f": 998.0
+  },
+  {
+   "kind": "bloom",
+   "f": 1776.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 8,
+   "f": 1776.0
+  },
+  {
+   "kind": "punch",
+   "f": 2035.0
+  },
+  {
+   "kind": "punch",
+   "f": 2818.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 8,
+   "f": 2955.0
+  },
+  {
+   "kind": "bloom",
+   "f": 3308.0
+  }
+ ],
+ "audio": {
+  "voice": "banshee/voice.wav",
+  "sfx": "banshee/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1615,
+  "music": "banshee/music.wav",
+  "musicVol": 0.0738
+ }
+}
