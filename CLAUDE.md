@@ -138,6 +138,10 @@ For story Reels (strange-history storytime, 2-3 min), use the engine's story mod
   - Shot zooms go through `camV` in `fountain-pen/shots.tsx`.
   - Check stills of every shot at its most zoomed frame before rendering.
 
+## TikTok versions (the user asked to optimise the videos for TikTok, Dec 2026)
+- After `shorts.sh`, run `bash videos/what-if-studio/tiktok.sh <slug>` → `youtube/<slug>-tiktok.mp4` (H.264 High 1080x1920 30 fps, GOP 2 s, VBR max 6 Mbit/s, AAC 192k 48 kHz, true peak ≤ -1 dBTP, faststart; ~80 MB for 2 min, fits GitHub) + `<slug>-tiktok-cover.jpg` (hook frame). Deliver the TikTok file for TikTok and the `-9x16` master for YouTube/Reels.
+- TikTok's UI covers the right rail (x ≥ 950, y 860-1640), the bottom (y ≥ 1560) and the top tabs (y ≤ 150): keep titles, kickers, names and faces out of those zones; check with the red-zone contact sheet (`banchk.sh`-style overlay in the stills step).
+
 ## Other notes
 - **English channel name: "Saltbeard's Stories"** (the user chose it, Dec 2026; handle `@saltbeardstories`). The pirate mascot is called Saltbeard. Tagline: "STRANGE HISTORY. ALL TRUE."
 - **ElevenLabs models, for every project (new and old, any style):**
