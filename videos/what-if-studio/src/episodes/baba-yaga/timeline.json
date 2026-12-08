@@ -1,0 +1,954 @@
+{
+ "slug": "baba-yaga",
+ "title": "BABA YAGA",
+ "fps": 30,
+ "total": 2617,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 43.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "Deep in the forest,",
+   "cam": "dive"
+  },
+  {
+   "shot": "S2",
+   "a": 43.0,
+   "b": 97.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "there's a house that walks.",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S3",
+   "a": 97.0,
+   "b": 132.0,
+   "t0": 0,
+   "t1": 35.0,
+   "line": "On chicken legs.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S4",
+   "a": 132.0,
+   "b": 182.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "And if it turns to face you,",
+   "tr": "cut"
+  },
+  {
+   "shot": "S5",
+   "a": 182.0,
+   "b": 234.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "it's already too late.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S6",
+   "a": 234.0,
+   "b": 292.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "This is Baba Yaga.",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S7",
+   "a": 292.0,
+   "b": 337.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "The bone- legged witch of",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S8",
+   "a": 337.0,
+   "b": 379.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "Slavic folklore.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S9",
+   "a": 379.0,
+   "b": 450.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "Her fence is made of human bones.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S10",
+   "a": 450.0,
+   "b": 558.0,
+   "t0": 0,
+   "t1": 108.0,
+   "line": "And on every post, a skull, with glowing eyes.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S11",
+   "a": 558.0,
+   "b": 607.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "She doesn't fly on a broom.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S12",
+   "a": 607.0,
+   "b": 670.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "She flies in a giant mortar,",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S13",
+   "a": 670.0,
+   "b": 709.0,
+   "t0": 0,
+   "t1": 39.0,
+   "line": "steers with the pestle,",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "a": 709.0,
+   "b": 786.0,
+   "t0": 0,
+   "t1": 77.0,
+   "line": "and sweeps away her tracks with the broom.",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "S15",
+   "a": 786.0,
+   "b": 819.0,
+   "t0": 0,
+   "t1": 33.0,
+   "line": "Iron teeth.",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S16",
+   "a": 819.0,
+   "b": 902.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "A nose so long it scrapes the ceiling.",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S17",
+   "a": 902.0,
+   "b": 962.0,
+   "t0": 0,
+   "t1": 60.0,
+   "line": "And she's always hungry.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S18",
+   "a": 962.0,
+   "b": 996.0,
+   "t0": 0,
+   "t1": 34.0,
+   "line": "In the old tales,",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S19",
+   "a": 996.0,
+   "b": 1023.0,
+   "t0": 0,
+   "t1": 27.0,
+   "line": "lost children who",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S20",
+   "a": 1023.0,
+   "b": 1057.0,
+   "t0": 0,
+   "t1": 34.0,
+   "line": "knocked on her door",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S21",
+   "a": 1057.0,
+   "b": 1095.0,
+   "t0": 0,
+   "t1": 38.0,
+   "line": "ended up in her oven.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S22",
+   "a": 1095.0,
+   "b": 1131.0,
+   "t0": 0,
+   "t1": 36.0,
+   "line": "But here's the twist.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S23",
+   "a": 1131.0,
+   "b": 1180.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "Some walked out alive.",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S24",
+   "a": 1180.0,
+   "b": 1235.0,
+   "t0": 0,
+   "t1": 55.0,
+   "line": "Like Vasilisa. A girl",
+   "tr": "flash"
+  },
+  {
+   "shot": "S25",
+   "a": 1235.0,
+   "b": 1286.0,
+   "t0": 0,
+   "t1": 51.0,
+   "line": "sent by her cruel stepmother to",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S26",
+   "a": 1286.0,
+   "b": 1312.0,
+   "t0": 0,
+   "t1": 26.0,
+   "line": "fetch fire,",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S27",
+   "a": 1312.0,
+   "b": 1366.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "from Baba Yaga herself.",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S28",
+   "a": 1366.0,
+   "b": 1443.0,
+   "t0": 0,
+   "t1": 77.0,
+   "line": "The witch gave her impossible chores.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S29",
+   "a": 1443.0,
+   "b": 1500.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "Sort the poppy seeds from the dirt.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S30",
+   "a": 1500.0,
+   "b": 1538.0,
+   "t0": 0,
+   "t1": 38.0,
+   "line": "Clean the whole hut.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S31",
+   "a": 1538.0,
+   "b": 1585.0,
+   "t0": 0,
+   "t1": 47.0,
+   "line": "Cook enough for ten men.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S32",
+   "a": 1585.0,
+   "b": 1636.0,
+   "t0": 0,
+   "t1": 51.0,
+   "line": "And Vasilisa did it all,",
+   "tr": "whip"
+  },
+  {
+   "shot": "S33",
+   "a": 1636.0,
+   "b": 1702.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "with help from a tiny magic doll her",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S34",
+   "a": 1702.0,
+   "b": 1737.0,
+   "t0": 0,
+   "t1": 35.0,
+   "line": "dead mother left her.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S35",
+   "a": 1737.0,
+   "b": 1795.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "So Baba Yaga kept her word.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S36",
+   "a": 1795.0,
+   "b": 1903.0,
+   "t0": 0,
+   "t1": 108.0,
+   "line": "She gave her a skull, with fire burning in its eyes.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S37",
+   "a": 1903.0,
+   "b": 1952.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "Vasilisa carried it home.",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "S38",
+   "a": 1952.0,
+   "b": 2041.0,
+   "t0": 0,
+   "t1": 89.0,
+   "line": "And the skull stared at the stepmother and her daughters,",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S39",
+   "a": 2041.0,
+   "b": 2104.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "until they burned to ash.",
+   "cam": "static",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S40",
+   "a": 2104.0,
+   "b": 2204.0,
+   "t0": 0,
+   "t1": 100.0,
+   "line": "So is Baba Yaga evil? Or is she a test?",
+   "tr": "flash"
+  },
+  {
+   "shot": "S41",
+   "a": 2204.0,
+   "b": 2309.0,
+   "t0": 0,
+   "t1": 105.0,
+   "line": "Her name was first written down in seventeen fifty- five. But the",
+   "tr": "whip"
+  },
+  {
+   "shot": "S42",
+   "a": 2309.0,
+   "b": 2353.0,
+   "t0": 0,
+   "t1": 44.0,
+   "line": "tales are much older.",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S43",
+   "a": 2353.0,
+   "b": 2413.0,
+   "t0": 0,
+   "t1": 60.0,
+   "line": "So if you're ever lost in the woods,",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S44",
+   "a": 2413.0,
+   "b": 2474.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "and you see a hut on chicken legs,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S45",
+   "a": 2474.0,
+   "b": 2500.0,
+   "t0": 0,
+   "t1": 26.0,
+   "line": "be polite.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S46",
+   "a": 2500.0,
+   "b": 2617,
+   "t0": 0,
+   "t1": 117.0,
+   "line": "Follow for part two. Sleep tight.",
+   "cam": "pull",
+   "tr": "whip"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 0,
+   "line": "Deep in the forest,",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 43.0,
+   "line": "there's a house that walks.",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 35.0,
+   "first": 97.0,
+   "line": "On chicken legs.",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 132.0,
+   "line": "And if it turns to face you,",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 182.0,
+   "line": "it's already too late.",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 234.0,
+   "line": "This is Baba Yaga.",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 292.0,
+   "line": "The bone- legged witch of",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 337.0,
+   "line": "Slavic folklore.",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 379.0,
+   "line": "Her fence is made of human bones.",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 108.0,
+   "first": 450.0,
+   "line": "And on every post, a skull, with glowing eyes.",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 558.0,
+   "line": "She doesn't fly on a broom.",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 607.0,
+   "line": "She flies in a giant mortar,",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 39.0,
+   "first": 670.0,
+   "line": "steers with the pestle,",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 77.0,
+   "first": 709.0,
+   "line": "and sweeps away her tracks with the broom.",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 33.0,
+   "first": 786.0,
+   "line": "Iron teeth.",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 819.0,
+   "line": "A nose so long it scrapes the ceiling.",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 60.0,
+   "first": 902.0,
+   "line": "And she's always hungry.",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 34.0,
+   "first": 962.0,
+   "line": "In the old tales,",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 27.0,
+   "first": 996.0,
+   "line": "lost children who",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 34.0,
+   "first": 1023.0,
+   "line": "knocked on her door",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 38.0,
+   "first": 1057.0,
+   "line": "ended up in her oven.",
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 36.0,
+   "first": 1095.0,
+   "line": "But here's the twist.",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 1131.0,
+   "line": "Some walked out alive.",
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 55.0,
+   "first": 1180.0,
+   "line": "Like Vasilisa. A girl",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 51.0,
+   "first": 1235.0,
+   "line": "sent by her cruel stepmother to",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 26.0,
+   "first": 1286.0,
+   "line": "fetch fire,",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 1312.0,
+   "line": "from Baba Yaga herself.",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 77.0,
+   "first": 1366.0,
+   "line": "The witch gave her impossible chores.",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 1443.0,
+   "line": "Sort the poppy seeds from the dirt.",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 38.0,
+   "first": 1500.0,
+   "line": "Clean the whole hut.",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 47.0,
+   "first": 1538.0,
+   "line": "Cook enough for ten men.",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 51.0,
+   "first": 1585.0,
+   "line": "And Vasilisa did it all,",
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 1636.0,
+   "line": "with help from a tiny magic doll her",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 35.0,
+   "first": 1702.0,
+   "line": "dead mother left her.",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 1737.0,
+   "line": "So Baba Yaga kept her word.",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 108.0,
+   "first": 1795.0,
+   "line": "She gave her a skull, with fire burning in its eyes.",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 1903.0,
+   "line": "Vasilisa carried it home.",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 89.0,
+   "first": 1952.0,
+   "line": "And the skull stared at the stepmother and her daughters,",
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 2041.0,
+   "line": "until they burned to ash.",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 100.0,
+   "first": 2104.0,
+   "line": "So is Baba Yaga evil? Or is she a test?",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 105.0,
+   "first": 2204.0,
+   "line": "Her name was first written down in seventeen fifty- five. But the",
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "key": 30,
+   "len": 44.0,
+   "first": 2309.0,
+   "line": "tales are much older.",
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "key": 30,
+   "len": 60.0,
+   "first": 2353.0,
+   "line": "So if you're ever lost in the woods,",
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 2413.0,
+   "line": "and you see a hut on chicken legs,",
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "key": 30,
+   "len": 26.0,
+   "first": 2474.0,
+   "line": "be polite.",
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "key": 30,
+   "len": 117.0,
+   "first": 2500.0,
+   "line": "Follow for part two. Sleep tight.",
+   "note": "S46"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#E8F4FF",
+   "o": 0.8,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 7,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 9,
+   "f": 53.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.08,
+   "f": 204.0
+  },
+  {
+   "kind": "bloom",
+   "color": "#FF8A2A",
+   "o": 0.6,
+   "f": 252.0
+  },
+  {
+   "kind": "bloom",
+   "color": "#FF8A2A",
+   "o": 0.7,
+   "f": 464.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.08,
+   "f": 566.0
+  },
+  {
+   "kind": "shake",
+   "len": 4,
+   "amp": 5,
+   "f": 1029.0
+  },
+  {
+   "kind": "shake",
+   "len": 4,
+   "amp": 5,
+   "f": 1039.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 8,
+   "f": 1096.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.08,
+   "f": 1300.0
+  },
+  {
+   "kind": "bloom",
+   "color": "#FF8A2A",
+   "o": 0.7,
+   "f": 1807.0
+  },
+  {
+   "kind": "bloom",
+   "color": "#FF8A2A",
+   "o": 0.6,
+   "f": 2051.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.08,
+   "f": 2107.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.1,
+   "f": 2212.0
+  },
+  {
+   "kind": "punch",
+   "amp": 0.06,
+   "f": 2482.0
+  }
+ ],
+ "audio": {
+  "voice": "baba-yaga/voice.wav",
+  "sfx": "baba-yaga/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1473,
+  "music": "baba-yaga/music.wav",
+  "musicVol": 0.094
+ }
+}
