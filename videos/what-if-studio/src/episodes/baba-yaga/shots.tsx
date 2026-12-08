@@ -629,3 +629,90 @@ export const S46: S = ({ t }) => (   // the hut walks off into the fog: part two
     <Title t={t - 4} lines={['FOLLOW FOR', 'PART 2']} y={380} size={100} />
   </g>
 );
+
+// ---------------------------------------------------------------- extra beats (the slower narrator needs more cuts)
+export const S47: S = ({ t }) => (   // worm's-eye up a row of bone posts, dark skulls against the moon
+  <g>
+    <Bg id="47" top="#020812" bot="#1A3A4E" />
+    <Stars t={t} n={50} />
+    <Moon x={560} y={520} r={180} />
+    {[[180, 1900, 380, 0.9, -14], [430, 1900, 300, 0.75, -5], [700, 1900, 330, 0.8, 6], [960, 1900, 420, 0.95, 16]].map(([x, y, top, s, r], i) => (
+      <g key={i}>
+        <Bone x1={x} y1={y} x2={x + r * 3} y2={top + 120} w={70 * s} />
+        <Skull x={x + r * 3} y={top} s={1.5 * s} t={t + i * 9} rot={r} fire={0} />
+      </g>
+    ))}
+    <Fog y={1300} t={t} o={0.3} />
+    <Tag t={t - 6} text="A SKULL ON EVERY POST" x={540} y={820} s={40} />
+  </g>
+);
+export const S48: S = ({ t }) => (   // close on Vasilisa looking up at the witch, afraid to take the gift
+  <g>
+    <Bg id="48" top="#0A060C" bot="#2A161C" />
+    <Glow x={900} y={500} r={400} c={EMBER} o={0.3} />
+    <Vasi x={520} feet={1950} t={t} s={3.0} pose="hold" face="worried" look={[0.8, -0.9]} />
+    <g transform="translate(980 300) scale(2.4) rotate(160)"><path d="M 0 0 L 120 30" stroke={INK} strokeWidth={30} strokeLinecap="round" />{[-20, 0, 20, 40].map((a, i) => <path key={i} d={`M 120 30 l ${40 * Math.cos((a * Math.PI) / 180)} ${40 * Math.sin((a * Math.PI) / 180)}`} stroke={INK} strokeWidth={8} strokeLinecap="round" />)}</g>
+  </g>
+);
+export const S49: S = ({ t }) => (   // a quill writes her name into a printed grammar by candlelight
+  <g>
+    <Bg id="49" top="#0E0804" bot="#2E1C0C" />
+    <rect x={-300} y={1000} width={1700} height={1000} fill="#3A2614" />
+    <Candle x={180} y={980} t={t} s={1.2} />
+    <g transform="translate(560 900) rotate(-3)">
+      <rect x={-420} y={-420} width={840} height={600} fill="#D9C9A2" stroke={INK} strokeWidth={8} />
+      {Array.from({ length: 7 }, (_, i) => <path key={i} d={`M -360 ${-340 + i * 60} H ${340 - (i % 3) * 80}`} stroke="#8A7A5A" strokeWidth={10} opacity={0.6} />)}
+      <text x={-300} y={110} fontFamily="serif" fontStyle="italic" fontWeight={700} fontSize={70} fill="#2A1E12" style={{ clipPath: `inset(0 ${100 - clamp(t / 40) * 100}% 0 0)` }}>Baba Yaga</text>
+    </g>
+    <g transform={`translate(${260 + clamp(t / 40) * 380} ${1000 + Math.sin(t * 0.8) * 8}) rotate(-35)`}>
+      <path d="M 0 0 L 0 -420" stroke="#2A1E12" strokeWidth={6} />
+      <path d="M 0 -60 Q -70 -260 0 -440 Q 60 -260 0 -60 Z" fill="#EDE6D6" stroke={INK} strokeWidth={4} />
+      {Array.from({ length: 8 }, (_, i) => <path key={i} d={`M 0 ${-90 - i * 40} l -40 -20 M 0 ${-90 - i * 40} l 36 -20`} stroke="#B8AA8C" strokeWidth={3} />)}
+    </g>
+    <Tag t={t - 6} text="FIRST WRITTEN DOWN" x={540} y={420} />
+  </g>
+);
+export const S50: S = ({ t }) => {   // an old balance: a burning skull against the glowing doll; it tips to the doll
+  const k = ease(clamp((t - 10) / 30)), a = -14 + 22 * k;
+  return (
+    <g>
+      <Bg id="50" top="#1A1424" bot="#4A3A4A" />
+      <Glow x={540} y={800} r={500} c="#FFE0A8" o={0.25} />
+      <g transform="translate(540 1200)">
+        <rect x={-14} y={-620} width={28} height={620} fill={IRON} stroke={INK} strokeWidth={6} />
+        <path d="M -120 0 L 120 0 L 60 -40 L -60 -40 Z" fill={IRON} stroke={INK} strokeWidth={6} />
+        <g transform={`translate(0 -620) rotate(${a})`}>
+          <rect x={-360} y={-10} width={720} height={20} fill={IRON} stroke={INK} strokeWidth={5} />
+          {[-1, 1].map((d) => <g key={d} transform={`translate(${d * 340} 0) rotate(${-a})`}>
+            <path d="M 0 0 L -100 220 M 0 0 L 100 220" stroke={IRON} strokeWidth={4} />
+            <path d="M -130 220 Q 0 290 130 220 Z" fill={IRON} stroke={INK} strokeWidth={5} />
+            {d < 0 ? <Skull x={0} y={150} s={0.75} t={t} fire={1} /> : <Doll x={0} y={226} s={0.7} t={t} glow={1} />}
+          </g>)}
+        </g>
+      </g>
+      <Title t={t - 2} lines={['OR A TEST?']} y={380} size={100} color="#FFE0A8" />
+    </g>
+  );
+};
+export const S51: S = ({ t }) => (   // a child asleep; far through the window, one ember window between the trees
+  <g>
+    <Bg id="51" top="#06080E" bot="#141A24" />
+    <rect x={560} y={360} width={420} height={520} fill="#0C2030" stroke="#2A1E14" strokeWidth={26} />
+    <g>
+      <svg x={560} y={360} width={420} height={520} viewBox="0 0 420 520">
+        <rect width={420} height={520} fill="#0C2030" />
+        <circle cx={300} cy={110} r={46} fill="#E9E6D2" />
+        {Array.from({ length: 8 }, (_, i) => <Pine key={i} x={i * 60} base={520} h={240 + (i % 3) * 60} c="#050C12" />)}
+        <rect x={190} y={410} width={22} height={18} fill={EMBER} opacity={0.6 + 0.4 * Math.sin(t * 0.15)} />
+      </svg>
+    </g>
+    <path d="M 770 360 V 880 M 560 620 H 980" stroke="#2A1E14" strokeWidth={16} />
+    <rect x={-300} y={1000} width={1700} height={1000} fill="#0A0A10" />
+    <path d="M 60 1000 L 60 880 Q 60 820 120 820 L 860 820 L 860 1000 Z" fill="#2A1E14" stroke={INK} strokeWidth={8} />
+    <ellipse cx={230} cy={860} rx={120} ry={52} fill="#D8D0C0" stroke={INK} strokeWidth={5} />
+    <g transform="translate(250 840) rotate(-78)"><Toon x={0} feet={150} t={t} s={0.55} pose="stand" face="sleep" kind="tunic" hair="short" rim={TEAL} seed="kid" shadow={false} /></g>
+    <path d={`M 190 ${872 + Math.sin(t * 0.08) * 3} Q 300 ${840 + Math.sin(t * 0.08) * 4} 900 860 L 900 1060 L 140 1060 Q 120 940 190 ${872 + Math.sin(t * 0.08) * 3} Z`} fill="#3A3A5A" stroke={INK} strokeWidth={6} />
+    {[300, 480, 660].map((x) => <path key={x} d={`M ${x} 880 q 20 80 0 170`} stroke="#2A2A44" strokeWidth={5} fill="none" />)}
+    <Title t={t - 4} lines={['SLEEP', 'TIGHT.']} y={330} size={100} />
+  </g>
+);
