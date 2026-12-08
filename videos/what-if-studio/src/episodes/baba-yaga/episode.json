@@ -1,0 +1,104 @@
+{
+ "id": "BabaYaga",
+ "slug": "baba-yaga",
+ "topic": "Baba Yaga, the bone-legged witch of Slavic folklore: a dark-mythology story Short for SagaTale, toon silhouettes, every shot on its word",
+ "title": [
+  "BABA",
+  "YAGA"
+ ],
+ "accent": "YAGA",
+ "lead": 1.0,
+ "tail": 2.0,
+ "voice": {
+  "id": "Bj9UqZbhQsanLzgalpEG",
+  "model": "eleven_v4",
+  "language": "en",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.45,
+   "use_speaker_boost": true,
+   "speed": 1.05
+  }
+ },
+ "script": [
+  {
+   "beat": "hook",
+   "text": "Deep in the forest, there's a house that walks. On chicken legs."
+  },
+  {
+   "beat": "hook",
+   "text": "And if it turns to face you, it's already too late."
+  },
+  {
+   "beat": "who",
+   "text": "This is Baba Yaga. The bone-legged witch of Slavic folklore."
+  },
+  {
+   "beat": "home",
+   "text": "Her fence is made of human bones. And on every post, a skull, with glowing eyes."
+  },
+  {
+   "beat": "home",
+   "text": "She doesn't fly on a broom. She flies in a giant mortar, steers with the pestle, and sweeps away her tracks with the broom."
+  },
+  {
+   "beat": "her",
+   "text": "Iron teeth. A nose so long it scrapes the ceiling. And she's always hungry."
+  },
+  {
+   "beat": "her",
+   "text": "In the old tales, lost children who knocked on her door ended up in her oven."
+  },
+  {
+   "beat": "twist",
+   "text": "But here's the twist. Some walked out alive."
+  },
+  {
+   "beat": "vasilisa",
+   "text": "Like Vasilisa. A girl sent by her cruel stepmother to fetch fire, from Baba Yaga herself."
+  },
+  {
+   "beat": "vasilisa",
+   "text": "The witch gave her impossible chores. Sort the poppy seeds from the dirt. Clean the whole hut. Cook enough for ten men."
+  },
+  {
+   "beat": "vasilisa",
+   "text": "And Vasilisa did it all, with help from a tiny magic doll her dead mother left her."
+  },
+  {
+   "beat": "skull",
+   "text": "So Baba Yaga kept her word. She gave her a skull, with fire burning in its eyes."
+  },
+  {
+   "beat": "skull",
+   "text": "Vasilisa carried it home. And the skull stared at the stepmother and her daughters, until they burned to ash."
+  },
+  {
+   "beat": "end",
+   "text": "So is Baba Yaga evil? Or is she a test?"
+  },
+  {
+   "beat": "end",
+   "text": "Her name was first written down in seventeen fifty-five. But the tales are much older."
+  },
+  {
+   "beat": "end",
+   "text": "So if you're ever lost in the woods, and you see a hut on chicken legs, be polite."
+  },
+  {
+   "beat": "end",
+   "text": "Follow for part two. Sleep tight."
+  }
+ ],
+ "science": [
+  {
+   "claim": "Baba Yaga is a figure of Slavic (mostly East Slavic) folklore: a hut on chicken legs that turns on command, a fence of bones topped with skulls whose eyes glow, she flies in a mortar steering with a pestle and sweeps her tracks with a broom, iron teeth, a nose that grows into the ceiling, a bony leg (kostyanaya noga), she threatens to eat or roast people in her oven. In Vasilisa the Beautiful (Afanasyev) the stepmother's family sends Vasilisa for light; Baba Yaga sets chores (clean, cook, separate poppy seeds from earth); her doll from her dead mother helps; she is given a skull with burning eyes that burns the stepmother and stepsisters to ashes. Earliest written mention usually cited: Lomonosov's Russian Grammar, 1755.",
+   "working": "",
+   "source": "Afanasyev, Russian Fairy Tales; Wikipedia: Baba Yaga; Johns, Baba Yaga: The Ambiguous Mother and Witch of the Russian Folktale (2004)"
+  }
+ ],
+ "shots": [],
+ "edit": [],
+ "fx": []
+}
