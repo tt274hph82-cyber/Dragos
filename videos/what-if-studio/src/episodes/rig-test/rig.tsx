@@ -88,7 +88,27 @@ const leg = (hip: V, foot: V, a: number, b: number): V => {   // two-bone IK, kn
 const dir = (theta: number): V => ({ x: Math.sin(theta), y: Math.cos(theta) });  // 0 = straight down, + = forward
 const add = (p: V, d: V, l: number): V => ({ x: p.x + d.x * l, y: p.y + d.y * l });
 
-type Look = { face?: 'neutral' | 'happy' | 'shock' | 'worried' | 'sly' | 'read'; look?: [number, number]; hat?: 'none' | 'cap' | 'bowler' | 'top'; rim?: string; seed?: string; hold?: React.ReactNode; holdL?: React.ReactNode; blinkT?: number };
+type Look = { face?: 'neutral' | 'happy' | 'shock' | 'worried' | 'sly' | 'read' | 'sad' | 'angry' | 'scared'; look?: [number, number]; hat?: 'none' | 'cap' | 'bowler' | 'top' | 'brim' | 'hood'; rim?: string; seed?: string; hold?: React.ReactNode; holdL?: React.ReactNode; blinkT?: number;
+  /** Muscles: tapered limbs with thigh, calf, biceps and forearm bulges that swell as the joints bend and the foot takes weight. */
+  muscle?: boolean;
+  /** Clothes that move with the skeleton: a skirt whose hem follows the knees, coat tails, a short tunic. */
+  kind?: 'none' | 'dress' | 'coat' | 'tunic';
+  /** Hair that hangs by gravity and lags the head. */
+  hair?: 'none' | 'long' | 'short' | 'bun';
+  /** Detail colours: trim (sash, embroidery), iris. `veil` (with hat 'hood') trails a long veil behind. */
+  accent?: string; iris?: string; veil?: boolean };
+
+const FOLD = '#2E2E3A', FOLD2 = '#44445A';
+/** A tapered limb segment a→b: widths w0 at a and w1 at b, a front bulge wf and back bulge wb (half-widths) at 38 %. */
+const seg = (a: V, b: V, w0: number, wf: number, wb: number, w1: number) => {
+  const dx = b.x - a.x, dy = b.y - a.y, l = Math.hypot(dx, dy) || 1, n = { x: -dy / l, y: dx / l };
+  const m = { x: a.x + dx * 0.38, y: a.y + dy * 0.38 };
+  const at = (p: V, w: number) => ({ x: p.x + n.x * w, y: p.y + n.y * w });
+  const f = (p: V) => `${p.x.toFixed(1)} ${p.y.toFixed(1)}`;
+  const ctrl = (w: number, ws: number, we: number) => { const bm = at(m, w), s0 = at(a, ws), e0 = at(b, we); return { x: 2 * bm.x - (s0.x + e0.x) / 2, y: 2 * bm.y - (s0.y + e0.y) / 2 }; };
+  return `M ${f(at(a, w0))} Q ${f(ctrl(wb, w0, w1))} ${f(at(b, w1))} L ${f(at(b, -w1))} Q ${f(ctrl(-wf, -w0, -w1))} ${f(at(a, -w0))} Z`;
+};
+const bendOf = (a: V, b: V, c: V) => { const u = { x: b.x - a.x, y: b.y - a.y }, v = { x: c.x - b.x, y: c.y - b.y }; const d = (u.x * v.x + u.y * v.y) / ((Math.hypot(u.x, u.y) * Math.hypot(v.x, v.y)) || 1); return Math.acos(clamp(d, -1, 1)); };
 
 /** Draw a rigged silhouette. root = feet position on the floor (screen px), dir 1 = facing right, -1 = left. */
 export const Rig: React.FC<{ x: number; floor: number; pose: Pose; s?: number; dir?: number; t: number } & Look> = ({ x, floor, pose, s = 1, dir: facing = 1, t, ...o }) => {
@@ -113,6 +133,27 @@ export const Rig: React.FC<{ x: number; floor: number; pose: Pose; s?: number; d
     const d = `M ${pts.map((p) => `${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(' L ')}`;
     return <g key={key}><path d={d} stroke={rim} strokeWidth={w + 6} strokeOpacity={0.9} fill="none" strokeLinecap="round" strokeLinejoin="round" /><path d={d} stroke={c} strokeWidth={w} fill="none" strokeLinecap="round" strokeLinejoin="round" /></g>;
   };
+  const legM = (hip: V, knee: V, ank: V, c: string, load: number, key: string) => {
+    const k = bendOf(hip, knee, ank);
+    const th = seg(hip, knee, 21, 22 + 5 * k, 19, 14), sn = seg(knee, ank, 14, 11, 15 + 5 * load + 2 * k, 8);
+    return <g key={key}>
+      <path d={th} fill={rim} stroke={rim} strokeWidth={6} strokeLinejoin="round" /><path d={sn} fill={rim} stroke={rim} strokeWidth={6} strokeLinejoin="round" />
+      <circle cx={knee.x} cy={knee.y} r={17} fill={rim} />
+      <path d={th} fill={c} /><path d={sn} fill={c} /><circle cx={knee.x} cy={knee.y} r={14} fill={c} />
+      <path d={`M ${lerp(hip.x, knee.x, 0.25) + 10} ${lerp(hip.y, knee.y, 0.25)} Q ${lerp(hip.x, knee.x, 0.6) + 18 + 4 * k} ${lerp(hip.y, knee.y, 0.6)} ${knee.x + 8} ${knee.y - 10}`} stroke={FOLD} strokeWidth={3} fill="none" />
+      <path d={`M ${knee.x - 8} ${knee.y + 14} Q ${lerp(knee.x, ank.x, 0.35) - 16 - 4 * load} ${lerp(knee.y, ank.y, 0.35)} ${lerp(knee.x, ank.x, 0.7) - 4} ${lerp(knee.y, ank.y, 0.7)}`} stroke={FOLD} strokeWidth={3} fill="none" />
+    </g>;
+  };
+  const armM = (a: { s0: V; el: V; wr: V }, c: string, key: string) => {
+    const k = bendOf(a.s0, a.el, a.wr);
+    const up = seg(a.s0, a.el, 14, 12 + 6 * k, 13, 10), lo = seg(a.el, a.wr, 11, 11 + 2 * k, 10, 7);
+    return <g key={key}>
+      <path d={up} fill={rim} stroke={rim} strokeWidth={6} strokeLinejoin="round" /><path d={lo} fill={rim} stroke={rim} strokeWidth={6} strokeLinejoin="round" />
+      <circle cx={a.s0.x} cy={a.s0.y} r={17} fill={rim} /><circle cx={a.el.x} cy={a.el.y} r={13} fill={rim} />
+      <path d={up} fill={c} /><path d={lo} fill={c} /><circle cx={a.s0.x} cy={a.s0.y} r={14} fill={c} /><circle cx={a.el.x} cy={a.el.y} r={10} fill={c} />
+      {k > 0.5 ? <path d={`M ${lerp(a.s0.x, a.el.x, 0.3) + 6} ${lerp(a.s0.y, a.el.y, 0.3)} q 8 14 2 28`} stroke={FOLD} strokeWidth={3} fill="none" /> : null}
+    </g>;
+  };
   const foot = (a: V, ang: number, c: string, key: string) => (
     <g key={key} transform={`translate(${a.x} ${a.y + L.ankle - 8}) rotate(${(-Math.max(0, ang) * 32).toFixed(1)} 30 8)`}>
       <path d="M -12 -10 Q -16 6 -6 8 L 30 8 Q 36 6 32 -2 Q 22 -10 6 -12 Z" fill={c} stroke={rim} strokeWidth={3} />
@@ -132,41 +173,104 @@ export const Rig: React.FC<{ x: number; floor: number; pose: Pose; s?: number; d
   // face
   const per = 2.8 + random(`${o.seed}b`) * 2, bt = ((o.blinkT ?? t) + random(`${o.seed}o`) * per) % per;
   const blink = o.face === 'read' ? 0.55 : bt < 0.12 ? Math.sin((bt / 0.12) * Math.PI) : 0;
-  const wide = o.face === 'shock' ? 1.3 : 1;
+  const wide = o.face === 'shock' || o.face === 'scared' ? 1.3 : 1;
   const lk = o.look ?? [0.6, 0];
   const eye = (ex: number, ey: number, r: number) => (
     <g>
       <ellipse cx={ex} cy={ey} rx={r * 0.85 * wide} ry={r * wide * (1 - blink * 0.92)} fill="#FFF" />
-      {blink < 0.5 ? <circle cx={ex + lk[0] * r * 0.4} cy={ey + lk[1] * r * 0.4} r={r * (o.face === 'shock' ? 0.32 : 0.45)} fill={INK} /> : null}
+      {blink < 0.5 && o.iris ? <circle cx={ex + lk[0] * r * 0.32} cy={ey + lk[1] * r * 0.32} r={r * 0.6} fill={o.iris} /> : null}
+      {blink < 0.5 ? <circle cx={ex + lk[0] * r * 0.4} cy={ey + lk[1] * r * 0.4} r={r * (o.face === 'shock' || o.face === 'scared' ? 0.28 : o.iris ? 0.3 : 0.45)} fill={INK} /> : null}
+      {blink < 0.5 && o.iris ? <circle cx={ex + lk[0] * r * 0.4 - r * 0.2} cy={ey + lk[1] * r * 0.4 - r * 0.25} r={r * 0.14} fill="#FFF" /> : null}
     </g>
   );
-  const brow = o.face === 'shock' ? -18 : o.face === 'worried' ? -12 : o.face === 'sly' ? -6 : -11;
-  const browA = o.face === 'worried' ? -14 : o.face === 'sly' ? 16 : o.face === 'shock' ? -6 : 0;
+  const brow = o.face === 'shock' || o.face === 'scared' ? -18 : o.face === 'worried' || o.face === 'sad' ? -12 : o.face === 'sly' ? -6 : o.face === 'angry' ? -8 : -11;
+  const browA = o.face === 'worried' || o.face === 'sad' || o.face === 'scared' ? -14 : o.face === 'sly' ? 16 : o.face === 'angry' ? 22 : o.face === 'shock' ? -6 : 0;
+  const acc = o.accent ?? rim;
+  const sway = Math.sin(t * 2.4 + random(`${o.seed}h`) * 6);
+  // clothes: the hem follows the knees with a little lag
+  const waist = add(P, up, 26);
+  const clothes = (() => {
+    if (!o.kind || o.kind === 'none') return null;
+    const kx = (kR.x + kL.x) / 2, spread = Math.abs(kR.x - kL.x) + Math.abs(fR.x - fL.x) * 0.3;
+    if (o.kind === 'dress') {
+      const hy = -34, hx = kx * 0.55 + P.x * 0.2 - sway * 4, hw = 58 + spread * 0.45;
+      const wl = tq(waist, 31, -1), wr = tq(waist, 31, 1);
+      const sc = Array.from({ length: 6 }, (_, i) => { const x0 = hx - hw + (i + 1) * (hw * 2 / 6); return `Q ${(x0 - hw / 6).toFixed(1)} ${(hy + 10 + Math.sin(t * 3 + i) * 3).toFixed(1)} ${x0.toFixed(1)} ${hy}`; }).join(' ');
+      const d = `M ${wl.x} ${wl.y} Q ${hx - hw * 0.7} ${P.y + 60} ${hx - hw} ${hy} ${sc} Q ${hx + hw * 0.75} ${P.y + 60} ${wr.x} ${wr.y} Z`;
+      return <g>
+        <path d={d} fill={INK} stroke={rim} strokeWidth={4} strokeLinejoin="round" />
+        {[-0.5, 0, 0.5].map((k) => <path key={k} d={`M ${waist.x + k * 20} ${waist.y + 10} Q ${hx + k * hw * 0.6 + sway * 3} ${(waist.y + hy) / 2} ${hx + k * hw * 0.9} ${hy - 6}`} stroke={FOLD} strokeWidth={3} fill="none" />)}
+        <path d={`M ${hx - hw + 6} ${hy - 12} L ${hx + hw - 6} ${hy - 12}`} stroke={acc} strokeWidth={4} strokeDasharray="4 10" opacity={0.85} />
+        <path d={`M ${wl.x} ${wl.y} L ${wr.x} ${wr.y}`} stroke={acc} strokeWidth={12} strokeLinecap="round" />
+        <path d={`M ${waist.x - 18} ${waist.y + 2} q -16 30 -8 52 M ${waist.x - 18} ${waist.y + 2} q -4 34 8 48`} stroke={acc} strokeWidth={6} fill="none" strokeLinecap="round" />
+      </g>;
+    }
+    if (o.kind === 'coat') {
+      const tail = { x: P.x - 44 - sway * 6 - spread * 0.2, y: P.y + 96 };
+      return <g>
+        <path d={`M ${tq(P, 32, -1).x} ${tq(P, 32, -1).y - 10} L ${tail.x} ${tail.y} L ${P.x - 4} ${P.y + 70} L ${P.x + 26} ${P.y + 60} L ${tq(P, 32, 1).x} ${tq(P, 32, 1).y - 10} Z`} fill={INK} stroke={rim} strokeWidth={4} strokeLinejoin="round" />
+        <path d={`M ${P.x - 4} ${P.y + 66} L ${P.x - 10} ${P.y - 10}`} stroke={FOLD} strokeWidth={3} />
+        <path d={`M ${chest.x + 10} ${chest.y + 10} L ${belly.x + 14} ${belly.y} M ${chest.x + 22} ${chest.y + 14} L ${chest.x + 4} ${chest.y + 46}`} stroke={FOLD2} strokeWidth={4} fill="none" />
+        <path d={`M ${belly.x + 10} ${belly.y - 6} q 14 14 26 0`} stroke="#C9A23A" strokeWidth={3} fill="none" />
+      </g>;
+    }
+    return <g>
+      <path d={`M ${tq(P, 32, -1).x} ${tq(P, 32, -1).y - 20} L ${P.x - 40 - spread * 0.15} ${P.y + 46} Q ${P.x} ${P.y + 56} ${P.x + 40 + spread * 0.15} ${P.y + 46} L ${tq(P, 32, 1).x} ${tq(P, 32, 1).y - 20} Z`} fill={INK} stroke={rim} strokeWidth={4} strokeLinejoin="round" />
+      <path d={`M ${tq(P, 33, -1).x} ${tq(P, 33, -1).y - 16} L ${tq(P, 33, 1).x} ${tq(P, 33, 1).y - 16}`} stroke="#3A2A1A" strokeWidth={10} />
+      <rect x={P.x + 8} y={P.y - 24} width={14} height={14} rx={2} fill="none" stroke="#C9A23A" strokeWidth={3} />
+    </g>;
+  })();
+  // long hair / veil: hangs from the back of the head by gravity, lags and flutters
+  const hairBack = (() => {
+    const hb = { x: head.x - 30, y: head.y - 30 };
+    if (o.veil) {
+      const tip = { x: P.x - 90 - sway * 14, y: P.y + 110 };
+      return <g>
+        <path d={`M ${hb.x + 20} ${hb.y - 12} Q ${head.x - 110 - sway * 8} ${head.y + 80} ${tip.x} ${tip.y} Q ${tip.x + 30} ${tip.y + 12 + sway * 6} ${P.x - 30} ${P.y + 60} Q ${head.x - 30} ${head.y + 90} ${head.x - 6} ${head.y + 30} Z`} fill={INK} stroke={rim} strokeWidth={4} strokeLinejoin="round" />
+        {[0, 1, 2].map((k) => <path key={k} d={`M ${head.x - 20 - k * 12} ${head.y + 10} Q ${head.x - 60 - k * 16 - sway * 6} ${head.y + 90} ${tip.x + 30 + k * 18} ${tip.y - 6}`} stroke={FOLD2} strokeWidth={3} fill="none" />)}
+        <path d={`M ${tip.x} ${tip.y} Q ${tip.x + 30} ${tip.y + 12 + sway * 6} ${P.x - 30} ${P.y + 60}`} stroke={acc} strokeWidth={4} strokeDasharray="3 8" fill="none" />
+      </g>;
+    }
+    const tip = { x: head.x - 46 - sway * 6, y: head.y + 116 };
+    return <g>
+      <path d={`M ${hb.x + 34} ${hb.y - 12} Q ${head.x - 70} ${head.y} ${tip.x} ${tip.y} Q ${tip.x + 18} ${tip.y + 6} ${head.x - 14} ${head.y + 96} Q ${head.x - 20} ${head.y + 40} ${head.x} ${head.y + 20} Z`} fill={INK} stroke={rim} strokeWidth={4} strokeLinejoin="round" />
+      {[0, 1].map((k) => <path key={k} d={`M ${head.x - 20 - k * 12} ${head.y - 20} Q ${head.x - 52 - k * 10} ${head.y + 40} ${tip.x + 10 + k * 8} ${tip.y - 4}`} stroke={FOLD2} strokeWidth={3} fill="none" />)}
+    </g>;
+  })();
   return (
     <g transform={`translate(${x} ${floor}) scale(${s * facing} ${s})`}>
       <ellipse cx={P.x * 0.5} cy={2} rx={70} ry={11} fill="#000" opacity={0.35} />
       {/* far side */}
-      {limb([Lf.s0, Lf.el, Lf.wr], 24, FAR, 'al')}
+      {o.veil || o.hair === 'long' ? hairBack : null}
+      {o.muscle ? armM(Lf, FAR, 'al') : limb([Lf.s0, Lf.el, Lf.wr], 24, FAR, 'al')}
       {hand(Lf.wr, Lf.ang, FAR, 'hl', !!o.holdL)}
       {o.holdL ? <g transform={`translate(${Lf.wr.x} ${Lf.wr.y + 20})`}>{o.holdL}</g> : null}
-      {limb([hipL, kL, fL], 34, FAR, 'll')}
+      {o.muscle ? legM(hipL, kL, fL, FAR, pose.fl.y < 2 ? 1 : 0.3, 'll') : limb([hipL, kL, fL], 34, FAR, 'll')}
       {foot(fL, pose.tl, FAR, 'fl')}
       {/* body */}
       <path d={torsoD} fill={INK} stroke={rim} strokeWidth={4} />
       <path d={`M ${tq(chest, 18, 1).x} ${tq(chest, 18, 1).y} Q ${belly.x + nrm.x * 6} ${belly.y + nrm.y * 6} ${tq(P, 22, 1).x} ${tq(P, 22, 1).y}`} stroke="#2E2E3A" strokeWidth={3} fill="none" />
-      {limb([hipR, kR, fR], 36, INK, 'lr')}
+      {o.muscle ? legM(hipR, kR, fR, INK, pose.fr.y < 2 ? 1 : 0.3, 'lr') : limb([hipR, kR, fR], 36, INK, 'lr')}
       {foot(fR, pose.tr, INK, 'fr')}
+      {clothes}
       {limb([neck, add(neck, up, 10)], 26, INK, 'nk')}
       <g transform={`translate(${head.x} ${head.y}) rotate(${(ha * 180) / Math.PI * 0.6})`}>
+        {o.iris ? <ellipse cx={40} cy={8} rx={8} ry={7} fill={INK} stroke={rim} strokeWidth={3} /> : null}
         <ellipse cx={0} cy={0} rx={L.head * 0.86} ry={L.head} fill={INK} stroke={rim} strokeWidth={4} />
+        {o.hair === 'short' || o.hair === 'bun' ? <path d="M -40 -6 Q -42 -48 2 -47 Q 32 -44 38 -24 Q 8 -32 -12 -18 Q -26 -10 -40 -6 Z" fill={INK} stroke={FOLD2} strokeWidth={3} /> : null}
+        {o.hair === 'bun' ? <g><circle cx={-30} cy={-38} r={17} fill={INK} stroke={rim} strokeWidth={3} /><path d="M -48 -50 L -12 -26" stroke={acc} strokeWidth={4} /></g> : null}
+        {o.hair === 'long' ? <path d="M -40 10 Q -46 -48 4 -48 Q 34 -46 40 -22 Q 10 -30 -8 -16 Q -20 -4 -40 10 Z" fill={INK} stroke={FOLD2} strokeWidth={3} /> : null}
         <ellipse cx={-14} cy={4} rx={9} ry={12} fill={INK} stroke="#2E2E3A" strokeWidth={2} />
         {eye(16, -6, 13)}{eye(34, -4, 10)}
+        {(o.hair === 'long' || o.hair === 'bun' || o.veil) && blink < 0.5 ? <path d="M 8 -18 l -6 -7 M 12 -20 l -3 -8" stroke="#FFF" strokeWidth={2.5} strokeLinecap="round" /> : null}
         <path d={`M 6 ${brow - 8} l 20 ${browA * 0.4}`} stroke="#FFF" strokeWidth={4} strokeLinecap="round" opacity={0.9} />
-        {o.face === 'shock' ? <ellipse cx={26} cy={24} rx={7} ry={9} fill="#FFF" /> : o.face === 'happy' ? <path d="M 14 20 Q 26 32 38 18" stroke="#FFF" strokeWidth={4} fill="none" strokeLinecap="round" /> : o.face === 'sly' ? <path d="M 16 24 Q 28 28 38 18" stroke="#FFF" strokeWidth={4} fill="none" strokeLinecap="round" /> : <path d="M 18 24 L 34 22" stroke="#FFF" strokeWidth={3.5} strokeLinecap="round" />}
+        {o.face === 'sad' ? <path d="M 16 26 Q 26 18 36 25" stroke="#FFF" strokeWidth={4} fill="none" strokeLinecap="round" /> : o.face === 'angry' ? <path d="M 14 24 L 36 20 L 34 28 L 16 30 Z" fill="#FFF" /> : o.face === 'scared' ? <ellipse cx={26} cy={24} rx={5} ry={7} fill="#FFF" /> : o.face === 'shock' ? <ellipse cx={26} cy={24} rx={7} ry={9} fill="#FFF" /> : o.face === 'happy' ? <path d="M 14 20 Q 26 32 38 18" stroke="#FFF" strokeWidth={4} fill="none" strokeLinecap="round" /> : o.face === 'sly' ? <path d="M 16 24 Q 28 28 38 18" stroke="#FFF" strokeWidth={4} fill="none" strokeLinecap="round" /> : <path d="M 18 24 L 34 22" stroke="#FFF" strokeWidth={3.5} strokeLinecap="round" />}
         {o.hat === 'cap' ? <g><path d="M -40 -14 Q -36 -52 4 -50 Q 36 -46 40 -18 Z" fill="#26262E" stroke={rim} strokeWidth={3} /><path d="M 30 -20 L 66 -16 L 64 -10 L 28 -12 Z" fill="#26262E" /></g> : null}
+        {o.hat === 'brim' ? <g><ellipse cx={4} cy={-28} rx={66} ry={9} fill="#14141A" stroke={rim} strokeWidth={3} /><path d="M -30 -30 Q -30 -78 2 -78 Q 34 -78 34 -30 Z" fill="#14141A" stroke={rim} strokeWidth={3} /><rect x={-30} y={-42} width={64} height={9} fill="#3A2A1A" /></g> : null}
+        {o.hat === 'hood' ? <g><path d="M 40 -34 Q 4 -72 -44 -36 Q -64 10 -52 62 L -8 66 Q -26 22 -12 -12 Q 10 -34 40 -34 Z" fill={INK} stroke={rim} strokeWidth={4} strokeLinejoin="round" /><path d="M 36 -36 Q 2 -60 -32 -36 Q -48 0 -40 50" stroke={acc} strokeWidth={3} strokeDasharray="3 8" fill="none" /></g> : null}
         {o.hat === 'bowler' ? <g><ellipse cx={0} cy={-26} rx={56} ry={9} fill="#14141A" stroke={rim} strokeWidth={3} /><path d="M -32 -28 Q -32 -74 0 -74 Q 32 -74 32 -28 Z" fill="#14141A" stroke={rim} strokeWidth={3} /><rect x={-32} y={-38} width={64} height={8} fill="#5A1E22" /></g> : null}
       </g>
-      {limb([R.s0, R.el, R.wr], 26, INK, 'ar')}
+      {o.muscle ? armM(R, INK, 'ar') : limb([R.s0, R.el, R.wr], 26, INK, 'ar')}
       {hand(R.wr, R.ang, INK, 'hr', !!o.hold)}
       {o.hold ? <g transform={`translate(${R.wr.x} ${R.wr.y + 22})`}>{o.hold}</g> : null}
     </g>

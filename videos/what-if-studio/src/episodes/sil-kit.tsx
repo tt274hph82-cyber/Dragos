@@ -10,7 +10,7 @@ import { random } from 'remotion';
 // Animate only from t (the frame): breathing, blinks, talking mouths and waves are deterministic.
 
 export const INKB = '#09090D';
-const FOLD = '#2E2E3A';
+const FOLD = '#2E2E3A', FOLD2 = '#44445A', GOLDC = '#C9A23A';
 const WH = '#FFFFFF';
 
 export type ToonPose = 'stand' | 'talk' | 'raise' | 'point' | 'shock' | 'shrug' | 'cover' | 'wave' | 'cross' | 'lap' | 'hold';
@@ -53,7 +53,11 @@ export const Toon: React.FC<{
   x: number; feet: number; t: number; s?: number; flip?: boolean; seed?: string;
   pose?: ToonPose; face?: ToonFace; kind?: ToonKind; hair?: ToonHair; hat?: ToonHat;
   sit?: boolean; look?: [number, number]; rim?: string; shadow?: boolean; hold?: React.ReactNode; lean?: number; fat?: number;
-}> = ({ x, feet, t, s = 1, flip, seed = 'tn', pose = 'stand', face = 'neutral', kind = 'tunic', hair = 'short', hat = 'none', sit, look = [0.3, 0.1], rim = '#FFC870', shadow = true, hold, lean = 0, fat = 1 }) => {
+  /** Extra detail (Grimfolk series): hair strands, irises, nose, lashes, clothing trim in `accent`, shoe soles, body shading. */
+  detail?: boolean; accent?: string; iris?: string;
+}> = ({ x, feet, t, s = 1, flip, seed = 'tn', pose = 'stand', face = 'neutral', kind = 'tunic', hair = 'short', hat = 'none', sit, look = [0.3, 0.1], rim = '#FFC870', shadow = true, hold, lean = 0, fat = 1, detail = false, accent, iris = '#7A5A3A' }) => {
+  const acc = accent ?? rim;
+  const sw = Math.sin(t * 0.07 + random(`${seed}h`) * 6) * 6;
   const br = Math.sin(t * 0.09 + random(`${seed}b`) * 6) * 2.5;
   const H = sit ? -130 : -150;                 // hip height
   const sh = H - 165 + br;                     // shoulder line
@@ -108,6 +112,7 @@ export const Toon: React.FC<{
       {hair === 'spiky' ? <path d={`M ${hc.x - 54} ${hc.y - 16} L ${hc.x - 62} ${hc.y - 60} L ${hc.x - 30} ${hc.y - 56} L ${hc.x - 22} ${hc.y - 84} L ${hc.x + 4} ${hc.y - 62} L ${hc.x + 26} ${hc.y - 86} L ${hc.x + 32} ${hc.y - 56} L ${hc.x + 62} ${hc.y - 58} L ${hc.x + 54} ${hc.y - 16} Z`} strokeWidth={4 + extra} /> : null}
       {hair === 'bun' ? <g stroke="none"><circle cx={hc.x} cy={hc.y - 70} r={24 + extra / 2} /><path d={`M ${hc.x - 58} ${hc.y + 10} Q ${hc.x - 62} ${hc.y - 66} ${hc.x} ${hc.y - 64} Q ${hc.x + 62} ${hc.y - 66} ${hc.x + 58} ${hc.y + 10} Z`} /></g> : null}
       {hair === 'long' ? <path d={`M ${hc.x - 60} ${hc.y + 70} Q ${hc.x - 70} ${hc.y - 70} ${hc.x} ${hc.y - 66} Q ${hc.x + 70} ${hc.y - 70} ${hc.x + 60} ${hc.y + 70} Z`} strokeWidth={4 + extra} /> : null}
+      {detail && (hair === 'long') ? <path d={`M ${hc.x - 60} ${hc.y + 10} Q ${hc.x - 86 + sw} ${sh + 40} ${hc.x - 74 + sw * 1.4} ${sh + 120} Q ${hc.x - 56 + sw} ${sh + 104} ${hc.x - 44 + sw} ${sh + 118} Q ${hc.x - 40} ${sh + 30} ${hc.x - 34} ${hc.y + 50} Z M ${hc.x + 60} ${hc.y + 10} Q ${hc.x + 86 + sw} ${sh + 40} ${hc.x + 74 + sw * 1.4} ${sh + 120} Q ${hc.x + 56 + sw} ${sh + 104} ${hc.x + 44 + sw} ${sh + 118} Q ${hc.x + 40} ${sh + 30} ${hc.x + 34} ${hc.y + 50} Z`} strokeWidth={4 + extra} /> : null}
       {hair === 'beard' ? <path d={`M ${hc.x - 50} ${hc.y + 8} Q ${hc.x - 44} ${hc.y + 96} ${hc.x} ${hc.y + 100} Q ${hc.x + 44} ${hc.y + 96} ${hc.x + 50} ${hc.y + 8} Z`} strokeWidth={4 + extra} /> : null}
       {/* hats (silhouette parts; the helmet's colour is drawn separately) */}
       {hat === 'tricorn' ? <path d={`M ${hc.x - 92} ${hc.y - 34} Q ${hc.x} ${hc.y - 4} ${hc.x + 92} ${hc.y - 34} L ${hc.x + 50} ${hc.y - 104} Q ${hc.x} ${hc.y - 80} ${hc.x - 50} ${hc.y - 104} Z`} strokeWidth={6 + extra} /> : null}
@@ -144,7 +149,9 @@ export const Toon: React.FC<{
       ? <path key={cx} d={`M ${cx - 12} ${ey + 4} Q ${cx} ${ey - 10} ${cx + 12} ${ey + 4}`} stroke={WH} strokeWidth={6} fill="none" strokeLinecap="round" />
       : <g key={cx}>
         <ellipse cx={cx} cy={ey} rx={big ? 15 : 12.5} ry={(big ? 18 : 15) * (1 - b * 0.9)} fill={WH} />
-        <circle cx={cx + lx * 5} cy={ey + ly * 5} r={big ? 4.5 : 6.5} fill={INKB} />
+        {detail && b < 0.5 ? <circle cx={cx + lx * 4} cy={ey + ly * 4} r={big ? 7 : 9} fill={iris} /> : null}
+        <circle cx={cx + lx * 5} cy={ey + ly * 5} r={big ? 4.5 : detail ? 4.5 : 6.5} fill={INKB} />
+        {detail && b < 0.5 ? <circle cx={cx + lx * 5 - 3} cy={ey + ly * 5 - 4} r={2.6} fill={WH} /> : null}
       </g>;
   const brow = (() => {
     const L = hc.x - ex, R = hc.x + ex, y = ey - 26;
@@ -200,6 +207,32 @@ export const Toon: React.FC<{
       <g filter="url(#gsB6)" opacity={0.18} style={{ mixBlendMode: 'screen' }}>{body(rim, 6)}</g>
       {body(INKB)}
       {folds}
+      {detail ? <g fill="none" strokeLinecap="round">
+        {/* body shading: a soft lit edge on one side gives the black volume */}
+        <path d={`M ${SR.x + 4} ${sh + 26} C ${bw + 6} ${H - 70} ${bw * 1.05} ${hem - 60} ${bw * 0.98} ${hem - 8}`} stroke={rim} strokeWidth={8} opacity={0.22} filter="url(#gsB3)" />
+        {/* hair strands */}
+        {hair === 'long' ? [-1, 1].map((d) => <g key={d} stroke={FOLD2} strokeWidth={3}>{[0, 1, 2].map((k) => <path key={k} d={`M ${hc.x + d * (18 + k * 14)} ${hc.y - 62 + k * 4} Q ${hc.x + d * (62 + k * 6)} ${hc.y - 20} ${hc.x + d * (60 + k * 4) + sw} ${sh + 70 + k * 16}`} />)}</g>) : null}
+        {hair === 'long' || hair === 'short' || hair === 'bun' ? <path d={`M ${hc.x - 4} ${hc.y - 64} Q ${hc.x - 30} ${hc.y - 56} ${hc.x - 46} ${hc.y - 30}`} stroke={FOLD2} strokeWidth={3} /> : null}
+        {hair === 'short' ? [-30, -12, 8, 26].map((k) => <path key={k} d={`M ${hc.x + k} ${hc.y - 40} l ${-6} 12`} stroke={FOLD2} strokeWidth={3} />) : null}
+        {hair === 'bun' ? <g><path d={`M ${hc.x - 12} ${hc.y - 74} q 12 -14 24 0 q -10 12 -18 2`} stroke={FOLD2} strokeWidth={3} /><path d={`M ${hc.x - 34} ${hc.y - 84} L ${hc.x + 30} ${hc.y - 58}`} stroke={acc} strokeWidth={4} /><circle cx={hc.x - 34} cy={hc.y - 84} r={5} fill={acc} stroke="none" /></g> : null}
+        {hair === 'beard' ? [-30, -14, 0, 14, 30].map((k) => <path key={k} d={`M ${hc.x + k} ${hc.y + 50} q ${k * 0.2} 20 ${k * 0.1} 40`} stroke={FOLD2} strokeWidth={3} />) : null}
+        {hat === 'hood' ? <g><path d={`M ${hc.x - 64} ${hc.y + 64} Q ${hc.x - 72} ${hc.y - 84} ${hc.x} ${hc.y - 86} Q ${hc.x + 72} ${hc.y - 84} ${hc.x + 64} ${hc.y + 64}`} stroke={acc} strokeWidth={4} strokeDasharray="3 9" /><path d={`M ${hc.x - 70} ${hc.y + 70} Q ${hc.x - 50} ${sh + 90} ${hc.x - 30} ${sh + 200} M ${hc.x + 70} ${hc.y + 70} Q ${hc.x + 50} ${sh + 90} ${hc.x + 30} ${sh + 200}`} stroke={FOLD2} strokeWidth={3} /></g> : null}
+        {/* ears */}
+        {[-1, 1].map((d) => <path key={d} d={`M ${hc.x + d * 50} ${hc.y} q ${d * 6} 6 0 14`} stroke={FOLD} strokeWidth={3} />)}
+        {/* clothing trim */}
+        {kind === 'dress' ? <g>
+          {[-2, -1, 0, 1, 2].map((k) => <path key={k} d={`M ${k * 12 - 6} ${sh + 10 + Math.abs(k) * -2} q 6 8 12 0`} stroke={FOLD2} strokeWidth={3} />)}
+          <path d={`M ${-bw * 0.95} ${H - 40} Q 0 ${H - 30} ${bw * 0.95} ${H - 40}`} stroke={acc} strokeWidth={14} opacity={0.9} />
+          <path d={`M ${bw * 0.3} ${H - 34} l 18 26 M ${bw * 0.3} ${H - 34} l -6 30`} stroke={acc} strokeWidth={8} />
+          <path d={`M ${-bw * 1.08} ${hem - 16} Q 0 ${hem - 4} ${bw * 1.08} ${hem - 16}`} stroke={acc} strokeWidth={4} strokeDasharray="4 10" opacity={0.85} />
+          {[-1, 1].map((d) => <path key={d} d={`M ${d * 14} ${H - 20} Q ${d * 24} ${H + 60} ${d * 20} ${hem - 20}`} stroke={FOLD} strokeWidth={3} />)}
+        </g> : null}
+        {kind === 'robe' ? <g><path d={`M ${-bw * 0.95} ${H - 30} Q 0 ${H - 20} ${bw * 0.95} ${H - 30}`} stroke={acc} strokeWidth={8} /><path d={`M ${bw * 0.2} ${H - 26} q 6 50 -4 90 M ${bw * 0.2 + 8} ${H - 26} q 10 40 4 80`} stroke={acc} strokeWidth={5} /><path d={`M ${-bw * 1.08} ${hem - 14} Q 0 ${hem - 2} ${bw * 1.08} ${hem - 14}`} stroke={FOLD2} strokeWidth={5} /></g> : null}
+        {kind === 'coat' ? <g><path d={`M -20 ${sh + 2} L -34 ${sh + 60} L -8 ${sh + 40}`} stroke={FOLD2} strokeWidth={4} /><path d={`M 20 ${sh + 2} L 34 ${sh + 60} L 8 ${sh + 40}`} stroke={FOLD2} strokeWidth={4} /><path d={`M -36 ${sh + 50} l 14 -6 l 4 8`} stroke={acc} strokeWidth={4} /><path d={`M 6 ${H - 60} Q 26 ${H - 40} 40 ${H - 62}`} stroke={GOLDC} strokeWidth={3} /><path d={`M -40 ${H - 30} L -14 ${H - 30}`} stroke={FOLD2} strokeWidth={4} /></g> : null}
+        {kind === 'tunic' ? <g><path d={`M ${-bw * 0.9} ${H - 10} Q 0 ${H} ${bw * 0.9} ${H - 10}`} stroke="#3A2A1A" strokeWidth={12} /><rect x={-10} y={H - 16} width={20} height={16} rx={3} stroke={GOLDC} strokeWidth={4} /></g> : null}
+        {/* shoe soles */}
+        {!sit ? [-32, 32].map((d) => <path key={d} d={`M ${d - 26} ${-2} L ${d + 26} ${-2}`} stroke={FOLD2} strokeWidth={4} />) : null}
+      </g> : null}
       {/* arms again over the clothes, with a thin dark-grey edge so arms in front of the body read */}
       <Arm s={SL} h={hL} bend={-bend} fill={FOLD} w={32} /><Arm s={SR} h={hR} bend={bend} fill={FOLD} w={32} />
       <Arm s={SL} h={hL} bend={-bend} fill={INKB} w={26} /><Arm s={SR} h={hR} bend={bend} fill={INKB} w={26} />
@@ -209,6 +242,8 @@ export const Toon: React.FC<{
         {eye(hc.x - ex)}{eye(hc.x + ex)}
         {brow ? <path d={brow} stroke={WH} strokeWidth={5} fill="none" strokeLinecap="round" /> : null}
         {mouth}
+        {detail && face !== 'sleep' ? <path d={`M ${hc.x + 4} ${ey + 8} Q ${hc.x + 12} ${ey + 22} ${hc.x + 2} ${ey + 26}`} stroke="#5A5A6E" strokeWidth={3} fill="none" strokeLinecap="round" /> : null}
+        {detail && (hair === 'long' || hair === 'bun' || kind === 'dress') && b < 0.5 ? [-1, 1].map((d) => <path key={d} d={`M ${hc.x + d * (ex + 10)} ${ey - 12} l ${d * 8} -7 M ${hc.x + d * (ex + 4)} ${ey - 15} l ${d * 5} -8`} stroke={WH} strokeWidth={2.5} strokeLinecap="round" />) : null}
       </g>
       {gear}
     </g>
