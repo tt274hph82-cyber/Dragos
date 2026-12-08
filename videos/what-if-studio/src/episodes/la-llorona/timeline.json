@@ -1,0 +1,977 @@
+{
+ "slug": "la-llorona",
+ "title": "LA LLORONA",
+ "fps": 30,
+ "total": 3537,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 102.0,
+   "t0": 0,
+   "t1": 102.0,
+   "line": "If you hear a woman crying by the river at night,",
+   "cam": "dive"
+  },
+  {
+   "shot": "S2",
+   "a": 102.0,
+   "b": 154.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "don't go looking for her.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S3",
+   "a": 154.0,
+   "b": 217.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "She's looking for you.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S4",
+   "a": 217.0,
+   "b": 288.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "This is La Llorona.",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "S5",
+   "a": 288.0,
+   "b": 339.0,
+   "t0": 0,
+   "t1": 51.0,
+   "line": "The Weeping Woman.",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S6",
+   "a": 339.0,
+   "b": 421.0,
+   "t0": 0,
+   "t1": 82.0,
+   "line": "Her legend comes from Mexico, and it's",
+   "tr": "flash"
+  },
+  {
+   "shot": "S7",
+   "a": 421.0,
+   "b": 463.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "older than you think.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S8",
+   "a": 463.0,
+   "b": 518.0,
+   "t0": 0,
+   "t1": 55.0,
+   "line": "In the fifteen hundreds, a",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S9",
+   "a": 518.0,
+   "b": 615.0,
+   "t0": 0,
+   "t1": 97.0,
+   "line": "Spanish friar named Bernardino de Sahagún",
+   "tr": "whip"
+  },
+  {
+   "shot": "S10",
+   "a": 615.0,
+   "b": 658.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "wrote down the omens the",
+   "tr": "cut"
+  },
+  {
+   "shot": "S11",
+   "a": 658.0,
+   "b": 737.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "Aztecs saw before the conquest.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S12",
+   "a": 737.0,
+   "b": 798.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "One of them was a woman,",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S13",
+   "a": 798.0,
+   "b": 868.0,
+   "t0": 0,
+   "t1": 70.0,
+   "line": "weeping through the streets at night.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "a": 868.0,
+   "b": 956.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "My children, we must go far away.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S15",
+   "a": 956.0,
+   "b": 1050.0,
+   "t0": 0,
+   "t1": 94.0,
+   "line": "Some say she was the goddess Cihuacoatl,",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S16",
+   "a": 1050.0,
+   "b": 1105.0,
+   "t0": 0,
+   "t1": 55.0,
+   "line": "crying for her people.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "a": 1105.0,
+   "b": 1212.0,
+   "t0": 0,
+   "t1": 107.0,
+   "line": "But the story most people tell is darker.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S18",
+   "a": 1212.0,
+   "b": 1288.0,
+   "t0": 0,
+   "t1": 76.0,
+   "line": "A beautiful young woman named Maria",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S19",
+   "a": 1288.0,
+   "b": 1333.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "married a rich man,",
+   "tr": "whip"
+  },
+  {
+   "shot": "S20",
+   "a": 1333.0,
+   "b": 1390.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "and they had two children.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S21",
+   "a": 1390.0,
+   "b": 1450.0,
+   "t0": 0,
+   "t1": 60.0,
+   "line": "But one day he left her,",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S22",
+   "a": 1450.0,
+   "b": 1519.0,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "for a woman of his own class.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S23",
+   "a": 1519.0,
+   "b": 1569.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "Blind with rage,",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S24",
+   "a": 1569.0,
+   "b": 1640.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "Maria took her children to the river.",
+   "tr": "whip"
+  },
+  {
+   "shot": "S25",
+   "a": 1640.0,
+   "b": 1723.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "And when she came back, she was alone.",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S26",
+   "a": 1723.0,
+   "b": 1811.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "Then she understood what she had done. She",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "a": 1811.0,
+   "b": 1910.0,
+   "t0": 0,
+   "t1": 99.0,
+   "line": "searched the water all night, but they were gone.",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S28",
+   "a": 1910.0,
+   "b": 2013.0,
+   "t0": 0,
+   "t1": 103.0,
+   "line": "And at dawn, the river took her too. At the",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S29",
+   "a": 2013.0,
+   "b": 2107.0,
+   "t0": 0,
+   "t1": 94.0,
+   "line": "gates of the afterlife, she was turned away.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S30",
+   "a": 2107.0,
+   "b": 2187.0,
+   "t0": 0,
+   "t1": 80.0,
+   "line": "Not until you find your children.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S31",
+   "a": 2187.0,
+   "b": 2275.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "So she walks the rivers, in a white dress",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S32",
+   "a": 2275.0,
+   "b": 2317.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "soaked with water,",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S33",
+   "a": 2317.0,
+   "b": 2407.0,
+   "t0": 0,
+   "t1": 90.0,
+   "line": "crying, Ay, mis hijos.",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "S34",
+   "a": 2407.0,
+   "b": 2459.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "Oh, my children.",
+   "tr": "whip"
+  },
+  {
+   "shot": "S35",
+   "a": 2459.0,
+   "b": 2523.0,
+   "t0": 0,
+   "t1": 64.0,
+   "line": "And here's the creepy part.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S36",
+   "a": 2523.0,
+   "b": 2635.0,
+   "t0": 0,
+   "t1": 112.0,
+   "line": "If her cry sounds close, she's far away.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S37",
+   "a": 2635.0,
+   "b": 2726.0,
+   "t0": 0,
+   "t1": 91.0,
+   "line": "If it sounds faint, she's right next to you.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S38",
+   "a": 2726.0,
+   "b": 2811.0,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "For generations, parents in Mexico and the",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S39",
+   "a": 2811.0,
+   "b": 2851.0,
+   "t0": 0,
+   "t1": 40.0,
+   "line": "American Southwest",
+   "tr": "whip"
+  },
+  {
+   "shot": "S40",
+   "a": 2851.0,
+   "b": 2891.0,
+   "t0": 0,
+   "t1": 40.0,
+   "line": "told their kids:",
+   "tr": "cut"
+  },
+  {
+   "shot": "S41",
+   "a": 2891.0,
+   "b": 2963.0,
+   "t0": 0,
+   "t1": 72.0,
+   "line": "don't go near the river after dark,",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S42",
+   "a": 2963.0,
+   "b": 3023.0,
+   "t0": 0,
+   "t1": 60.0,
+   "line": "or La Llorona will take you,",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S43",
+   "a": 3023.0,
+   "b": 3075.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "thinking you're hers.",
+   "tr": "cut"
+  },
+  {
+   "shot": "S44",
+   "a": 3075.0,
+   "b": 3127.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "Was she a goddess? A",
+   "tr": "flash"
+  },
+  {
+   "shot": "S45",
+   "a": 3127.0,
+   "b": 3157.0,
+   "t0": 0,
+   "t1": 30.0,
+   "line": "warning?",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S46",
+   "a": 3157.0,
+   "b": 3250.0,
+   "t0": 0,
+   "t1": 93.0,
+   "line": "Or just a mother who never stopped looking?",
+   "tr": "cut"
+  },
+  {
+   "shot": "S47",
+   "a": 3250.0,
+   "b": 3343.0,
+   "t0": 0,
+   "t1": 93.0,
+   "line": "So next time you hear crying near the water at night,",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S48",
+   "a": 3343.0,
+   "b": 3393.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "maybe don't answer.",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S49",
+   "a": 3393.0,
+   "b": 3451.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "Follow for part four.",
+   "tr": "flash"
+  },
+  {
+   "shot": "S50",
+   "a": 3451.0,
+   "b": 3537,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "Sleep tight.",
+   "cam": "push",
+   "tr": "cut"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 102.0,
+   "first": 0,
+   "line": "If you hear a woman crying by the river at night,",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 102.0,
+   "line": "don't go looking for her.",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 154.0,
+   "line": "She's looking for you.",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 217.0,
+   "line": "This is La Llorona.",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 51.0,
+   "first": 288.0,
+   "line": "The Weeping Woman.",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 82.0,
+   "first": 339.0,
+   "line": "Her legend comes from Mexico, and it's",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 421.0,
+   "line": "older than you think.",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 55.0,
+   "first": 463.0,
+   "line": "In the fifteen hundreds, a",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 97.0,
+   "first": 518.0,
+   "line": "Spanish friar named Bernardino de Sahagún",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 615.0,
+   "line": "wrote down the omens the",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 658.0,
+   "line": "Aztecs saw before the conquest.",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 737.0,
+   "line": "One of them was a woman,",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 70.0,
+   "first": 798.0,
+   "line": "weeping through the streets at night.",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 868.0,
+   "line": "My children, we must go far away.",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 94.0,
+   "first": 956.0,
+   "line": "Some say she was the goddess Cihuacoatl,",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 55.0,
+   "first": 1050.0,
+   "line": "crying for her people.",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 107.0,
+   "first": 1105.0,
+   "line": "But the story most people tell is darker.",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 76.0,
+   "first": 1212.0,
+   "line": "A beautiful young woman named Maria",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 1288.0,
+   "line": "married a rich man,",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 1333.0,
+   "line": "and they had two children.",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 60.0,
+   "first": 1390.0,
+   "line": "But one day he left her,",
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 1450.0,
+   "line": "for a woman of his own class.",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 1519.0,
+   "line": "Blind with rage,",
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 1569.0,
+   "line": "Maria took her children to the river.",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 1640.0,
+   "line": "And when she came back, she was alone.",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 1723.0,
+   "line": "Then she understood what she had done. She",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 99.0,
+   "first": 1811.0,
+   "line": "searched the water all night, but they were gone.",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 103.0,
+   "first": 1910.0,
+   "line": "And at dawn, the river took her too. At the",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 94.0,
+   "first": 2013.0,
+   "line": "gates of the afterlife, she was turned away.",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 80.0,
+   "first": 2107.0,
+   "line": "Not until you find your children.",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 2187.0,
+   "line": "So she walks the rivers, in a white dress",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 2275.0,
+   "line": "soaked with water,",
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 90.0,
+   "first": 2317.0,
+   "line": "crying, Ay, mis hijos.",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 2407.0,
+   "line": "Oh, my children.",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 64.0,
+   "first": 2459.0,
+   "line": "And here's the creepy part.",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 112.0,
+   "first": 2523.0,
+   "line": "If her cry sounds close, she's far away.",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 91.0,
+   "first": 2635.0,
+   "line": "If it sounds faint, she's right next to you.",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 2726.0,
+   "line": "For generations, parents in Mexico and the",
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 40.0,
+   "first": 2811.0,
+   "line": "American Southwest",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 40.0,
+   "first": 2851.0,
+   "line": "told their kids:",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 72.0,
+   "first": 2891.0,
+   "line": "don't go near the river after dark,",
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "key": 30,
+   "len": 60.0,
+   "first": 2963.0,
+   "line": "or La Llorona will take you,",
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 3023.0,
+   "line": "thinking you're hers.",
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 3075.0,
+   "line": "Was she a goddess? A",
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "key": 30,
+   "len": 30.0,
+   "first": 3127.0,
+   "line": "warning?",
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "key": 30,
+   "len": 93.0,
+   "first": 3157.0,
+   "line": "Or just a mother who never stopped looking?",
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "key": 30,
+   "len": 93.0,
+   "first": 3250.0,
+   "line": "So next time you hear crying near the water at night,",
+   "note": "S47"
+  },
+  {
+   "id": "S48",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 3343.0,
+   "line": "maybe don't answer.",
+   "note": "S48"
+  },
+  {
+   "id": "S49",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 3393.0,
+   "line": "Follow for part four.",
+   "note": "S49"
+  },
+  {
+   "id": "S50",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 3451.0,
+   "line": "Sleep tight.",
+   "note": "S50"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#D8F4FF",
+   "o": 0.8,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 7,
+   "f": 1
+  },
+  {
+   "kind": "punch",
+   "f": 158.0
+  },
+  {
+   "kind": "bloom",
+   "f": 1521.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 8,
+   "f": 1521.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 8,
+   "f": 2109.0
+  },
+  {
+   "kind": "shake",
+   "len": 12,
+   "amp": 9,
+   "f": 2319.0
+  },
+  {
+   "kind": "bloom",
+   "f": 2319.0
+  },
+  {
+   "kind": "punch",
+   "f": 2655.0
+  },
+  {
+   "kind": "punch",
+   "f": 2983.0
+  }
+ ],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.1941,
+  "musicVol": 0.0819,
+  "voice": "la-llorona/voice.wav",
+  "sfx": "la-llorona/sfx.wav",
+  "music": "la-llorona/music.wav"
+ }
+}

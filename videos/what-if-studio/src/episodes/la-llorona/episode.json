@@ -1,0 +1,1735 @@
+{
+ "id": "LaLlorona",
+ "slug": "la-llorona",
+ "topic": "La Llorona, the Weeping Woman: part 3 of the Grimfolk dark-legend series, toon silhouettes, every shot on its word",
+ "title": [
+  "LA LLORONA"
+ ],
+ "accent": "LLORONA",
+ "lead": 1.0,
+ "tail": 2.0,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "en",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true,
+   "speed": 1.18
+  }
+ },
+ "script": [
+  {
+   "beat": "hook",
+   "text": "If you hear a woman crying by the river at night, don't go looking for her. She's looking for you."
+  },
+  {
+   "beat": "story",
+   "text": "This is La Llorona. The Weeping Woman."
+  },
+  {
+   "beat": "story",
+   "text": "Her legend comes from Mexico, and it's older than you think."
+  },
+  {
+   "beat": "story",
+   "text": "In the fifteen hundreds, a Spanish friar named Bernardino de Sahagún wrote down the omens the Aztecs saw before the conquest."
+  },
+  {
+   "beat": "story",
+   "text": "One of them was a woman, weeping through the streets at night. My children, we must go far away."
+  },
+  {
+   "beat": "story",
+   "text": "Some say she was the goddess Cihuacoatl, crying for her people."
+  },
+  {
+   "beat": "story",
+   "text": "But the story most people tell is darker."
+  },
+  {
+   "beat": "story",
+   "text": "A beautiful young woman named Maria married a rich man, and they had two children."
+  },
+  {
+   "beat": "story",
+   "text": "But one day he left her, for a woman of his own class."
+  },
+  {
+   "beat": "story",
+   "text": "Blind with rage, Maria took her children to the river. And when she came back, she was alone."
+  },
+  {
+   "beat": "story",
+   "text": "Then she understood what she had done."
+  },
+  {
+   "beat": "story",
+   "text": "She searched the water all night, but they were gone. And at dawn, the river took her too."
+  },
+  {
+   "beat": "story",
+   "text": "At the gates of the afterlife, she was turned away. Not until you find your children."
+  },
+  {
+   "beat": "story",
+   "text": "So she walks the rivers, in a white dress soaked with water, crying, Ay, mis hijos. Oh, my children."
+  },
+  {
+   "beat": "story",
+   "text": "And here's the creepy part. If her cry sounds close, she's far away. If it sounds faint, she's right next to you."
+  },
+  {
+   "beat": "story",
+   "text": "For generations, parents in Mexico and the American Southwest told their kids: don't go near the river after dark, or La Llorona will take you, thinking you're hers."
+  },
+  {
+   "beat": "story",
+   "text": "Was she a goddess? A warning? Or just a mother who never stopped looking?"
+  },
+  {
+   "beat": "ending",
+   "text": "So next time you hear crying near the water at night, maybe don't answer."
+  },
+  {
+   "beat": "cta",
+   "text": "Follow for part four. Sleep tight."
+  }
+ ],
+ "science": [
+  {
+   "claim": "La Llorona: Mexican and US Southwest legend of a woman who drowned her children after her husband left her, was refused entry to the afterlife and wanders rivers crying '¡Ay, mis hijos!'. Bernardino de Sahagún's Florentine Codex (16th c.) lists, as the sixth omen before the Spanish conquest, a woman heard weeping at night: 'My children, we must go far away'. Some link her to the goddess Cihuacoatl. Folklore: a faint cry means she is near, a loud one far. Told to keep children from rivers at night.",
+   "working": "",
+   "source": "Florentine Codex Book 12; Wikipedia: La Llorona; Perez, There Was a Woman (2008)"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S47"
+  },
+  {
+   "id": "S48",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S48"
+  },
+  {
+   "id": "S49",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S49"
+  },
+  {
+   "id": "S50",
+   "size": "story",
+   "set": "llorona",
+   "key": 30,
+   "note": "S50"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0",
+   "cam": "dive"
+  },
+  {
+   "shot": "S2",
+   "at": "don't",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S3",
+   "at": "She's",
+   "tr": "cut"
+  },
+  {
+   "shot": "S4",
+   "at": "This",
+   "tr": "whip",
+   "cam": "rise"
+  },
+  {
+   "shot": "S5",
+   "at": "The",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S6",
+   "at": "Her",
+   "tr": "flash"
+  },
+  {
+   "shot": "S7",
+   "at": "older",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S8",
+   "at": "In",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S9",
+   "at": "Spanish",
+   "tr": "whip"
+  },
+  {
+   "shot": "S10",
+   "at": "wrote",
+   "tr": "cut"
+  },
+  {
+   "shot": "S11",
+   "at": "Aztecs",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S12",
+   "at": "One",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S13",
+   "at": "weeping",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "at": "My",
+   "tr": "whip",
+   "cam": "push"
+  },
+  {
+   "shot": "S15",
+   "at": "Some",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S16",
+   "at": "crying",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "at": "But",
+   "tr": "flash"
+  },
+  {
+   "shot": "S18",
+   "at": "A",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S19",
+   "at": "married",
+   "tr": "whip"
+  },
+  {
+   "shot": "S20",
+   "at": "and",
+   "tr": "cut"
+  },
+  {
+   "shot": "S21",
+   "at": "But",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S22",
+   "at": "for",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S23",
+   "at": "Blind",
+   "tr": "flash",
+   "cam": "dive"
+  },
+  {
+   "shot": "S24",
+   "at": "Maria",
+   "tr": "whip"
+  },
+  {
+   "shot": "S25",
+   "at": "And",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S26",
+   "at": "Then",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "at": "searched",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S28",
+   "at": "And",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S29",
+   "at": "gates",
+   "tr": "flash"
+  },
+  {
+   "shot": "S30",
+   "at": "Not",
+   "tr": "cut"
+  },
+  {
+   "shot": "S31",
+   "at": "So",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S32",
+   "at": "soaked",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S33",
+   "at": "crying",
+   "tr": "cut",
+   "cam": "dive"
+  },
+  {
+   "shot": "S34",
+   "at": "Oh",
+   "tr": "whip"
+  },
+  {
+   "shot": "S35",
+   "at": "And",
+   "tr": "flash"
+  },
+  {
+   "shot": "S36",
+   "at": "If",
+   "tr": "cut"
+  },
+  {
+   "shot": "S37",
+   "at": "If",
+   "tr": "zoom",
+   "cam": "push"
+  },
+  {
+   "shot": "S38",
+   "at": "For",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S39",
+   "at": "American",
+   "tr": "whip"
+  },
+  {
+   "shot": "S40",
+   "at": "told",
+   "tr": "cut"
+  },
+  {
+   "shot": "S41",
+   "at": "don't",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S42",
+   "at": "or",
+   "tr": "zoom",
+   "cam": "push"
+  },
+  {
+   "shot": "S43",
+   "at": "thinking",
+   "tr": "cut"
+  },
+  {
+   "shot": "S44",
+   "at": "Was",
+   "tr": "flash"
+  },
+  {
+   "shot": "S45",
+   "at": "warning",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S46",
+   "at": "Or",
+   "tr": "cut"
+  },
+  {
+   "shot": "S47",
+   "at": "So",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S48",
+   "at": "maybe",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S49",
+   "at": "Follow",
+   "tr": "flash"
+  },
+  {
+   "shot": "S50",
+   "at": "Sleep",
+   "tr": "cut",
+   "cam": "push"
+  }
+ ],
+ "fx": [
+  {
+   "at": "S1+1",
+   "kind": "flash",
+   "color": "#D8F4FF",
+   "o": 0.8
+  },
+  {
+   "at": "S1+1",
+   "kind": "shake",
+   "len": 10,
+   "amp": 7
+  },
+  {
+   "at": "S3+4",
+   "kind": "punch"
+  },
+  {
+   "at": "S23+2",
+   "kind": "bloom"
+  },
+  {
+   "at": "S23+2",
+   "kind": "shake",
+   "len": 10,
+   "amp": 8
+  },
+  {
+   "at": "S30+2",
+   "kind": "shake",
+   "len": 10,
+   "amp": 8
+  },
+  {
+   "at": "S33+2",
+   "kind": "shake",
+   "len": 12,
+   "amp": 9
+  },
+  {
+   "at": "S33+2",
+   "kind": "bloom"
+  },
+  {
+   "at": "S37+20",
+   "kind": "punch"
+  },
+  {
+   "at": "S42+20",
+   "kind": "punch"
+  }
+ ],
+ "sound": {
+  "clips": {
+   "whisper": [
+    "a dark female demonic whisper swell, airy, no words, eerie",
+    2.5
+   ],
+   "magic": [
+    "a soft magical twinkle shimmer, gentle chimes, short",
+    1.5
+   ],
+   "page": [
+    "an old book page turning, paper rustle",
+    1.0
+   ],
+   "chime": [
+    "a single small metal amulet chime, glowing protective shimmer",
+    1.5
+   ],
+   "gasp": [
+    "a man gasping in shock, short",
+    0.8
+   ],
+   "heart": [
+    "a slow deep heartbeat, two beats",
+    1.5
+   ],
+   "thunder2": [
+    "a sharp thunder crack, close",
+    2.0
+   ],
+   "snuff": [
+    "a candle being blown out, a soft puff",
+    0.8
+   ],
+   "river": [
+    "a dark river at night, gentle flowing water, crickets, frogs, a soft cold wind through reeds, no music",
+    10.0
+   ],
+   "wail": [
+    "a ghostly woman wailing and sobbing in the distance, echoing over water, eerie, no words",
+    3.0
+   ],
+   "sob": [
+    "a woman softly sobbing, close, ghostly, breathy",
+    2.0
+   ],
+   "bell": [
+    "a single old church bell tolling, distant, reverb",
+    3.0
+   ],
+   "ship": [
+    "an old wooden sailing ship creaking at sea, waves against the hull, short",
+    3.0
+   ],
+   "quill": [
+    "a quill pen scratching on parchment, short",
+    1.5
+   ],
+   "splash": [
+    "a soft splash of someone stepping into a river, water sloshing",
+    1.2
+   ],
+   "drip": [
+    "water dripping into a still pool, slow drops, echoing",
+    2.0
+   ],
+   "gate": [
+    "a heavy golden gate slamming shut, metallic clang with reverb",
+    1.5
+   ],
+   "kids": [
+    "children running away fast on dirt, scared footsteps, panting",
+    2.0
+   ],
+   "comet": [
+    "a low cosmic whoosh of a comet passing through the sky, ominous",
+    2.0
+   ],
+   "rage": [
+    "a deep ominous low hit with a distorted heartbeat, anger",
+    1.5
+   ],
+   "petals": [
+    "wedding bells ringing joyfully, short, distant",
+    2.5
+   ],
+   "score": [
+    "dark Mexican folk-horror score: a lonely nylon guitar, a mournful wordless female voice, soft marimba, low cello drone, a slow heartbeat drum, eerie and tragic, building tension in the middle, a haunting ghostly ending, no lyrics",
+    118,
+    "music"
+   ],
+   "tr_whoosh": [
+    "a fast airy cinematic whoosh, a short swoosh transition",
+    0.8
+   ],
+   "tr_zoom": [
+    "a fast zoom-in whoosh rising in pitch, a cinematic swoosh transition, short",
+    1.0
+   ],
+   "tr_flash": [
+    "a bright camera flash pop with a shimmering reverse whoosh, a cinematic transition hit, short",
+    1.2
+   ],
+   "tr_whip": [
+    "a very quick whip pan swish, short",
+    0.5
+   ],
+   "tr_ghost": [
+    "a soft breathy reverse whoosh, gentle and airy, short",
+    1.0
+   ],
+   "tr_riser": [
+    "a short tense whoosh riser swelling up, cinematic, short",
+    1.4
+   ],
+   "tr_impact": [
+    "a deep punchy cinematic boom impact hit for a title, short",
+    1.2
+   ],
+   "tr_tick": [
+    "a fast mechanical counter ticking up, short",
+    1.2
+   ],
+   "tr_cut": [
+    "a very short punchy swish pop for a hard cut, cartoon, crisp",
+    0.6
+   ],
+   "tr_hit": [
+    "a short punchy cartoon impact thump with a tiny whoosh, crisp, for a key word",
+    0.6
+   ],
+   "tr_push": [
+    "a soft low cinematic air swell, a slow camera push-in whoosh, gentle, short",
+    1.2
+   ],
+   "tr_pan": [
+    "a soft quick sideways air swish, a camera pan, short",
+    0.7
+   ],
+   "tr_thunder": [
+    "a huge close thunder crack with a long rolling thunder rumble, cinematic storm",
+    6.0
+   ]
+  },
+  "music": [
+   {
+    "clip": "score",
+    "from": "f:0",
+    "fade_in": 0.5,
+    "fade_out": 2.0
+   }
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -16.5
+  },
+  "events": [
+   [
+    "S1",
+    "tr_thunder",
+    0.55
+   ],
+   [
+    "S1+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S2",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S2+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S3",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S3+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S4",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S4+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S5",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S5+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S6",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S6+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S7",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S7+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S8",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S8+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S9",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S9+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S10",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S10+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S11",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S11+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S12",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S12+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S13",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S13+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S14",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S14+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S15",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S15+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S16",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S16+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S17",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S17+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S18",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S18+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S19",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S19+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S20",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S20+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S21",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S21+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S22",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S22+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S23",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S23+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S24",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S24+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S25",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S25+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S26",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S26+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S27",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S27+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S28",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S28+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S29",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S29+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S30",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S30+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S31",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S31+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S32",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S32+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S33",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S33+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S34",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S34+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S35",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S35+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S36",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S36+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S37",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S37+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S38",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S38+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S39",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S39+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S40",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S40+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S41",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S41+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S42",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S42+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S43",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S43+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S44",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S44+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S45",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S45+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S46",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S46+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S47",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S47+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S48",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S48+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S49",
+    "tr_flash",
+    0.48,
+    "peak"
+   ],
+   [
+    "S49+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S50",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S50+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S3+4",
+    "tr_impact",
+    0.36,
+    "onset"
+   ],
+   [
+    "S23+2",
+    "tr_impact",
+    0.36,
+    "onset"
+   ],
+   [
+    "S33+2",
+    "tr_impact",
+    0.36,
+    "onset"
+   ],
+   [
+    "S37+20",
+    "tr_impact",
+    0.36,
+    "onset"
+   ],
+   [
+    "S42+20",
+    "tr_impact",
+    0.36,
+    "onset"
+   ],
+   [
+    "S1",
+    "river",
+    0.3
+   ],
+   [
+    "S1+4",
+    "wail",
+    0.4
+   ],
+   [
+    "S3+6",
+    "whisper",
+    0.3
+   ],
+   [
+    "S4+10",
+    "sob",
+    0.3
+   ],
+   [
+    "S5+4",
+    "sob",
+    0.3
+   ],
+   [
+    "S6+10",
+    "bell",
+    0.25
+   ],
+   [
+    "S8+2",
+    "ship",
+    0.35
+   ],
+   [
+    "S9+4",
+    "quill",
+    0.35
+   ],
+   [
+    "S10+2",
+    "page",
+    0.35
+   ],
+   [
+    "S11+2",
+    "comet",
+    0.35
+   ],
+   [
+    "S12+6",
+    "wail",
+    0.3
+   ],
+   [
+    "S13+4",
+    "page",
+    0.3
+   ],
+   [
+    "S14+4",
+    "whisper",
+    0.3
+   ],
+   [
+    "S15+2",
+    "magic",
+    0.3
+   ],
+   [
+    "S16+4",
+    "drip",
+    0.3
+   ],
+   [
+    "S17+14",
+    "snuff",
+    0.4
+   ],
+   [
+    "S19+2",
+    "petals",
+    0.3
+   ],
+   [
+    "S21+10",
+    "sob",
+    0.25
+   ],
+   [
+    "S23+1",
+    "rage",
+    0.4
+   ],
+   [
+    "S24+2",
+    "river",
+    0.25
+   ],
+   [
+    "S26+20",
+    "gasp",
+    0.35
+   ],
+   [
+    "S27+4",
+    "splash",
+    0.35
+   ],
+   [
+    "S28+4",
+    "river",
+    0.2
+   ],
+   [
+    "S29+2",
+    "magic",
+    0.3
+   ],
+   [
+    "S30+4",
+    "gate",
+    0.36
+   ],
+   [
+    "S31+2",
+    "wail",
+    0.25
+   ],
+   [
+    "S32+4",
+    "drip",
+    0.35
+   ],
+   [
+    "S33+2",
+    "wail",
+    0.45
+   ],
+   [
+    "S34+4",
+    "sob",
+    0.25
+   ],
+   [
+    "S35+2",
+    "heart",
+    0.35
+   ],
+   [
+    "S36+4",
+    "wail",
+    0.4
+   ],
+   [
+    "S37+4",
+    "whisper",
+    0.18
+   ],
+   [
+    "S37+16",
+    "heart",
+    0.18
+   ],
+   [
+    "S38+2",
+    "page",
+    0.3
+   ],
+   [
+    "S40+4",
+    "gasp",
+    0.25
+   ],
+   [
+    "S41+2",
+    "kids",
+    0.35
+   ],
+   [
+    "S42+4",
+    "whisper",
+    0.35
+   ],
+   [
+    "S43+6",
+    "sob",
+    0.25
+   ],
+   [
+    "S44+2",
+    "magic",
+    0.25
+   ],
+   [
+    "S45+2",
+    "bell",
+    0.35
+   ],
+   [
+    "S46+4",
+    "sob",
+    0.25
+   ],
+   [
+    "S47+4",
+    "wail",
+    0.15
+   ],
+   [
+    "S48+2",
+    "heart",
+    0.18
+   ],
+   [
+    "S49+4",
+    "wail",
+    0.3
+   ],
+   [
+    "S50+4",
+    "whisper",
+    0.3
+   ]
+  ]
+ }
+}
