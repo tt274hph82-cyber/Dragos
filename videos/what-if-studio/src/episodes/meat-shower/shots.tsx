@@ -234,7 +234,7 @@ const Dog: React.FC<{ t: number }> = ({ t }) => {
 };
 /** A human hand, palm up and seen from above: five jointed fingers and a thumb with nails, knuckle creases, palm lines,
  *  a shaded heel and a shirt cuff. Built around (0,0) = the centre of the palm. */
-const Hand: React.FC<{ s?: number; rot?: number; x?: number; y?: number; skin?: string; cuff?: string }> = ({ s = 1, rot = 0, x = 0, y = 0, skin = '#EDB98C', cuff = '#3A5A8A' }) => {
+export const Hand: React.FC<{ s?: number; rot?: number; x?: number; y?: number; skin?: string; cuff?: string }> = ({ s = 1, rot = 0, x = 0, y = 0, skin = '#EDB98C', cuff = '#3A5A8A' }) => {
   const shade = '#C98E62', line = '#8A5232';
   const finger = (fx: number, len: number, a: number, w: number) => (
     <g transform={`translate(${fx} -96) rotate(${a})`}>

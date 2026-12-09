@@ -524,3 +524,119 @@ export const LilithX: React.FC<P & { owls?: boolean; open?: number }> = (p) => {
     </Wrap>
   );
 };
+
+// ================================================================ BLACK SHUCK
+// The East Anglian black dog (Fleming's 1577 pamphlet and later folklore): a huge shaggy black dog "as big as a
+// calf", eyes burning like fire, "the size of saucers"; side view facing right. `dist` drives a gallop (or `walk`).
+export const BlackShuckX: React.FC<P & { dist?: number; walk?: boolean; snarl?: number; eye?: string; glow?: number }> = (p) => {
+  const { t, dist = 0, walk = false, snarl = 0, eye = '#FF5A1A', glow = 1, rim = '#9FD0FF' } = p;
+  const stride = walk ? 170 : 300, ph = (dist / stride) * Math.PI * 2, amp = dist ? (walk ? 0.32 : 0.62) : 0;
+  const bob = dist ? Math.abs(Math.sin(ph)) * (walk ? 5 : 16) : Math.sin(t * 0.08) * 2;
+  const pitch = dist && !walk ? Math.sin(ph) * 3 : 0;
+  const BLK = '#0A0A0D', FAR = '#050507';
+  // a limb as three thick round-capped bones (upper, lower, foot) + a paw; angles from straight down, + = forward
+  const limb = (x0: number, y0: number, off: number, hind: boolean, near: boolean) => {
+    const s0 = Math.sin(ph + off), up = dist ? Math.max(0, Math.cos(ph + off)) : 0;
+    const L = hind ? [112, 96, 70] : [96, 112, 46];
+    const W0 = hind ? [64, 34, 20] : [52, 28, 18];
+    const a = hind ? [0.25 + s0 * amp, -0.62 - up * 0.5 + s0 * amp * 0.4, 0.18 + up * 0.4] : [-0.18 + s0 * amp, 0.04 + s0 * amp * 0.6 - up * 0.9, 0.35 + up * 0.9];
+    const pts = [{ x: x0, y: y0 }];
+    a.forEach((ang, i) => { const q = pts[i]; pts.push({ x: q.x + Math.sin(ang) * L[i], y: q.y + Math.cos(ang) * L[i] }); });
+    const drop = Math.max(0, pts[3].y) ; pts.forEach((q) => { q.y -= drop; });
+    const c = near ? BLK : FAR;
+    return (
+      <g strokeLinecap="round" fill="none">
+        {[0, 1, 2].map((i) => <line key={i} x1={pts[i].x} y1={pts[i].y} x2={pts[i + 1].x} y2={pts[i + 1].y} stroke={near ? rim : c} strokeOpacity={near ? 0.18 : 1} strokeWidth={W0[i] + (near ? 4 : 0)} />)}
+        {[0, 1, 2].map((i) => <line key={`b${i}`} x1={pts[i].x} y1={pts[i].y} x2={pts[i + 1].x} y2={pts[i + 1].y} stroke={c} strokeWidth={W0[i]} />)}
+        {near ? <Strands n={7} seed={`lf${hind}${x0}`} root={(k) => [lerp(pts[0].x, pts[1].x, k) - (hind ? 26 : 22), lerp(pts[0].y, pts[1].y, k)]} len={() => 30} sway={dist ? -0.8 : 0} c={['#24242A', '#34343C']} w={3} /> : null}
+        <path d={`M ${pts[3].x - 16} ${pts[3].y} Q ${pts[3].x - 10} ${pts[3].y - 22} ${pts[3].x + 14} ${pts[3].y - 14} Q ${pts[3].x + 30} ${pts[3].y - 6} ${pts[3].x + 28} ${pts[3].y} Z`} fill={c} />
+        {near ? [0, 1, 2].map((i) => <path key={i} d={`M ${pts[3].x + 16 + i * 5} ${pts[3].y - 3} l 9 3`} stroke="#C8C0B0" strokeWidth={2.5} />) : null}
+      </g>
+    );
+  };
+  const body = 'M 90 -338 C 20 -322 -100 -312 -170 -320 C -218 -322 -238 -282 -230 -232 C -224 -200 -200 -186 -160 -186 C -100 -180 -62 -194 -20 -180 C 30 -160 72 -144 122 -150 C 162 -156 186 -200 192 -250 C 200 -300 214 -334 236 -352 L 202 -404 C 160 -384 130 -352 90 -338 Z';
+  const jaw = snarl;
+  return (
+    <Wrap {...p}>
+      <Defs />
+      <defs><radialGradient id="shkBody" cx="60%" cy="35%" r="70%"><stop offset="0" stopColor="#2A2A32" /><stop offset="0.6" stopColor="#101014" /><stop offset="1" stopColor="#060608" /></radialGradient></defs>
+      <ellipse cx={0} cy={4} rx={270} ry={22} fill="#000" opacity={0.55} filter="url(#gsB6)" />
+      <g transform={`translate(0 ${-bob}) rotate(${pitch} 0 -220)`}>
+        {limb(120, -262, Math.PI + 0.4, false, false)}
+        {limb(-176, -268, 0.9, true, false)}
+        {/* tail: a heavy shaggy brush */}
+        {(() => { const tx = -230, ty = -296, ex = dist ? -400 : -300, ey = dist ? -330 + Math.sin(t * 0.3) * 20 : -120 + Math.sin(t * 0.06) * 8;
+          return <g><path d={`M ${tx} ${ty} Q ${(tx + ex) / 2 - 20} ${dist ? ty - 20 : ty + 40} ${ex} ${ey}`} stroke={BLK} strokeWidth={30} strokeLinecap="round" fill="none" />
+            <Strands n={22} seed="stl" root={(k) => [lerp(tx, ex, k), lerp(ty, ey, k) + (dist ? 0 : -10)]} len={() => 40} sway={dist ? -1.6 : 0.4} bend={dist ? -0.2 : 0.1} c={['#18181C', '#2A2A30', BLK]} w={5} /></g>; })()}
+        {limb(-170, -268, 0.9 + Math.PI, true, true)}
+        {limb(112, -262, 0.4, false, true)}
+        {/* body */}
+        <path d={body} fill="url(#shkBody)" stroke={rim} strokeWidth={2.5} strokeOpacity={0.55} />
+        {/* shaggy fur: along the back, the belly fringe, the flank */}
+        <Strands n={36} seed="sbk" root={(k) => [lerp(-226, 190, k), k < 0.75 ? lerp(-318, -334, k) - Math.sin(k * Math.PI) * 6 : lerp(-334, -392, (k - 0.75) / 0.25)]} len={() => 34} sway={dist ? -1 : 0.2} bend={-0.15} c={['#24242A', '#34343C', '#18181C']} w={3.4} />
+        <Strands n={26} seed="sbl" root={(k) => [lerp(-160, 120, k), k < 0.5 ? lerp(-188, -182, k * 2) : lerp(-182, -152, (k - 0.5) * 2)]} len={() => 30} sway={dist ? -0.9 : 0.1} c={['#0A0A0D', '#1A1A1E']} w={3.6} />
+        {Array.from({ length: 3 }, (_, r) => <Strands key={r} n={16} seed={`sfl${r}`} root={(k) => [lerp(-190, 90, k), -300 + r * 34]} len={() => 32} sway={dist ? -0.9 : 0.1} c={['#20202A', '#2C2C34']} w={2.6} o={0.7} />)}
+        {/* shoulder blade, ribs, haunch */}
+        <path d="M 96 -320 Q 70 -260 100 -200 M -150 -300 Q -120 -240 -170 -200" stroke="#2E2E36" strokeWidth={4} fill="none" />
+        {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${-50 + i * 30} -290 Q ${-36 + i * 30} -240 ${-50 + i * 30} -196`} stroke="#1E1E24" strokeWidth={3} fill="none" />)}
+        {/* neck ruff */}
+        <Strands n={26} seed="sru" root={(k) => [lerp(150, 238, k), lerp(-330, -380, k)]} len={(k) => 56 - k * 26} sway={dist ? -1 : 0} bend={-0.25} c={['#18181C', '#2A2A30', '#0A0A0D']} w={4} />
+        {/* head */}
+        <g transform={`translate(232 -372) rotate(${(dist ? 10 : 4) - jaw * 6})`}>
+          <path d="M -6 -52 Q -26 -100 -2 -112 Q 12 -80 30 -56 Z" fill={BLK} stroke={rim} strokeWidth={2} strokeOpacity={0.5} />
+          <path d="M 2 -60 Q -10 -90 0 -100" stroke="#3A3A44" strokeWidth={3} fill="none" />
+          <path d="M -46 -24 C -46 -70 30 -78 62 -52 C 78 -40 92 -32 130 -24 C 146 -20 148 -6 140 2 C 116 10 76 12 54 16 C 22 32 -22 32 -46 12 Z" fill={BLK} stroke={rim} strokeWidth={2.5} strokeOpacity={0.6} />
+          <path d="M 56 -50 Q 70 -36 66 -18" stroke="#24242A" strokeWidth={3} fill="none" />
+          <path d="M 70 -36 Q 100 -30 130 -24" stroke="#24242A" strokeWidth={2.5} fill="none" />
+          <ellipse cx={138} cy={-12} rx={11} ry={9} fill="#020203" /><ellipse cx={134} cy={-16} rx={4} ry={2.5} fill="#5A5A66" />
+          <g transform={`rotate(${jaw * 22} -20 16)`}>
+            <path d="M -30 18 Q 40 26 112 12 L 108 28 Q 40 46 -24 34 Z" fill="#141418" />
+            {jaw > 0 ? [30, 52, 74, 96].map((x, i) => <path key={i} d={`M ${x} 16 l 4 ${i === 3 ? -16 : -9} l 4 ${i === 3 ? 16 : 9}`} fill="#E8E0D0" />) : null}
+          </g>
+          {jaw > 0 ? <g><path d={`M -20 16 Q 50 ${20 + jaw * 26} 120 8`} stroke="#4A0A10" strokeWidth={8 * jaw} fill="none" />{[34, 56, 78, 100].map((x, i) => <path key={x} d={`M ${x} 10 l 4 ${i === 3 ? 20 : 12} l 4 ${i === 3 ? -20 : -12}`} fill="#F0E8D8" />)}{[0, 1, 2].map((i) => <path key={i} d={`M ${70 + i * 16} -30 q 6 -6 12 0`} stroke="#2E2E36" strokeWidth={2.5} fill="none" />)}</g> : null}
+          <Strands n={10} seed="sch" root={(k) => [-40 + k * 24, -4 + k * 22]} len={() => 22} sway={dist ? -1 : 0} bend={-0.3} c={['#18181C', '#2A2A30']} w={3.4} />
+          <circle cx={36} cy={-40} r={50} fill={eye} opacity={0.3 * glow} filter="url(#gsB12)" />
+          <ellipse cx={36} cy={-40} rx={15} ry={t % 120 < 3 ? 2 : 11} fill={eye} opacity={glow} />
+          <ellipse cx={33} cy={-43} rx={5} ry={4} fill="#FFF4C0" opacity={glow} />
+          <path d="M 14 -56 Q 36 -62 58 -50" stroke="#020203" strokeWidth={6} fill="none" />
+        </g>
+      </g>
+    </Wrap>
+  );
+};
+/** Black Shuck's head, front view, for close-ups: saucer eyes, snarl, wet nose, ruff. Centre at (x, y). */
+export const ShuckHead: React.FC<{ x: number; y: number; s?: number; t: number; snarl?: number; eye?: string; glow?: number; rim?: string }> = ({ x, y, s = 1, t, snarl = 0.6, eye = '#FF5A1A', glow = 1, rim = '#9FD0FF' }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <Defs />
+    <defs><radialGradient id="shkHead" cx="50%" cy="30%" r="70%"><stop offset="0" stopColor="#26262E" /><stop offset="0.7" stopColor="#0C0C10" /><stop offset="1" stopColor="#050507" /></radialGradient></defs>
+    {/* the ruff, behind and around the head */}
+    <Strands n={70} seed="hruf" root={(k) => { const a = Math.PI * (0.05 + k * 0.9); return [Math.cos(a) * -170, -40 + Math.sin(a) * 120]; }} len={() => 120} c={['#0A0A0D', '#1A1A1E', '#26262C']} w={6} />
+    <ellipse cx={0} cy={60} rx={190} ry={140} fill="#0A0A0D" />
+    {/* ears: broad-based, rounded tips, laid slightly back */}
+    {[-1, 1].map((d) => <g key={d}><path d={`M ${d * 70} -120 Q ${d * 150} -220 ${d * 180} -200 Q ${d * 190} -130 ${d * 150} -60 Z`} fill="#0A0A0D" stroke={rim} strokeWidth={2} strokeOpacity={0.5} /><path d={`M ${d * 100} -120 Q ${d * 150} -180 ${d * 165} -170 Q ${d * 168} -130 ${d * 145} -90 Z`} fill="#1E1418" /></g>)}
+    {/* skull: wide cheeks narrowing to the muzzle */}
+    <path d="M -165 -20 Q -170 -140 0 -150 Q 170 -140 165 -20 Q 155 60 80 100 Q 60 170 0 180 Q -60 170 -80 100 Q -155 60 -165 -20 Z" fill="url(#shkHead)" stroke={rim} strokeWidth={2.5} strokeOpacity={0.6} />
+    <Strands n={30} seed="hck" root={(k) => [k < 0.5 ? -160 + k * 40 : 160 - (k - 0.5) * 40, -40 + (k < 0.5 ? k : k - 0.5) * 160]} len={() => 46} c={['#1A1A1E', '#2A2A30']} w={3.6} />
+    {[-1, 1].map((d) => <path key={d} d={`M ${d * 16} -66 Q ${d * 62} -96 ${d * 120} -60`} stroke="#2E2E36" strokeWidth={7} fill="none" strokeLinecap="round" />)}
+    <path d="M -10 -130 L -6 -80 M 10 -130 L 6 -80 M 0 -60 L 0 60" stroke="#20202A" strokeWidth={3} />
+    {/* saucer eyes */}
+    {[-1, 1].map((d) => <g key={d}>
+      <circle cx={d * 66} cy={-22} r={90} fill={eye} opacity={0.07 * glow} filter="url(#gsB24)" />
+      <circle cx={d * 66} cy={-22} r={38} fill="#200400" />
+      <circle cx={d * 66} cy={-22} r={34} fill={eye} opacity={glow} />
+      <circle cx={d * 66} cy={-22} r={34} fill="url(#mkRedEye)" opacity={0.45 * glow} />
+      <ellipse cx={d * 66} cy={-22} rx={7} ry={26} fill="#1A0400" opacity={glow} />
+      <circle cx={d * 66 - 12} cy={-36} r={7} fill="#FFF8D0" opacity={glow} />
+    </g>)}
+    {/* muzzle bridge, nose, snarl */}
+    <path d="M -46 40 Q -50 140 0 156 Q 50 140 46 40 Q 0 26 -46 40 Z" fill="#141418" />
+    {[-1, 1].map((d) => [0, 1, 2].map((i) => <path key={`${d}${i}`} d={`M ${d * (10 + i * 8)} ${40 + i * 10} q ${d * 8} 4 ${d * 14} 0`} stroke="#2A2A32" strokeWidth={2.5} fill="none" />))}
+    <path d="M -32 60 Q 0 46 32 60 Q 28 84 0 88 Q -28 84 -32 60 Z" fill="#020203" />
+    <ellipse cx={-10} cy={62} rx={7} ry={3} fill="#5A5A66" />
+    {snarl > 0 ? <g>
+      <path d={`M -60 118 Q 0 ${124 + snarl * 56} 60 118 Q 0 106 -60 118 Z`} fill="#4A0A10" />
+      {[-44, -22, 0, 22, 44].map((xx, i) => <path key={i} d={`M ${xx - 6} 116 L ${xx} ${132 + (i % 4 === 0 ? 18 : 4)} L ${xx + 6} 116 Z`} fill="#F0E8D8" />)}
+      {[-1, 1].map((d) => <path key={d} d={`M ${d * 52} 100 Q ${d * 34} 90 ${d * 22} 104`} stroke="#2A2A30" strokeWidth={4} fill="none" />)}
+    </g> : null}
+  </g>
+);

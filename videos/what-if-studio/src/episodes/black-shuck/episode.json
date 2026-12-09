@@ -1,0 +1,1573 @@
+{
+ "lead": 1.0,
+ "tail": 2.0,
+ "voice": {
+  "id": "dW6g30MVBcS6wU5etRMx",
+  "name": "George yt",
+  "model": "eleven_v4",
+  "language": "en",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "use_speaker_boost": true,
+   "speed": 1.18
+  }
+ },
+ "id": "BlackShuck",
+ "slug": "black-shuck",
+ "topic": "Black Shuck: part 7 of the Grimfolk dark-legend series, detailed creature (myth-kit), muscle rig, every shot on its word",
+ "title": [
+  "BLACK SHUCK"
+ ],
+ "accent": "BLACK SHUCK",
+ "script": [
+  {
+   "beat": "hook",
+   "text": "August, fifteen seventy seven. A church full of people is praying, when the doors burst open, and a giant black dog runs down the aisle."
+  },
+  {
+   "beat": "story",
+   "text": "Its eyes burn like fire."
+  },
+  {
+   "beat": "story",
+   "text": "It runs between two men on their knees. And both of them drop dead."
+  },
+  {
+   "beat": "story",
+   "text": "This is Black Shuck."
+  },
+  {
+   "beat": "story",
+   "text": "For centuries, people in the east of England told stories about him. A black dog as big as a calf, with burning eyes the size of saucers."
+  },
+  {
+   "beat": "story",
+   "text": "His name may come from an old English word for demon."
+  },
+  {
+   "beat": "story",
+   "text": "They said if you see him on a lonely road at night, you will be dead within a year."
+  },
+  {
+   "beat": "story",
+   "text": "That Sunday, in the town of Bungay, a storm turned the morning as dark as night. Thunder shook the church. And then came the dog."
+  },
+  {
+   "beat": "story",
+   "text": "One man survived. But he was shrivelled up like leather in a fire."
+  },
+  {
+   "beat": "story",
+   "text": "The same morning, twelve miles away in Blythburgh, he struck again. He killed a man and a boy. The steeple crashed through the roof."
+  },
+  {
+   "beat": "story",
+   "text": "And on his way out, he left black scorch marks on the church door."
+  },
+  {
+   "beat": "story",
+   "text": "Those marks are still there. You can touch them today."
+  },
+  {
+   "beat": "ending",
+   "text": "So what really happened? Many think it was lightning, rolling through the churches."
+  },
+  {
+   "beat": "ending",
+   "text": "But in twenty fourteen, archaeologists dug up the bones of a huge dog near an old abbey nearby. Reports said it would have stood seven feet tall on its back legs."
+  },
+  {
+   "beat": "ending",
+   "text": "Today, Bungay puts him on its town sign, with a bolt of lightning. So if you ever walk home alone at night, and hear paws behind you, don't look back."
+  },
+  {
+   "beat": "cta",
+   "text": "Follow for part eight."
+  }
+ ],
+ "science": [
+  {
+   "claim": "Abraham Fleming, \"A Straunge and Terrible Wunder\" (1577): on Sunday 4 Aug 1577 during a violent storm a black dog ran through St Mary's, Bungay, killing two worshippers kneeling at prayer (necks wrung) and leaving another \"drawen togither and shrunk up, as it were a peece of lether scorched in a hot fire\" who survived. Same day at Holy Trinity, Blythburgh (~12 miles): a man and a boy killed, the steeple fell through the roof, scorch marks on the north door (still shown). East Anglian black dog folklore; name possibly from Old English scucca (devil/demon); saucer-sized eyes, size of a calf; seeing him an omen of death. Ball lightning often proposed. 2014: Leiston Abbey dig found a large dog skeleton; press reported it would have stood ~7 ft on its hind legs (hedged). Bungay town sign/weathervane shows the black dog and lightning.",
+   "source": "Fleming 1577; Wikipedia Black Shuck; Guardian 2014 Leiston report"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "set": "black-shuck",
+   "key": 30,
+   "note": "S41"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0",
+   "cam": "dive"
+  },
+  {
+   "shot": "S2",
+   "at": "church",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S3",
+   "at": "doors",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S4",
+   "at": "giant",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S5",
+   "at": "Its",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "S6",
+   "at": "It",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S7",
+   "at": "And",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S8",
+   "at": "This",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S9",
+   "at": "For",
+   "cam": "static",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S10",
+   "at": "told",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S11",
+   "at": "black",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S12",
+   "at": "burning",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S13",
+   "at": "His",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S14",
+   "at": "They",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S15",
+   "at": "dead",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "S16",
+   "at": "That",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S17",
+   "at": "storm",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S18",
+   "at": "Thunder",
+   "cam": "pull",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S19",
+   "at": "And",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "S20",
+   "at": "One",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S21",
+   "at": "leather",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S22",
+   "at": "same",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "S23",
+   "at": "Blythburgh",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "at": "killed",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S25",
+   "at": "steeple",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S26",
+   "at": "And",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "at": "scorch",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S28",
+   "at": "Those",
+   "cam": "pull",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S29",
+   "at": "touch",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "S30",
+   "at": "So",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S31",
+   "at": "lightning",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S32",
+   "at": "But",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S33",
+   "at": "bones",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S34",
+   "at": "abbey",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S35",
+   "at": "Reports",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S36",
+   "at": "Today",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S37",
+   "at": "sign",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S38",
+   "at": "So",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S39",
+   "at": "paws",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "S40",
+   "at": "don't",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S41",
+   "at": "Follow",
+   "cam": "pull",
+   "tr": "cut"
+  }
+ ],
+ "fx": [
+  {
+   "at": "S1+1",
+   "kind": "flash",
+   "color": "#E0ECFF",
+   "o": 0.8
+  },
+  {
+   "at": "S1+1",
+   "kind": "shake",
+   "len": 10,
+   "amp": 7
+  },
+  {
+   "at": "S3+8",
+   "kind": "shake",
+   "len": 8,
+   "amp": 6
+  },
+  {
+   "at": "S5+6",
+   "kind": "bloom"
+  },
+  {
+   "at": "S7+4",
+   "kind": "shake",
+   "len": 6,
+   "amp": 5
+  },
+  {
+   "at": "S18+2",
+   "kind": "flash",
+   "color": "#E0ECFF",
+   "o": 0.8
+  },
+  {
+   "at": "S18+2",
+   "kind": "shake",
+   "len": 10,
+   "amp": 8
+  },
+  {
+   "at": "S25+10",
+   "kind": "shake",
+   "len": 14,
+   "amp": 9
+  },
+  {
+   "at": "S27+4",
+   "kind": "bloom"
+  },
+  {
+   "at": "S35+20",
+   "kind": "bloom"
+  },
+  {
+   "at": "S40+2",
+   "kind": "flash",
+   "color": "#FFE0D0",
+   "o": 0.7
+  },
+  {
+   "at": "S40+2",
+   "kind": "shake",
+   "len": 8,
+   "amp": 7
+  }
+ ],
+ "sound": {
+  "clips": {
+   "page": [
+    "an old book page turning, paper rustle",
+    1.0
+   ],
+   "heart": [
+    "a slow deep heartbeat, two beats",
+    1.5
+   ],
+   "stamp": [
+    "a heavy rubber stamp slamming on paper",
+    0.6
+   ],
+   "steps": [
+    "slow footsteps on wet grass and gravel at night",
+    2.5
+   ],
+   "night": [
+    "a quiet rural night in the woods, crickets, distant owl, no music",
+    8.0
+   ],
+   "shovel": [
+    "a shovel digging into dirt, two strokes",
+    1.5
+   ],
+   "gasp": [
+    "a man gasping in shock, short",
+    0.8
+   ],
+   "fire": [
+    "a small peat fire crackling in a stone hearth, calm",
+    3.0
+   ],
+   "knock": [
+    "three slow knocks on a heavy wooden door",
+    1.5
+   ],
+   "door": [
+    "a heavy wooden door bursting open in a winter storm, wind rushing in",
+    1.5
+   ],
+   "scratch": [
+    "sharp claws scraping slowly down frosted glass",
+    1.5
+   ],
+   "growl": [
+    "a deep monstrous goat demon growl, low and guttural",
+    2.0
+   ],
+   "thunder": [
+    "a huge close thunder crack and long rolling thunder, heavy rain",
+    4.0
+   ],
+   "rain": [
+    "heavy rain and wind against an old stone church, distant thunder, no music",
+    10.0
+   ],
+   "bell": [
+    "a single old church bell tolling, distant, reverb",
+    3.0
+   ],
+   "gallop": [
+    "a huge heavy dog running fast on stone floor, claws clicking, panting",
+    2.0
+   ],
+   "snarl": [
+    "a huge black dog snarling and growling, deep and vicious, close",
+    1.8
+   ],
+   "howl": [
+    "a single huge dog howling in the distance at night, eerie, reverb",
+    3.0
+   ],
+   "gong": [
+    "a deep ominous low boom with a dark reverb tail",
+    2.5
+   ],
+   "crash": [
+    "a stone church steeple crashing through a wooden roof, falling rubble, beams breaking",
+    3.0
+   ],
+   "sizzle": [
+    "wood burning and sizzling as a hot iron sears it, crackle",
+    1.8
+   ],
+   "zap": [
+    "a crackling electric ball lightning buzz and hum",
+    2.5
+   ],
+   "birds": [
+    "morning birds singing in a quiet English town, light traffic distant",
+    4.0
+   ],
+   "creak": [
+    "an old town sign creaking in the wind, metal hinges",
+    1.5
+   ],
+   "paws": [
+    "heavy dog paw steps on wet mud slowly approaching",
+    2.0
+   ],
+   "score": [
+    "dark English folk horror score: a slow mournful hurdy-gurdy and fiddle drone, a tolling church bell, low choir, distant thunder, frame drum heartbeat, rising dread, cinematic",
+    112,
+    "music"
+   ],
+   "tr_whoosh": [
+    "a fast airy cinematic whoosh, a short swoosh transition",
+    0.8
+   ],
+   "tr_zoom": [
+    "a fast zoom-in whoosh rising in pitch, a cinematic swoosh transition, short",
+    1.0
+   ],
+   "tr_flash": [
+    "a bright camera flash pop with a shimmering reverse whoosh, a cinematic transition hit, short",
+    1.2
+   ],
+   "tr_whip": [
+    "a very quick whip pan swish, short",
+    0.5
+   ],
+   "tr_ghost": [
+    "a soft breathy reverse whoosh, gentle and airy, short",
+    1.0
+   ],
+   "tr_riser": [
+    "a short tense whoosh riser swelling up, cinematic, short",
+    1.4
+   ],
+   "tr_impact": [
+    "a deep punchy cinematic boom impact hit for a title, short",
+    1.2
+   ],
+   "tr_tick": [
+    "a fast mechanical counter ticking up, short",
+    1.2
+   ],
+   "tr_cut": [
+    "a very short punchy swish pop for a hard cut, cartoon, crisp",
+    0.6
+   ],
+   "tr_hit": [
+    "a short punchy cartoon impact thump with a tiny whoosh, crisp, for a key word",
+    0.6
+   ],
+   "tr_push": [
+    "a soft low cinematic air swell, a slow camera push-in whoosh, gentle, short",
+    1.2
+   ],
+   "tr_pan": [
+    "a soft quick sideways air swish, a camera pan, short",
+    0.7
+   ],
+   "tr_thunder": [
+    "a huge close thunder crack with a long rolling thunder rumble, cinematic storm",
+    6.0
+   ]
+  },
+  "music": [
+   {
+    "clip": "score",
+    "from": "f:0",
+    "fade_in": 0.5,
+    "fade_out": 2.0
+   }
+  ],
+  "levels": {
+   "sfx_lu": -13.5,
+   "music_lu": -18
+  },
+  "events": [
+   [
+    "S1",
+    "tr_thunder",
+    0.4
+   ],
+   [
+    "S1+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S2",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S2+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S3",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S3+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S4",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S4+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S5",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S5+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S6",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S6+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S7",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S7+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S8",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "S8+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S9",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S10",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S10+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S11",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S11+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S12",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S12+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S13",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S13+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S14",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S14+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S15",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S15+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S16",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "S16+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S17",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S17+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S18",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S18+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S19",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S20",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S20+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S21",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S21+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S22",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S22+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S23",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S23+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S24",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S24+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S25",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S25+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S26",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S26+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S27",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S27+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S28",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S28+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S29",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S30",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "S30+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S31",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S31+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S32",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S32+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S33",
+    "tr_whip",
+    0.352,
+    "peak"
+   ],
+   [
+    "S33+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S34",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S34+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S35",
+    "tr_ghost",
+    0.256,
+    "peak"
+   ],
+   [
+    "S35+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S36",
+    "tr_flash",
+    0.3,
+    "peak"
+   ],
+   [
+    "S36+5",
+    "tr_pan",
+    0.224
+   ],
+   [
+    "S37",
+    "tr_zoom",
+    0.416,
+    "peak"
+   ],
+   [
+    "S37+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S38",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S38+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S39",
+    "tr_whip",
+    0.25,
+    "peak"
+   ],
+   [
+    "S40",
+    "tr_whoosh",
+    0.352,
+    "peak"
+   ],
+   [
+    "S40+4",
+    "tr_riser",
+    0.208
+   ],
+   [
+    "S41",
+    "tr_cut",
+    0.256,
+    "peak"
+   ],
+   [
+    "S41+5",
+    "tr_push",
+    0.192
+   ],
+   [
+    "S5+6",
+    "tr_impact",
+    0.26,
+    "onset"
+   ],
+   [
+    "S27+4",
+    "tr_impact",
+    0.36,
+    "onset"
+   ],
+   [
+    "S35+20",
+    "tr_impact",
+    0.2,
+    "onset"
+   ],
+   [
+    "S1",
+    "gallop",
+    0.25
+   ],
+   [
+    "S1",
+    "snarl",
+    0.14
+   ],
+   [
+    "S1",
+    "rain",
+    0.15
+   ],
+   [
+    "S2",
+    "bell",
+    0.2
+   ],
+   [
+    "S3",
+    "door",
+    0.3
+   ],
+   [
+    "S3+4",
+    "thunder",
+    0.25
+   ],
+   [
+    "S4",
+    "gallop",
+    0.3
+   ],
+   [
+    "S5",
+    "snarl",
+    0.18
+   ],
+   [
+    "S6",
+    "gasp",
+    0.25
+   ],
+   [
+    "S6+20",
+    "gallop",
+    0.22
+   ],
+   [
+    "S7",
+    "heart",
+    0.3
+   ],
+   [
+    "S8",
+    "howl",
+    0.28
+   ],
+   [
+    "S8+30",
+    "thunder",
+    0.18
+   ],
+   [
+    "S9",
+    "page",
+    0.22
+   ],
+   [
+    "S10",
+    "fire",
+    0.25
+   ],
+   [
+    "S11",
+    "growl",
+    0.22
+   ],
+   [
+    "S12",
+    "gong",
+    0.25
+   ],
+   [
+    "S13",
+    "page",
+    0.22
+   ],
+   [
+    "S14",
+    "night",
+    0.2
+   ],
+   [
+    "S14",
+    "steps",
+    0.2
+   ],
+   [
+    "S14+60",
+    "growl",
+    0.15
+   ],
+   [
+    "S15",
+    "bell",
+    0.2
+   ],
+   [
+    "S16",
+    "rain",
+    0.16
+   ],
+   [
+    "S17",
+    "thunder",
+    0.18
+   ],
+   [
+    "S18",
+    "thunder",
+    0.35
+   ],
+   [
+    "S19",
+    "snarl",
+    0.15
+   ],
+   [
+    "S20",
+    "heart",
+    0.25
+   ],
+   [
+    "S21",
+    "page",
+    0.22
+   ],
+   [
+    "S22",
+    "gallop",
+    0.2
+   ],
+   [
+    "S23",
+    "rain",
+    0.18
+   ],
+   [
+    "S24",
+    "gallop",
+    0.3
+   ],
+   [
+    "S24",
+    "gasp",
+    0.22
+   ],
+   [
+    "S25",
+    "crash",
+    0.32
+   ],
+   [
+    "S26",
+    "gallop",
+    0.28
+   ],
+   [
+    "S27",
+    "sizzle",
+    0.22
+   ],
+   [
+    "S28",
+    "birds",
+    0.2
+   ],
+   [
+    "S29",
+    "scratch",
+    0.2
+   ],
+   [
+    "S30",
+    "gong",
+    0.22
+   ],
+   [
+    "S31",
+    "zap",
+    0.28
+   ],
+   [
+    "S32",
+    "shovel",
+    0.3
+   ],
+   [
+    "S33",
+    "gong",
+    0.2
+   ],
+   [
+    "S34",
+    "birds",
+    0.18
+   ],
+   [
+    "S35",
+    "growl",
+    0.1
+   ],
+   [
+    "S36",
+    "birds",
+    0.2
+   ],
+   [
+    "S37",
+    "creak",
+    0.25
+   ],
+   [
+    "S38",
+    "night",
+    0.2
+   ],
+   [
+    "S38",
+    "steps",
+    0.22
+   ],
+   [
+    "S39",
+    "paws",
+    0.2
+   ],
+   [
+    "S40",
+    "snarl",
+    0.32
+   ],
+   [
+    "S41",
+    "howl",
+    0.25
+   ]
+  ]
+ }
+}

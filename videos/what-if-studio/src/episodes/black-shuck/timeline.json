@@ -1,0 +1,864 @@
+{
+ "slug": "black-shuck",
+ "title": "BLACK SHUCK",
+ "fps": 30,
+ "total": 3305,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 94.0,
+   "t0": 0,
+   "t1": 94.0,
+   "line": "August, fifteen seventy seven. A",
+   "cam": "dive"
+  },
+  {
+   "shot": "S2",
+   "a": 94.0,
+   "b": 174.0,
+   "t0": 0,
+   "t1": 80.0,
+   "line": "church full of people is praying, when the",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S3",
+   "a": 174.0,
+   "b": 237.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "doors burst open, and a",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S4",
+   "a": 237.0,
+   "b": 334.0,
+   "t0": 0,
+   "t1": 97.0,
+   "line": "giant black dog runs down the aisle.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S5",
+   "a": 334.0,
+   "b": 418.0,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "Its eyes burn like fire.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "S6",
+   "a": 418.0,
+   "b": 508.0,
+   "t0": 0,
+   "t1": 90.0,
+   "line": "It runs between two men on their knees.",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S7",
+   "a": 508.0,
+   "b": 577.0,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "And both of them drop dead.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S8",
+   "a": 577.0,
+   "b": 647.0,
+   "t0": 0,
+   "t1": 70.0,
+   "line": "This is Black Shuck.",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S9",
+   "a": 647.0,
+   "b": 737.0,
+   "t0": 0,
+   "t1": 90.0,
+   "line": "For centuries, people in the east of England",
+   "cam": "static",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S10",
+   "a": 737.0,
+   "b": 795.0,
+   "t0": 0,
+   "t1": 58.0,
+   "line": "told stories about him. A",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S11",
+   "a": 795.0,
+   "b": 878.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "black dog as big as a calf, with",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S12",
+   "a": 878.0,
+   "b": 966.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "burning eyes the size of saucers.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S13",
+   "a": 966.0,
+   "b": 1090.0,
+   "t0": 0,
+   "t1": 124.0,
+   "line": "His name may come from an old English word for demon.",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S14",
+   "a": 1090.0,
+   "b": 1221.0,
+   "t0": 0,
+   "t1": 131.0,
+   "line": "They said if you see him on a lonely road at night, you will be",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S15",
+   "a": 1221.0,
+   "b": 1273.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "dead within a year.",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "S16",
+   "a": 1273.0,
+   "b": 1363.0,
+   "t0": 0,
+   "t1": 90.0,
+   "line": "That Sunday, in the town of Bungay, a",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S17",
+   "a": 1363.0,
+   "b": 1459.0,
+   "t0": 0,
+   "t1": 96.0,
+   "line": "storm turned the morning as dark as night.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S18",
+   "a": 1459.0,
+   "b": 1524.0,
+   "t0": 0,
+   "t1": 65.0,
+   "line": "Thunder shook the church.",
+   "cam": "pull",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S19",
+   "a": 1524.0,
+   "b": 1597.0,
+   "t0": 0,
+   "t1": 73.0,
+   "line": "And then came the dog.",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "S20",
+   "a": 1597.0,
+   "b": 1699.0,
+   "t0": 0,
+   "t1": 102.0,
+   "line": "One man survived. But he was shrivelled up like",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S21",
+   "a": 1699.0,
+   "b": 1753.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "leather in a fire. The",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S22",
+   "a": 1753.0,
+   "b": 1828.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "same morning, twelve miles away in",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "S23",
+   "a": 1828.0,
+   "b": 1909.0,
+   "t0": 0,
+   "t1": 81.0,
+   "line": "Blythburgh, he struck again. He",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "a": 1909.0,
+   "b": 1980.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "killed a man and a boy. The",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S25",
+   "a": 1980.0,
+   "b": 2047.0,
+   "t0": 0,
+   "t1": 67.0,
+   "line": "steeple crashed through the roof.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S26",
+   "a": 2047.0,
+   "b": 2112.0,
+   "t0": 0,
+   "t1": 65.0,
+   "line": "And on his way out, he left black",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "a": 2112.0,
+   "b": 2184.0,
+   "t0": 0,
+   "t1": 72.0,
+   "line": "scorch marks on the church door.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S28",
+   "a": 2184.0,
+   "b": 2260.0,
+   "t0": 0,
+   "t1": 76.0,
+   "line": "Those marks are still there. You can",
+   "cam": "pull",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S29",
+   "a": 2260.0,
+   "b": 2305.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "touch them today.",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "S30",
+   "a": 2305.0,
+   "b": 2394.0,
+   "t0": 0,
+   "t1": 89.0,
+   "line": "So what really happened? Many think it was",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S31",
+   "a": 2394.0,
+   "b": 2478.0,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "lightning, rolling through the churches.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S32",
+   "a": 2478.0,
+   "b": 2578.0,
+   "t0": 0,
+   "t1": 100.0,
+   "line": "But in twenty fourteen, archaeologists dug up the",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S33",
+   "a": 2578.0,
+   "b": 2656.0,
+   "t0": 0,
+   "t1": 78.0,
+   "line": "bones of a huge dog near an old",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S34",
+   "a": 2656.0,
+   "b": 2700.0,
+   "t0": 0,
+   "t1": 44.0,
+   "line": "abbey nearby.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S35",
+   "a": 2700.0,
+   "b": 2842.0,
+   "t0": 0,
+   "t1": 142.0,
+   "line": "Reports said it would have stood seven feet tall on its back legs.",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S36",
+   "a": 2842.0,
+   "b": 2923.0,
+   "t0": 0,
+   "t1": 81.0,
+   "line": "Today, Bungay puts him on its town",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S37",
+   "a": 2923.0,
+   "b": 3003.0,
+   "t0": 0,
+   "t1": 80.0,
+   "line": "sign, with a bolt of lightning.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S38",
+   "a": 3003.0,
+   "b": 3111.0,
+   "t0": 0,
+   "t1": 108.0,
+   "line": "So if you ever walk home alone at night, and hear",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S39",
+   "a": 3111.0,
+   "b": 3154.0,
+   "t0": 0,
+   "t1": 43.0,
+   "line": "paws behind you,",
+   "cam": "static",
+   "tr": "whip"
+  },
+  {
+   "shot": "S40",
+   "a": 3154.0,
+   "b": 3199.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "don't look back.",
+   "cam": "dive",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S41",
+   "a": 3199.0,
+   "b": 3305,
+   "t0": 0,
+   "t1": 106.0,
+   "line": "Follow for part eight.",
+   "cam": "pull",
+   "tr": "cut"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 94.0,
+   "first": 0,
+   "line": "August, fifteen seventy seven. A",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 80.0,
+   "first": 94.0,
+   "line": "church full of people is praying, when the",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 174.0,
+   "line": "doors burst open, and a",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 97.0,
+   "first": 237.0,
+   "line": "giant black dog runs down the aisle.",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 334.0,
+   "line": "Its eyes burn like fire.",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 90.0,
+   "first": 418.0,
+   "line": "It runs between two men on their knees.",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 508.0,
+   "line": "And both of them drop dead.",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 70.0,
+   "first": 577.0,
+   "line": "This is Black Shuck.",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 90.0,
+   "first": 647.0,
+   "line": "For centuries, people in the east of England",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 58.0,
+   "first": 737.0,
+   "line": "told stories about him. A",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 795.0,
+   "line": "black dog as big as a calf, with",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 878.0,
+   "line": "burning eyes the size of saucers.",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 124.0,
+   "first": 966.0,
+   "line": "His name may come from an old English word for demon.",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 131.0,
+   "first": 1090.0,
+   "line": "They said if you see him on a lonely road at night, you will be",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 1221.0,
+   "line": "dead within a year.",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 90.0,
+   "first": 1273.0,
+   "line": "That Sunday, in the town of Bungay, a",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 96.0,
+   "first": 1363.0,
+   "line": "storm turned the morning as dark as night.",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 65.0,
+   "first": 1459.0,
+   "line": "Thunder shook the church.",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 73.0,
+   "first": 1524.0,
+   "line": "And then came the dog.",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 102.0,
+   "first": 1597.0,
+   "line": "One man survived. But he was shrivelled up like",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 1699.0,
+   "line": "leather in a fire. The",
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 1753.0,
+   "line": "same morning, twelve miles away in",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 81.0,
+   "first": 1828.0,
+   "line": "Blythburgh, he struck again. He",
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 1909.0,
+   "line": "killed a man and a boy. The",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 67.0,
+   "first": 1980.0,
+   "line": "steeple crashed through the roof.",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 65.0,
+   "first": 2047.0,
+   "line": "And on his way out, he left black",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 72.0,
+   "first": 2112.0,
+   "line": "scorch marks on the church door.",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 76.0,
+   "first": 2184.0,
+   "line": "Those marks are still there. You can",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 2260.0,
+   "line": "touch them today.",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 89.0,
+   "first": 2305.0,
+   "line": "So what really happened? Many think it was",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 2394.0,
+   "line": "lightning, rolling through the churches.",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 100.0,
+   "first": 2478.0,
+   "line": "But in twenty fourteen, archaeologists dug up the",
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 78.0,
+   "first": 2578.0,
+   "line": "bones of a huge dog near an old",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 44.0,
+   "first": 2656.0,
+   "line": "abbey nearby.",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 142.0,
+   "first": 2700.0,
+   "line": "Reports said it would have stood seven feet tall on its back legs.",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 81.0,
+   "first": 2842.0,
+   "line": "Today, Bungay puts him on its town",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 80.0,
+   "first": 2923.0,
+   "line": "sign, with a bolt of lightning.",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 108.0,
+   "first": 3003.0,
+   "line": "So if you ever walk home alone at night, and hear",
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 43.0,
+   "first": 3111.0,
+   "line": "paws behind you,",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 3154.0,
+   "line": "don't look back.",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 106.0,
+   "first": 3199.0,
+   "line": "Follow for part eight.",
+   "note": "S41"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#E0ECFF",
+   "o": 0.8,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 7,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 8,
+   "amp": 6,
+   "f": 182.0
+  },
+  {
+   "kind": "bloom",
+   "f": 340.0
+  },
+  {
+   "kind": "shake",
+   "len": 6,
+   "amp": 5,
+   "f": 512.0
+  },
+  {
+   "kind": "flash",
+   "color": "#E0ECFF",
+   "o": 0.8,
+   "f": 1461.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 8,
+   "f": 1461.0
+  },
+  {
+   "kind": "shake",
+   "len": 14,
+   "amp": 9,
+   "f": 1990.0
+  },
+  {
+   "kind": "bloom",
+   "f": 2116.0
+  },
+  {
+   "kind": "bloom",
+   "f": 2720.0
+  },
+  {
+   "kind": "flash",
+   "color": "#FFE0D0",
+   "o": 0.7,
+   "f": 3156.0
+  },
+  {
+   "kind": "shake",
+   "len": 8,
+   "amp": 7,
+   "f": 3156.0
+  }
+ ],
+ "audio": {
+  "voice": "black-shuck/voice.wav",
+  "sfx": "black-shuck/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1691,
+  "music": "black-shuck/music.wav",
+  "musicVol": 0.0857
+ }
+}
