@@ -1,0 +1,861 @@
+{
+ "slug": "mothman",
+ "title": "MOTHMAN",
+ "fps": 30,
+ "total": 2968,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 87.0,
+   "t0": 0,
+   "t1": 87.0,
+   "line": "November, nineteen sixty six.",
+   "cam": "dive"
+  },
+  {
+   "shot": "S2",
+   "a": 87.0,
+   "b": 179.0,
+   "t0": 0,
+   "t1": 92.0,
+   "line": "Two young couples are driving at midnight, when",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S3",
+   "a": 179.0,
+   "b": 295.0,
+   "t0": 0,
+   "t1": 116.0,
+   "line": "something seven feet tall steps into their headlights.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S4",
+   "a": 295.0,
+   "b": 341.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "It has wings.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S5",
+   "a": 341.0,
+   "b": 427.0,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "And two glowing red eyes.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "S6",
+   "a": 427.0,
+   "b": 465.0,
+   "t0": 0,
+   "t1": 38.0,
+   "line": "They floor it.",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S7",
+   "a": 465.0,
+   "b": 526.0,
+   "t0": 0,
+   "t1": 61.0,
+   "line": "Over a hundred miles an hour.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S8",
+   "a": 526.0,
+   "b": 594.0,
+   "t0": 0,
+   "t1": 68.0,
+   "line": "And it keeps up with the car.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S9",
+   "a": 594.0,
+   "b": 666.0,
+   "t0": 0,
+   "t1": 72.0,
+   "line": "This is the Mothman.",
+   "cam": "rise",
+   "tr": "flash"
+  },
+  {
+   "shot": "S10",
+   "a": 666.0,
+   "b": 740.0,
+   "t0": 0,
+   "t1": 74.0,
+   "line": "Point Pleasant, West Virginia. The",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S11",
+   "a": 740.0,
+   "b": 803.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "couples were parked near an old army",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S12",
+   "a": 803.0,
+   "b": 889.0,
+   "t0": 0,
+   "t1": 86.0,
+   "line": "explosives plant from World War Two.",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S13",
+   "a": 889.0,
+   "b": 941.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "Bunkers in the woods.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "a": 941.0,
+   "b": 1003.0,
+   "t0": 0,
+   "t1": 62.0,
+   "line": "Empty and silent. The",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S15",
+   "a": 1003.0,
+   "b": 1087.0,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "next morning they went straight to the sheriff.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S16",
+   "a": 1087.0,
+   "b": 1150.0,
+   "t0": 0,
+   "t1": 63.0,
+   "line": "And they weren't the only ones.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "a": 1150.0,
+   "b": 1260.0,
+   "t0": 0,
+   "t1": 110.0,
+   "line": "Days earlier, gravediggers saw a man with wings",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "S18",
+   "a": 1260.0,
+   "b": 1316.0,
+   "t0": 0,
+   "t1": 56.0,
+   "line": "rise out of the trees.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S19",
+   "a": 1316.0,
+   "b": 1425.0,
+   "t0": 0,
+   "t1": 109.0,
+   "line": "Over the next year, dozens of people reported it. A",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S20",
+   "a": 1425.0,
+   "b": 1461.0,
+   "t0": 0,
+   "t1": 36.0,
+   "line": "firefighter. A",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S21",
+   "a": 1461.0,
+   "b": 1485.0,
+   "t0": 0,
+   "t1": 24.0,
+   "line": "pilot.",
+   "cam": "panR",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S22",
+   "a": 1485.0,
+   "b": 1537.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "Whole families. A",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S23",
+   "a": 1537.0,
+   "b": 1621.0,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "newspaper named it Mothman, after a",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "a": 1621.0,
+   "b": 1709.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "villain from the Batman show on TV. A",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S25",
+   "a": 1709.0,
+   "b": 1763.0,
+   "t0": 0,
+   "t1": 54.0,
+   "line": "biologist said it was just a",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S26",
+   "a": 1763.0,
+   "b": 1906.0,
+   "t0": 0,
+   "t1": 143.0,
+   "line": "sandhill crane, a big bird, lost far from home.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "a": 1906.0,
+   "b": 1953.0,
+   "t0": 0,
+   "t1": 47.0,
+   "line": "Nobody believed him.",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S28",
+   "a": 1953.0,
+   "b": 2070.0,
+   "t0": 0,
+   "t1": 117.0,
+   "line": "Then, December fifteenth, nineteen sixty seven.",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S29",
+   "a": 2070.0,
+   "b": 2164.0,
+   "t0": 0,
+   "t1": 94.0,
+   "line": "Rush hour. The Silver Bridge over the Ohio River",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S30",
+   "a": 2164.0,
+   "b": 2199.0,
+   "t0": 0,
+   "t1": 35.0,
+   "line": "collapses.",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "S31",
+   "a": 2199.0,
+   "b": 2275.0,
+   "t0": 0,
+   "t1": 76.0,
+   "line": "Forty six people die. And",
+   "cam": "rise",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S32",
+   "a": 2275.0,
+   "b": 2359.0,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "after that night, the sightings stopped.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S33",
+   "a": 2359.0,
+   "b": 2409.0,
+   "t0": 0,
+   "t1": 50.0,
+   "line": "So was he the cause?",
+   "cam": "dive",
+   "tr": "flash"
+  },
+  {
+   "shot": "S34",
+   "a": 2409.0,
+   "b": 2455.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "Or a warning?",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S35",
+   "a": 2455.0,
+   "b": 2539.0,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "Today, Point Pleasant has a shiny metal",
+   "cam": "panR",
+   "tr": "flash"
+  },
+  {
+   "shot": "S36",
+   "a": 2539.0,
+   "b": 2575.0,
+   "t0": 0,
+   "t1": 36.0,
+   "line": "statue of him, a",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S37",
+   "a": 2575.0,
+   "b": 2613.0,
+   "t0": 0,
+   "t1": 38.0,
+   "line": "museum, and a",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S38",
+   "a": 2613.0,
+   "b": 2677.0,
+   "t0": 0,
+   "t1": 64.0,
+   "line": "festival every September.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S39",
+   "a": 2677.0,
+   "b": 2772.0,
+   "t0": 0,
+   "t1": 95.0,
+   "line": "If you see red eyes on a dark road tonight,",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "S40",
+   "a": 2772.0,
+   "b": 2825.0,
+   "t0": 0,
+   "t1": 53.0,
+   "line": "don't wait to find out.",
+   "cam": "panR",
+   "tr": "whip"
+  },
+  {
+   "shot": "S41",
+   "a": 2825.0,
+   "b": 2880.0,
+   "t0": 0,
+   "t1": 55.0,
+   "line": "Follow for part seven.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S42",
+   "a": 2880.0,
+   "b": 2968,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "Drive safe.",
+   "cam": "push",
+   "tr": "cut"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 87.0,
+   "first": 0,
+   "line": "November, nineteen sixty six.",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 92.0,
+   "first": 87.0,
+   "line": "Two young couples are driving at midnight, when",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 116.0,
+   "first": 179.0,
+   "line": "something seven feet tall steps into their headlights.",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 295.0,
+   "line": "It has wings.",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 341.0,
+   "line": "And two glowing red eyes.",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 38.0,
+   "first": 427.0,
+   "line": "They floor it.",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 61.0,
+   "first": 465.0,
+   "line": "Over a hundred miles an hour.",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 68.0,
+   "first": 526.0,
+   "line": "And it keeps up with the car.",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 72.0,
+   "first": 594.0,
+   "line": "This is the Mothman.",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 74.0,
+   "first": 666.0,
+   "line": "Point Pleasant, West Virginia. The",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 740.0,
+   "line": "couples were parked near an old army",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 86.0,
+   "first": 803.0,
+   "line": "explosives plant from World War Two.",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 889.0,
+   "line": "Bunkers in the woods.",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 62.0,
+   "first": 941.0,
+   "line": "Empty and silent. The",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 1003.0,
+   "line": "next morning they went straight to the sheriff.",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 63.0,
+   "first": 1087.0,
+   "line": "And they weren't the only ones.",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 110.0,
+   "first": 1150.0,
+   "line": "Days earlier, gravediggers saw a man with wings",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 56.0,
+   "first": 1260.0,
+   "line": "rise out of the trees.",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 109.0,
+   "first": 1316.0,
+   "line": "Over the next year, dozens of people reported it. A",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 36.0,
+   "first": 1425.0,
+   "line": "firefighter. A",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 24.0,
+   "first": 1461.0,
+   "line": "pilot.",
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 1485.0,
+   "line": "Whole families. A",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 1537.0,
+   "line": "newspaper named it Mothman, after a",
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 1621.0,
+   "line": "villain from the Batman show on TV. A",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 54.0,
+   "first": 1709.0,
+   "line": "biologist said it was just a",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 143.0,
+   "first": 1763.0,
+   "line": "sandhill crane, a big bird, lost far from home.",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 47.0,
+   "first": 1906.0,
+   "line": "Nobody believed him.",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 117.0,
+   "first": 1953.0,
+   "line": "Then, December fifteenth, nineteen sixty seven.",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 94.0,
+   "first": 2070.0,
+   "line": "Rush hour. The Silver Bridge over the Ohio River",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 35.0,
+   "first": 2164.0,
+   "line": "collapses.",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 76.0,
+   "first": 2199.0,
+   "line": "Forty six people die. And",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 2275.0,
+   "line": "after that night, the sightings stopped.",
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 50.0,
+   "first": 2359.0,
+   "line": "So was he the cause?",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 2409.0,
+   "line": "Or a warning?",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 2455.0,
+   "line": "Today, Point Pleasant has a shiny metal",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 36.0,
+   "first": 2539.0,
+   "line": "statue of him, a",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 38.0,
+   "first": 2575.0,
+   "line": "museum, and a",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 64.0,
+   "first": 2613.0,
+   "line": "festival every September.",
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 95.0,
+   "first": 2677.0,
+   "line": "If you see red eyes on a dark road tonight,",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 53.0,
+   "first": 2772.0,
+   "line": "don't wait to find out.",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 55.0,
+   "first": 2825.0,
+   "line": "Follow for part seven.",
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 2880.0,
+   "line": "Drive safe.",
+   "note": "S42"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#FFE0E0",
+   "o": 0.8,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 7,
+   "f": 1
+  },
+  {
+   "kind": "bloom",
+   "f": 349.0
+  },
+  {
+   "kind": "shake",
+   "len": 8,
+   "amp": 6,
+   "f": 435.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 5,
+   "f": 528.0
+  },
+  {
+   "kind": "shake",
+   "len": 16,
+   "amp": 8,
+   "f": 2174.0
+  },
+  {
+   "kind": "bloom",
+   "f": 2361.0
+  },
+  {
+   "kind": "shake",
+   "len": 6,
+   "amp": 4,
+   "f": 2689.0
+  }
+ ],
+ "audio": {
+  "voice": "mothman/voice.wav",
+  "sfx": "mothman/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1671,
+  "music": "mothman/music.wav",
+  "musicVol": 0.1197
+ }
+}
