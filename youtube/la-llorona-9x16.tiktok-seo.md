@@ -5,7 +5,7 @@ If you hear a woman crying by the river at night… don't go looking for her. �
 The real legend of La Llorona, the Weeping Woman of Mexico, from an Aztec omen to the ghost parents still warn their kids about.
 Would you answer if you heard her? 👇
 
-#lallorona #mexicanfolklore #folklore #ghoststory #legend #darkfolklore #mythology #creepystories #storytime #fyp
+#lallorona #mexicanfolklore #folklore #ghoststory #scarystories
 
 ## On-screen cover text (pick one)
 - DON'T LOOK FOR HER
@@ -14,11 +14,9 @@ Would you answer if you heard her? 👇
 
 Cover frame: 0:00 (the white ghost in the river mist under "DON'T LOOK FOR HER"), or 1:17 ("¡AY, MIS HIJOS!").
 
-## Hashtags (the first 3 carry the most weight)
-Core (always): #lallorona #mexicanfolklore #folklore
-Niche: #ghoststory #latinofolklore #aztec #urbanlegend #darkfolklore
-Reach: #scarystories #storytime #fyp
-Use 8-10 total; mix 3 core + 3 niche + 2-3 reach.
+## Hashtags (max 5: TikTok's limit)
+#lallorona #mexicanfolklore #folklore #ghoststory #scarystories
+The first 3 carry the most weight: the name, the region or type, and #folklore. Swap the last one for a seasonal tag when it fits (e.g. #halloween).
 
 ## Keywords to say/show (TikTok search reads captions, on-screen text and speech)
 la llorona, weeping woman, la llorona legend, mexican ghost, ay mis hijos, cihuacoatl, aztec omen, river ghost

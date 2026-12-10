@@ -5,7 +5,7 @@ On the night of December 5th, a monster walks the Alps hunting bad kids. 🔔⛓
 The real legend of Krampus: Saint Nicholas's dark partner, the birch sticks, the basket on his back, and the ban that didn't work.
 Demon or the oldest trick to make kids behave? 👇
 
-#krampus #krampusnacht #folklore #christmaslegend #alpinefolklore #darkfolklore #austria #christmashorror #scarystories #fyp
+#krampus #krampusnacht #folklore #christmashorror #scarystories
 
 ## On-screen cover text (pick one)
 - HE HUNTS BAD KIDS
@@ -14,11 +14,9 @@ Demon or the oldest trick to make kids behave? 👇
 
 Cover: `youtube/krampus-tiktok-cover.jpg` (the hook frame: Krampus under the street lamp, "HE HUNTS BAD KIDS").
 
-## Hashtags (the first 3 carry the most weight)
-Core (always): #krampus #krampusnacht #folklore
-Niche: #christmaslegend #alpinefolklore #austria #christmashorror #darkfolklore
-Reach: #scarystories #storytime #fyp
-Use 8-10 total; mix 3 core + 3 niche + 2-3 reach.
+## Hashtags (max 5: TikTok's limit)
+#krampus #krampusnacht #folklore #christmashorror #scarystories
+The first 3 carry the most weight: the name, the region or type, and #folklore. Swap the last one for a seasonal tag when it fits (e.g. #halloween).
 
 ## Keywords to say/show (TikTok search reads captions, on-screen text and speech)
 krampus, krampusnacht, krampus legend, krampus run, krampuslauf, saint nicholas, gruss vom krampus, christmas demon, krampus history, alpine legend

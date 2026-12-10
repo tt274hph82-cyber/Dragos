@@ -5,7 +5,7 @@ January 1909. A whole state woke up to hoof prints on the rooftops. Schools clos
 The real legend of the Jersey Devil: Mother Leeds' 13th child, the week a thousand people saw it, the $10,000 reward, and the painted kangaroo.
 Demon, crane or the oldest insult in New Jersey? 👇
 
-#jerseydevil #folklore #cryptid #newjersey #pinebarrens #darkfolklore #cryptids #truehistory #scarystories #fyp
+#jerseydevil #folklore #cryptid #pinebarrens #scarystories
 
 ## On-screen cover text (pick one)
 - HOOF PRINTS ON THE ROOFS
@@ -14,11 +14,9 @@ Demon, crane or the oldest insult in New Jersey? 👇
 
 Cover: `youtube/jersey-devil-tiktok-cover.jpg` (the hook frame: hoof prints on a snowy roof under the moon, "HOOF PRINTS ON THE ROOFS").
 
-## Hashtags (the first 3 carry the most weight)
-Core (always): #jerseydevil #folklore #cryptid
-Niche: #newjersey #pinebarrens #cryptids #darkfolklore
-Reach: #scarystories #truehistory #fyp
-Use 8-10 in total: 3 core, 3 niche and 2-3 reach.
+## Hashtags (max 5: TikTok's limit)
+#jerseydevil #folklore #cryptid #pinebarrens #scarystories
+The first 3 carry the most weight: the name, the region or type, and #folklore. Swap the last one for a seasonal tag when it fits (e.g. #halloween).
 
 ## Keywords to say or show (TikTok search reads captions, on-screen text and speech)
 jersey devil, leeds devil, mother leeds, pine barrens, 13th child, 1909 sightings, hoof prints in snow, new jersey legend, cryptid, kangaroo hoax, jersey devil sighting

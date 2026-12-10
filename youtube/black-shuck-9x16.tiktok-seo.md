@@ -5,7 +5,7 @@ August 1577. A giant black dog burst into a church during a storm, and two men d
 The real legend of Black Shuck: the Bungay storm, the scorch marks still on the Blythburgh church door, and the huge dog skeleton dug up in 2014.
 Demon dog or ball lightning? 👇
 
-#blackshuck #folklore #hellhound #englishfolklore #darkfolklore #suffolk #ghoststories #truehistory #scarystories #fyp
+#blackshuck #folklore #hellhound #englishfolklore #scarystories
 
 ## On-screen cover text (pick one)
 - A DEMON DOG IN CHURCH
@@ -14,11 +14,9 @@ Demon dog or ball lightning? 👇
 
 Cover: `youtube/black-shuck-tiktok-cover.jpg` (the hook frame: the dog in the church aisle, "A DEMON DOG IN CHURCH").
 
-## Hashtags (the first 3 carry the most weight)
-Core (always): #blackshuck #folklore #hellhound
-Niche: #englishfolklore #suffolk #darkfolklore #blackdog
-Reach: #scarystories #truehistory #fyp
-Use 8-10 total: 3 core, 3 niche and 2-3 reach.
+## Hashtags (max 5: TikTok's limit)
+#blackshuck #folklore #hellhound #englishfolklore #scarystories
+The first 3 carry the most weight: the name, the region or type, and #folklore. Swap the last one for a seasonal tag when it fits (e.g. #halloween).
 
 ## Keywords to say or show (TikTok search reads captions, on-screen text and speech)
 black shuck, hellhound, black dog legend, demon dog, bungay 1577, blythburgh church, devil's fingerprints, scorch marks, leiston abbey dog skeleton, east anglia legend, ghost dog, ball lightning

@@ -5,7 +5,7 @@ Before Eve, there was Lilith… and she said no. 🖤🕯️
 The real legend of Adam's first wife, the three angels sent to bring her back, and the amulets parents hung over cradles for centuries.
 Demon or the first rebel? 👇
 
-#lilith #mythology #folklore #darkfolklore #ancientlegends #mesopotamia #legend #creepystories #storytime #fyp
+#lilith #mythology #folklore #darkfolklore #scarystories
 
 ## On-screen cover text (pick one)
 - BEFORE EVE
@@ -14,11 +14,9 @@ Demon or the first rebel? 👇
 
 Cover frame: 0:00 (Lilith with open wings before the blood moon, "BEFORE EVE"), or 0:06 ("LILITH" under the red moon).
 
-## Hashtags (the first 3 carry the most weight)
-Core (always): #lilith #mythology #folklore
-Niche: #darkfolklore #ancienthistory #mesopotamia #demonology #legends
-Reach: #scarystories #storytime #fyp
-Use 8-10 total; mix 3 core + 3 niche + 2-3 reach.
+## Hashtags (max 5: TikTok's limit)
+#lilith #mythology #folklore #darkfolklore #scarystories
+The first 3 carry the most weight: the name, the region or type, and #folklore. Swap the last one for a seasonal tag when it fits (e.g. #halloween).
 
 ## Keywords to say/show (TikTok search reads captions, on-screen text and speech)
 lilith, adam's first wife, before eve, lilith legend, alphabet of ben sira, incantation bowls, three angels, mesopotamian demon

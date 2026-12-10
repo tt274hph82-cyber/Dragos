@@ -141,6 +141,7 @@ For story Reels (strange-history storytime, 2-3 min), use the engine's story mod
 
 ## TikTok versions (the user asked to optimise the videos for TikTok, Dec 2026)
 - After `shorts.sh`, run `bash videos/what-if-studio/tiktok.sh <slug>` → `youtube/<slug>-tiktok.mp4` (H.264 High 1080x1920 30 fps, GOP 2 s, VBR max 6 Mbit/s, AAC 192k 48 kHz, true peak ≤ -1 dBTP, faststart; ~80 MB for 2 min, fits GitHub) + `<slug>-tiktok-cover.jpg` (hook frame). Deliver the TikTok file for TikTok and the `-9x16` master for YouTube/Reels.
+- **TikTok SEO: at most 5 hashtags, always** (TikTok's limit; the user asked, Dec 2026). The caption ends with exactly those 5: the subject's name, its region or type, #folklore (or the niche tag), one more niche tag and one reach tag (e.g. #scarystories). Never list extra "reach" or "niche" hashtags beyond the 5.
 - TikTok's UI covers the right rail (x ≥ 950, y 860-1640), the bottom (y ≥ 1560) and the top tabs (y ≤ 150): keep titles, kickers, names and faces out of those zones; check with the red-zone contact sheet (`banchk.sh`-style overlay in the stills step).
 
 ## Other notes

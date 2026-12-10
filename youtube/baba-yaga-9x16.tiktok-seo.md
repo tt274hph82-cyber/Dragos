@@ -5,7 +5,7 @@ She lives in a house that walks on chicken legs… and if it turns to face you, 
 The real legend of Baba Yaga, the bone-legged witch of Slavic folklore, and the girl who walked out alive.
 Would you knock on her door? 👇
 
-#babayaga #slavicfolklore #folklore #mythology #darkfolklore #witch #legend #creepystories #scarystories #fairytale #storytime #fyp
+#babayaga #slavicfolklore #folklore #darkfolklore #scarystories
 
 ## On-screen cover text (pick one)
 - THE HOUSE THAT WALKS
@@ -14,11 +14,9 @@ Would you knock on her door? 👇
 
 Cover frame: 0:00 (the hut on chicken legs under the title), or 0:10 (Baba Yaga in the glowing doorway).
 
-## Hashtags (TikTok allows ~5-8 that matter; the first 3 carry the most weight)
-Core (always): #babayaga #slavicfolklore #folklore
-Niche: #darkfolklore #slavicmythology #witchtok #mythology #legends
-Reach: #scarystories #creepystories #storytime #fyp
-Use 8-10 total; mix 3 core + 3 niche + 2-3 reach.
+## Hashtags (max 5: TikTok's limit)
+#babayaga #slavicfolklore #folklore #darkfolklore #scarystories
+The first 3 carry the most weight: the name, the region or type, and #folklore. Swap the last one for a seasonal tag when it fits (e.g. #halloween).
 
 ## Keywords to say/show (TikTok search reads captions, on-screen text and speech)
 baba yaga, slavic witch, house on chicken legs, vasilisa, slavic folklore, russian fairy tale, scary legend

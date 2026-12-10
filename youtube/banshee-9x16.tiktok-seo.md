@@ -5,7 +5,7 @@ If you hear a woman screaming outside your window at night… someone in your fa
 The real Irish legend of the Banshee, the noblewoman who saw her in 1650, and the silver comb you should never pick up.
 Curse or the family's last friend? 👇
 
-#banshee #irishfolklore #folklore #ghoststory #ireland #celticmythology #darkfolklore #legend #scarystories #fyp
+#banshee #irishfolklore #folklore #ghoststory #scarystories
 
 ## On-screen cover text (pick one)
 - SOMEONE WILL DIE
@@ -14,11 +14,9 @@ Curse or the family's last friend? 👇
 
 Cover: `youtube/banshee-tiktok-cover.jpg` (the hook frame: the banshee screaming at the window under "SOMEONE WILL DIE").
 
-## Hashtags (the first 3 carry the most weight)
-Core (always): #banshee #irishfolklore #folklore
-Niche: #celticmythology #ireland #scottishfolklore #ghoststory #darkfolklore
-Reach: #scarystories #storytime #fyp
-Use 8-10 total; mix 3 core + 3 niche + 2-3 reach.
+## Hashtags (max 5: TikTok's limit)
+#banshee #irishfolklore #folklore #ghoststory #scarystories
+The first 3 carry the most weight: the name, the region or type, and #folklore. Swap the last one for a seasonal tag when it fits (e.g. #halloween).
 
 ## Keywords to say/show (TikTok search reads captions, on-screen text and speech)
 banshee, bean sí, irish banshee, banshee scream, keening, washer at the ford, banshee comb, lady fanshawe, irish ghost
