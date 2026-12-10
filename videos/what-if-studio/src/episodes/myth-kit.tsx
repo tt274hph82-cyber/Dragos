@@ -640,3 +640,153 @@ export const ShuckHead: React.FC<{ x: number; y: number; s?: number; t: number; 
     </g> : null}
   </g>
 );
+
+// ================================================================ JERSEY DEVIL
+// After the 1735 legend and the January 1909 newspaper descriptions: stands upright like a kangaroo on long
+// digitigrade hind legs ending in cloven hooves; a long neck; a horse-like head with goat horns and red eyes;
+// small clawed forearms; leathery bat wings with finger bones; a long tail ending in a forked (arrow) tip.
+// Side view facing right. `spread` 0..1 opens the wings, `fly` lifts it and flaps (legs trail), `scream` opens the jaw.
+export const JerseyDevilX: React.FC<P & { spread?: number; fly?: boolean; scream?: number; eye?: string; glow?: number }> = (p) => {
+  const { t, fly = false, scream = 0, eye = '#FF2A1A', glow = 1, rim = '#FFB070' } = p;
+  const sp = clamp(fly ? 1 : p.spread ?? 0);
+  const flap = fly ? Math.sin(t * 0.32) : 0, br = Math.sin(t * 0.08) * 3;
+  const SKIN = '#1E120E', SKIN2 = '#120A08', MEM = '#3A1E16';
+  // a bat wing: root at the shoulder, an arm bone to the wrist, four fingers radiating, a scalloped membrane
+  const Wing: React.FC<{ far?: boolean }> = ({ far }) => {
+    const k = sp, o = far ? -1 : 0, fl = flap * (far ? 0.8 : 1);
+    const root = { x: -10 + o * 20, y: -476 };
+    const wr = { x: lerp(-40, -200, k) + o * 30, y: lerp(-640, -700 + fl * 120, k) };
+    const tips = [0, 1, 2, 3].map((i) => {
+      const a = lerp(4.42 + i * 0.1, 2.0 + i * 0.6, k) - fl * 0.3 * k;             // angle from the wrist (radians, 0 = right, y up)
+      const L = lerp(300 - i * 24, 330 - i * 30, k);
+      return { x: wr.x + Math.cos(a) * L, y: wr.y - Math.sin(a) * L };
+    });
+    const memb = `M ${root.x} ${root.y} L ${wr.x} ${wr.y} ` + tips.map((q, i) => { const prev = i === 0 ? wr : tips[i - 1]; const mx = lerp((prev.x + q.x) / 2, wr.x, 0.22), my = lerp((prev.y + q.y) / 2, wr.y, 0.22); return i === 0 ? `L ${q.x} ${q.y}` : `Q ${mx} ${my} ${q.x} ${q.y}`; }).join(' ') + ` Q ${lerp(tips[3].x, -70, 0.5)} ${lerp(tips[3].y, -400, 0.5) + 20} -70 -400 Z`;
+    return (
+      <g opacity={far ? 0.85 : 1}>
+        <path d={memb} fill={far ? '#1A0E0A' : MEM} stroke={far ? '#0A0604' : rim} strokeWidth={far ? 2 : 2.5} strokeOpacity={far ? 1 : 0.5} />
+        {!far ? <path d={memb} fill="#FF6A30" opacity={0.08} /> : null}
+        {/* arm bone and fingers */}
+        <path d={`M ${root.x} ${root.y} L ${wr.x} ${wr.y}`} stroke={far ? '#0A0604' : SKIN2} strokeWidth={16} strokeLinecap="round" />
+        {tips.map((q, i) => <path key={i} d={`M ${wr.x} ${wr.y} Q ${lerp(wr.x, q.x, 0.5) + 10} ${lerp(wr.y, q.y, 0.5) - 8} ${q.x} ${q.y}`} stroke={far ? '#0A0604' : SKIN2} strokeWidth={7 - i} fill="none" strokeLinecap="round" />)}
+        {/* membrane veins */}
+        {!far ? tips.map((q, i) => i < 3 ? <path key={`v${i}`} d={`M ${lerp(wr.x, q.x, 0.4)} ${lerp(wr.y, q.y, 0.4)} Q ${lerp(q.x, tips[i + 1].x, 0.5)} ${lerp(q.y, tips[i + 1].y, 0.5) + 10} ${lerp(wr.x, tips[i + 1].x, 0.75)} ${lerp(wr.y, tips[i + 1].y, 0.75)}`} stroke="#1A0C08" strokeWidth={1.6} fill="none" opacity={0.6} /> : null) : null}
+        {/* thumb claw */}
+        <path d={`M ${wr.x} ${wr.y} l ${-8} ${-22} l 10 6`} stroke="#D8C8A8" strokeWidth={4} fill="none" strokeLinecap="round" />
+      </g>
+    );
+  };
+  // a hind leg: thigh forward, shin back, long metatarsal, cloven hoof; flying: trailing behind
+  const leg = (near: boolean, off: number) => {
+    const c = near ? SKIN : '#0A0604';
+    const hip = { x: -50 + off, y: -300 };
+    const kn = fly ? { x: -40 + off, y: -210 } : { x: 30 + off, y: -200 };
+    const an = fly ? { x: -150 + off, y: -150 } : { x: -40 + off, y: -92 };
+    const ft = fly ? { x: -200 + off, y: -100 } : { x: -6 + off, y: 0 };
+    return (
+      <g strokeLinecap="round" fill="none">
+        <line x1={hip.x} y1={hip.y} x2={kn.x} y2={kn.y} stroke={near ? rim : c} strokeOpacity={near ? 0.35 : 1} strokeWidth={near ? 66 : 62} />
+        <line x1={hip.x} y1={hip.y} x2={kn.x} y2={kn.y} stroke={c} strokeWidth={62} />
+        <ellipse cx={lerp(hip.x, kn.x, 0.3)} cy={lerp(hip.y, kn.y, 0.3) - 6} rx={62} ry={46} transform={`rotate(${fly ? 70 : -40} ${lerp(hip.x, kn.x, 0.3)} ${lerp(hip.y, kn.y, 0.3)})`} fill={c} />
+        {near ? <path d={`M ${hip.x - 30} ${hip.y - 30} Q ${hip.x + 50} ${hip.y - 40} ${kn.x + 10} ${kn.y - 14}`} stroke="#4A3020" strokeWidth={3} /> : null}
+        <line x1={kn.x} y1={kn.y} x2={an.x} y2={an.y} stroke={c} strokeWidth={30} />
+        <line x1={an.x} y1={an.y} x2={ft.x} y2={ft.y} stroke={c} strokeWidth={18} />
+        {near ? <path d={`M ${kn.x - 4} ${kn.y + 10} Q ${lerp(kn.x, an.x, 0.5) + 14} ${lerp(kn.y, an.y, 0.5)} ${an.x + 8} ${an.y}`} stroke="#3A2418" strokeWidth={3} /> : null}
+        {/* cloven hoof */}
+        <g transform={`translate(${ft.x} ${ft.y}) rotate(${fly ? -50 : 0})`}>
+          <path d="M -14 -16 L 24 -16 L 32 0 L -14 0 Z" fill={near ? '#0A0604' : '#050302'} />
+          <path d="M 10 -14 L 12 0" stroke={near ? '#4A3A2A' : '#120A06'} strokeWidth={3} />
+          {near ? <path d="M -14 -16 L 24 -16" stroke="#6A5A44" strokeWidth={2} /> : null}
+        </g>
+      </g>
+    );
+  };
+  const jaw = scream;
+  return (
+    <Wrap {...p} feet={p.feet - (fly ? 160 + Math.sin(t * 0.32 - 1) * 18 : 0)}>
+      <Defs />
+      <defs><linearGradient id="jdSkin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#3A2418" /><stop offset="0.5" stopColor="#1E120E" /><stop offset="1" stopColor="#0A0604" /></linearGradient></defs>
+      {fly ? null : <ellipse cx={-20} cy={4} rx={170} ry={20} fill="#000" opacity={0.5} filter="url(#gsB6)" />}
+      <Wing far />
+      {leg(false, 26)}
+      {/* tail: long and whip-like, ending in a forked arrow tip */}
+      {(() => { const sw = Math.sin(t * 0.07) * 20, ex = fly ? -420 : -330, ey = fly ? -260 + sw : -30 + sw * 0.3;
+        return <g>
+          <path d={`M -90 -300 C -200 ${fly ? -330 : -260} ${-240} ${fly ? -200 : -120} ${ex} ${ey}`} stroke={SKIN} strokeWidth={24} fill="none" strokeLinecap="round" />
+          <path d={`M -90 -300 C -200 ${fly ? -330 : -260} ${-240} ${fly ? -200 : -120} ${ex} ${ey}`} stroke="#3A2418" strokeWidth={5} fill="none" strokeDasharray="4 14" />
+          <g transform={`translate(${ex} ${ey}) rotate(${fly ? 170 : 160})`}><path d="M 0 0 L 34 -26 L 22 0 L 34 26 Z" fill={SKIN2} stroke={rim} strokeWidth={2} strokeOpacity={0.4} /><path d="M 0 0 L 40 -6 M 0 0 L 40 6" stroke={SKIN2} strokeWidth={5} /></g>
+        </g>; })()}
+      {leg(true, 0)}
+      {/* torso: leaning forward a little, like a kangaroo; ridged spine; ribs */}
+      <path d={`M -110 -290 C -110 -360 -60 -${460 + br} 0 -${490 + br} C 50 -${500 + br} 90 -470 84 -420 C 78 -370 56 -320 20 -290 C -20 -264 -84 -256 -110 -290 Z`} fill="url(#jdSkin)" stroke={rim} strokeWidth={2.5} strokeOpacity={0.6} />
+      {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${-30 + i * 22} ${-430 + i * 10} Q ${-10 + i * 22} -380 ${-26 + i * 22} -320`} stroke="#120A06" strokeWidth={3} fill="none" opacity={0.7} />)}
+      {Array.from({ length: 7 }, (_, i) => <path key={`sp${i}`} d={`M ${-104 + i * 16} ${-330 - i * 22} l ${-10} -12 l 14 4`} fill="#2A1A12" stroke="#120A06" strokeWidth={1.5} />)}
+      <path d="M 40 -440 Q 74 -400 60 -330" stroke="#4A3020" strokeWidth={3} fill="none" opacity={0.6} />
+      <Wing />
+      {/* small clawed forearms */}
+      {[0, 1].map((i) => <g key={i} opacity={i ? 1 : 0.7}>
+        <path d={`M ${60 - i * 10} -430 Q ${110 - i * 10} -400 ${108 - i * 6} ${-360 + jaw * -30}`} stroke={i ? SKIN : '#0A0604'} strokeWidth={14} fill="none" strokeLinecap="round" />
+        {[-1, 0, 1].map((k) => <path key={k} d={`M ${108 - i * 6} ${-360 + jaw * -30} q ${8 + k * 6} ${10 + k * 2} ${4 + k * 10} ${20}`} stroke="#D8C8A8" strokeWidth={3} fill="none" strokeLinecap="round" />)}
+      </g>)}
+      {/* long neck */}
+      <path d={`M 20 -480 C 40 -540 70 -580 100 -610 L 138 -584 C 110 -560 84 -520 80 -440 Z`} fill={SKIN} stroke={rim} strokeWidth={2} strokeOpacity={0.5} />
+      {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${50 + i * 14} ${-470 - i * 30} q 18 -2 26 6`} stroke="#0A0604" strokeWidth={2} fill="none" />)}
+      {/* head: long horse skull, goat horns sweeping back, pointed ears, red eye, screaming jaw */}
+      <g transform={`translate(118 -612) rotate(${12 - jaw * 18})`}>
+        {/* horns: ridged goat horns curving back and up */}
+        {[0, 1].map((i) => <g key={i} opacity={i ? 1 : 0.7}>
+          <path d={`M ${-6 + i * 10} -26 C -40 -90 -110 -110 -130 -70 C -110 -92 -60 -76 ${10 + i * 10} -18 Z`} fill="url(#mkHorn)" stroke="#120A06" strokeWidth={2} />
+          {[0.2, 0.4, 0.6, 0.8].map((k, j) => <path key={j} d={`M ${lerp(-6, -120, k)} ${-26 - Math.sin(k * Math.PI) * 60} l 10 14`} stroke="#3A2A1A" strokeWidth={2} />)}
+        </g>)}
+        <path d="M -16 -30 L -30 -70 L 4 -40 Z" fill={SKIN2} stroke={rim} strokeWidth={1.5} strokeOpacity={0.5} />
+        <path d="M -30 -10 C -30 -44 10 -50 40 -40 C 80 -30 120 -20 150 -6 C 164 2 160 18 148 22 C 110 26 60 26 20 28 C -10 30 -30 16 -30 -10 Z" fill="url(#jdSkin)" stroke={rim} strokeWidth={2.5} strokeOpacity={0.7} />
+        <path d="M 30 -36 Q 80 -26 140 -6" stroke="#4A3020" strokeWidth={2.5} fill="none" />
+        <ellipse cx={148} cy={2} rx={7} ry={5} fill="#020101" />
+        {/* lower jaw */}
+        <g transform={`rotate(${jaw * 30} 0 20)`}>
+          <path d="M -10 20 Q 60 34 140 22 L 134 34 Q 60 52 0 40 Z" fill={SKIN2} stroke={rim} strokeWidth={1.5} strokeOpacity={0.4} />
+          {jaw > 0 ? [30, 60, 90, 116].map((x) => <path key={x} d={`M ${x} 26 l 4 -10 l 4 10`} fill="#E8DCC4" />) : null}
+        </g>
+        {jaw > 0 ? <g><path d={`M -4 22 Q 70 ${30 + jaw * 40} 140 20`} stroke="#5A0A0A" strokeWidth={10 * jaw} fill="none" />{[36, 66, 96, 124].map((x, i) => <path key={x} d={`M ${x} 22 l 4 ${i === 0 ? 18 : 10} l 4 ${i === 0 ? -18 : -10}`} fill="#F0E4CC" />)}</g> : null}
+        {/* eye */}
+        <circle cx={34} cy={-20} r={40} fill={eye} opacity={0.3 * glow} filter="url(#gsB12)" />
+        <ellipse cx={34} cy={-20} rx={12} ry={t % 110 < 3 ? 2 : 9} fill="url(#mkRedEye)" opacity={glow} />
+        <path d="M 16 -32 Q 36 -40 54 -28" stroke="#0A0604" strokeWidth={5} fill="none" />
+      </g>
+    </Wrap>
+  );
+};
+/** The Jersey Devil's head, front view, for close-ups: long horse face, goat horns, red eyes, screaming jaw. */
+export const DevilHead: React.FC<{ x: number; y: number; s?: number; t: number; scream?: number; eye?: string; glow?: number; rim?: string }> = ({ x, y, s = 1, t, scream = 0.5, eye = '#FF2A1A', glow = 1, rim = '#FFB070' }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <Defs />
+    <defs><radialGradient id="jdHead" cx="50%" cy="30%" r="75%"><stop offset="0" stopColor="#4A2E20" /><stop offset="0.6" stopColor="#1E120E" /><stop offset="1" stopColor="#0A0604" /></radialGradient></defs>
+    {/* horns: goat horns rising out and back */}
+    {[-1, 1].map((d) => <g key={d}>
+      <path d={`M ${d * 40} -150 C ${d * 70} -260 ${d * 190} -300 ${d * 230} -220 C ${d * 180} -250 ${d * 110} -220 ${d * 80} -130 Z`} fill="url(#mkHorn)" stroke="#120A06" strokeWidth={3} />
+      {[0.15, 0.3, 0.45, 0.6, 0.75].map((k, i) => <path key={i} d={`M ${d * lerp(50, 210, k)} ${-150 - Math.sin(k * Math.PI) * 110} l ${d * 14} 18`} stroke="#3A2A1A" strokeWidth={3} />)}
+      {/* pointed ears */}
+      <path d={`M ${d * 80} -90 L ${d * 190} -120 L ${d * 96} -50 Z`} fill="#1E120E" stroke={rim} strokeWidth={2} strokeOpacity={0.5} />
+      <path d={`M ${d * 96} -86 L ${d * 160} -106 L ${d * 104} -64 Z`} fill="#4A2020" />
+    </g>)}
+    {/* long horse face */}
+    <path d="M -100 -120 Q -110 -180 0 -186 Q 110 -180 100 -120 Q 96 -20 70 80 Q 60 190 0 200 Q -60 190 -70 80 Q -96 -20 -100 -120 Z" fill="url(#jdHead)" stroke={rim} strokeWidth={3} strokeOpacity={0.6} />
+    <path d="M 0 -170 V 120 M -40 -60 Q -30 40 -40 120 M 40 -60 Q 30 40 40 120" stroke="#120A06" strokeWidth={2.5} fill="none" opacity={0.6} />
+    {/* eyes: set wide, red, slit pupils, heavy brow */}
+    {[-1, 1].map((d) => <g key={d}>
+      <circle cx={d * 64} cy={-82} r={60} fill={eye} opacity={0.12 * glow} filter="url(#gsB24)" />
+      <ellipse cx={d * 64} cy={-82} rx={26} ry={t % 110 < 3 ? 3 : 18} fill="url(#mkRedEye)" opacity={glow} />
+      <ellipse cx={d * 64} cy={-82} rx={4} ry={t % 110 < 3 ? 2 : 14} fill="#200000" />
+      <path d={`M ${d * 30} -100 Q ${d * 64} -${130 - scream * 10} ${d * 100} -96`} stroke="#0A0604" strokeWidth={9} fill="none" strokeLinecap="round" />
+    </g>)}
+    {/* nostrils */}
+    {[-1, 1].map((d) => <ellipse key={d} cx={d * 24} cy={150} rx={10} ry={14} fill="#020101" transform={`rotate(${d * 20} ${d * 24} 150)`} />)}
+    {/* screaming mouth below the muzzle */}
+    <g transform="translate(0 176)">
+      <path d={`M -64 0 Q -60 ${20 + scream * 110} 0 ${24 + scream * 116} Q 60 ${20 + scream * 110} 64 0 Q 0 -14 -64 0 Z`} fill="#1E120E" stroke={rim} strokeWidth={2} strokeOpacity={0.5} />
+      <path d={`M -50 2 Q -46 ${10 + scream * 90} 0 ${12 + scream * 96} Q 46 ${10 + scream * 90} 50 2 Q 0 -8 -50 2 Z`} fill="#3A0606" />
+      {[-38, -19, 0, 19, 38].map((xx, i) => <path key={i} d={`M ${xx - 6} 0 L ${xx} ${12 + (i % 4 === 0 ? 16 : 4)} L ${xx + 6} 0 Z`} fill="#F0E4CC" />)}
+      {scream > 0.3 ? [-24, -8, 8, 24].map((xx, i) => <path key={`l${i}`} d={`M ${xx - 6} ${8 + scream * 92} L ${xx} ${scream * 92 - 6 - (i % 3 === 0 ? 10 : 0)} L ${xx + 6} ${8 + scream * 92} Z`} fill="#E8DCC4" />) : null}
+    </g>
+  </g>
+);

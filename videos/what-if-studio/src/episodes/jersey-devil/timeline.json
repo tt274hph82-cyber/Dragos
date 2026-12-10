@@ -1,0 +1,1045 @@
+{
+ "slug": "jersey-devil",
+ "title": "THE JERSEY DEVIL",
+ "fps": 30,
+ "total": 3601,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 79.0,
+   "t0": 0,
+   "t1": 79.0,
+   "line": "January, nineteen oh nine.",
+   "cam": "dive"
+  },
+  {
+   "shot": "S2",
+   "a": 79.0,
+   "b": 134.0,
+   "t0": 0,
+   "t1": 55.0,
+   "line": "A whole state wakes up to",
+   "cam": "panL",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S3",
+   "a": 134.0,
+   "b": 209.0,
+   "t0": 0,
+   "t1": 75.0,
+   "line": "strange hoof prints in the snow.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S4",
+   "a": 209.0,
+   "b": 249.0,
+   "t0": 0,
+   "t1": 40.0,
+   "line": "On rooftops.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S5",
+   "a": 249.0,
+   "b": 294.0,
+   "t0": 0,
+   "t1": 45.0,
+   "line": "Over fences.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "S6",
+   "a": 294.0,
+   "b": 383.0,
+   "t0": 0,
+   "t1": 89.0,
+   "line": "Going places no animal could go.",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S7",
+   "a": 383.0,
+   "b": 429.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "Schools close.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S8",
+   "a": 429.0,
+   "b": 486.0,
+   "t0": 0,
+   "t1": 57.0,
+   "line": "Factories shut down.",
+   "cam": "pull",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S9",
+   "a": 486.0,
+   "b": 571.0,
+   "t0": 0,
+   "t1": 85.0,
+   "line": "Men patrol the streets with guns.",
+   "cam": "static",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S10",
+   "a": 571.0,
+   "b": 661.0,
+   "t0": 0,
+   "t1": 90.0,
+   "line": "Everyone is hunting the same thing. The",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S11",
+   "a": 661.0,
+   "b": 708.0,
+   "t0": 0,
+   "t1": 47.0,
+   "line": "Jersey Devil.",
+   "cam": "pull",
+   "tr": "flash"
+  },
+  {
+   "shot": "S12",
+   "a": 708.0,
+   "b": 811.0,
+   "t0": 0,
+   "t1": 103.0,
+   "line": "The legend starts in seventeen thirty five, in the",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "S13",
+   "a": 811.0,
+   "b": 875.0,
+   "t0": 0,
+   "t1": 64.0,
+   "line": "Pine Barrens of New Jersey.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "a": 875.0,
+   "b": 969.0,
+   "t0": 0,
+   "t1": 94.0,
+   "line": "A woman called Mother Leeds is pregnant with her",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S15",
+   "a": 969.0,
+   "b": 1015.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "thirteenth child.",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S16",
+   "a": 1015.0,
+   "b": 1132.0,
+   "t0": 0,
+   "t1": 117.0,
+   "line": "Poor and worn out, she screams one wish.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "a": 1132.0,
+   "b": 1201.0,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "Let this one be the devil.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S18",
+   "a": 1201.0,
+   "b": 1294.0,
+   "t0": 0,
+   "t1": 93.0,
+   "line": "On a stormy night, the baby is born.",
+   "cam": "pull",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S19",
+   "a": 1294.0,
+   "b": 1341.0,
+   "t0": 0,
+   "t1": 47.0,
+   "line": "And it looks normal.",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "S20",
+   "a": 1341.0,
+   "b": 1406.0,
+   "t0": 0,
+   "t1": 65.0,
+   "line": "Then it changes. It",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S21",
+   "a": 1406.0,
+   "b": 1453.0,
+   "t0": 0,
+   "t1": 47.0,
+   "line": "grows hooves, a",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S22",
+   "a": 1453.0,
+   "b": 1509.0,
+   "t0": 0,
+   "t1": 56.0,
+   "line": "long forked tail, the",
+   "cam": "panL",
+   "tr": "whip"
+  },
+  {
+   "shot": "S23",
+   "a": 1509.0,
+   "b": 1555.0,
+   "t0": 0,
+   "t1": 46.0,
+   "line": "head of a horse, and",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "a": 1555.0,
+   "b": 1614.0,
+   "t0": 0,
+   "t1": 59.0,
+   "line": "huge bat wings.",
+   "cam": "rise",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S25",
+   "a": 1614.0,
+   "b": 1651.0,
+   "t0": 0,
+   "t1": 37.0,
+   "line": "It screams,",
+   "cam": "dive",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S26",
+   "a": 1651.0,
+   "b": 1703.0,
+   "t0": 0,
+   "t1": 52.0,
+   "line": "and flies up the chimney,",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "a": 1703.0,
+   "b": 1750.0,
+   "t0": 0,
+   "t1": 47.0,
+   "line": "into the pines.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S28",
+   "a": 1750.0,
+   "b": 1816.0,
+   "t0": 0,
+   "t1": 66.0,
+   "line": "For almost two hundred years,",
+   "cam": "pull",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S29",
+   "a": 1816.0,
+   "b": 1912.0,
+   "t0": 0,
+   "t1": 96.0,
+   "line": "people said they heard it screaming in the woods.",
+   "cam": "static",
+   "tr": "cut"
+  },
+  {
+   "shot": "S30",
+   "a": 1912.0,
+   "b": 1961.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "Cattle went missing.",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S31",
+   "a": 1961.0,
+   "b": 2023.0,
+   "t0": 0,
+   "t1": 62.0,
+   "line": "Ships saw it on the shore.",
+   "cam": "pull",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S32",
+   "a": 2023.0,
+   "b": 2111.0,
+   "t0": 0,
+   "t1": 88.0,
+   "line": "Then came that week in nineteen oh nine.",
+   "cam": "panL",
+   "tr": "flash"
+  },
+  {
+   "shot": "S33",
+   "a": 2111.0,
+   "b": 2194.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "Over a thousand people said they saw it.",
+   "cam": "push",
+   "tr": "whip"
+  },
+  {
+   "shot": "S34",
+   "a": 2194.0,
+   "b": 2263.0,
+   "t0": 0,
+   "t1": 69.0,
+   "line": "Some said it attacked a trolley car.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S35",
+   "a": 2263.0,
+   "b": 2355.0,
+   "t0": 0,
+   "t1": 92.0,
+   "line": "Firemen said they sprayed it with a hose. A",
+   "cam": "dive",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S36",
+   "a": 2355.0,
+   "b": 2474.0,
+   "t0": 0,
+   "t1": 119.0,
+   "line": "zoo offered ten thousand dollars to anyone who could catch it.",
+   "cam": "panR",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S37",
+   "a": 2474.0,
+   "b": 2557.0,
+   "t0": 0,
+   "t1": 83.0,
+   "line": "And then, two men showed one off.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S38",
+   "a": 2557.0,
+   "b": 2605.0,
+   "t0": 0,
+   "t1": 48.0,
+   "line": "It was a kangaroo,",
+   "cam": "pull",
+   "tr": "whip"
+  },
+  {
+   "shot": "S39",
+   "a": 2605.0,
+   "b": 2722.0,
+   "t0": 0,
+   "t1": 117.0,
+   "line": "painted with green stripes, and glued on wings.",
+   "cam": "static",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S40",
+   "a": 2722.0,
+   "b": 2758.0,
+   "t0": 0,
+   "t1": 36.0,
+   "line": "So what was it?",
+   "cam": "push",
+   "tr": "flash"
+  },
+  {
+   "shot": "S41",
+   "a": 2758.0,
+   "b": 2842.0,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "Some think the legend started as an insult,",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S42",
+   "a": 2842.0,
+   "b": 2982.0,
+   "t0": 0,
+   "t1": 140.0,
+   "line": "a way to mock the Leeds family, by calling their child a devil.",
+   "cam": "panL",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S43",
+   "a": 2982.0,
+   "b": 3062.0,
+   "t0": 0,
+   "t1": 80.0,
+   "line": "Others blame cranes and owls,",
+   "cam": "push",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S44",
+   "a": 3062.0,
+   "b": 3111.0,
+   "t0": 0,
+   "t1": 49.0,
+   "line": "screaming in the dark.",
+   "cam": "rise",
+   "tr": "whip"
+  },
+  {
+   "shot": "S45",
+   "a": 3111.0,
+   "b": 3195.0,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "But the hoof prints were never explained.",
+   "cam": "dive",
+   "tr": "cut"
+  },
+  {
+   "shot": "S46",
+   "a": 3195.0,
+   "b": 3298.0,
+   "t0": 0,
+   "t1": 103.0,
+   "line": "Today, the state's hockey team is named after him.",
+   "cam": "panR",
+   "tr": "ghost"
+  },
+  {
+   "shot": "S47",
+   "a": 3298.0,
+   "b": 3382.0,
+   "t0": 0,
+   "t1": 84.0,
+   "line": "So if you ever camp in the Pine Barrens, and",
+   "cam": "push",
+   "tr": "zoom"
+  },
+  {
+   "shot": "S48",
+   "a": 3382.0,
+   "b": 3453.0,
+   "t0": 0,
+   "t1": 71.0,
+   "line": "hear a scream above the trees,",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S49",
+   "a": 3453.0,
+   "b": 3495.0,
+   "t0": 0,
+   "t1": 42.0,
+   "line": "don't look up.",
+   "cam": "dive",
+   "tr": "whip"
+  },
+  {
+   "shot": "S50",
+   "a": 3495.0,
+   "b": 3601,
+   "t0": 0,
+   "t1": 106.0,
+   "line": "Follow for part nine.",
+   "cam": "push",
+   "tr": "dissolve"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 79.0,
+   "first": 0,
+   "line": "January, nineteen oh nine.",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 55.0,
+   "first": 79.0,
+   "line": "A whole state wakes up to",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 75.0,
+   "first": 134.0,
+   "line": "strange hoof prints in the snow.",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 40.0,
+   "first": 209.0,
+   "line": "On rooftops.",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 45.0,
+   "first": 249.0,
+   "line": "Over fences.",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 89.0,
+   "first": 294.0,
+   "line": "Going places no animal could go.",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 383.0,
+   "line": "Schools close.",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 57.0,
+   "first": 429.0,
+   "line": "Factories shut down.",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 85.0,
+   "first": 486.0,
+   "line": "Men patrol the streets with guns.",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 90.0,
+   "first": 571.0,
+   "line": "Everyone is hunting the same thing. The",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 47.0,
+   "first": 661.0,
+   "line": "Jersey Devil.",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 103.0,
+   "first": 708.0,
+   "line": "The legend starts in seventeen thirty five, in the",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 64.0,
+   "first": 811.0,
+   "line": "Pine Barrens of New Jersey.",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 94.0,
+   "first": 875.0,
+   "line": "A woman called Mother Leeds is pregnant with her",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 969.0,
+   "line": "thirteenth child.",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 117.0,
+   "first": 1015.0,
+   "line": "Poor and worn out, she screams one wish.",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 1132.0,
+   "line": "Let this one be the devil.",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 93.0,
+   "first": 1201.0,
+   "line": "On a stormy night, the baby is born.",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 47.0,
+   "first": 1294.0,
+   "line": "And it looks normal.",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 65.0,
+   "first": 1341.0,
+   "line": "Then it changes. It",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 47.0,
+   "first": 1406.0,
+   "line": "grows hooves, a",
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 56.0,
+   "first": 1453.0,
+   "line": "long forked tail, the",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 46.0,
+   "first": 1509.0,
+   "line": "head of a horse, and",
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 59.0,
+   "first": 1555.0,
+   "line": "huge bat wings.",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 37.0,
+   "first": 1614.0,
+   "line": "It screams,",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 52.0,
+   "first": 1651.0,
+   "line": "and flies up the chimney,",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 47.0,
+   "first": 1703.0,
+   "line": "into the pines.",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 66.0,
+   "first": 1750.0,
+   "line": "For almost two hundred years,",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 96.0,
+   "first": 1816.0,
+   "line": "people said they heard it screaming in the woods.",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 1912.0,
+   "line": "Cattle went missing.",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 62.0,
+   "first": 1961.0,
+   "line": "Ships saw it on the shore.",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 88.0,
+   "first": 2023.0,
+   "line": "Then came that week in nineteen oh nine.",
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 2111.0,
+   "line": "Over a thousand people said they saw it.",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 69.0,
+   "first": 2194.0,
+   "line": "Some said it attacked a trolley car.",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 92.0,
+   "first": 2263.0,
+   "line": "Firemen said they sprayed it with a hose. A",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 119.0,
+   "first": 2355.0,
+   "line": "zoo offered ten thousand dollars to anyone who could catch it.",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 83.0,
+   "first": 2474.0,
+   "line": "And then, two men showed one off.",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 48.0,
+   "first": 2557.0,
+   "line": "It was a kangaroo,",
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 117.0,
+   "first": 2605.0,
+   "line": "painted with green stripes, and glued on wings.",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 36.0,
+   "first": 2722.0,
+   "line": "So what was it?",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 2758.0,
+   "line": "Some think the legend started as an insult,",
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "key": 30,
+   "len": 140.0,
+   "first": 2842.0,
+   "line": "a way to mock the Leeds family, by calling their child a devil.",
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "key": 30,
+   "len": 80.0,
+   "first": 2982.0,
+   "line": "Others blame cranes and owls,",
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "key": 30,
+   "len": 49.0,
+   "first": 3062.0,
+   "line": "screaming in the dark.",
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 3111.0,
+   "line": "But the hoof prints were never explained.",
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "key": 30,
+   "len": 103.0,
+   "first": 3195.0,
+   "line": "Today, the state's hockey team is named after him.",
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "key": 30,
+   "len": 84.0,
+   "first": 3298.0,
+   "line": "So if you ever camp in the Pine Barrens, and",
+   "note": "S47"
+  },
+  {
+   "id": "S48",
+   "size": "story",
+   "key": 30,
+   "len": 71.0,
+   "first": 3382.0,
+   "line": "hear a scream above the trees,",
+   "note": "S48"
+  },
+  {
+   "id": "S49",
+   "size": "story",
+   "key": 30,
+   "len": 42.0,
+   "first": 3453.0,
+   "line": "don't look up.",
+   "note": "S49"
+  },
+  {
+   "id": "S50",
+   "size": "story",
+   "key": 30,
+   "len": 106.0,
+   "first": 3495.0,
+   "line": "Follow for part nine.",
+   "note": "S50"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#E0ECFF",
+   "o": 0.8,
+   "f": 1
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 7,
+   "f": 1
+  },
+  {
+   "kind": "bloom",
+   "f": 340.0
+  },
+  {
+   "kind": "shake",
+   "len": 8,
+   "amp": 6,
+   "f": 691.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 8,
+   "f": 1134.0
+  },
+  {
+   "kind": "flash",
+   "color": "#E0ECFF",
+   "o": 0.7,
+   "f": 1202.0
+  },
+  {
+   "kind": "shake",
+   "len": 6,
+   "amp": 5,
+   "f": 1418.0
+  },
+  {
+   "kind": "bloom",
+   "f": 1575.0
+  },
+  {
+   "kind": "shake",
+   "len": 12,
+   "amp": 9,
+   "f": 1616.0
+  },
+  {
+   "kind": "bloom",
+   "f": 2151.0
+  },
+  {
+   "kind": "bloom",
+   "f": 2363.0
+  },
+  {
+   "kind": "shake",
+   "len": 6,
+   "amp": 5,
+   "f": 3125.0
+  },
+  {
+   "kind": "flash",
+   "color": "#FFE0D0",
+   "o": 0.7,
+   "f": 3455.0
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 8,
+   "f": 3455.0
+  }
+ ],
+ "audio": {
+  "voice": "jersey-devil/voice.wav",
+  "sfx": "jersey-devil/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1542,
+  "music": "jersey-devil/music.wav",
+  "musicVol": 0.0838
+ }
+}
