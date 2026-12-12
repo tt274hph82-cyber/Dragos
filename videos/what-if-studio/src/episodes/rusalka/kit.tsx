@@ -1,5 +1,6 @@
 import React from 'react';
 import { random } from 'remotion';
+import { gait as gaitCycle, ik, GaitMode } from '../mech';
 
 // Rule Tales kit: flat vector storybook look (after @someones_mystery): thin dark-violet outlines, flat fills with soft
 // gradients, simple faces (dot eyes with a glint, blush), dusk palettes (violet, pink, amber), warm interiors.
@@ -209,17 +210,37 @@ const Limb: React.FC<{ pts: [number, number][]; w: number; c: string }> = ({ pts
   const d = 'M ' + pts.map((p) => p.join(' ')).join(' L ');
   return <g><path d={d} stroke={OL} strokeWidth={w + 6} fill="none" strokeLinecap="round" strokeLinejoin="round" /><path d={d} stroke={c} strokeWidth={w} fill="none" strokeLinecap="round" strokeLinejoin="round" /></g>;
 };
-export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t: number; pose?: Pose; face?: Face; look?: [number, number]; run?: number; flip?: boolean; wet?: boolean; hold?: React.ReactNode; tilt?: number; pal?: Partial<Record<'top' | 'dress' | 'trim' | 'hair' | 'hair2' | 'skin' | 'leg', string>>; short?: boolean; band?: string | null; freckles?: boolean; tartan?: string; bare?: boolean }> = ({ kind, x, y, s = 1, t, pose = P.stand, face = 'neutral', look = [0, 0], run, flip, wet, hold, tilt = 0, pal, short, band = '#C43A3A', freckles, tartan, bare }) => {
+export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t: number; pose?: Pose; face?: Face; look?: [number, number]; run?: number; flip?: boolean; wet?: boolean; hold?: React.ReactNode; tilt?: number; pal?: Partial<Record<'top' | 'dress' | 'trim' | 'hair' | 'hair2' | 'skin' | 'leg', string>>; short?: boolean; band?: string | null; freckles?: boolean; tartan?: string; bare?: boolean;
+  /** Real mechanics: a gait cycle by distance travelled (feet planted, knee IK, counter-swinging arms, bob, lean, head lag). Move x by the same dist (in px / s) so the feet don't slide. */
+  gait?: { mode: GaitMode; dist: number; keepArms?: boolean };
+  /** Bow / bend from the hips, 0..1 (hips go back, knees soften, feet stay planted, skirt hangs). */
+  bend?: number }> = ({ kind, x, y, s = 1, t, pose = P.stand, face = 'neutral', look = [0, 0], run, flip, wet, hold, tilt = 0, pal, short, band = '#C43A3A', freckles, tartan, bare, gait, bend = 0 }) => {
   const adult = kind === 'grandma' || kind === 'rusalka' || kind === 'woman';
   const D = adult ? DIM.adult : DIM.kid;
   const breathe = Math.sin(t * 0.08) * 2;
   // legs
   let ll = pose.ll ?? [4, 0], rl = pose.rl ?? [4, 0], bob = pose.bob ?? 0;
   if (run !== undefined) { const ph = run; ll = [Math.sin(ph) * 30, Math.max(0, -Math.cos(ph)) * 60]; rl = [-Math.sin(ph) * 30, Math.max(0, Math.cos(ph)) * 60]; bob = -Math.abs(Math.sin(ph)) * 16; }
-  const hipY = -(D.th + D.sn) + bob, shY = hipY - D.torso + breathe, headY = shY - D.neck - D.hr * 0.95;
+  const Lg = D.th + D.sn, mech = gait ? gaitCycle(gait.mode, gait.dist, Lg) : null, mOn = !!mech || bend > 0;
+  const bk = eout(clamp(bend));
+  const hipH = mech ? mech.hipH : Lg * (1 - 0.07 * bk), px = -0.13 * Lg * bk;
+  const up = mech ? mech.lean : rad(78) * bk, headR = mech ? mech.head : 0.12 * bk;
+  const hipY = mOn ? -hipH : -(D.th + D.sn) + bob, shY = hipY - D.torso + breathe, headY = shY - D.neck - D.hr * 0.95;
   const leg = (side: number, [a, b]: [number, number]): [number, number][] => { const hx = side * D.hip * 0.55, k = [hx + side * Math.sin(rad(a)) * D.th, hipY + Math.cos(rad(a)) * D.th] as [number, number]; const ang = a - b * (run !== undefined ? 1 : side > 0 ? 1 : 1); const f = [k[0] + side * Math.sin(rad(ang)) * D.sn, k[1] + Math.cos(rad(ang)) * D.sn] as [number, number]; return [[hx, hipY], k, f]; };
   const arm = (side: number, [a, b]: [number, number]): [number, number][] => { const sx = side * D.sh, e = [sx + side * Math.sin(rad(a)) * D.ua, shY + 10 - Math.cos(rad(a)) * -D.ua] as [number, number]; const a2 = a + b; const hnd = [e[0] + side * Math.sin(rad(a2)) * D.fa, e[1] + Math.cos(rad(a2)) * D.fa] as [number, number]; return [[sx, shY + 10], e, hnd]; };
-  const L = leg(-1, ll), R = leg(1, rl), LA = arm(-1, pose.la), RA = arm(1, pose.ra);
+  const legIK = (side: number, i: number): [number, number][] => {
+    const hx = side * D.hip * 0.55, hip: [number, number] = [px + hx, hipY];
+    const fo = mech ? mech.feet[side > 0 ? 0 : 1] : [8 + side * 4, 0];
+    const ft: [number, number] = [hx * 0.8 + fo[0], -fo[1]];
+    return [hip, ik(hip, ft, D.th, D.sn, 1), ft];
+  };
+  const armG = (side: number): [number, number][] => {
+    const [sw, el] = mech!.arms[side > 0 ? 0 : 1], sh: [number, number] = [side * D.sh, shY + 10];
+    const e: [number, number] = [sh[0] + Math.sin(sw) * D.ua, sh[1] + Math.cos(sw) * D.ua];
+    return [sh, e, [e[0] + Math.sin(sw + el) * D.fa, e[1] + Math.cos(sw + el) * D.fa]];
+  };
+  const gArms = !!mech && !gait?.keepArms;
+  const L = mOn ? legIK(-1, 0) : leg(-1, ll), R = mOn ? legIK(1, 1) : leg(1, rl), LA = gArms ? armG(-1) : arm(-1, pose.la), RA = gArms ? armG(1) : arm(1, pose.ra);
   const C = {
     mila: { top: '#F4EEE2', dress: '#C9443E', trim: '#F2C14E', hair: '#E2B85A', hair2: '#C99A3A', skin: SKIN, leg: SKIN },
     petya: { top: '#EDE6D6', dress: '#6A7A9C', trim: '#C43A3A', hair: '#8A5A34', hair2: '#6A4024', skin: SKIN, leg: '#6A7A9C' },
@@ -231,7 +252,7 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
   if (pal) Object.assign(C, pal);
   const skin = C.skin, long = kind === 'mila' || adult;
   const hemY = kind === 'mila' ? hipY + D.th * 0.75 : adult ? -16 : hipY + 30;
-  const hairSw = Math.sin(t * 0.05) * 6;
+  const hairSw = Math.sin(t * 0.05) * 6 + (mech ? -mech.lean * 60 - mech.sway * 5 : 0) + bk * 40;
   const hc = { x: look[0] * 4, y: headY };
   // face
   const eyeY = hc.y + 4, ex = 22, lx = look[0] * 5, ly = look[1] * 4;
@@ -276,15 +297,18 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
       {kind === 'rusalka' ? <path d={`M ${hc.x - 70} ${hc.y - 10} Q ${-110 + hairSw} ${shY + 200} ${-90 + hairSw * 2} ${hipY + 120} Q ${-40 + hairSw} ${hipY + 160} 0 ${hipY + 110} Q ${40 + hairSw} ${hipY + 170} ${96 + hairSw * 2} ${hipY + 120} Q ${110 + hairSw} ${shY + 200} ${hc.x + 70} ${hc.y - 10} Z`} fill={C.hair} stroke={OL} strokeWidth={3} /> : null}
       {kind === 'woman' ? null : null}
       {/* legs */}
-      {!adult || kind === 'woman' ? <g>{[L, R].map((lg, i) => <g key={i}><Limb pts={lg} w={D.lw} c={C.leg} /><ellipse cx={lg[2][0] + (i ? 10 : -10)} cy={lg[2][1] + 2} rx={22} ry={11} fill={kind === 'mila' ? '#D8B878' : kind === 'petya' ? SKIN2 : '#3A2A22'} stroke={OL} strokeWidth={3} /></g>)}</g> : null}
-      {/* arms behind for pose with reach (drawn later otherwise) */}
+      {!adult || kind === 'woman' ? <g>{[L, R].map((lg, i) => <g key={i}><Limb pts={lg} w={D.lw} c={C.leg} /><ellipse cx={lg[2][0] + (mOn ? 12 : i ? 10 : -10)} cy={lg[2][1] + 2} rx={22} ry={11} fill={kind === 'mila' ? '#D8B878' : kind === 'petya' ? SKIN2 : '#3A2A22'} stroke={OL} strokeWidth={3} /></g>)}</g> : null}
+      {mOn && kind === 'mila' ? <path d={`M ${px - D.sh * 1.05} ${hipY - 24} L ${px + D.sh * 1.05} ${hipY - 24} L ${px + D.sh * 1.6 + 10 * bk} ${hemY} Q ${px} ${hemY + 18} ${px - D.sh * 1.6 + 10 * bk} ${hemY} Z`} fill={C.dress} stroke={OL} strokeWidth={3} /> : null}
+      {mOn && kind === 'mila' ? <path d={`M ${px - D.sh * 1.5} ${hemY - 18} Q ${px} ${hemY} ${px + D.sh * 1.5} ${hemY - 18}`} stroke={C.trim} strokeWidth={8} fill="none" /> : null}
+      {mOn && adult ? <path d={`M ${px - D.sh * 1.1} ${hipY - 10} L ${px + D.sh * 1.1} ${hipY - 10} L ${px + D.sh * 1.3 + 14 * bk} ${-14} Q ${px} 0 ${px - D.sh * 1.3 + 14 * bk} ${-14} Z`} fill={C.dress} stroke={OL} strokeWidth={3} /> : null}
+      <g transform={mOn ? `translate(${px} 0) rotate(${(up * 180) / Math.PI} 0 ${hipY})` : undefined}>
       {/* body */}
       {kind === 'mila' ? <g>
         <path d={`M ${-D.sh + 6} ${shY + 6} Q 0 ${shY - 8} ${D.sh - 6} ${shY + 6} L ${D.sh + 8} ${hipY - 20} L ${-D.sh - 8} ${hipY - 20} Z`} fill={C.top} stroke={OL} strokeWidth={3} />
-        <path d={`M ${-D.sh * 0.6} ${shY + 30} L ${D.sh * 0.6} ${shY + 30} L ${D.sh * 1.6} ${hemY} Q 0 ${hemY + 18} ${-D.sh * 1.6} ${hemY} Z`} fill={C.dress} stroke={OL} strokeWidth={3} />
+        <path d={mOn ? `M ${-D.sh * 0.6} ${shY + 30} L ${D.sh * 0.6} ${shY + 30} L ${D.sh * 1.0} ${hipY + 4} L ${-D.sh * 1.0} ${hipY + 4} Z` : `M ${-D.sh * 0.6} ${shY + 30} L ${D.sh * 0.6} ${shY + 30} L ${D.sh * 1.6} ${hemY} Q 0 ${hemY + 18} ${-D.sh * 1.6} ${hemY} Z`} fill={C.dress} stroke={OL} strokeWidth={3} />
         {tartan ? <g><defs><pattern id={`tt${tartan.slice(1)}`} width={36} height={36} patternUnits="userSpaceOnUse"><rect width={36} height={36} fill="none" /><rect x={0} y={12} width={36} height={8} fill={tartan} opacity={0.55} /><rect x={12} y={0} width={8} height={36} fill={tartan} opacity={0.55} /><path d="M 0 30 H 36 M 30 0 V 36" stroke="#F2E6C8" strokeWidth={2} opacity={0.6} /></pattern></defs>
           <path d={`M ${-D.sh * 0.6} ${shY + 30} L ${D.sh * 0.6} ${shY + 30} L ${D.sh * 1.6} ${hemY} Q 0 ${hemY + 18} ${-D.sh * 1.6} ${hemY} Z`} fill={`url(#tt${tartan.slice(1)})`} /></g> : null}
-        <path d={`M ${-D.sh * 1.5} ${hemY - 18} Q 0 ${hemY} ${D.sh * 1.5} ${hemY - 18}`} stroke={C.trim} strokeWidth={8} fill="none" />
+        {mOn ? null : <path d={`M ${-D.sh * 1.5} ${hemY - 18} Q 0 ${hemY} ${D.sh * 1.5} ${hemY - 18}`} stroke={C.trim} strokeWidth={8} fill="none" />}
         {[-1, 1].map((sd) => <path key={sd} d={`M ${sd * D.sh * 0.45} ${shY + 30} L ${sd * D.sh * 0.5} ${shY - 2}`} stroke={C.dress} strokeWidth={8} />)}
         {Array.from({ length: 4 }, (_, i) => <circle key={i} cx={0} cy={shY + 50 + i * 30} r={4} fill={C.trim} />)}
         <path d={`M -16 ${shY + 2} l 8 10 l 8 -10 l 8 10 l 8 -10`} stroke="#C43A3A" strokeWidth={3} fill="none" />
@@ -295,7 +319,7 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
         <path d={`M 10 ${shY + 4} L 14 ${shY + 50}`} stroke={OL} strokeWidth={2} />{[0, 1, 2].map((i) => <circle key={i} cx={18} cy={shY + 14 + i * 14} r={3} fill={C.trim} />)}
       </g> : null}
       {adult ? <g>
-        <path d={`M ${-D.sh + 4} ${shY + 6} Q 0 ${shY - 10} ${D.sh - 4} ${shY + 6} L ${D.sh * 1.3} ${-14} Q 0 ${0} ${-D.sh * 1.3} ${-14} Z`} fill={C.dress} stroke={OL} strokeWidth={3} />
+        <path d={mOn ? `M ${-D.sh + 4} ${shY + 6} Q 0 ${shY - 10} ${D.sh - 4} ${shY + 6} L ${D.sh * 1.1} ${hipY + 6} L ${-D.sh * 1.1} ${hipY + 6} Z` : `M ${-D.sh + 4} ${shY + 6} Q 0 ${shY - 10} ${D.sh - 4} ${shY + 6} L ${D.sh * 1.3} ${-14} Q 0 ${0} ${-D.sh * 1.3} ${-14} Z`} fill={C.dress} stroke={OL} strokeWidth={3} />
         {kind === 'rusalka' ? <g>
           {Array.from({ length: 5 }, (_, i) => <path key={i} d={`M ${-D.sh * 0.8 + i * D.sh * 0.4} ${shY + 60} Q ${-D.sh + i * D.sh * 0.5 + hairSw} ${hipY} ${-D.sh * 1.2 + i * D.sh * 0.6} -20`} stroke={C.trim} strokeWidth={3} fill="none" opacity={0.7} />)}
           <path d={`M ${-D.sh * 1.3} -14 l 20 18 l 16 -14 l 18 20 l 20 -18 l 18 16 l 20 -18 l 18 18 l 20 -16 l 16 14`} fill="none" stroke={OL} strokeWidth={3} />
@@ -309,6 +333,7 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
       {[[LA, -1], [RA, 1]].map(([A, sd], i) => <g key={i}><Limb pts={A as [number, number][]} w={D.aw} c={kind === 'grandma' || kind === 'woman' ? C.top : kind === 'rusalka' ? C.top : C.top} />{hand((A as [number, number][])[2], sd as number)}</g>)}
       {hold ? <g transform={`translate(${RA[2][0]} ${RA[2][1]})`}>{hold}</g> : null}
       {/* neck + head */}
+      <g transform={mOn ? `rotate(${(headR * 180) / Math.PI} 0 ${shY})` : undefined}>
       <rect x={-12} y={shY - D.neck - 6} width={24} height={D.neck + 14} fill={skin} stroke={OL} strokeWidth={3} />
       {kind === 'mila' && !short ? [-1, 1].map((sd) => <g key={sd}>
         <path d={`M ${hc.x + sd * 48} ${hc.y + 10} Q ${sd * 74 + hairSw} ${shY + 40} ${sd * 60 + hairSw * 1.5} ${shY + 130}`} stroke={OL} strokeWidth={30} fill="none" strokeLinecap="round" />
@@ -357,6 +382,8 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
         {wet !== false ? [0, 1, 2].map((k) => <circle key={k} cx={hc.x - 40 + k * 40} cy={hc.y + 70 + ((t * 2 + k * 30) % 90)} r={4} fill="#CFEFFF" opacity={0.8} />) : null}
       </g> : null}
       {wet && !rus ? [0, 1].map((k) => <circle key={k} cx={hc.x - 30 + k * 60} cy={hc.y + 40 + ((t * 2 + k * 40) % 80)} r={5} fill="#CFEFFF" stroke={OL} strokeWidth={1.5} />) : null}
+      </g>
+      </g>
     </g>
   );
 };

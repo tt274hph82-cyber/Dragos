@@ -4,6 +4,7 @@ import { ShotProps } from '../../engine';
 import { OL, W, clamp, lerp, eout, ein, SKIN, Sky, NIGHT, Halo, MoonD, Stars, Motes, River, Rings, Bubbles, Grass, Reeds, P } from '../rusalka/kit';
 import { EVE, DAY, GOLD, KG, KG2, BEAK, DISH, CUKE, Hana, Kenta, Oba, Kappa, Hills, Sugi, Paddies, Minka, Torii, Boulder, Cucumber, KappaSign, Maki } from './kit';
 import words from './words.json';
+import { ik } from '../mech';
 
 // "Bow to it" (Rule Tales #3): the Japanese kappa. Flat vector storybook: a summer river valley at golden hour,
 // rice terraces, a thatched minka; cucumber green and the kappa's water dish carry the story.
@@ -19,22 +20,33 @@ type KPr = React.ComponentProps<typeof Kappa>;
 /** The kappa placed by the centre of its head. */
 const KHead: React.FC<Omit<KPr, 'x' | 'y'> & { cx: number; cy: number }> = ({ cx, cy, s = 1, flip, ...p }) => <Kappa x={flip ? cx + 10 * s : cx - 10 * s} y={cy + 372 * s} s={s} flip={flip} {...p} />;
 const Water: React.FC<{ y: number; t: number; seed: string; top?: string; bot?: string }> = ({ y, t, seed, top = '#5A8AA8', bot = '#1E3A50' }) => <River y={y} t={t} seed={seed} top={top} bot={bot} glint="#F8D8A0" />;
-/** A side-view child bowing from the hips (angle a in degrees, 0 = upright). */
+/** A side-view child bowing from the hips (angle a in degrees, 0 = upright). Real mechanics: the hips shift back over the
+ * planted feet to keep balance, the knees soften (two-bone IK), the hands slide down the front of the thighs to the knees,
+ * the head follows the spine and drops a little further, and a skirt keeps hanging straight down. */
 const Bower: React.FC<{ x: number; y: number; s?: number; a: number; who: 'hana' | 'kenta'; flip?: boolean }> = ({ x, y, s = 1, a, who, flip }) => {
   const top = who === 'hana' ? '#F6F2EA' : '#F4F4F0', low = who === 'hana' ? '#E8708A' : '#3A5A8A', hair = '#221E28';
-  const r = (a * Math.PI) / 180, hip: [number, number] = [0, -234], sh: [number, number] = [hip[0] + Math.sin(r) * 150, hip[1] - Math.cos(r) * 150];
-  const hd: [number, number] = [hip[0] + Math.sin(r) * 228, hip[1] - Math.cos(r) * 228], hand: [number, number] = [hip[0] + Math.sin(r) * 40 + 10, hip[1] - Math.cos(r) * 40 + 20];
+  const r = (a * Math.PI) / 180, sr = Math.sin(r);
+  const hip: [number, number] = [-62 * sr, -232 + 18 * sr];
+  const fwd = (o: [number, number], ang: number, l: number): [number, number] => [o[0] + Math.sin(ang) * l, o[1] - Math.cos(ang) * l];
+  const sh = fwd(hip, r, 150), hd = fwd(hip, r + 0.1 * sr, 232);
+  const foot: [number, number] = [6, -10], knee = ik(hip, foot, 118, 116, 1);
+  const slide = clamp(a / 80), onThigh: [number, number] = [lerp(hip[0], knee[0], 0.25 + 0.7 * slide) + 16, lerp(hip[1], knee[1], 0.25 + 0.7 * slide) - 4];
+  const hand: [number, number] = a < 4 ? [sh[0] + 4, sh[1] + 130] : onThigh, elbow = ik(sh, hand, 74, 70, -1);
   const L = (pts: [number, number][], w: number, c: string) => { const d = 'M ' + pts.map((p) => p.join(' ')).join(' L '); return <g><path d={d} stroke={OL} strokeWidth={w + 6} fill="none" strokeLinecap="round" strokeLinejoin="round" /><path d={d} stroke={c} strokeWidth={w} fill="none" strokeLinecap="round" strokeLinejoin="round" /></g>; };
+  const legC = who === 'hana' ? SKIN : low;
   return <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
-    <ellipse cx={20} cy={4} rx={90} ry={10} fill="#000" opacity={0.2} />
-    {L([[-6, -234], [-6, -10]], 26, who === 'hana' ? SKIN : low)}{L([[8, -234], [8, -10]], 26, who === 'hana' ? SKIN : low)}
-    <ellipse cx={20} cy={-4} rx={30} ry={12} fill="#3A2A24" stroke={OL} strokeWidth={3} />
-    {who === 'hana' ? <path d={`M ${hip[0] - 50} ${hip[1] + 80} L ${hip[0] + 50} ${hip[1] + 80} L ${hip[0] + 30} ${hip[1] - 20} L ${hip[0] - 30} ${hip[1] - 20} Z`} fill={low} stroke={OL} strokeWidth={3} /> : null}
+    <ellipse cx={0} cy={4} rx={90} ry={10} fill="#000" opacity={0.2} />
+    {L([[hip[0] - 8, hip[1]], ik([hip[0] - 8, hip[1]], [foot[0] - 10, foot[1]], 118, 116, 1), [foot[0] - 10, foot[1]]], 26, legC)}
+    <ellipse cx={foot[0]} cy={-4} rx={30} ry={12} fill="#2A2024" stroke={OL} strokeWidth={3} />
+    {L([hip, knee, foot], 26, legC)}
+    <ellipse cx={foot[0] + 12} cy={-4} rx={30} ry={12} fill="#3A2A24" stroke={OL} strokeWidth={3} />
+    {who === 'hana' ? <path d={`M ${hip[0] - 46} ${hip[1] - 10} L ${hip[0] + 40} ${hip[1] - 10} L ${hip[0] + 56} ${hip[1] + 96} Q ${hip[0]} ${hip[1] + 106} ${hip[0] - 62} ${hip[1] + 96} Z`} fill={low} stroke={OL} strokeWidth={3} /> : null}
     {L([hip, sh], 84, who === 'hana' ? low : top)}
-    {L([[sh[0], sh[1]], hand], 20, top)}<circle cx={hand[0]} cy={hand[1]} r={13} fill={SKIN} stroke={OL} strokeWidth={3} />
+    {who === 'kenta' ? L([hip, fwd(hip, r, 6)], 86, low) : null}
+    {L([sh, elbow, hand], 20, top)}<circle cx={hand[0]} cy={hand[1]} r={13} fill={SKIN} stroke={OL} strokeWidth={3} />
     <circle cx={hd[0]} cy={hd[1]} r={62} fill={SKIN} stroke={OL} strokeWidth={3} />
-    <path d={`M ${hd[0]} ${hd[1]} m ${-Math.cos(r) * 62} ${-Math.sin(r) * 62} a 62 62 0 0 1 ${Math.cos(r) * 124 - Math.sin(r) * 0} ${Math.sin(r) * 124}`} fill={hair} stroke={OL} strokeWidth={3} transform={`rotate(${-90 + a} ${hd[0]} ${hd[1]})`} />
-    <circle cx={hd[0] + Math.cos(r) * 30 + Math.sin(r) * 10} cy={hd[1] + Math.sin(r) * 30 - Math.cos(r) * -6} r={6} fill={OL} />
+    <path d={`M ${hd[0]} ${hd[1]} m ${-Math.cos(r) * 62} ${-Math.sin(r) * 62} a 62 62 0 0 1 ${Math.cos(r) * 124} ${Math.sin(r) * 124}`} fill={hair} stroke={OL} strokeWidth={3} transform={`rotate(${-90 + a} ${hd[0]} ${hd[1]})`} />
+    <circle cx={hd[0] + Math.cos(r) * 30 + Math.sin(r) * 10} cy={hd[1] + Math.sin(r) * 30 + Math.cos(r) * 6} r={6} fill={OL} />
   </g>;
 };
 const Glint: React.FC<{ x: number; y: number; k: number; s?: number }> = ({ x, y, k, s = 1 }) => k <= 0 || k >= 1 ? null : (
@@ -206,7 +218,7 @@ export const S16: S = ({ t }) => <g>
   <Water y={820} t={t} seed="j16" />
   <Paddies y={940} t={t} sky="#F8D8A0" />
   <path d="M 360 2200 Q 480 1400 560 940 L 600 940 Q 600 1400 640 2200 Z" fill="#C8A878" stroke={OL} strokeWidth={3} />
-  <Kenta x={lerp(560, 580, t / 60)} y={lerp(1320, 1180, t / 60)} s={0.45} t={t} face="smile" pose={P.stand} run={t * 0.25} flip />
+  <Kenta x={lerp(470, 610, t / 60)} y={lerp(1330, 1250, t / 60)} s={lerp(0.45, 0.42, t / 60)} t={t} face="smile" pose={P.stand} gait={{ mode: 'walk', dist: t * 5.6 }} />
 </g>;
 // 17. "The water was still.": a mirror river, the boy on a rock, cicada evening.
 export const S17: S = ({ t }) => <g>
@@ -343,7 +355,7 @@ export const S32: S = ({ t }) => <g>
   <Sky id="j32" stops={EVE} />
   <Water y={820} t={t} seed="j32" />
   <Paddies y={940} t={t} rows={3} sky="#C08AA0" />
-  <Hana x={lerp(860, 300, t / 70)} y={lerp(1400, 1560, t / 70)} s={1.0} t={t} face="scared" pose={{ la: [50, 60], ra: [50, 60], lean: -10 }} run={t * 0.55} flip />
+  <Hana x={lerp(860, 300, t / 70)} y={lerp(1400, 1560, t / 70)} s={1.0} t={t} face="scared" pose={P.stand} gait={{ mode: 'run', dist: t * 8.3 }} flip />
 </g>;
 // 33. "Kenta! Bow! Bow to him!": Hana shouting from the bank, hands cupped.
 export const S33: S = ({ t }) => <g>
@@ -423,16 +435,21 @@ export const S42: S = ({ t }) => <g>
   <Hana x={300} y={1700} s={1.3} t={t} face="shout" pose={{ la: [100, 20], ra: [100, 20] }} look={[1, 0]} />
   <Kenta x={lerp(700, 520, eout(clamp(t / 20)))} y={1660} s={1.3} t={t} face="scared" pose={{ la: [150, 20], ra: [150, 20] }} tilt={lerp(0, -30, eout(clamp(t / 20)))} wet />
 </g>;
+const throwKeys: [number, number, number, number][] = [[-6, 30, 10, 0], [0, 150, -40, -8], [5, 165, -70, -10], [9, 95, 10, 9], [14, 55, 25, 5], [24, 25, 15, 0]];
+const throwAt = (t: number) => { let i = 0; while (i < throwKeys.length - 2 && t > throwKeys[i + 1][0]) i++; const [a, b] = [throwKeys[i], throwKeys[i + 1]]; const k = clamp((t - a[0]) / (b[0] - a[0])), e = k * k * (3 - 2 * k); return [lerp(a[1], b[1], e), lerp(a[2], b[2], e), lerp(a[3], b[3], e)]; };
+/** Throw mechanics: wind the arm back and up, weight back; snap it through on the release (t 5..9), weight forward; follow through. */
+const throwPose = (t: number) => { const [a, b] = throwAt(t); return { la: [lerp(20, 40, clamp(t / 9)), 30] as [number, number], ra: [a, b] as [number, number] }; };
+const throwTilt = (t: number) => throwAt(t)[2];
 // 43. "Now Kenta throws a cucumber in the river every summer.": summer again, he throws it, the family behind.
 export const S43: S = ({ t }) => {
-  const k = clamp(t / 26), cx = lerp(520, 860, k), cy = lerp(1300, 1500, k * k) - Math.sin(k * Math.PI) * 300;
+  const k = clamp((t - 8) / 22), cx = lerp(560, 860, k), cy = lerp(1300, 1500, k * k) - Math.sin(k * Math.PI) * 300;
   return <g>
     <Valley t={t} id="j43" sky={GOLD} water={1100} />
     <Oba x={160} y={1720} s={1.1} t={t} face="smile" pose={P.stand} look={[1, 0]} />
     <Hana x={300} y={1740} s={0.95} t={t} face="smile" pose={P.stand} look={[1, 0]} />
-    <Kenta x={480} y={1740} s={1.05} t={t} face="neutral" pose={P.throw} look={[1, -0.5]} />
-    {k < 1 ? <Cucumber x={cx} y={cy} s={0.35} r={k * 500} /> : null}
-    <Splash x={860} y={1500} k={(t - 26) / 20} s={0.8} />
+    <Kenta x={480} y={1740} s={1.05} t={t} face="neutral" pose={throwPose(t)} tilt={throwTilt(t)} look={[1, -0.5]} hold={t < 8 ? <Cucumber x={0} y={0} s={0.3} r={-40} /> : null} />
+    {k > 0 && k < 1 ? <Cucumber x={cx} y={cy} s={0.35} r={k * 500} /> : null}
+    <Splash x={860} y={1500} k={(t - 30) / 20} s={0.8} />
   </g>;
 };
 // 44. "His name, carved deep.": the cucumber floats, KENTA carved into it.

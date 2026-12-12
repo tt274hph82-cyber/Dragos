@@ -1,4 +1,5 @@
 import React from 'react';
+import { gait as gaitCycle, ik, GaitMode } from '../mech';
 import { random } from 'remotion';
 import { OL, W, clamp, lerp, eout, Halo, Person, SKIN } from '../rusalka/kit';
 
@@ -28,20 +29,25 @@ const Webbed: React.FC<{ x: number; y: number; a: number; s?: number; grip?: num
     <circle cx={0} cy={0} r={18} fill={KG} stroke={OL} strokeWidth={3} />
   </g>
 );
-type KP = { x: number; y: number; s?: number; t: number; flip?: boolean; bow?: number; face?: 'grin' | 'polite' | 'panic' | 'sly' | 'neutral'; water?: number; spill?: number; reach?: number; look?: [number, number]; sink?: number; wet?: boolean; slump?: number };
+type KP = { x: number; y: number; s?: number; t: number; flip?: boolean; bow?: number; face?: 'grin' | 'polite' | 'panic' | 'sly' | 'neutral'; water?: number; spill?: number; reach?: number; look?: [number, number]; sink?: number; wet?: boolean; slump?: number;
+  /** Real mechanics: waddle / run cycle by distance (planted webbed feet, knee IK, arm swing, bob, lean). */
+  gait?: { mode: GaitMode; dist: number } };
 /** The kappa: child-sized, green, turtle shell, yellow beak, shaggy fringe and a water dish on its head. Faces right; feet at y. */
-export const Kappa: React.FC<KP> = ({ x, y, s = 1, t, flip, bow = 0, face = 'neutral', water = 1, spill = 0, reach = 0, look = [0, 0], wet = true, slump = 0 }) => {
-  const br = Math.sin(t * 0.08) * 3, ang = bow * 78;
-  const kneeB = slump * 30;
+export const Kappa: React.FC<KP> = ({ x, y, s = 1, t, flip, bow = 0, face = 'neutral', water = 1, spill = 0, reach = 0, look = [0, 0], wet = true, slump = 0, gait }) => {
+  const g = gait ? gaitCycle(gait.mode, gait.dist, 154) : null;
+  // a bow: the upper body pivots at the hips, the hips go back over the planted feet and drop, the knees bend more
+  const br = Math.sin(t * 0.08) * 3, ang = bow * 78 + (g ? (g.lean * 180) / Math.PI : 0);
+  const hipH = (g ? g.hipH * 0.93 : 140) - bow * 14 - slump * 24, hipX = -bow * 34;
   const leg = (sd: number) => {
-    const hip: [number, number] = [sd * 30, -140], kn: [number, number] = [sd * 30 + 46, -76 + kneeB * 0.6], ft: [number, number] = [sd * 30 + 20, -10];
+    const fo = g ? g.feet[sd > 0 ? 0 : 1] : [0, 0];
+    const hip: [number, number] = [sd * 30 + hipX, -hipH], ft: [number, number] = [sd * 30 + 20 + fo[0], -10 - fo[1]], kn = ik(hip, ft, 82, 76, 1);
     const d = `M ${hip.join(' ')} L ${kn.join(' ')} L ${ft.join(' ')}`;
     return <g key={sd}><path d={d} stroke={OL} strokeWidth={38} fill="none" strokeLinecap="round" strokeLinejoin="round" /><path d={d} stroke={sd < 0 ? KG2 : KG} strokeWidth={30} fill="none" strokeLinecap="round" strokeLinejoin="round" />
       <Webbed x={ft[0] + 10} y={ft[1]} a={-90} s={0.9} /></g>;
   };
   const arm = (sd: number) => {
     const sh: [number, number] = [sd * 52, -268];
-    const fwd = sd > 0 ? reach : 0, a = lerp(sd > 0 ? 20 : -14, 95, fwd) + (face === 'panic' ? 140 * (sd > 0 ? 1 : 0) : 0) + (face === 'polite' && bow < 0.2 ? 40 : 0);
+    const fwd = sd > 0 ? reach : 0, a = lerp(sd > 0 ? 20 : -14, 95, fwd) + (g ? (g.arms[sd > 0 ? 0 : 1][0] * 180) / Math.PI * 0.8 : 0) + (face === 'panic' ? 140 * (sd > 0 ? 1 : 0) : 0) + (face === 'polite' && bow < 0.2 ? 40 : 0);
     const el: [number, number] = [sh[0] + Math.sin(rad(a)) * 80, sh[1] + Math.cos(rad(a)) * 80], a2 = a + (face === 'polite' && bow < 0.2 ? 70 : lerp(30, 0, fwd));
     const hd: [number, number] = [el[0] + Math.sin(rad(a2)) * 76, el[1] + Math.cos(rad(a2)) * 76];
     const d = `M ${sh.join(' ')} L ${el.join(' ')} L ${hd.join(' ')}`;
@@ -63,7 +69,7 @@ export const Kappa: React.FC<KP> = ({ x, y, s = 1, t, flip, bow = 0, face = 'neu
     <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
       <ellipse cx={0} cy={4} rx={110} ry={14} fill="#000" opacity={0.22} />
       {leg(-1)}{leg(1)}
-      <g transform={`rotate(${ang} 0 -140) translate(0 ${slump * 40})`}>
+      <g transform={`translate(${hipX} ${140 - hipH + slump * 16}) rotate(${ang} 0 -140)`}>
         {/* shell */}
         <ellipse cx={-56} cy={-220} rx={96} ry={128} fill="#7A6A34" stroke={OL} strokeWidth={5} />
         <ellipse cx={-62} cy={-220} rx={76} ry={106} fill="#8E7E42" stroke={OL} strokeWidth={3} />
