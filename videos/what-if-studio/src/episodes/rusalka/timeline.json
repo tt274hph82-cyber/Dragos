@@ -1,0 +1,949 @@
+{
+ "slug": "rusalka",
+ "title": "NEVER SAY PARSLEY",
+ "fps": 30,
+ "total": 2962,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 41,
+   "t0": 0,
+   "t1": 41,
+   "line": "Wormwood...",
+   "cam": "push"
+  },
+  {
+   "shot": "S2",
+   "a": 41,
+   "b": 92,
+   "t0": 0,
+   "t1": 51,
+   "line": "or parsley?",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S3",
+   "a": 92,
+   "b": 194,
+   "t0": 0,
+   "t1": 102,
+   "line": "If a pale girl in the river ever asks you that,",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S4",
+   "a": 194,
+   "b": 251,
+   "t0": 0,
+   "t1": 57,
+   "line": "say wormwood.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S5",
+   "a": 251,
+   "b": 290,
+   "t0": 0,
+   "t1": 39,
+   "line": "Never parsley.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S6",
+   "a": 290,
+   "b": 371,
+   "t0": 0,
+   "t1": 81,
+   "line": "They call her the rusalka.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S7",
+   "a": 371,
+   "b": 455,
+   "t0": 0,
+   "t1": 84,
+   "line": "This week, nobody swims.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S8",
+   "a": 455,
+   "b": 521,
+   "t0": 0,
+   "t1": 66,
+   "line": "Keep this in your pocket, Mila.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S9",
+   "a": 521,
+   "b": 551,
+   "t0": 0,
+   "t1": 30,
+   "line": "Always.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S10",
+   "a": 551,
+   "b": 620,
+   "t0": 0,
+   "t1": 69,
+   "line": "A bunch of wormwood.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S11",
+   "a": 620,
+   "b": 686,
+   "t0": 0,
+   "t1": 66,
+   "line": "Bitter. Grey.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S12",
+   "a": 686,
+   "b": 743,
+   "t0": 0,
+   "t1": 57,
+   "line": "It smelled awful.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S13",
+   "a": 743,
+   "b": 815,
+   "t0": 0,
+   "t1": 72,
+   "line": "So on the hottest day of June,",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S14",
+   "a": 815,
+   "b": 875,
+   "t0": 0,
+   "t1": 60,
+   "line": "Mila threw it in the grass.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S15",
+   "a": 875,
+   "b": 920,
+   "t0": 0,
+   "t1": 45,
+   "line": "Just for one swim.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S16",
+   "a": 920,
+   "b": 1004,
+   "t0": 0,
+   "t1": 84,
+   "line": "Mila, come on! The water's warm!",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "a": 1004,
+   "b": 1079,
+   "t0": 0,
+   "t1": 75,
+   "line": "Her brother Petya was already in.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S18",
+   "a": 1079,
+   "b": 1136,
+   "t0": 0,
+   "t1": 57,
+   "line": "The water was warm.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S19",
+   "a": 1136,
+   "b": 1184,
+   "t0": 0,
+   "t1": 48,
+   "line": "Too warm.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S20",
+   "a": 1184,
+   "b": 1265,
+   "t0": 0,
+   "t1": 81,
+   "line": "Then the laughing started.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S21",
+   "a": 1265,
+   "b": 1313,
+   "t0": 0,
+   "t1": 48,
+   "line": "Under the water.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S22",
+   "a": 1313,
+   "b": 1403,
+   "t0": 0,
+   "t1": 90,
+   "line": "Wormwood... or parsley?",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S23",
+   "a": 1403,
+   "b": 1439,
+   "t0": 0,
+   "t1": 36,
+   "line": "Parsley?",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "a": 1439,
+   "b": 1508,
+   "t0": 0,
+   "t1": 69,
+   "line": "Oh... my darling.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S25",
+   "a": 1508,
+   "b": 1577,
+   "t0": 0,
+   "t1": 69,
+   "line": "Cold, wet hands.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S26",
+   "a": 1577,
+   "b": 1619,
+   "t0": 0,
+   "t1": 42,
+   "line": "They tickled him.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "a": 1619,
+   "b": 1673,
+   "t0": 0,
+   "t1": 54,
+   "line": "He couldn't stop laughing.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S28",
+   "a": 1673,
+   "b": 1727,
+   "t0": 0,
+   "t1": 54,
+   "line": "He couldn't breathe.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S29",
+   "a": 1727,
+   "b": 1790,
+   "t0": 0,
+   "t1": 63,
+   "line": "In old Slavic villages,",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S30",
+   "a": 1790,
+   "b": 1841,
+   "t0": 0,
+   "t1": 51,
+   "line": "during Rusalka Week,",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S31",
+   "a": 1841,
+   "b": 1922,
+   "t0": 0,
+   "t1": 81,
+   "line": "children were kept away from rivers.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S32",
+   "a": 1922,
+   "b": 1970,
+   "t0": 0,
+   "t1": 48,
+   "line": "A laugh in the water",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S33",
+   "a": 1970,
+   "b": 2036,
+   "t0": 0,
+   "t1": 66,
+   "line": "meant someone was drowning.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S34",
+   "a": 2036,
+   "b": 2084,
+   "t0": 0,
+   "t1": 48,
+   "line": "Mila ran.",
+   "cam": "panL",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S35",
+   "a": 2084,
+   "b": 2117,
+   "t0": 0,
+   "t1": 33,
+   "line": "Grass.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S36",
+   "a": 2117,
+   "b": 2150,
+   "t0": 0,
+   "t1": 33,
+   "line": "Nettles.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S37",
+   "a": 2150,
+   "b": 2213,
+   "t0": 0,
+   "t1": 63,
+   "line": "The bitter grey smell.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S38",
+   "a": 2213,
+   "b": 2288,
+   "t0": 0,
+   "t1": 75,
+   "line": "Wormwood! I have wormwood!",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S39",
+   "a": 2288,
+   "b": 2345,
+   "t0": 0,
+   "t1": 57,
+   "line": "She threw it in the river.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S40",
+   "a": 2345,
+   "b": 2405,
+   "t0": 0,
+   "t1": 60,
+   "line": "The rusalka shrieked...",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S41",
+   "a": 2405,
+   "b": 2474,
+   "t0": 0,
+   "t1": 69,
+   "line": "and sank like a stone.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S42",
+   "a": 2474,
+   "b": 2540,
+   "t0": 0,
+   "t1": 66,
+   "line": "Petya came up coughing.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S43",
+   "a": 2540,
+   "b": 2576,
+   "t0": 0,
+   "t1": 36,
+   "line": "Alive.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S44",
+   "a": 2576,
+   "b": 2609,
+   "t0": 0,
+   "t1": 33,
+   "line": "That night,",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S45",
+   "a": 2609,
+   "b": 2654,
+   "t0": 0,
+   "t1": 45,
+   "line": "Mila hung wormwood",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S46",
+   "a": 2654,
+   "b": 2720,
+   "t0": 0,
+   "t1": 66,
+   "line": "over every window.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S47",
+   "a": 2720,
+   "b": 2759,
+   "t0": 0,
+   "t1": 39,
+   "line": "But Petya still",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S48",
+   "a": 2759,
+   "b": 2828,
+   "t0": 0,
+   "t1": 69,
+   "line": "laughs in his sleep.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S49",
+   "a": 2828,
+   "b": 2962,
+   "t0": 0,
+   "t1": 134,
+   "line": "Wormwood... or parsley?",
+   "cam": "push",
+   "tr": "cut"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 41,
+   "first": 0,
+   "line": "Wormwood...",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 51,
+   "first": 41,
+   "line": "or parsley?",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 102,
+   "first": 92,
+   "line": "If a pale girl in the river ever asks you that,",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 194,
+   "line": "say wormwood.",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 251,
+   "line": "Never parsley.",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 81,
+   "first": 290,
+   "line": "They call her the rusalka.",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 84,
+   "first": 371,
+   "line": "This week, nobody swims.",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 455,
+   "line": "Keep this in your pocket, Mila.",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 30,
+   "first": 521,
+   "line": "Always.",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 69,
+   "first": 551,
+   "line": "A bunch of wormwood.",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 620,
+   "line": "Bitter. Grey.",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 686,
+   "line": "It smelled awful.",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 72,
+   "first": 743,
+   "line": "So on the hottest day of June,",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 815,
+   "line": "Mila threw it in the grass.",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 875,
+   "line": "Just for one swim.",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 84,
+   "first": 920,
+   "line": "Mila, come on! The water's warm!",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 75,
+   "first": 1004,
+   "line": "Her brother Petya was already in.",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 1079,
+   "line": "The water was warm.",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 1136,
+   "line": "Too warm.",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 81,
+   "first": 1184,
+   "line": "Then the laughing started.",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 1265,
+   "line": "Under the water.",
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 90,
+   "first": 1313,
+   "line": "Wormwood... or parsley?",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 36,
+   "first": 1403,
+   "line": "Parsley?",
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 69,
+   "first": 1439,
+   "line": "Oh... my darling.",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 69,
+   "first": 1508,
+   "line": "Cold, wet hands.",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 42,
+   "first": 1577,
+   "line": "They tickled him.",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 54,
+   "first": 1619,
+   "line": "He couldn't stop laughing.",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 54,
+   "first": 1673,
+   "line": "He couldn't breathe.",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 63,
+   "first": 1727,
+   "line": "In old Slavic villages,",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 51,
+   "first": 1790,
+   "line": "during Rusalka Week,",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 81,
+   "first": 1841,
+   "line": "children were kept away from rivers.",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 1922,
+   "line": "A laugh in the water",
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 1970,
+   "line": "meant someone was drowning.",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 2036,
+   "line": "Mila ran.",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 33,
+   "first": 2084,
+   "line": "Grass.",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 33,
+   "first": 2117,
+   "line": "Nettles.",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 63,
+   "first": 2150,
+   "line": "The bitter grey smell.",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 75,
+   "first": 2213,
+   "line": "Wormwood! I have wormwood!",
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 2288,
+   "line": "She threw it in the river.",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 2345,
+   "line": "The rusalka shrieked...",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 69,
+   "first": 2405,
+   "line": "and sank like a stone.",
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 2474,
+   "line": "Petya came up coughing.",
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "key": 30,
+   "len": 36,
+   "first": 2540,
+   "line": "Alive.",
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "key": 30,
+   "len": 33,
+   "first": 2576,
+   "line": "That night,",
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 2609,
+   "line": "Mila hung wormwood",
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 2654,
+   "line": "over every window.",
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 2720,
+   "line": "But Petya still",
+   "note": "S47"
+  },
+  {
+   "id": "S48",
+   "size": "story",
+   "key": 30,
+   "len": 69,
+   "first": 2759,
+   "line": "laughs in his sleep.",
+   "note": "S48"
+  },
+  {
+   "id": "S49",
+   "size": "story",
+   "key": 30,
+   "len": 134,
+   "first": 2828,
+   "line": "Wormwood... or parsley?",
+   "note": "S49"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "rusalka/voice.wav",
+  "sfx": "rusalka/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1919,
+  "music": "rusalka/music.wav",
+  "musicVol": 0.1297
+ }
+}

@@ -1,0 +1,1136 @@
+{
+ "lead": 0.6,
+ "tail": 2.0,
+ "gap": 0.3,
+ "voice": {
+  "id": "O5OJ4WmjSDdnCunwrKvt",
+  "name": "Rule Tales narrator",
+  "model": "eleven_v4",
+  "language": "en",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "cast": {
+  "creature": {
+   "id": "yUGtb7tpG2lZYJYmqDfI",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true
+   }
+  },
+  "grandma": {
+   "id": "P8sUNwV5abylDy2hYc7a",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.4,
+    "use_speaker_boost": true
+   }
+  },
+  "girl": {
+   "id": "4aS0gSKORoNwCqRcd2V7",
+   "settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true
+   }
+  },
+  "boy": {
+   "id": "Kktg6kNTFhJnqcGuqoyG",
+   "settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true
+   }
+  }
+ },
+ "id": "Rusalka",
+ "slug": "rusalka",
+ "topic": "Rule Tales #1: the rusalka (wormwood or parsley), flat vector storybook style after @someones_mystery",
+ "title": [
+  "NEVER SAY PARSLEY"
+ ],
+ "accent": "PARSLEY",
+ "script": [
+  {
+   "beat": "story",
+   "text": "Wormwood... or parsley?",
+   "who": "creature"
+  },
+  {
+   "beat": "story",
+   "text": "If a pale girl in the river ever asks you that, say wormwood. Never parsley.",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "They call her the rusalka."
+  },
+  {
+   "beat": "story",
+   "text": "This week, nobody swims. Keep this in your pocket, Mila. Always.",
+   "who": "grandma",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "A bunch of wormwood. Bitter. Grey. It smelled awful."
+  },
+  {
+   "beat": "story",
+   "text": "So on the hottest day of June, Mila threw it in the grass. Just for one swim.",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "Mila, come on! The water's warm!",
+   "who": "boy"
+  },
+  {
+   "beat": "story",
+   "text": "Her brother Petya was already in. The water was warm. Too warm."
+  },
+  {
+   "beat": "story",
+   "text": "Then the laughing started. Under the water.",
+   "pause": 0.4
+  },
+  {
+   "beat": "story",
+   "text": "Wormwood... or parsley?",
+   "who": "creature",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Parsley?",
+   "who": "boy",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "Oh... my darling.",
+   "who": "creature",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Cold, wet hands. They tickled him. He couldn't stop laughing. He couldn't breathe."
+  },
+  {
+   "beat": "story",
+   "text": "In old Slavic villages, during Rusalka Week, children were kept away from rivers. A laugh in the water meant someone was drowning.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Mila ran. Grass. Nettles. The bitter grey smell.",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "Wormwood! I have wormwood!",
+   "who": "girl"
+  },
+  {
+   "beat": "story",
+   "text": "She threw it in the river. The rusalka shrieked... and sank like a stone."
+  },
+  {
+   "beat": "story",
+   "text": "Petya came up coughing. Alive.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "That night, Mila hung wormwood over every window.",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "But Petya still laughs in his sleep.",
+   "pause": 0.5
+  },
+  {
+   "beat": "story",
+   "text": "Wormwood... or parsley?",
+   "who": "creature",
+   "pause": 0.6
+  }
+ ],
+ "science": [
+  {
+   "claim": "Rusalki (East Slavic folklore): water spirits of drowned maidens, active during Rusalka Week (Rusalii, around Trinity, early summer); they lure and tickle people to death; villagers avoided bathing that week and carried wormwood (polyn). A rusalka asks 'wormwood or parsley?': answer 'wormwood' and she flees ('hide under the tree'); answer 'parsley' and she says 'oh, my darling' and tickles you to death.",
+   "source": "Ivanits, Russian Folk Belief (1989); Zelenin; Wikipedia Rusalka"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0",
+   "cam": "push"
+  },
+  {
+   "shot": "S2",
+   "at": "s:1.38",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S3",
+   "at": "s:3.08",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S4",
+   "at": "s:6.48",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S5",
+   "at": "s:8.38",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S6",
+   "at": "s:9.68",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S7",
+   "at": "s:12.38",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S8",
+   "at": "s:15.18",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S9",
+   "at": "s:17.38",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S10",
+   "at": "s:18.38",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S11",
+   "at": "s:20.68",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S12",
+   "at": "s:22.88",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S13",
+   "at": "s:24.78",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S14",
+   "at": "s:27.18",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S15",
+   "at": "s:29.18",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S16",
+   "at": "s:30.68",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "at": "s:33.48",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S18",
+   "at": "s:35.98",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S19",
+   "at": "s:37.88",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S20",
+   "at": "s:39.48",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S21",
+   "at": "s:42.18",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S22",
+   "at": "s:43.78",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S23",
+   "at": "s:46.78",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "at": "s:47.98",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S25",
+   "at": "s:50.28",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S26",
+   "at": "s:52.58",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "at": "s:53.98",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S28",
+   "at": "s:55.78",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S29",
+   "at": "s:57.58",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S30",
+   "at": "s:59.68",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S31",
+   "at": "s:61.38",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S32",
+   "at": "s:64.08",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S33",
+   "at": "s:65.68",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S34",
+   "at": "s:67.88",
+   "cam": "panL",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S35",
+   "at": "s:69.48",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S36",
+   "at": "s:70.58",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S37",
+   "at": "s:71.68",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S38",
+   "at": "s:73.78",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S39",
+   "at": "s:76.28",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S40",
+   "at": "s:78.18",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S41",
+   "at": "s:80.18",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S42",
+   "at": "s:82.48",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S43",
+   "at": "s:84.68",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S44",
+   "at": "s:85.88",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S45",
+   "at": "s:86.98",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S46",
+   "at": "s:88.48",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S47",
+   "at": "s:90.68",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S48",
+   "at": "s:91.98",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S49",
+   "at": "s:94.28",
+   "cam": "push",
+   "tr": "cut"
+  }
+ ],
+ "fx": [],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S47"
+  },
+  {
+   "id": "S48",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S48"
+  },
+  {
+   "id": "S49",
+   "size": "story",
+   "set": "rusalka",
+   "key": 30,
+   "note": "S49"
+  }
+ ],
+ "sound": {
+  "clips": {
+   "score": [
+    "eerie Slavic folk lullaby horror score: plucked gusli, low wordless female choir humming, soft frame drum like a heartbeat, deep drone, river water ambience, slow, storybook and haunting, builds tension in the middle, a sudden hush, ends quiet and unresolved",
+    100,
+    "music"
+   ],
+   "river": [
+    "a calm summer river at dusk, gentle water lapping, frogs, distant crickets, no music",
+    6.0
+   ],
+   "laugh": [
+    "a soft sweet girl's giggle underwater, muffled, bubbly, eerie reverb",
+    2.0
+   ],
+   "chime": [
+    "a soft magical shimmer chime, glassy, short",
+    1.2
+   ],
+   "wilt": [
+    "a low dark descending whoosh with a dry crackle",
+    1.2
+   ],
+   "birds": [
+    "a hot summer village afternoon, birds singing, distant rooster, cicadas",
+    4.0
+   ],
+   "rustle": [
+    "a bunch of dry herbs thrown and landing in tall grass, rustle",
+    0.8
+   ],
+   "steps": [
+    "bare feet running on grass and a wooden footbridge",
+    2.0
+   ],
+   "splash": [
+    "a child jumping into a river, big splash",
+    1.2
+   ],
+   "under": [
+    "muffled underwater ambience, low hum, bubbles",
+    4.0
+   ],
+   "bubbles": [
+    "a burst of air bubbles rising underwater",
+    1.5
+   ],
+   "whisper": [
+    "a breathy eerie whisper with water reverb, no words",
+    1.5
+   ],
+   "boom": [
+    "a deep soft ominous low boom with a dark reverb tail",
+    2.0
+   ],
+   "gasp": [
+    "a child gasping in fear, short",
+    0.8
+   ],
+   "grass": [
+    "someone running fast through tall dry grass, swishing",
+    1.5
+   ],
+   "sting": [
+    "a sharp quick wince sound, skin slapped by nettle leaves, short",
+    0.6
+   ],
+   "plop": [
+    "a bunch of herbs splashing into a river, small splash",
+    0.8
+   ],
+   "shriek": [
+    "an inhuman wet shrieking scream of a water spirit, distorted, echoing",
+    2.0
+   ],
+   "sink": [
+    "a heavy stone plunging into deep water, glug and bubbles",
+    1.5
+   ],
+   "cough": [
+    "a boy coughing up water after nearly drowning, gasping",
+    2.0
+   ],
+   "night": [
+    "a quiet village night, crickets, distant owl, a dog far away",
+    5.0
+   ],
+   "drip": [
+    "single water drops dripping on cloth, slow",
+    1.5
+   ],
+   "knock": [
+    "a wet hand pressing slowly on a window glass, squeak",
+    1.2
+   ],
+   "whoosh": [
+    "a soft airy whoosh transition",
+    0.8
+   ]
+  },
+  "music": [
+   {
+    "clip": "score",
+    "from": "f:0",
+    "fade_in": 0.3,
+    "fade_out": 2.0
+   }
+  ],
+  "levels": {
+   "sfx_lu": -14,
+   "music_lu": -17
+  },
+  "events": [
+   [
+    "S1",
+    "river",
+    0.3
+   ],
+   [
+    "S1+2",
+    "whisper",
+    0.25
+   ],
+   [
+    "S4",
+    "chime",
+    0.3
+   ],
+   [
+    "S5",
+    "wilt",
+    0.3
+   ],
+   [
+    "S6",
+    "boom",
+    0.22
+   ],
+   [
+    "S6",
+    "river",
+    0.2
+   ],
+   [
+    "S7",
+    "birds",
+    0.18
+   ],
+   [
+    "S10",
+    "rustle",
+    0.25
+   ],
+   [
+    "S13",
+    "whoosh",
+    0.2
+   ],
+   [
+    "S13",
+    "birds",
+    0.2
+   ],
+   [
+    "S14",
+    "rustle",
+    0.3
+   ],
+   [
+    "S15",
+    "steps",
+    0.25
+   ],
+   [
+    "S16",
+    "splash",
+    0.25
+   ],
+   [
+    "S18",
+    "under",
+    0.25
+   ],
+   [
+    "S19",
+    "bubbles",
+    0.25
+   ],
+   [
+    "S20",
+    "laugh",
+    0.3
+   ],
+   [
+    "S21",
+    "under",
+    0.25
+   ],
+   [
+    "S22",
+    "whisper",
+    0.3
+   ],
+   [
+    "S24",
+    "boom",
+    0.2
+   ],
+   [
+    "S25",
+    "bubbles",
+    0.25
+   ],
+   [
+    "S26",
+    "splash",
+    0.2
+   ],
+   [
+    "S27",
+    "gasp",
+    0.3
+   ],
+   [
+    "S28",
+    "bubbles",
+    0.3
+   ],
+   [
+    "S29",
+    "whoosh",
+    0.2
+   ],
+   [
+    "S32",
+    "laugh",
+    0.22
+   ],
+   [
+    "S33",
+    "bubbles",
+    0.22
+   ],
+   [
+    "S34",
+    "grass",
+    0.3
+   ],
+   [
+    "S35",
+    "grass",
+    0.3
+   ],
+   [
+    "S36",
+    "sting",
+    0.3
+   ],
+   [
+    "S37",
+    "chime",
+    0.3
+   ],
+   [
+    "S39",
+    "plop",
+    0.3
+   ],
+   [
+    "S39+24",
+    "splash",
+    0.3
+   ],
+   [
+    "S40",
+    "shriek",
+    0.28
+   ],
+   [
+    "S41",
+    "sink",
+    0.3
+   ],
+   [
+    "S42",
+    "cough",
+    0.3
+   ],
+   [
+    "S44",
+    "whoosh",
+    0.18
+   ],
+   [
+    "S44",
+    "night",
+    0.25
+   ],
+   [
+    "S46",
+    "chime",
+    0.22
+   ],
+   [
+    "S48",
+    "drip",
+    0.3
+   ],
+   [
+    "S49",
+    "knock",
+    0.3
+   ],
+   [
+    "S49+20",
+    "laugh",
+    0.22
+   ]
+  ]
+ }
+}
