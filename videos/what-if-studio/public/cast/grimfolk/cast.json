@@ -1,0 +1,58 @@
+{
+ "narrator": {
+  "name": "Grimfolk \u2013 Narrator",
+  "voice_id": "O5OJ4WmjSDdnCunwrKvt",
+  "preview": "public/cast/grimfolk/narrator.mp3",
+  "description": "A middle-aged male storyteller with a deep, slightly husky voice and a soft American accent. Slow, deliberate, hushed delivery with dramatic pauses, intimate and unsettling, like telling a ghost story beside a dying fire. Close microphone, clean studio recording.",
+  "model": "eleven_v4"
+ },
+ "creature": {
+  "name": "Grimfolk \u2013 Creature (she)",
+  "voice_id": "yUGtb7tpG2lZYJYmqDfI",
+  "preview": "public/cast/grimfolk/creature.mp3",
+  "description": "An ancient inhuman female spirit speaking in a dry, raspy, breathy whisper with a crackling texture. Slow and sing-song, eerily sweet and menacing at the same time. Neutral accent. Close, intimate, clean studio recording.",
+  "model": "eleven_v4"
+ },
+ "beast": {
+  "name": "Grimfolk \u2013 Beast (he)",
+  "voice_id": "JLGGZEhjX22XrxGSPov6",
+  "preview": "public/cast/grimfolk/beast.mp3",
+  "description": "A huge, ancient creature with an extremely deep, guttural, gravelly male voice. Slow and heavy, a rumbling growl inside every word, calm and menacing. Neutral accent. Clean studio recording.",
+  "model": "eleven_v4"
+ },
+ "girl": {
+  "name": "Grimfolk \u2013 Young Heroine",
+  "voice_id": "4aS0gSKORoNwCqRcd2V7",
+  "preview": "public/cast/grimfolk/girl.mp3",
+  "description": "A young woman in her early twenties with a light, bright, clear, high voice, youthful and animated, ideal for voicing young heroines in animation. Curious and brave but frightened, slightly breathless, natural and expressive. Neutral American accent. Clean studio recording.",
+  "model": "eleven_v4"
+ },
+ "boy": {
+  "name": "Grimfolk \u2013 Young Hero",
+  "voice_id": "Kktg6kNTFhJnqcGuqoyG",
+  "preview": "public/cast/grimfolk/boy.mp3",
+  "description": "A young man in his early twenties with a soft, light, gentle, slightly high voice, youthful and animated, ideal for voicing young heroes in animation. Nervous and quick, dropping to a whisper when he is scared. Natural, expressive. Neutral American accent. Clean studio recording.",
+  "model": "eleven_v4"
+ },
+ "grandma": {
+  "name": "Grimfolk \u2013 Grandmother",
+  "voice_id": "P8sUNwV5abylDy2hYc7a",
+  "preview": "public/cast/grimfolk/grandma.mp3",
+  "description": "An elderly woman in her eighties with a thin, wavering, warm voice, slow and knowing, a little cracked with age. Kind, but full of old warnings. Soft Eastern European accent. Clean studio recording.",
+  "model": "eleven_v4"
+ },
+ "mother": {
+  "name": "Grimfolk \u2013 Mother",
+  "voice_id": "FMynkFcQ3CfmnRdrfn85",
+  "preview": "public/cast/grimfolk/mother.mp3",
+  "description": "A woman in her late thirties with a warm, gentle, soft-spoken voice. Calm and caring, a little tired, quietly worried underneath. Natural American accent. Clean studio recording.",
+  "model": "eleven_v4"
+ },
+ "father": {
+  "name": "Grimfolk \u2013 Father",
+  "voice_id": "kEG9hSoJ1oSTqmJlOeSR",
+  "preview": "public/cast/grimfolk/father.mp3",
+  "description": "A man in his forties with a steady, low, plain-spoken voice. Firm but tired, protective, a little gruff. Rural American accent. Clean studio recording.",
+  "model": "eleven_v4"
+ }
+}
