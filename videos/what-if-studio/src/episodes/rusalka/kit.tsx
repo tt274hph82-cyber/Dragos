@@ -209,7 +209,7 @@ const Limb: React.FC<{ pts: [number, number][]; w: number; c: string }> = ({ pts
   const d = 'M ' + pts.map((p) => p.join(' ')).join(' L ');
   return <g><path d={d} stroke={OL} strokeWidth={w + 6} fill="none" strokeLinecap="round" strokeLinejoin="round" /><path d={d} stroke={c} strokeWidth={w} fill="none" strokeLinecap="round" strokeLinejoin="round" /></g>;
 };
-export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t: number; pose?: Pose; face?: Face; look?: [number, number]; run?: number; flip?: boolean; wet?: boolean; hold?: React.ReactNode; tilt?: number; pal?: Partial<Record<'top' | 'dress' | 'trim' | 'hair' | 'hair2' | 'skin' | 'leg', string>>; short?: boolean; band?: string | null; freckles?: boolean; tartan?: string }> = ({ kind, x, y, s = 1, t, pose = P.stand, face = 'neutral', look = [0, 0], run, flip, wet, hold, tilt = 0, pal, short, band = '#C43A3A', freckles, tartan }) => {
+export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t: number; pose?: Pose; face?: Face; look?: [number, number]; run?: number; flip?: boolean; wet?: boolean; hold?: React.ReactNode; tilt?: number; pal?: Partial<Record<'top' | 'dress' | 'trim' | 'hair' | 'hair2' | 'skin' | 'leg', string>>; short?: boolean; band?: string | null; freckles?: boolean; tartan?: string; bare?: boolean }> = ({ kind, x, y, s = 1, t, pose = P.stand, face = 'neutral', look = [0, 0], run, flip, wet, hold, tilt = 0, pal, short, band = '#C43A3A', freckles, tartan, bare }) => {
   const adult = kind === 'grandma' || kind === 'rusalka' || kind === 'woman';
   const D = adult ? DIM.adult : DIM.kid;
   const breathe = Math.sin(t * 0.08) * 2;
@@ -335,10 +335,17 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
         {band ? <path d={`M ${hc.x - 60} ${hc.y - 34} Q ${hc.x} ${hc.y - 64} ${hc.x + 60} ${hc.y - 34}`} stroke={band} strokeWidth={7} fill="none" /> : null}</g> : null}
       {kind === 'petya' || kind === 'boy2' ? <path d={`M ${hc.x - 60} ${hc.y + 4} Q ${hc.x - 66} ${hc.y - 76} ${hc.x + 4} ${hc.y - 70} Q ${hc.x + 70} ${hc.y - 66} ${hc.x + 60} ${hc.y + 4} L ${hc.x + 50} ${hc.y - 22} L ${hc.x + 34} ${hc.y - 30} L ${hc.x + 20} ${hc.y - 18} L ${hc.x + 6} ${hc.y - 34} L ${hc.x - 10} ${hc.y - 22} L ${hc.x - 30} ${hc.y - 34} L ${hc.x - 50} ${hc.y - 20} Z`} fill={wet ? '#5A3A20' : C.hair} stroke={OL} strokeWidth={3} /> : null}
       {kind === 'grandma' || kind === 'woman' ? <g>
+        {bare ? <g>
+          <circle cx={hc.x + 4} cy={hc.y - 92} r={30} fill={C.hair} stroke={OL} strokeWidth={3} /><path d={`M ${hc.x - 20} ${hc.y - 96} H ${hc.x + 28}`} stroke={C.hair2} strokeWidth={3} />
+          <path d={`M ${hc.x - 30} ${hc.y - 120} L ${hc.x + 40} ${hc.y - 70}`} stroke="#8A4A2A" strokeWidth={5} strokeLinecap="round" />
+          <path d={`M ${hc.x - 56} ${hc.y + 4} Q ${hc.x - 62} ${hc.y - 72} ${hc.x} ${hc.y - 66} Q ${hc.x + 62} ${hc.y - 72} ${hc.x + 56} ${hc.y + 4} Q ${hc.x + 44} ${hc.y - 34} ${hc.x} ${hc.y - 38} Q ${hc.x - 44} ${hc.y - 34} ${hc.x - 56} ${hc.y + 4} Z`} fill={C.hair} stroke={OL} strokeWidth={3} />
+          {[-30, -10, 10, 30].map((k) => <path key={k} d={`M ${hc.x + k} ${hc.y - 64} q ${k * 0.3} 14 ${k * 0.8} 26`} stroke={C.hair2} strokeWidth={2.5} fill="none" />)}
+        </g> : <g>
         <path d={`M ${hc.x - 62} ${hc.y + 20} Q ${hc.x - 70} ${hc.y - 76} ${hc.x} ${hc.y - 72} Q ${hc.x + 70} ${hc.y - 76} ${hc.x + 62} ${hc.y + 20} Q ${hc.x + 54} ${hc.y + 60} ${hc.x + 30} ${hc.y + 70} L ${hc.x + 50} ${hc.y + 120} L ${hc.x + 10} ${hc.y + 74} Q ${hc.x} ${hc.y + 76} ${hc.x - 10} ${hc.y + 74} L ${hc.x - 50} ${hc.y + 120} L ${hc.x - 30} ${hc.y + 70} Q ${hc.x - 54} ${hc.y + 60} ${hc.x - 62} ${hc.y + 20} Z`} fill={kind === 'grandma' ? '#B03A3A' : '#3A5A9A'} stroke={OL} strokeWidth={3} />
         <ellipse cx={hc.x} cy={hc.y + 6} rx={D.hr * 0.78} ry={D.hr * 0.86} fill={skin} />
         <path d={`M ${hc.x - 40} ${hc.y - 40} Q ${hc.x} ${hc.y - 52} ${hc.x + 40} ${hc.y - 40}`} stroke={C.hair} strokeWidth={10} fill="none" />
         {Array.from({ length: 10 }, (_, i) => <circle key={i} cx={hc.x - 54 + (i % 5) * 26 + (i > 4 ? 12 : 0)} cy={hc.y - 50 + (i > 4 ? 0 : -14) + Math.abs((i % 5) - 2) * 6} r={4} fill="#F4E8D0" />)}
+        </g>}
         <g transform={`translate(${hc.x} 0)`}>{eyes}{brows}{mouth}<path d={`M 2 ${eyeY + 6} q 6 10 -2 16`} stroke={SKIN2} strokeWidth={4} fill="none" />{kind === 'grandma' ? [-1, 1].map((sd) => <path key={sd} d={`M ${sd * 30} ${eyeY + 16} q ${sd * 10} 6 ${sd * 6} 16 M ${sd * 38} ${eyeY - 2} l ${sd * 10} -4`} stroke="#B08870" strokeWidth={2.5} fill="none" />) : null}</g>
       </g> : null}
       {rus ? <g>

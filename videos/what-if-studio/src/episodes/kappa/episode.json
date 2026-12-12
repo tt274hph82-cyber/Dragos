@@ -1,0 +1,1158 @@
+{
+ "lead": 0.6,
+ "tail": 2.0,
+ "gap": 0.3,
+ "voice": {
+  "id": "O5OJ4WmjSDdnCunwrKvt",
+  "name": "Rule Tales narrator",
+  "model": "eleven_v4",
+  "language": "en",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "cast": {
+  "grandma": {
+   "id": "P8sUNwV5abylDy2hYc7a",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.4,
+    "use_speaker_boost": true
+   }
+  },
+  "girl": {
+   "id": "4aS0gSKORoNwCqRcd2V7",
+   "settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true
+   }
+  },
+  "boy": {
+   "id": "Kktg6kNTFhJnqcGuqoyG",
+   "settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true
+   }
+  },
+  "beast": {
+   "id": "JLGGZEhjX22XrxGSPov6",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true
+   }
+  }
+ },
+ "id": "Kappa",
+ "slug": "kappa",
+ "topic": "The kappa (Japan): bow to it so it bows back and spills its dish; a cucumber with your name keeps it away",
+ "title": [
+  "BOW TO IT"
+ ],
+ "accent": "BOW",
+ "script": [
+  {
+   "beat": "story",
+   "text": "You didn't send me your name...",
+   "who": "beast",
+   "pause": 0.5
+  },
+  {
+   "beat": "story",
+   "text": "If something small and green ever climbs out of the river... bow. Bow deep.",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "It's a kappa. On its head is a dish of water. Spill it, and it's weak as a baby. Keep it full... and it drags children under.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Hana, carve your name on this cucumber. Throw it in the river. Then he won't touch you.",
+   "who": "grandma",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Hana carved her name. Her brother Kenta laughed.",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "Cucumbers? That's for babies.",
+   "who": "boy",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "He ate his cucumber. And went down to the river alone.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "The water was still. Then it bubbled.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "A small green creature climbed onto the rock. A beak. A shell. A dish of water on its head.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Kenta... you didn't send me your name.",
+   "who": "beast",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "How do you know my name?",
+   "who": "boy",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "The ones who forget... I keep.",
+   "who": "beast",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "A webbed hand closed around his ankle. Cold. Strong as a grown man.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "In Japan, the cucumber sushi roll is still called kappa maki. Some rivers still have signs warning of kappa.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Hana ran down the bank.",
+   "pause": 0.1
+  },
+  {
+   "beat": "story",
+   "text": "Kenta! Bow! Bow to him!",
+   "who": "girl",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "Kenta bowed. Low. Right down to the mud.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "And the kappa... was polite. It bowed back.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "The water spilled from its head.",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "No... no, no, no...",
+   "who": "beast",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Its grip went soft. Kenta pulled free.",
+   "pause": 0.4
+  },
+  {
+   "beat": "story",
+   "text": "Now Kenta throws a cucumber in the river every summer. His name, carved deep.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "But this summer, his cucumber floated back. His name was scratched out.",
+   "pause": 0.5
+  },
+  {
+   "beat": "story",
+   "text": "You didn't send me your name...",
+   "who": "beast"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Kappa (Japanese folklore): child-sized river creatures with a beak, a turtle shell and a water-filled dish (sara) on the head; they drag people, especially children, into the water. Being extremely polite, a kappa returns a bow, spilling the water from its dish and losing its strength. They love cucumbers; in some regions families wrote their names on cucumbers and threw them into the river before swimming so the kappa would spare them.",
+   "source": "Foster, The Book of Yokai (2015); Wikipedia Kappa (folklore)"
+  },
+  {
+   "claim": "Kappamaki, the cucumber sushi roll, is named after the kappa; kappa warning signs stand near some rivers and ponds in Japan.",
+   "source": "Wikipedia Kappa (folklore), Kappamaki"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0",
+   "cam": "push"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.28",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S3",
+   "at": "s:4.48",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S4",
+   "at": "s:6.68",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S5",
+   "at": "s:9.48",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S6",
+   "at": "s:10.78",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S7",
+   "at": "s:13.48",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S8",
+   "at": "s:16.38",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S9",
+   "at": "s:20.08",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S10",
+   "at": "s:23.68",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S11",
+   "at": "s:25.28",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S12",
+   "at": "s:27.18",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S13",
+   "at": "s:29.18",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "at": "s:31.48",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S15",
+   "at": "s:34.48",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S16",
+   "at": "s:36.38",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S17",
+   "at": "s:39.18",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S18",
+   "at": "s:41.58",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S19",
+   "at": "s:43.58",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S20",
+   "at": "s:47.08",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S21",
+   "at": "s:48.28",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S22",
+   "at": "s:49.58",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S23",
+   "at": "s:51.78",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "at": "s:55.18",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S25",
+   "at": "s:56.98",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S26",
+   "at": "s:60.58",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "at": "s:63.88",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S28",
+   "at": "s:65.18",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S29",
+   "at": "s:67.38",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S30",
+   "at": "s:70.08",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S31",
+   "at": "s:72.18",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S32",
+   "at": "s:75.58",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S33",
+   "at": "s:78.08",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S34",
+   "at": "s:80.88",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S35",
+   "at": "s:82.58",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S36",
+   "at": "s:83.68",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S37",
+   "at": "s:85.48",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S38",
+   "at": "s:88.28",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S39",
+   "at": "s:89.68",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S40",
+   "at": "s:92.48",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S41",
+   "at": "s:95.58",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S42",
+   "at": "s:97.78",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S43",
+   "at": "s:99.68",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S44",
+   "at": "s:103.48",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S45",
+   "at": "s:106.48",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S46",
+   "at": "s:109.98",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S47",
+   "at": "s:111.98",
+   "cam": "panR",
+   "tr": "cut"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "set": "kappa",
+   "key": 30,
+   "note": "S47"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "score": [
+    "eerie Japanese folk horror score: plucked koto and shamisen, a breathy shakuhachi flute, soft taiko heartbeat, low drone, summer cicadas and a river in the background, storybook and haunting, builds tension in the middle, a sudden hush, ends quiet and unresolved",
+    115,
+    "music"
+   ],
+   "river": [
+    "a calm Japanese summer river at golden hour, gentle flowing water, cicadas, no music",
+    6.0
+   ],
+   "cicadas": [
+    "loud Japanese summer cicadas, evening, countryside",
+    5.0
+   ],
+   "bubbles": [
+    "a burst of air bubbles rising and popping on a river surface",
+    1.5
+   ],
+   "climb": [
+    "a wet creature climbing out of water onto a rock, dripping, slap of wet feet",
+    2.0
+   ],
+   "croak": [
+    "a strange wet throaty croak of a small river creature, eerie",
+    1.2
+   ],
+   "chime": [
+    "a soft Japanese wind chime, single tinkle",
+    1.5
+   ],
+   "spill": [
+    "water pouring out of a small dish and splashing on stone",
+    1.5
+   ],
+   "carve": [
+    "a small knife carving into a fresh cucumber, crisp",
+    1.0
+   ],
+   "crunch": [
+    "a boy biting a fresh cucumber, loud crunch, chewing",
+    1.0
+   ],
+   "laugh": [
+    "a boy laughing mockingly, short",
+    1.0
+   ],
+   "splash": [
+    "a big splash in a river, struggling in water",
+    1.5
+   ],
+   "plop": [
+    "a cucumber thrown into a river, small splash",
+    0.8
+   ],
+   "grab": [
+    "a wet slimy grip, squelch",
+    0.8
+   ],
+   "gasp": [
+    "a boy gasping in fear",
+    0.8
+   ],
+   "boom": [
+    "a deep soft ominous low boom with a dark reverb tail",
+    2.0
+   ],
+   "whimper": [
+    "a small creature whimpering weakly, eerie",
+    1.5
+   ],
+   "under": [
+    "muffled underwater ambience, low hum, bubbles",
+    3.0
+   ],
+   "night": [
+    "a quiet Japanese summer night by a river, frogs, crickets",
+    5.0
+   ],
+   "scratch": [
+    "claws scratching slowly across a cucumber skin, creepy",
+    1.2
+   ],
+   "sizzle": [
+    "a lively sushi counter ambience, chatter, a knife on a board",
+    3.0
+   ],
+   "whoosh": [
+    "a soft airy whoosh transition",
+    0.8
+   ],
+   "steps": [
+    "a child running barefoot on a dirt path",
+    1.5
+   ]
+  },
+  "music": [
+   {
+    "clip": "score",
+    "from": "f:0",
+    "fade_in": 0.3,
+    "fade_out": 2.0
+   }
+  ],
+  "levels": {
+   "sfx_lu": -14,
+   "music_lu": -17
+  },
+  "events": [
+   [
+    "S1",
+    "river",
+    0.25
+   ],
+   [
+    "S1",
+    "croak",
+    0.25
+   ],
+   [
+    "S2",
+    "bubbles",
+    0.25
+   ],
+   [
+    "S3",
+    "climb",
+    0.3
+   ],
+   [
+    "S4",
+    "chime",
+    0.2
+   ],
+   [
+    "S5",
+    "croak",
+    0.2
+   ],
+   [
+    "S6",
+    "chime",
+    0.15
+   ],
+   [
+    "S7",
+    "spill",
+    0.3
+   ],
+   [
+    "S8",
+    "under",
+    0.25
+   ],
+   [
+    "S9",
+    "whoosh",
+    0.15
+   ],
+   [
+    "S9",
+    "cicadas",
+    0.15
+   ],
+   [
+    "S10",
+    "plop",
+    0.25
+   ],
+   [
+    "S12",
+    "carve",
+    0.3
+   ],
+   [
+    "S13",
+    "laugh",
+    0.2
+   ],
+   [
+    "S15",
+    "crunch",
+    0.35
+   ],
+   [
+    "S16",
+    "whoosh",
+    0.15
+   ],
+   [
+    "S16",
+    "cicadas",
+    0.2
+   ],
+   [
+    "S17",
+    "river",
+    0.2
+   ],
+   [
+    "S18",
+    "bubbles",
+    0.3
+   ],
+   [
+    "S19",
+    "climb",
+    0.3
+   ],
+   [
+    "S20",
+    "croak",
+    0.2
+   ],
+   [
+    "S22",
+    "boom",
+    0.15
+   ],
+   [
+    "S23",
+    "croak",
+    0.25
+   ],
+   [
+    "S24",
+    "gasp",
+    0.3
+   ],
+   [
+    "S25",
+    "under",
+    0.25
+   ],
+   [
+    "S26",
+    "grab",
+    0.35
+   ],
+   [
+    "S27",
+    "boom",
+    0.15
+   ],
+   [
+    "S28",
+    "splash",
+    0.3
+   ],
+   [
+    "S29",
+    "whoosh",
+    0.15
+   ],
+   [
+    "S29",
+    "sizzle",
+    0.2
+   ],
+   [
+    "S31",
+    "river",
+    0.2
+   ],
+   [
+    "S32",
+    "steps",
+    0.3
+   ],
+   [
+    "S34",
+    "chime",
+    0.15
+   ],
+   [
+    "S36",
+    "boom",
+    0.15
+   ],
+   [
+    "S38",
+    "chime",
+    0.25
+   ],
+   [
+    "S39",
+    "spill",
+    0.35
+   ],
+   [
+    "S40",
+    "whimper",
+    0.3
+   ],
+   [
+    "S41",
+    "grab",
+    0.2
+   ],
+   [
+    "S42",
+    "splash",
+    0.25
+   ],
+   [
+    "S43",
+    "whoosh",
+    0.15
+   ],
+   [
+    "S43",
+    "cicadas",
+    0.18
+   ],
+   [
+    "S43+26",
+    "plop",
+    0.3
+   ],
+   [
+    "S45",
+    "whoosh",
+    0.15
+   ],
+   [
+    "S45",
+    "night",
+    0.25
+   ],
+   [
+    "S46",
+    "scratch",
+    0.3
+   ],
+   [
+    "S47",
+    "croak",
+    0.25
+   ]
+  ]
+ }
+}

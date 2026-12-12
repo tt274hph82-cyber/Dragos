@@ -1,0 +1,911 @@
+{
+ "slug": "kappa",
+ "title": "BOW TO IT",
+ "fps": 30,
+ "total": 3473,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 68,
+   "t0": 0,
+   "t1": 68,
+   "line": "You didn't send me your name...",
+   "cam": "push"
+  },
+  {
+   "shot": "S2",
+   "a": 68,
+   "b": 134,
+   "t0": 0,
+   "t1": 66,
+   "line": "If something small and green",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S3",
+   "a": 134,
+   "b": 200,
+   "t0": 0,
+   "t1": 66,
+   "line": "ever climbs out of the river...",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S4",
+   "a": 200,
+   "b": 284,
+   "t0": 0,
+   "t1": 84,
+   "line": "bow. Bow deep.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S5",
+   "a": 284,
+   "b": 323,
+   "t0": 0,
+   "t1": 39,
+   "line": "It's a kappa.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S6",
+   "a": 323,
+   "b": 404,
+   "t0": 0,
+   "t1": 81,
+   "line": "On its head is a dish of water.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S7",
+   "a": 404,
+   "b": 491,
+   "t0": 0,
+   "t1": 87,
+   "line": "Spill it, and it's weak as a baby.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S8",
+   "a": 491,
+   "b": 602,
+   "t0": 0,
+   "t1": 111,
+   "line": "Keep it full... and it drags children under.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S9",
+   "a": 602,
+   "b": 710,
+   "t0": 0,
+   "t1": 108,
+   "line": "Hana, carve your name on this cucumber.",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S10",
+   "a": 710,
+   "b": 758,
+   "t0": 0,
+   "t1": 48,
+   "line": "Throw it in the river.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S11",
+   "a": 758,
+   "b": 815,
+   "t0": 0,
+   "t1": 57,
+   "line": "Then he won't touch you.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S12",
+   "a": 815,
+   "b": 875,
+   "t0": 0,
+   "t1": 60,
+   "line": "Hana carved her name.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S13",
+   "a": 875,
+   "b": 944,
+   "t0": 0,
+   "t1": 69,
+   "line": "Her brother Kenta laughed.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "a": 944,
+   "b": 1034,
+   "t0": 0,
+   "t1": 90,
+   "line": "Cucumbers? That's for babies.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S15",
+   "a": 1034,
+   "b": 1091,
+   "t0": 0,
+   "t1": 57,
+   "line": "He ate his cucumber.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S16",
+   "a": 1091,
+   "b": 1175,
+   "t0": 0,
+   "t1": 84,
+   "line": "And went down to the river alone.",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S17",
+   "a": 1175,
+   "b": 1247,
+   "t0": 0,
+   "t1": 72,
+   "line": "The water was still.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S18",
+   "a": 1247,
+   "b": 1307,
+   "t0": 0,
+   "t1": 60,
+   "line": "Then it bubbled.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S19",
+   "a": 1307,
+   "b": 1412,
+   "t0": 0,
+   "t1": 105,
+   "line": "A small green creature climbed onto the rock.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S20",
+   "a": 1412,
+   "b": 1448,
+   "t0": 0,
+   "t1": 36,
+   "line": "A beak.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S21",
+   "a": 1448,
+   "b": 1487,
+   "t0": 0,
+   "t1": 39,
+   "line": "A shell.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S22",
+   "a": 1487,
+   "b": 1553,
+   "t0": 0,
+   "t1": 66,
+   "line": "A dish of water on its head.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S23",
+   "a": 1553,
+   "b": 1655,
+   "t0": 0,
+   "t1": 102,
+   "line": "Kenta... you didn't send me your name.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "a": 1655,
+   "b": 1709,
+   "t0": 0,
+   "t1": 54,
+   "line": "How do you know my name?",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S25",
+   "a": 1709,
+   "b": 1817,
+   "t0": 0,
+   "t1": 108,
+   "line": "The ones who forget... I keep.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S26",
+   "a": 1817,
+   "b": 1916,
+   "t0": 0,
+   "t1": 99,
+   "line": "A webbed hand closed around his ankle.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "a": 1916,
+   "b": 1955,
+   "t0": 0,
+   "t1": 39,
+   "line": "Cold.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S28",
+   "a": 1955,
+   "b": 2021,
+   "t0": 0,
+   "t1": 66,
+   "line": "Strong as a grown man.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S29",
+   "a": 2021,
+   "b": 2102,
+   "t0": 0,
+   "t1": 81,
+   "line": "In Japan, the cucumber sushi roll is",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S30",
+   "a": 2102,
+   "b": 2165,
+   "t0": 0,
+   "t1": 63,
+   "line": "still called kappa maki.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S31",
+   "a": 2165,
+   "b": 2267,
+   "t0": 0,
+   "t1": 102,
+   "line": "Some rivers still have signs warning of kappa.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S32",
+   "a": 2267,
+   "b": 2342,
+   "t0": 0,
+   "t1": 75,
+   "line": "Hana ran down the bank.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S33",
+   "a": 2342,
+   "b": 2426,
+   "t0": 0,
+   "t1": 84,
+   "line": "Kenta! Bow! Bow to him!",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S34",
+   "a": 2426,
+   "b": 2477,
+   "t0": 0,
+   "t1": 51,
+   "line": "Kenta bowed.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S35",
+   "a": 2477,
+   "b": 2510,
+   "t0": 0,
+   "t1": 33,
+   "line": "Low.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S36",
+   "a": 2510,
+   "b": 2564,
+   "t0": 0,
+   "t1": 54,
+   "line": "Right down to the mud.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S37",
+   "a": 2564,
+   "b": 2648,
+   "t0": 0,
+   "t1": 84,
+   "line": "And the kappa... was polite.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S38",
+   "a": 2648,
+   "b": 2690,
+   "t0": 0,
+   "t1": 42,
+   "line": "It bowed back.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S39",
+   "a": 2690,
+   "b": 2774,
+   "t0": 0,
+   "t1": 84,
+   "line": "The water spilled from its head.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S40",
+   "a": 2774,
+   "b": 2867,
+   "t0": 0,
+   "t1": 93,
+   "line": "No... no, no, no...",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S41",
+   "a": 2867,
+   "b": 2933,
+   "t0": 0,
+   "t1": 66,
+   "line": "Its grip went soft.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S42",
+   "a": 2933,
+   "b": 2990,
+   "t0": 0,
+   "t1": 57,
+   "line": "Kenta pulled free.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S43",
+   "a": 2990,
+   "b": 3104,
+   "t0": 0,
+   "t1": 114,
+   "line": "Now Kenta throws a cucumber in the river every summer.",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S44",
+   "a": 3104,
+   "b": 3194,
+   "t0": 0,
+   "t1": 90,
+   "line": "His name, carved deep.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S45",
+   "a": 3194,
+   "b": 3299,
+   "t0": 0,
+   "t1": 105,
+   "line": "But this summer, his cucumber floated back.",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S46",
+   "a": 3299,
+   "b": 3359,
+   "t0": 0,
+   "t1": 60,
+   "line": "His name was scratched out.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S47",
+   "a": 3359,
+   "b": 3473,
+   "t0": 0,
+   "t1": 114,
+   "line": "You didn't send me your name...",
+   "cam": "panR",
+   "tr": "cut"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 68,
+   "first": 0,
+   "line": "You didn't send me your name...",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 68,
+   "line": "If something small and green",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 134,
+   "line": "ever climbs out of the river...",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 84,
+   "first": 200,
+   "line": "bow. Bow deep.",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 284,
+   "line": "It's a kappa.",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 81,
+   "first": 323,
+   "line": "On its head is a dish of water.",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 87,
+   "first": 404,
+   "line": "Spill it, and it's weak as a baby.",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 111,
+   "first": 491,
+   "line": "Keep it full... and it drags children under.",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 108,
+   "first": 602,
+   "line": "Hana, carve your name on this cucumber.",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 710,
+   "line": "Throw it in the river.",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 758,
+   "line": "Then he won't touch you.",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 815,
+   "line": "Hana carved her name.",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 69,
+   "first": 875,
+   "line": "Her brother Kenta laughed.",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 90,
+   "first": 944,
+   "line": "Cucumbers? That's for babies.",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 1034,
+   "line": "He ate his cucumber.",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 84,
+   "first": 1091,
+   "line": "And went down to the river alone.",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 72,
+   "first": 1175,
+   "line": "The water was still.",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 1247,
+   "line": "Then it bubbled.",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 105,
+   "first": 1307,
+   "line": "A small green creature climbed onto the rock.",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 36,
+   "first": 1412,
+   "line": "A beak.",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 1448,
+   "line": "A shell.",
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 1487,
+   "line": "A dish of water on its head.",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 102,
+   "first": 1553,
+   "line": "Kenta... you didn't send me your name.",
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 54,
+   "first": 1655,
+   "line": "How do you know my name?",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 108,
+   "first": 1709,
+   "line": "The ones who forget... I keep.",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 99,
+   "first": 1817,
+   "line": "A webbed hand closed around his ankle.",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 1916,
+   "line": "Cold.",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 1955,
+   "line": "Strong as a grown man.",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 81,
+   "first": 2021,
+   "line": "In Japan, the cucumber sushi roll is",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 63,
+   "first": 2102,
+   "line": "still called kappa maki.",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 102,
+   "first": 2165,
+   "line": "Some rivers still have signs warning of kappa.",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 75,
+   "first": 2267,
+   "line": "Hana ran down the bank.",
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 84,
+   "first": 2342,
+   "line": "Kenta! Bow! Bow to him!",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 51,
+   "first": 2426,
+   "line": "Kenta bowed.",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 33,
+   "first": 2477,
+   "line": "Low.",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 54,
+   "first": 2510,
+   "line": "Right down to the mud.",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 84,
+   "first": 2564,
+   "line": "And the kappa... was polite.",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 42,
+   "first": 2648,
+   "line": "It bowed back.",
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 84,
+   "first": 2690,
+   "line": "The water spilled from its head.",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 93,
+   "first": 2774,
+   "line": "No... no, no, no...",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 2867,
+   "line": "Its grip went soft.",
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 2933,
+   "line": "Kenta pulled free.",
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "key": 30,
+   "len": 114,
+   "first": 2990,
+   "line": "Now Kenta throws a cucumber in the river every summer.",
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "key": 30,
+   "len": 90,
+   "first": 3104,
+   "line": "His name, carved deep.",
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "key": 30,
+   "len": 105,
+   "first": 3194,
+   "line": "But this summer, his cucumber floated back.",
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 3299,
+   "line": "His name was scratched out.",
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "key": 30,
+   "len": 114,
+   "first": 3359,
+   "line": "You didn't send me your name...",
+   "note": "S47"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "kappa/voice.wav",
+  "sfx": "kappa/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.177,
+  "music": "kappa/music.wav",
+  "musicVol": 0.177
+ }
+}
