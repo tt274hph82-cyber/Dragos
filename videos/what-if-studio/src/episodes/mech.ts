@@ -59,12 +59,12 @@ export type QuadMode = 'walk' | 'trot' | 'gallop';
 const QPH: Record<QuadMode, number[]> = { walk: [0, 0.25, 0.5, 0.75], trot: [0, 0.5, 0.5, 0], gallop: [0, 0.6, 0.12, 0.72] };
 const QST: Record<QuadMode, number> = { walk: 0.65, trot: 0.5, gallop: 0.35 };
 export const quad = (mode: QuadMode, dist: number, stride: number, lift: number) => {
-  const st = QST[mode], ph = dist / stride;
+  const st = QST[mode], ph = dist / stride, span = st * stride;   // the body moves st*stride while a hoof is down
   const legs = QPH[mode].map((o) => {
     const q = (((ph + o) % 1) + 1) % 1;
-    if (q < st) return { x: stride * (0.5 - q / st) * 0.5, y: 0, k: q / st, swing: 0 };      // stance: hoof fixed in the world
+    if (q < st) return { x: span * (0.5 - q / st), y: 0, swing: 0 };                     // stance: hoof fixed in the world
     const k = (q - st) / (1 - st);
-    return { x: stride * (-0.5 + ease(k)) * 0.5, y: lift * Math.sin(Math.PI * k), k, swing: Math.sin(Math.PI * k) };
+    return { x: span * (-0.5 + ease(k)), y: lift * Math.sin(Math.PI * Math.min(1, k * 1.1)), swing: Math.sin(Math.PI * k) };
   });
   const c = Math.cos(ph * Math.PI * (mode === 'gallop' ? 2 : 4));
   return { legs, bob: c, pitch: mode === 'gallop' ? Math.sin(ph * Math.PI * 2) : 0 };

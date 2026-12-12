@@ -1,6 +1,7 @@
 import React from 'react';
 import { random } from 'remotion';
 import { OL, W, clamp, lerp, eout, Halo, Sky, Person } from '../rusalka/kit';
+import { quad, ik, QuadMode } from '../mech';
 
 // Rule Tales #2 kit: the Scottish kelpie. Flat vector storybook, thin dark outlines, misty teal-violet dusk.
 const rad = (d: number) => (d * Math.PI) / 180;
@@ -30,16 +31,26 @@ const Strand: React.FC<{ x: number; y: number; len: number; t: number; i: number
     {drip ? <ellipse cx={x + dx * 1.6 + sw} cy={y + len + 10 + k * 120} rx={5} ry={8} fill="#CFEFFF" opacity={1 - k} /> : null}
   </g>;
 };
-type KP = { x: number; y: number; s?: number; t: number; flip?: boolean; walk?: number; kneel?: number; rear?: number; nod?: number; eye?: 'kind' | 'glow'; shine?: number; mouth?: number; bridle?: boolean; legs?: boolean; o?: number };
+type KP = { x: number; y: number; s?: number; t: number; flip?: boolean; walk?: number; kneel?: number; rear?: number; nod?: number; eye?: 'kind' | 'glow'; shine?: number; mouth?: number; bridle?: boolean; legs?: boolean; o?: number;
+  /** Real quadruped gait by distance: four-beat walk, trot or gallop with planted hooves, knee/hock IK, body bob and pitch. */
+  gait?: { mode: QuadMode; dist: number } };
 /** The kelpie: a black horse with a mane and tail of dripping water weed, a silver bridle, pale eyes. Faces right; hooves at y. */
-export const Kelpie: React.FC<KP> = ({ x, y, s = 1, t, flip, walk, kneel = 0, rear = 0, nod = 0, eye = 'kind', shine = 0, mouth = 0, bridle = true, legs = true, o = 1 }) => {
-  const rot = -rear * 32 + kneel * 10;
+export const Kelpie: React.FC<KP> = ({ x, y, s = 1, t, flip, walk, kneel = 0, rear = 0, nod = 0, eye = 'kind', shine = 0, mouth = 0, bridle = true, legs = true, o = 1, gait }) => {
+  const G = gait ? quad(gait.mode, gait.dist, gait.mode === 'gallop' ? 980 : gait.mode === 'trot' ? 620 : 420, gait.mode === 'gallop' ? 120 : 70) : null;
+  const bobY = G ? G.bob * (gait!.mode === 'gallop' ? 14 : 6) : 0;
+  const rot = -rear * 32 + kneel * 10 + (G ? G.pitch * 4 : 0);
+  const legIdx: Record<string, number> = { l1b: 0, l2b: 1, l3: 2, l4: 3 };
   const leg = (hx: number, hy: number, ph: number | undefined, front: boolean, key: string) => {
     let a = 0, b = 0;
     if (ph !== undefined) { a = Math.sin(ph) * 26; b = Math.max(0, Math.cos(ph)) * 50; }
     if (front && kneel > 0) { a = lerp(a, 55, kneel); b = lerp(b, 150, kneel); }
     if (front && rear > 0) { a = lerp(a, 60, rear); b = lerp(b, 120, rear); }
-    const k = [hx + Math.sin(rad(a)) * 160, hy + Math.cos(rad(a)) * 160], aa = a - b, h = [k[0] + Math.sin(rad(aa)) * 170, k[1] + Math.cos(rad(aa)) * 170];
+    let k = [hx + Math.sin(rad(a)) * 160, hy + Math.cos(rad(a)) * 160], aa = a - b, h = [k[0] + Math.sin(rad(aa)) * 170, k[1] + Math.cos(rad(aa)) * 170];
+    if (G && !(front && (kneel > 0 || rear > 0))) {
+      // planted hoof + IK: the front knee (carpus) folds forward, the hind hock points back
+      const L = G.legs[legIdx[key]], hip: [number, number] = [hx, hy + 12], hoof: [number, number] = [hx + (front ? 10 : -10) + L.x, -L.y - bobY];
+      k = ik(hip, hoof, 160, 170, front ? 1 : -1); h = hoof; aa = (Math.atan2(h[0] - k[0], h[1] - k[1]) * 180) / Math.PI;
+    }
     const d = `M ${hx} ${hy} L ${k[0]} ${k[1]} L ${h[0]} ${h[1]}`;
     return <g key={key}>
       <path d={d} stroke={OL} strokeWidth={50} fill="none" strokeLinecap="round" strokeLinejoin="round" />
@@ -53,6 +64,7 @@ export const Kelpie: React.FC<KP> = ({ x, y, s = 1, t, flip, walk, kneel = 0, re
     <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`} opacity={o}>
       <ellipse cx={0} cy={10} rx={330} ry={26} fill="#000" opacity={0.22} />
       <g transform={`rotate(${rot} -180 0)`}>
+        <g transform={`translate(0 ${bobY})`}>
         {legs ? <g>{leg(-150, -330, wph === undefined ? undefined : wph + Math.PI, false, 'l1b')}{leg(190, -330, wph === undefined ? undefined : wph + Math.PI * 0.5, true, 'l2b')}</g> : null}
         {/* tail of weed */}
         {Array.from({ length: 7 }, (_, i) => <Strand key={i} x={-268 + i * 4} y={-450 + i * 8} len={220 + (i % 3) * 50} t={t} i={i + 20} dx={-30 - i * 4} />)}
@@ -89,6 +101,7 @@ export const Kelpie: React.FC<KP> = ({ x, y, s = 1, t, flip, walk, kneel = 0, re
           {/* mane of weed along the neck */}
           {Array.from({ length: 9 }, (_, i) => { const k = i / 8; return <Strand key={i} x={lerp(110, 226, k)} y={lerp(-490, -706, k)} len={200 - k * 60} t={t} i={i} dx={-20 - (1 - k) * 20} />; })}
           {Array.from({ length: 4 }, (_, i) => <Strand key={i} x={226 + i * 6} y={-712 - i * 4} len={90} t={t} i={i + 10} dx={30} />)}
+        </g>
         </g>
       </g>
     </g>

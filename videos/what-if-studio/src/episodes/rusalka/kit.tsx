@@ -236,8 +236,10 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
   };
   const armG = (side: number): [number, number][] => {
     const [sw, el] = mech!.arms[side > 0 ? 0 : 1], sh: [number, number] = [side * D.sh, shY + 10];
-    const e: [number, number] = [sh[0] + Math.sin(sw) * D.ua, sh[1] + Math.cos(sw) * D.ua];
-    return [sh, e, [e[0] + Math.sin(sw + el) * D.fa, e[1] + Math.cos(sw + el) * D.fa]];
+    // front-facing body: the part of the swing that would cross the chest is damped (it is foreshortened behind/in front of the torso)
+    const dx = (v: number) => (side * v < 0 ? v * 0.3 : v) + side * 6;
+    const e: [number, number] = [sh[0] + dx(Math.sin(sw) * D.ua), sh[1] + Math.cos(sw) * D.ua];
+    return [sh, e, [e[0] + dx(Math.sin(sw + el) * D.fa), e[1] + Math.cos(sw + el) * D.fa]];
   };
   const gArms = !!mech && !gait?.keepArms;
   const L = mOn ? legIK(-1, 0) : leg(-1, ll), R = mOn ? legIK(1, 1) : leg(1, rl), LA = gArms ? armG(-1) : arm(-1, pose.la), RA = gArms ? armG(1) : arm(1, pose.ra);
@@ -301,7 +303,10 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
       {mOn && kind === 'mila' ? <path d={`M ${px - D.sh * 1.05} ${hipY - 24} L ${px + D.sh * 1.05} ${hipY - 24} L ${px + D.sh * 1.6 + 10 * bk} ${hemY} Q ${px} ${hemY + 18} ${px - D.sh * 1.6 + 10 * bk} ${hemY} Z`} fill={C.dress} stroke={OL} strokeWidth={3} /> : null}
       {mOn && kind === 'mila' ? <path d={`M ${px - D.sh * 1.5} ${hemY - 18} Q ${px} ${hemY} ${px + D.sh * 1.5} ${hemY - 18}`} stroke={C.trim} strokeWidth={8} fill="none" /> : null}
       {mOn && adult ? <path d={`M ${px - D.sh * 1.1} ${hipY - 10} L ${px + D.sh * 1.1} ${hipY - 10} L ${px + D.sh * 1.3 + 14 * bk} ${-14} Q ${px} 0 ${px - D.sh * 1.3 + 14 * bk} ${-14} Z`} fill={C.dress} stroke={OL} strokeWidth={3} /> : null}
+      {mOn && adult && kind !== 'rusalka' ? <g><path d={`M ${px - D.sh * 0.8} ${hipY - 6} L ${px + D.sh * 0.8} ${hipY - 6} L ${px + D.sh * 0.95 + 10 * bk} ${-30} L ${px - D.sh * 0.95 + 10 * bk} ${-30} Z`} fill={C.trim} stroke={OL} strokeWidth={3} />
+        <path d={`M ${px - D.sh * 0.85 + 10 * bk} ${-60} H ${px + D.sh * 0.85 + 10 * bk}`} stroke="#C43A3A" strokeWidth={6} strokeDasharray="10 6" /></g> : null}
       <g transform={mOn ? `translate(${px} 0) rotate(${(up * 180) / Math.PI} 0 ${hipY})` : undefined}>
+      {gArms ? <g><Limb pts={LA} w={D.aw} c={C.top} />{hand(LA[2], -1)}</g> : null}
       {/* body */}
       {kind === 'mila' ? <g>
         <path d={`M ${-D.sh + 6} ${shY + 6} Q 0 ${shY - 8} ${D.sh - 6} ${shY + 6} L ${D.sh + 8} ${hipY - 20} L ${-D.sh - 8} ${hipY - 20} Z`} fill={C.top} stroke={OL} strokeWidth={3} />
@@ -325,12 +330,13 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
           <path d={`M ${-D.sh * 1.3} -14 l 20 18 l 16 -14 l 18 20 l 20 -18 l 18 16 l 20 -18 l 18 18 l 20 -16 l 16 14`} fill="none" stroke={OL} strokeWidth={3} />
           {[0, 1, 2].map((i) => <path key={i} d={`M ${-30 + i * 30} ${shY + 40} q ${10 + hairSw} 100 ${-6 + i * 6} 220`} stroke="#3A5A4A" strokeWidth={4} fill="none" opacity={0.6} />)}
         </g> : <g>
+          {mOn ? <path d={`M ${-D.sh * 0.7} ${shY + 70} L ${D.sh * 0.7} ${shY + 70} L ${D.sh * 0.8} ${hipY + 4} L ${-D.sh * 0.8} ${hipY + 4} Z`} fill={C.trim} stroke={OL} strokeWidth={3} /> : <g>
           <path d={`M ${-D.sh * 0.7} ${shY + 70} L ${D.sh * 0.7} ${shY + 70} L ${D.sh * 0.95} ${-30} L ${-D.sh * 0.95} ${-30} Z`} fill={C.trim} stroke={OL} strokeWidth={3} />
-          <path d={`M ${-D.sh * 0.85} ${-60} H ${D.sh * 0.85}`} stroke="#C43A3A" strokeWidth={6} strokeDasharray="10 6" />
+          <path d={`M ${-D.sh * 0.85} ${-60} H ${D.sh * 0.85}`} stroke="#C43A3A" strokeWidth={6} strokeDasharray="10 6" /></g>}
         </g>}
       </g> : null}
       {/* arms */}
-      {[[LA, -1], [RA, 1]].map(([A, sd], i) => <g key={i}><Limb pts={A as [number, number][]} w={D.aw} c={kind === 'grandma' || kind === 'woman' ? C.top : kind === 'rusalka' ? C.top : C.top} />{hand((A as [number, number][])[2], sd as number)}</g>)}
+      {(gArms ? [[RA, 1]] : [[LA, -1], [RA, 1]]).map(([A, sd], i) => <g key={i}><Limb pts={A as [number, number][]} w={D.aw} c={kind === 'grandma' || kind === 'woman' ? C.top : kind === 'rusalka' ? C.top : C.top} />{hand((A as [number, number][])[2], sd as number)}</g>)}
       {hold ? <g transform={`translate(${RA[2][0]} ${RA[2][1]})`}>{hold}</g> : null}
       {/* neck + head */}
       <g transform={mOn ? `rotate(${(headR * 180) / Math.PI} 0 ${shY})` : undefined}>
