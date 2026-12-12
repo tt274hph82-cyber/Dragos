@@ -209,7 +209,7 @@ const Limb: React.FC<{ pts: [number, number][]; w: number; c: string }> = ({ pts
   const d = 'M ' + pts.map((p) => p.join(' ')).join(' L ');
   return <g><path d={d} stroke={OL} strokeWidth={w + 6} fill="none" strokeLinecap="round" strokeLinejoin="round" /><path d={d} stroke={c} strokeWidth={w} fill="none" strokeLinecap="round" strokeLinejoin="round" /></g>;
 };
-export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t: number; pose?: Pose; face?: Face; look?: [number, number]; run?: number; flip?: boolean; wet?: boolean; hold?: React.ReactNode; tilt?: number }> = ({ kind, x, y, s = 1, t, pose = P.stand, face = 'neutral', look = [0, 0], run, flip, wet, hold, tilt = 0 }) => {
+export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t: number; pose?: Pose; face?: Face; look?: [number, number]; run?: number; flip?: boolean; wet?: boolean; hold?: React.ReactNode; tilt?: number; pal?: Partial<Record<'top' | 'dress' | 'trim' | 'hair' | 'hair2' | 'skin' | 'leg', string>>; short?: boolean; band?: string | null; freckles?: boolean; tartan?: string }> = ({ kind, x, y, s = 1, t, pose = P.stand, face = 'neutral', look = [0, 0], run, flip, wet, hold, tilt = 0, pal, short, band = '#C43A3A', freckles, tartan }) => {
   const adult = kind === 'grandma' || kind === 'rusalka' || kind === 'woman';
   const D = adult ? DIM.adult : DIM.kid;
   const breathe = Math.sin(t * 0.08) * 2;
@@ -228,6 +228,7 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
     woman: { top: '#E8E0D0', dress: '#3E6A8A', trim: '#E8C04E', hair: '#5A3A24', hair2: '#4A2A18', skin: SKIN, leg: '#3E6A8A' },
     rusalka: { top: '#E6EEF0', dress: '#DDE8EA', trim: '#9AB8BE', hair: '#1E3A3E', hair2: '#14282C', skin: PALE, leg: PALE },
   }[kind];
+  if (pal) Object.assign(C, pal);
   const skin = C.skin, long = kind === 'mila' || adult;
   const hemY = kind === 'mila' ? hipY + D.th * 0.75 : adult ? -16 : hipY + 30;
   const hairSw = Math.sin(t * 0.05) * 6;
@@ -281,6 +282,8 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
       {kind === 'mila' ? <g>
         <path d={`M ${-D.sh + 6} ${shY + 6} Q 0 ${shY - 8} ${D.sh - 6} ${shY + 6} L ${D.sh + 8} ${hipY - 20} L ${-D.sh - 8} ${hipY - 20} Z`} fill={C.top} stroke={OL} strokeWidth={3} />
         <path d={`M ${-D.sh * 0.6} ${shY + 30} L ${D.sh * 0.6} ${shY + 30} L ${D.sh * 1.6} ${hemY} Q 0 ${hemY + 18} ${-D.sh * 1.6} ${hemY} Z`} fill={C.dress} stroke={OL} strokeWidth={3} />
+        {tartan ? <g><defs><pattern id={`tt${tartan.slice(1)}`} width={36} height={36} patternUnits="userSpaceOnUse"><rect width={36} height={36} fill="none" /><rect x={0} y={12} width={36} height={8} fill={tartan} opacity={0.55} /><rect x={12} y={0} width={8} height={36} fill={tartan} opacity={0.55} /><path d="M 0 30 H 36 M 30 0 V 36" stroke="#F2E6C8" strokeWidth={2} opacity={0.6} /></pattern></defs>
+          <path d={`M ${-D.sh * 0.6} ${shY + 30} L ${D.sh * 0.6} ${shY + 30} L ${D.sh * 1.6} ${hemY} Q 0 ${hemY + 18} ${-D.sh * 1.6} ${hemY} Z`} fill={`url(#tt${tartan.slice(1)})`} /></g> : null}
         <path d={`M ${-D.sh * 1.5} ${hemY - 18} Q 0 ${hemY} ${D.sh * 1.5} ${hemY - 18}`} stroke={C.trim} strokeWidth={8} fill="none" />
         {[-1, 1].map((sd) => <path key={sd} d={`M ${sd * D.sh * 0.45} ${shY + 30} L ${sd * D.sh * 0.5} ${shY - 2}`} stroke={C.dress} strokeWidth={8} />)}
         {Array.from({ length: 4 }, (_, i) => <circle key={i} cx={0} cy={shY + 50 + i * 30} r={4} fill={C.trim} />)}
@@ -307,7 +310,7 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
       {hold ? <g transform={`translate(${RA[2][0]} ${RA[2][1]})`}>{hold}</g> : null}
       {/* neck + head */}
       <rect x={-12} y={shY - D.neck - 6} width={24} height={D.neck + 14} fill={skin} stroke={OL} strokeWidth={3} />
-      {kind === 'mila' ? [-1, 1].map((sd) => <g key={sd}>
+      {kind === 'mila' && !short ? [-1, 1].map((sd) => <g key={sd}>
         <path d={`M ${hc.x + sd * 48} ${hc.y + 10} Q ${sd * 74 + hairSw} ${shY + 40} ${sd * 60 + hairSw * 1.5} ${shY + 130}`} stroke={OL} strokeWidth={30} fill="none" strokeLinecap="round" />
         <path d={`M ${hc.x + sd * 48} ${hc.y + 10} Q ${sd * 74 + hairSw} ${shY + 40} ${sd * 60 + hairSw * 1.5} ${shY + 130}`} stroke={C.hair} strokeWidth={24} fill="none" strokeLinecap="round" />
         {[0, 1, 2, 3].map((k) => <path key={k} d={`M ${sd * (58 + k * 2) - 10 + hairSw * k / 3} ${shY + 10 + k * 28} l 20 10`} stroke={C.hair2} strokeWidth={3} />)}
@@ -323,11 +326,13 @@ export const Person: React.FC<{ kind: Kind; x: number; y: number; s?: number; t:
         {!rus && kind !== 'grandma' ? [-1, 1].map((sd) => <ellipse key={sd} cx={sd * 34} cy={eyeY + 24} rx={12} ry={8} fill="#F08A8A" opacity={0.45} />) : null}
         {kind === 'grandma' ? <g stroke="#B08870" strokeWidth={2.5} fill="none">{[-1, 1].map((sd) => <path key={sd} d={`M ${sd * 30} ${eyeY + 16} q ${sd * 10} 6 ${sd * 6} 16 M ${sd * 38} ${eyeY - 2} l ${sd * 10} -4 M ${sd * 38} ${eyeY + 6} l ${sd * 10} 2`} />)}<path d="M -20 -30 q 20 -6 40 0" transform={`translate(0 ${hc.y})`} /></g> : null}
         {mouth}
+        {freckles ? [-1, 1].map((sd) => [0, 1, 2, 3].map((k) => <circle key={`${sd}${k}`} cx={sd * (26 + (k % 2) * 12 + k * 3)} cy={eyeY + 18 + (k > 1 ? 8 : 0)} r={2.6} fill="#B0623A" opacity={0.7} />)) : null}
         {face === 'cough' ? [0, 1, 2].map((k) => <circle key={k} cx={26 + k * 16} cy={hc.y + 30 - k * 10} r={6 - k} fill="#BFE6FF" stroke={OL} strokeWidth={2} />) : null}
       </g>
       {/* hair / headwear */}
       {kind === 'mila' ? <g><path d={`M ${hc.x - 58} ${hc.y + 6} Q ${hc.x - 64} ${hc.y - 70} ${hc.x} ${hc.y - 66} Q ${hc.x + 64} ${hc.y - 70} ${hc.x + 58} ${hc.y + 6} Q ${hc.x + 40} ${hc.y - 30} ${hc.x + 4} ${hc.y - 40} L ${hc.x} ${hc.y - 50} L ${hc.x - 4} ${hc.y - 40} Q ${hc.x - 40} ${hc.y - 30} ${hc.x - 58} ${hc.y + 6} Z`} fill={C.hair} stroke={OL} strokeWidth={3} />
-        <path d={`M ${hc.x - 60} ${hc.y - 34} Q ${hc.x} ${hc.y - 64} ${hc.x + 60} ${hc.y - 34}`} stroke="#C43A3A" strokeWidth={7} fill="none" /></g> : null}
+        {short ? [-1, 1].map((sd) => <path key={sd} d={`M ${hc.x + sd * 56} ${hc.y - 20} Q ${hc.x + sd * 74} ${hc.y + 30} ${hc.x + sd * 66 + hairSw * 0.3} ${hc.y + 64} L ${hc.x + sd * 40} ${hc.y + 60} Q ${hc.x + sd * 50} ${hc.y + 20} ${hc.x + sd * 46} ${hc.y - 10} Z`} fill={C.hair} stroke={OL} strokeWidth={3} />) : null}
+        {band ? <path d={`M ${hc.x - 60} ${hc.y - 34} Q ${hc.x} ${hc.y - 64} ${hc.x + 60} ${hc.y - 34}`} stroke={band} strokeWidth={7} fill="none" /> : null}</g> : null}
       {kind === 'petya' || kind === 'boy2' ? <path d={`M ${hc.x - 60} ${hc.y + 4} Q ${hc.x - 66} ${hc.y - 76} ${hc.x + 4} ${hc.y - 70} Q ${hc.x + 70} ${hc.y - 66} ${hc.x + 60} ${hc.y + 4} L ${hc.x + 50} ${hc.y - 22} L ${hc.x + 34} ${hc.y - 30} L ${hc.x + 20} ${hc.y - 18} L ${hc.x + 6} ${hc.y - 34} L ${hc.x - 10} ${hc.y - 22} L ${hc.x - 30} ${hc.y - 34} L ${hc.x - 50} ${hc.y - 20} Z`} fill={wet ? '#5A3A20' : C.hair} stroke={OL} strokeWidth={3} /> : null}
       {kind === 'grandma' || kind === 'woman' ? <g>
         <path d={`M ${hc.x - 62} ${hc.y + 20} Q ${hc.x - 70} ${hc.y - 76} ${hc.x} ${hc.y - 72} Q ${hc.x + 70} ${hc.y - 76} ${hc.x + 62} ${hc.y + 20} Q ${hc.x + 54} ${hc.y + 60} ${hc.x + 30} ${hc.y + 70} L ${hc.x + 50} ${hc.y + 120} L ${hc.x + 10} ${hc.y + 74} Q ${hc.x} ${hc.y + 76} ${hc.x - 10} ${hc.y + 74} L ${hc.x - 50} ${hc.y + 120} L ${hc.x - 30} ${hc.y + 70} Q ${hc.x - 54} ${hc.y + 60} ${hc.x - 62} ${hc.y + 20} Z`} fill={kind === 'grandma' ? '#B03A3A' : '#3A5A9A'} stroke={OL} strokeWidth={3} />

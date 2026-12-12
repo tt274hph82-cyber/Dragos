@@ -1,0 +1,1251 @@
+{
+ "lead": 0.6,
+ "tail": 2.0,
+ "gap": 0.3,
+ "voice": {
+  "id": "O5OJ4WmjSDdnCunwrKvt",
+  "name": "Rule Tales narrator",
+  "model": "eleven_v4",
+  "language": "en",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "cast": {
+  "grandma": {
+   "id": "P8sUNwV5abylDy2hYc7a",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.4,
+    "use_speaker_boost": true
+   }
+  },
+  "girl": {
+   "id": "4aS0gSKORoNwCqRcd2V7",
+   "settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true
+   }
+  },
+  "boy": {
+   "id": "Kktg6kNTFhJnqcGuqoyG",
+   "settings": {
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true
+   }
+  },
+  "beast": {
+   "id": "JLGGZEhjX22XrxGSPov6",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true
+   }
+  }
+ },
+ "id": "Kelpie",
+ "slug": "kelpie",
+ "topic": "The kelpie (Scotland): never touch the black horse by the loch; grab its bridle",
+ "title": [
+  "DON'T TOUCH THE HORSE"
+ ],
+ "accent": "BRIDLE",
+ "script": [
+  {
+   "beat": "story",
+   "text": "Climb on, little one... I'll carry you home.",
+   "who": "beast",
+   "pause": 0.5
+  },
+  {
+   "beat": "story",
+   "text": "If a black horse by the loch ever says that... don't touch it. Not the mane. Not once.",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "It's a kelpie. Touch it, and your hand sticks fast. Then it runs into the deep water.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Stay off the shore, Callum. If he comes... grab the bridle. Never the mane.",
+   "who": "grandma",
+   "pause": 0.4
+  },
+  {
+   "beat": "story",
+   "text": "But the fog came down fast that evening. Callum and his little sister Isla were lost on the shore.",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "I'm so tired, Callum. My feet hurt.",
+   "who": "girl",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Then they heard hooves. Wet hooves.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "A black horse stood in the fog. Its mane was dripping. Weeds, not hair.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Climb on, little one... I'll carry you home.",
+   "who": "beast",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Oh... he's lovely!",
+   "who": "girl",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "Isla touched his nose. And her hand stuck.",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "Callum! I can't let go!",
+   "who": "girl",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "The horse turned to the water. One step. Two. The loch was black and cold.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "In Falkirk, in Scotland, two steel kelpie heads stand thirty metres tall. People still tell children to keep off lonely shores.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Callum remembered. Not the mane. The bridle.",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "A silver bridle, shining under the weeds.",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "Let her GO!",
+   "who": "boy",
+   "pause": 0.2
+  },
+  {
+   "beat": "story",
+   "text": "He grabbed it. The kelpie froze. Isla's hand came free.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Give it back... give it back to me...",
+   "who": "beast",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "Callum didn't. He ran, and he never let go.",
+   "pause": 0.4
+  },
+  {
+   "beat": "story",
+   "text": "The bridle hangs over their fireplace now. Wet. Every morning.",
+   "pause": 0.3
+  },
+  {
+   "beat": "story",
+   "text": "And some nights, hooves come up to the door.",
+   "pause": 0.5
+  },
+  {
+   "beat": "story",
+   "text": "Climb on, little one...",
+   "who": "beast"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Kelpie (Scottish folklore): a water horse haunting lochs and rivers; it offers rides and anyone who mounts or touches it sticks to its hide and is dragged into the water (the tale of the children who stuck to the kelpie; one boy cut off his finger to escape). Its bridle holds its power: whoever takes it can command the kelpie (MacGregor of Glen Lyon kept a kelpie's bridle). Its mane is often described as dripping water weed.",
+   "source": "Westwood & Kingshill, The Lore of Scotland (2009); Wikipedia Kelpie"
+  },
+  {
+   "claim": "The Kelpies, Falkirk: two 30-metre steel horse-head sculptures by Andy Scott, completed 2013, beside the Forth and Clyde Canal.",
+   "source": "Wikipedia The Kelpies"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0",
+   "cam": "push"
+  },
+  {
+   "shot": "S2",
+   "at": "s:2.18",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S3",
+   "at": "s:4.08",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S4",
+   "at": "s:5.98",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S5",
+   "at": "s:7.58",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S6",
+   "at": "s:8.78",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S7",
+   "at": "s:10.08",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S8",
+   "at": "s:11.68",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S9",
+   "at": "s:12.98",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S10",
+   "at": "s:15.98",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S11",
+   "at": "s:19.08",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S12",
+   "at": "s:21.08",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S13",
+   "at": "s:23.68",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "at": "s:25.18",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S15",
+   "at": "s:28.28",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S16",
+   "at": "s:29.78",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "at": "s:32.38",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S18",
+   "at": "s:34.68",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S19",
+   "at": "s:36.38",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S20",
+   "at": "s:38.88",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S21",
+   "at": "s:40.38",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S22",
+   "at": "s:43.18",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S23",
+   "at": "s:45.38",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "at": "s:46.88",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S25",
+   "at": "s:49.88",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S26",
+   "at": "s:51.78",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "at": "s:54.48",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S28",
+   "at": "s:56.58",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S29",
+   "at": "s:58.48",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S30",
+   "at": "s:61.18",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S31",
+   "at": "s:63.48",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S32",
+   "at": "s:64.88",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S33",
+   "at": "s:65.88",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S34",
+   "at": "s:68.98",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S35",
+   "at": "s:71.38",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S36",
+   "at": "s:73.38",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S37",
+   "at": "s:75.38",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S38",
+   "at": "s:77.08",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S39",
+   "at": "s:79.28",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S40",
+   "at": "s:80.88",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S41",
+   "at": "s:82.48",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S42",
+   "at": "s:83.78",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S43",
+   "at": "s:85.48",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S44",
+   "at": "s:87.58",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S45",
+   "at": "s:89.28",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S46",
+   "at": "s:90.68",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S47",
+   "at": "s:92.58",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S48",
+   "at": "s:94.78",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S49",
+   "at": "s:96.68",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S50",
+   "at": "s:98.78",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S51",
+   "at": "s:100.28",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S52",
+   "at": "s:103.58",
+   "cam": "pull",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S53",
+   "at": "s:106.78",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S54",
+   "at": "s:109.58",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S55",
+   "at": "s:110.98",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S56",
+   "at": "s:112.88",
+   "cam": "push",
+   "tr": "cut"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S47"
+  },
+  {
+   "id": "S48",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S48"
+  },
+  {
+   "id": "S49",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S49"
+  },
+  {
+   "id": "S50",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S50"
+  },
+  {
+   "id": "S51",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S51"
+  },
+  {
+   "id": "S52",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S52"
+  },
+  {
+   "id": "S53",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S53"
+  },
+  {
+   "id": "S54",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S54"
+  },
+  {
+   "id": "S55",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S55"
+  },
+  {
+   "id": "S56",
+   "size": "story",
+   "set": "kelpie",
+   "key": 30,
+   "note": "S56"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "score": [
+    "eerie Scottish folk horror score: low bagpipe drone, slow clarsach harp plucks, a breathy wooden flute, deep frame drum heartbeat, misty loch atmosphere, storybook and haunting, builds tension in the middle with a pulsing drum, a sudden hush, ends quiet and unresolved",
+    116,
+    "music"
+   ],
+   "loch": [
+    "a still Highland loch at dusk, gentle lapping water on shingle, distant curlew call, no music",
+    6.0
+   ],
+   "wind": [
+    "cold misty wind over a Highland moor, soft",
+    5.0
+   ],
+   "snort": [
+    "a horse snorting softly close up, wet breath",
+    1.2
+   ],
+   "neigh": [
+    "a horse neighing wildly and rearing, distorted, eerie reverb",
+    2.0
+   ],
+   "hooves": [
+    "slow heavy horse hooves walking on wet shingle and gravel",
+    3.0
+   ],
+   "hoofsplash": [
+    "a single heavy horse hoof stepping into shallow water, splash",
+    1.0
+   ],
+   "gallop": [
+    "a horse galloping into a lake, big splashes",
+    2.5
+   ],
+   "squelch": [
+    "a wet slimy squelch, seaweed gripping skin, short",
+    1.0
+   ],
+   "fire": [
+    "a small peat fire crackling in a stone hearth, calm",
+    4.0
+   ],
+   "drip": [
+    "slow single water drops dripping onto stone",
+    2.0
+   ],
+   "boom": [
+    "a deep soft ominous low boom with a dark reverb tail",
+    2.0
+   ],
+   "chime": [
+    "a bright silver metallic shimmer chime, short",
+    1.2
+   ],
+   "clink": [
+    "a metal bridle ring grabbed tightly, metallic clink and jangle",
+    0.8
+   ],
+   "gasp": [
+    "a child gasping in fear, short",
+    0.8
+   ],
+   "shingle": [
+    "a child falling onto pebbles and shingle",
+    1.0
+   ],
+   "sink": [
+    "a large animal sinking slowly into deep water, glug and bubbles",
+    2.0
+   ],
+   "steps": [
+    "children running on wet grass and heather",
+    2.0
+   ],
+   "door": [
+    "slow wet heavy hooves on mud stopping outside a wooden door, a soft knock of a hoof",
+    2.5
+   ],
+   "under": [
+    "muffled underwater ambience, low hum, bubbles",
+    3.0
+   ],
+   "whoosh": [
+    "a soft airy whoosh transition",
+    0.8
+   ],
+   "night": [
+    "a quiet Highland night, wind, distant owl",
+    5.0
+   ]
+  },
+  "music": [
+   {
+    "clip": "score",
+    "from": "f:0",
+    "fade_in": 0.3,
+    "fade_out": 2.0
+   }
+  ],
+  "levels": {
+   "sfx_lu": -14,
+   "music_lu": -17
+  },
+  "events": [
+   [
+    "S1",
+    "snort",
+    0.3
+   ],
+   [
+    "S1",
+    "loch",
+    0.25
+   ],
+   [
+    "S2",
+    "hooves",
+    0.2
+   ],
+   [
+    "S3",
+    "wind",
+    0.2
+   ],
+   [
+    "S5",
+    "boom",
+    0.18
+   ],
+   [
+    "S7",
+    "chime",
+    0.15
+   ],
+   [
+    "S8",
+    "neigh",
+    0.25
+   ],
+   [
+    "S9",
+    "squelch",
+    0.3
+   ],
+   [
+    "S10",
+    "gallop",
+    0.25
+   ],
+   [
+    "S11",
+    "whoosh",
+    0.18
+   ],
+   [
+    "S11",
+    "wind",
+    0.15
+   ],
+   [
+    "S14",
+    "wind",
+    0.25
+   ],
+   [
+    "S16",
+    "loch",
+    0.2
+   ],
+   [
+    "S18",
+    "shingle",
+    0.15
+   ],
+   [
+    "S19",
+    "hooves",
+    0.3
+   ],
+   [
+    "S20",
+    "hoofsplash",
+    0.3
+   ],
+   [
+    "S21",
+    "snort",
+    0.25
+   ],
+   [
+    "S22",
+    "drip",
+    0.25
+   ],
+   [
+    "S24",
+    "hooves",
+    0.15
+   ],
+   [
+    "S27",
+    "snort",
+    0.2
+   ],
+   [
+    "S28",
+    "squelch",
+    0.3
+   ],
+   [
+    "S29",
+    "gasp",
+    0.25
+   ],
+   [
+    "S30",
+    "hooves",
+    0.25
+   ],
+   [
+    "S31",
+    "hoofsplash",
+    0.2
+   ],
+   [
+    "S32",
+    "hoofsplash",
+    0.2
+   ],
+   [
+    "S33",
+    "under",
+    0.25
+   ],
+   [
+    "S34",
+    "whoosh",
+    0.18
+   ],
+   [
+    "S39",
+    "boom",
+    0.15
+   ],
+   [
+    "S41",
+    "chime",
+    0.25
+   ],
+   [
+    "S43",
+    "chime",
+    0.2
+   ],
+   [
+    "S44",
+    "whoosh",
+    0.25
+   ],
+   [
+    "S45",
+    "clink",
+    0.35
+   ],
+   [
+    "S46",
+    "boom",
+    0.2
+   ],
+   [
+    "S47",
+    "shingle",
+    0.3
+   ],
+   [
+    "S48",
+    "snort",
+    0.2
+   ],
+   [
+    "S49",
+    "sink",
+    0.3
+   ],
+   [
+    "S51",
+    "steps",
+    0.25
+   ],
+   [
+    "S52",
+    "whoosh",
+    0.15
+   ],
+   [
+    "S52",
+    "fire",
+    0.25
+   ],
+   [
+    "S53",
+    "drip",
+    0.3
+   ],
+   [
+    "S54",
+    "night",
+    0.25
+   ],
+   [
+    "S55",
+    "door",
+    0.3
+   ],
+   [
+    "S56",
+    "snort",
+    0.3
+   ]
+  ]
+ }
+}

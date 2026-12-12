@@ -1,0 +1,1082 @@
+{
+ "slug": "kelpie",
+ "title": "DON'T TOUCH THE HORSE",
+ "fps": 30,
+ "total": 3503,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 65,
+   "t0": 0,
+   "t1": 65,
+   "line": "Climb on, little one...",
+   "cam": "push"
+  },
+  {
+   "shot": "S2",
+   "a": 65,
+   "b": 122,
+   "t0": 0,
+   "t1": 57,
+   "line": "I'll carry you home.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S3",
+   "a": 122,
+   "b": 179,
+   "t0": 0,
+   "t1": 57,
+   "line": "If a black horse by the loch",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S4",
+   "a": 179,
+   "b": 227,
+   "t0": 0,
+   "t1": 48,
+   "line": "ever says that...",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S5",
+   "a": 227,
+   "b": 263,
+   "t0": 0,
+   "t1": 36,
+   "line": "don't touch it.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S6",
+   "a": 263,
+   "b": 302,
+   "t0": 0,
+   "t1": 39,
+   "line": "Not the mane.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S7",
+   "a": 302,
+   "b": 350,
+   "t0": 0,
+   "t1": 48,
+   "line": "Not once.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S8",
+   "a": 350,
+   "b": 389,
+   "t0": 0,
+   "t1": 39,
+   "line": "It's a kelpie.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S9",
+   "a": 389,
+   "b": 479,
+   "t0": 0,
+   "t1": 90,
+   "line": "Touch it, and your hand sticks fast.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S10",
+   "a": 479,
+   "b": 572,
+   "t0": 0,
+   "t1": 93,
+   "line": "Then it runs into the deep water.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S11",
+   "a": 572,
+   "b": 632,
+   "t0": 0,
+   "t1": 60,
+   "line": "Stay off the shore, Callum.",
+   "cam": "push",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S12",
+   "a": 632,
+   "b": 710,
+   "t0": 0,
+   "t1": 78,
+   "line": "If he comes... grab the bridle.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S13",
+   "a": 710,
+   "b": 755,
+   "t0": 0,
+   "t1": 45,
+   "line": "Never the mane.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S14",
+   "a": 755,
+   "b": 848,
+   "t0": 0,
+   "t1": 93,
+   "line": "But the fog came down fast that evening.",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S15",
+   "a": 848,
+   "b": 893,
+   "t0": 0,
+   "t1": 45,
+   "line": "Callum and his little sister",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S16",
+   "a": 893,
+   "b": 971,
+   "t0": 0,
+   "t1": 78,
+   "line": "Isla were lost on the shore.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S17",
+   "a": 971,
+   "b": 1040,
+   "t0": 0,
+   "t1": 69,
+   "line": "I'm so tired, Callum.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S18",
+   "a": 1040,
+   "b": 1091,
+   "t0": 0,
+   "t1": 51,
+   "line": "My feet hurt.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S19",
+   "a": 1091,
+   "b": 1166,
+   "t0": 0,
+   "t1": 75,
+   "line": "Then they heard hooves.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S20",
+   "a": 1166,
+   "b": 1211,
+   "t0": 0,
+   "t1": 45,
+   "line": "Wet hooves.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S21",
+   "a": 1211,
+   "b": 1295,
+   "t0": 0,
+   "t1": 84,
+   "line": "A black horse stood in the fog.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S22",
+   "a": 1295,
+   "b": 1361,
+   "t0": 0,
+   "t1": 66,
+   "line": "Its mane was dripping.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S23",
+   "a": 1361,
+   "b": 1406,
+   "t0": 0,
+   "t1": 45,
+   "line": "Weeds, not hair.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S24",
+   "a": 1406,
+   "b": 1496,
+   "t0": 0,
+   "t1": 90,
+   "line": "Climb on, little one...",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S25",
+   "a": 1496,
+   "b": 1553,
+   "t0": 0,
+   "t1": 57,
+   "line": "I'll carry you home.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S26",
+   "a": 1553,
+   "b": 1634,
+   "t0": 0,
+   "t1": 81,
+   "line": "Oh... he's lovely!",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S27",
+   "a": 1634,
+   "b": 1697,
+   "t0": 0,
+   "t1": 63,
+   "line": "Isla touched his nose.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S28",
+   "a": 1697,
+   "b": 1754,
+   "t0": 0,
+   "t1": 57,
+   "line": "And her hand stuck.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S29",
+   "a": 1754,
+   "b": 1835,
+   "t0": 0,
+   "t1": 81,
+   "line": "Callum! I can't let go!",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S30",
+   "a": 1835,
+   "b": 1904,
+   "t0": 0,
+   "t1": 69,
+   "line": "The horse turned to the water.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S31",
+   "a": 1904,
+   "b": 1946,
+   "t0": 0,
+   "t1": 42,
+   "line": "One step.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S32",
+   "a": 1946,
+   "b": 1976,
+   "t0": 0,
+   "t1": 30,
+   "line": "Two.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S33",
+   "a": 1976,
+   "b": 2069,
+   "t0": 0,
+   "t1": 93,
+   "line": "The loch was black and cold.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S34",
+   "a": 2069,
+   "b": 2141,
+   "t0": 0,
+   "t1": 72,
+   "line": "In Falkirk, in Scotland,",
+   "cam": "panR",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S35",
+   "a": 2141,
+   "b": 2201,
+   "t0": 0,
+   "t1": 60,
+   "line": "two steel kelpie heads stand",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S36",
+   "a": 2201,
+   "b": 2261,
+   "t0": 0,
+   "t1": 60,
+   "line": "thirty metres tall.",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S37",
+   "a": 2261,
+   "b": 2312,
+   "t0": 0,
+   "t1": 51,
+   "line": "People still tell children to",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S38",
+   "a": 2312,
+   "b": 2378,
+   "t0": 0,
+   "t1": 66,
+   "line": "keep off lonely shores.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S39",
+   "a": 2378,
+   "b": 2426,
+   "t0": 0,
+   "t1": 48,
+   "line": "Callum remembered.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S40",
+   "a": 2426,
+   "b": 2474,
+   "t0": 0,
+   "t1": 48,
+   "line": "Not the mane.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S41",
+   "a": 2474,
+   "b": 2513,
+   "t0": 0,
+   "t1": 39,
+   "line": "The bridle.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S42",
+   "a": 2513,
+   "b": 2564,
+   "t0": 0,
+   "t1": 51,
+   "line": "A silver bridle,",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S43",
+   "a": 2564,
+   "b": 2627,
+   "t0": 0,
+   "t1": 63,
+   "line": "shining under the weeds.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S44",
+   "a": 2627,
+   "b": 2678,
+   "t0": 0,
+   "t1": 51,
+   "line": "Let her GO!",
+   "cam": "pull",
+   "tr": "cut"
+  },
+  {
+   "shot": "S45",
+   "a": 2678,
+   "b": 2720,
+   "t0": 0,
+   "t1": 42,
+   "line": "He grabbed it.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S46",
+   "a": 2720,
+   "b": 2777,
+   "t0": 0,
+   "t1": 57,
+   "line": "The kelpie froze.",
+   "cam": "rise",
+   "tr": "cut"
+  },
+  {
+   "shot": "S47",
+   "a": 2777,
+   "b": 2843,
+   "t0": 0,
+   "t1": 66,
+   "line": "Isla's hand came free.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S48",
+   "a": 2843,
+   "b": 2900,
+   "t0": 0,
+   "t1": 57,
+   "line": "Give it back...",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S49",
+   "a": 2900,
+   "b": 2963,
+   "t0": 0,
+   "t1": 63,
+   "line": "give it back to me...",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S50",
+   "a": 2963,
+   "b": 3008,
+   "t0": 0,
+   "t1": 45,
+   "line": "Callum didn't.",
+   "cam": "panR",
+   "tr": "cut"
+  },
+  {
+   "shot": "S51",
+   "a": 3008,
+   "b": 3107,
+   "t0": 0,
+   "t1": 99,
+   "line": "He ran, and he never let go.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S52",
+   "a": 3107,
+   "b": 3203,
+   "t0": 0,
+   "t1": 96,
+   "line": "The bridle hangs over their fireplace now.",
+   "cam": "pull",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S53",
+   "a": 3203,
+   "b": 3287,
+   "t0": 0,
+   "t1": 84,
+   "line": "Wet. Every morning.",
+   "cam": "push",
+   "tr": "cut"
+  },
+  {
+   "shot": "S54",
+   "a": 3287,
+   "b": 3329,
+   "t0": 0,
+   "t1": 42,
+   "line": "And some nights,",
+   "cam": "rise",
+   "tr": "dissolve"
+  },
+  {
+   "shot": "S55",
+   "a": 3329,
+   "b": 3386,
+   "t0": 0,
+   "t1": 57,
+   "line": "hooves come up to the door.",
+   "cam": "panL",
+   "tr": "cut"
+  },
+  {
+   "shot": "S56",
+   "a": 3386,
+   "b": 3503,
+   "t0": 0,
+   "t1": 117,
+   "line": "Climb on, little one...",
+   "cam": "push",
+   "tr": "cut"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 30,
+   "len": 65,
+   "first": 0,
+   "line": "Climb on, little one...",
+   "note": "S1"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 65,
+   "line": "I'll carry you home.",
+   "note": "S2"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 122,
+   "line": "If a black horse by the loch",
+   "note": "S3"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 179,
+   "line": "ever says that...",
+   "note": "S4"
+  },
+  {
+   "id": "S5",
+   "size": "story",
+   "key": 30,
+   "len": 36,
+   "first": 227,
+   "line": "don't touch it.",
+   "note": "S5"
+  },
+  {
+   "id": "S6",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 263,
+   "line": "Not the mane.",
+   "note": "S6"
+  },
+  {
+   "id": "S7",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 302,
+   "line": "Not once.",
+   "note": "S7"
+  },
+  {
+   "id": "S8",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 350,
+   "line": "It's a kelpie.",
+   "note": "S8"
+  },
+  {
+   "id": "S9",
+   "size": "story",
+   "key": 30,
+   "len": 90,
+   "first": 389,
+   "line": "Touch it, and your hand sticks fast.",
+   "note": "S9"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "key": 30,
+   "len": 93,
+   "first": 479,
+   "line": "Then it runs into the deep water.",
+   "note": "S10"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 572,
+   "line": "Stay off the shore, Callum.",
+   "note": "S11"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "key": 30,
+   "len": 78,
+   "first": 632,
+   "line": "If he comes... grab the bridle.",
+   "note": "S12"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 710,
+   "line": "Never the mane.",
+   "note": "S13"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "key": 30,
+   "len": 93,
+   "first": 755,
+   "line": "But the fog came down fast that evening.",
+   "note": "S14"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 848,
+   "line": "Callum and his little sister",
+   "note": "S15"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "key": 30,
+   "len": 78,
+   "first": 893,
+   "line": "Isla were lost on the shore.",
+   "note": "S16"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "key": 30,
+   "len": 69,
+   "first": 971,
+   "line": "I'm so tired, Callum.",
+   "note": "S17"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "key": 30,
+   "len": 51,
+   "first": 1040,
+   "line": "My feet hurt.",
+   "note": "S18"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "key": 30,
+   "len": 75,
+   "first": 1091,
+   "line": "Then they heard hooves.",
+   "note": "S19"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 1166,
+   "line": "Wet hooves.",
+   "note": "S20"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "key": 30,
+   "len": 84,
+   "first": 1211,
+   "line": "A black horse stood in the fog.",
+   "note": "S21"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 1295,
+   "line": "Its mane was dripping.",
+   "note": "S22"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 1361,
+   "line": "Weeds, not hair.",
+   "note": "S23"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "key": 30,
+   "len": 90,
+   "first": 1406,
+   "line": "Climb on, little one...",
+   "note": "S24"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 1496,
+   "line": "I'll carry you home.",
+   "note": "S25"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "key": 30,
+   "len": 81,
+   "first": 1553,
+   "line": "Oh... he's lovely!",
+   "note": "S26"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "key": 30,
+   "len": 63,
+   "first": 1634,
+   "line": "Isla touched his nose.",
+   "note": "S27"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 1697,
+   "line": "And her hand stuck.",
+   "note": "S28"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "key": 30,
+   "len": 81,
+   "first": 1754,
+   "line": "Callum! I can't let go!",
+   "note": "S29"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "key": 30,
+   "len": 69,
+   "first": 1835,
+   "line": "The horse turned to the water.",
+   "note": "S30"
+  },
+  {
+   "id": "S31",
+   "size": "story",
+   "key": 30,
+   "len": 42,
+   "first": 1904,
+   "line": "One step.",
+   "note": "S31"
+  },
+  {
+   "id": "S32",
+   "size": "story",
+   "key": 30,
+   "len": 30,
+   "first": 1946,
+   "line": "Two.",
+   "note": "S32"
+  },
+  {
+   "id": "S33",
+   "size": "story",
+   "key": 30,
+   "len": 93,
+   "first": 1976,
+   "line": "The loch was black and cold.",
+   "note": "S33"
+  },
+  {
+   "id": "S34",
+   "size": "story",
+   "key": 30,
+   "len": 72,
+   "first": 2069,
+   "line": "In Falkirk, in Scotland,",
+   "note": "S34"
+  },
+  {
+   "id": "S35",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 2141,
+   "line": "two steel kelpie heads stand",
+   "note": "S35"
+  },
+  {
+   "id": "S36",
+   "size": "story",
+   "key": 30,
+   "len": 60,
+   "first": 2201,
+   "line": "thirty metres tall.",
+   "note": "S36"
+  },
+  {
+   "id": "S37",
+   "size": "story",
+   "key": 30,
+   "len": 51,
+   "first": 2261,
+   "line": "People still tell children to",
+   "note": "S37"
+  },
+  {
+   "id": "S38",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 2312,
+   "line": "keep off lonely shores.",
+   "note": "S38"
+  },
+  {
+   "id": "S39",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 2378,
+   "line": "Callum remembered.",
+   "note": "S39"
+  },
+  {
+   "id": "S40",
+   "size": "story",
+   "key": 30,
+   "len": 48,
+   "first": 2426,
+   "line": "Not the mane.",
+   "note": "S40"
+  },
+  {
+   "id": "S41",
+   "size": "story",
+   "key": 30,
+   "len": 39,
+   "first": 2474,
+   "line": "The bridle.",
+   "note": "S41"
+  },
+  {
+   "id": "S42",
+   "size": "story",
+   "key": 30,
+   "len": 51,
+   "first": 2513,
+   "line": "A silver bridle,",
+   "note": "S42"
+  },
+  {
+   "id": "S43",
+   "size": "story",
+   "key": 30,
+   "len": 63,
+   "first": 2564,
+   "line": "shining under the weeds.",
+   "note": "S43"
+  },
+  {
+   "id": "S44",
+   "size": "story",
+   "key": 30,
+   "len": 51,
+   "first": 2627,
+   "line": "Let her GO!",
+   "note": "S44"
+  },
+  {
+   "id": "S45",
+   "size": "story",
+   "key": 30,
+   "len": 42,
+   "first": 2678,
+   "line": "He grabbed it.",
+   "note": "S45"
+  },
+  {
+   "id": "S46",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 2720,
+   "line": "The kelpie froze.",
+   "note": "S46"
+  },
+  {
+   "id": "S47",
+   "size": "story",
+   "key": 30,
+   "len": 66,
+   "first": 2777,
+   "line": "Isla's hand came free.",
+   "note": "S47"
+  },
+  {
+   "id": "S48",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 2843,
+   "line": "Give it back...",
+   "note": "S48"
+  },
+  {
+   "id": "S49",
+   "size": "story",
+   "key": 30,
+   "len": 63,
+   "first": 2900,
+   "line": "give it back to me...",
+   "note": "S49"
+  },
+  {
+   "id": "S50",
+   "size": "story",
+   "key": 30,
+   "len": 45,
+   "first": 2963,
+   "line": "Callum didn't.",
+   "note": "S50"
+  },
+  {
+   "id": "S51",
+   "size": "story",
+   "key": 30,
+   "len": 99,
+   "first": 3008,
+   "line": "He ran, and he never let go.",
+   "note": "S51"
+  },
+  {
+   "id": "S52",
+   "size": "story",
+   "key": 30,
+   "len": 96,
+   "first": 3107,
+   "line": "The bridle hangs over their fireplace now.",
+   "note": "S52"
+  },
+  {
+   "id": "S53",
+   "size": "story",
+   "key": 30,
+   "len": 84,
+   "first": 3203,
+   "line": "Wet. Every morning.",
+   "note": "S53"
+  },
+  {
+   "id": "S54",
+   "size": "story",
+   "key": 30,
+   "len": 42,
+   "first": 3287,
+   "line": "And some nights,",
+   "note": "S54"
+  },
+  {
+   "id": "S55",
+   "size": "story",
+   "key": 30,
+   "len": 57,
+   "first": 3329,
+   "line": "hooves come up to the door.",
+   "note": "S55"
+  },
+  {
+   "id": "S56",
+   "size": "story",
+   "key": 30,
+   "len": 117,
+   "first": 3386,
+   "line": "Climb on, little one...",
+   "note": "S56"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "kelpie/voice.wav",
+  "sfx": "kelpie/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.201,
+  "music": "kelpie/music.wav",
+  "musicVol": 0.1423
+ }
+}
